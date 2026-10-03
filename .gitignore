@@ -85,6 +85,7 @@ data/weather/cache/
 data/weather/tmp/
 data/weather/registry/
 data/weather/reports/
+data/audit/tigge_inventory.csv
 
 
 # ============================================================
