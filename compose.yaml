@@ -1,0 +1,491 @@
+name: agro-weather
+
+x-default-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "5"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?copy .env.example to .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?copy .env.example to .env}
+      POSTGRES_DB: ${POSTGRES_DB:-agro}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./infra/postgres/init-databases.sql:/docker-entrypoint-initdb.d/10-mlflow.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    logging: *default-logging
+
+  redis:
+    image: redis:7.4-alpine
+    command:
+      - redis-server
+      - --save
+      - ""
+      - --appendonly
+      - "no"
+      - --maxmemory
+      - ${REDIS_MAXMEMORY:-512mb}
+      - --maxmemory-policy
+      - allkeys-lru
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+    security_opt: ["no-new-privileges:true"]
+    logging: *default-logging
+
+  qdrant:
+    image: qdrant/qdrant:v1.14.0
+    restart: unless-stopped
+    volumes: [qdrant_data:/qdrant/storage]
+    logging: *default-logging
+
+  minio:
+    # The upstream community registries were withdrawn in 2026.  Use the
+    # verified, digest-pinned Chainguard MinIO-compatible image rather than an
+    # unpinned third-party mirror.
+    image: cgr.dev/chainguard/minio@sha256:d88920d6a50bd0b088223b688be3b76c63e6205dbe494437f67ba1240ea12880
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:?copy .env.example to .env}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?copy .env.example to .env}
+    volumes: [minio_data:/data]
+    ports: ["127.0.0.1:9001:9001"]
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    logging: *default-logging
+
+  backend:
+    build: { context: ., dockerfile: infra/backend.Dockerfile }
+    command: ["sh", "-c", "alembic -c /app/backend/alembic.ini upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000"]
+    environment:
+      ENVIRONMENT: ${ENVIRONMENT:-development}
+      DATABASE_URL: ${DATABASE_URL:?copy .env.example to .env}
+      DATABASE_POOL_SIZE: ${DATABASE_POOL_SIZE:-10}
+      DATABASE_MAX_OVERFLOW: ${DATABASE_MAX_OVERFLOW:-20}
+      DATABASE_POOL_TIMEOUT_SECONDS: ${DATABASE_POOL_TIMEOUT_SECONDS:-10}
+      DATABASE_POOL_RECYCLE_SECONDS: ${DATABASE_POOL_RECYCLE_SECONDS:-1800}
+      REDIS_ENABLED: ${REDIS_ENABLED:-true}
+      REDIS_REQUIRED: ${REDIS_REQUIRED:-false}
+      REDIS_URL: ${REDIS_URL:-redis://redis:6379/0}
+      REDIS_KEY_PREFIX: ${REDIS_KEY_PREFIX:-agro-weather}
+      REDIS_CONNECT_TIMEOUT_SECONDS: ${REDIS_CONNECT_TIMEOUT_SECONDS:-0.5}
+      REDIS_OPERATION_TIMEOUT_SECONDS: ${REDIS_OPERATION_TIMEOUT_SECONDS:-0.5}
+      CHAT_RATE_LIMIT_PER_MINUTE: ${CHAT_RATE_LIMIT_PER_MINUTE:-12}
+      CHAT_MAX_INFLIGHT: ${CHAT_MAX_INFLIGHT:-8}
+      CHAT_ADMISSION_LEASE_SECONDS: ${CHAT_ADMISSION_LEASE_SECONDS:-90}
+      OTEL_ENABLED: ${OTEL_ENABLED:-false}
+      OTEL_SERVICE_NAME: ${OTEL_SERVICE_NAME:-agro-weather-api}
+      OTEL_EXPORTER_OTLP_ENDPOINT: ${OTEL_EXPORTER_OTLP_ENDPOINT:-http://tempo:4318/v1/traces}
+      OTEL_TRACE_SAMPLE_RATIO: ${OTEL_TRACE_SAMPLE_RATIO:-0.1}
+      # This is optional for the loopback-only development stack. Outside a
+      # development environment the backend rejects admin access unless an API
+      # key or an account session is configured.
+      ADMIN_LOCAL_BYPASS: ${ADMIN_LOCAL_BYPASS:-false}
+      ADMIN_API_KEY: ${ADMIN_API_KEY:-}
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-}
+      ADMIN_PASSWORD_HASH: ${ADMIN_PASSWORD_HASH:-}
+      ADMIN_SESSION_TTL_HOURS: ${ADMIN_SESSION_TTL_HOURS:-12}
+      ADMIN_COOKIE_SAMESITE: ${ADMIN_COOKIE_SAMESITE:-lax}
+      ADMIN_COOKIE_SECURE: ${ADMIN_COOKIE_SECURE:-false}
+      USER_REGISTRATION_ENABLED: ${USER_REGISTRATION_ENABLED:-true}
+      USER_SESSION_TTL_HOURS: ${USER_SESSION_TTL_HOURS:-336}
+      USER_COOKIE_SAMESITE: ${USER_COOKIE_SAMESITE:-lax}
+      USER_COOKIE_SECURE: ${USER_COOKIE_SECURE:-false}
+      PROMETHEUS_INTERNAL_URL: ${PROMETHEUS_INTERNAL_URL:-http://prometheus:9090}
+      LOKI_INTERNAL_URL: ${LOKI_INTERNAL_URL:-http://loki:3100}
+      MLFLOW_INTERNAL_URL: ${MLFLOW_INTERNAL_URL:-http://mlflow:5000}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.1-flash-lite}
+      GEMINI_FALLBACK_MODELS: ${GEMINI_FALLBACK_MODELS:-gemini-3.5-flash-lite}
+      GEMINI_TIMEOUT_SECONDS: ${GEMINI_TIMEOUT_SECONDS:-25}
+      GEMINI_ATTEMPT_TIMEOUT_SECONDS: ${GEMINI_ATTEMPT_TIMEOUT_SECONDS:-10}
+      GEMINI_MAX_RETRIES: ${GEMINI_MAX_RETRIES:-0}
+      QDRANT_URL: http://qdrant:6333
+      QDRANT_COLLECTION: ${QDRANT_COLLECTION:-agri_knowledge}
+      RAG_V1_WRITES_ENABLED: ${RAG_V1_WRITES_ENABLED:-false}
+      RAG_V2_ENABLED: ${RAG_V2_ENABLED:-false}
+      RAG_V2_WRITE_ENABLED: ${RAG_V2_WRITE_ENABLED:-false}
+      RAG_V2_COLLECTION: ${RAG_V2_COLLECTION:-agro_knowledge_v2}
+      RAG_V2_RELEASE_ID: ${RAG_V2_RELEASE_ID:-agro_v2_r1}
+      RAG_CANONICAL_REFERENCE_ENABLED: ${RAG_CANONICAL_REFERENCE_ENABLED:-true}
+      RAG_CANONICAL_HYBRID_ENABLED: ${RAG_CANONICAL_HYBRID_ENABLED:-false}
+      RAG_REFERENCE_GENERATION_ENABLED: ${RAG_REFERENCE_GENERATION_ENABLED:-false}
+      RAG_REFERENCE_HOURLY_PRIMARY_ENABLED: ${RAG_REFERENCE_HOURLY_PRIMARY_ENABLED:-false}
+      RAG_WORK_ANSWER_ENABLED: ${RAG_WORK_ANSWER_ENABLED:-false}
+      AGRO_CURATED_RELEASE_ID: ${AGRO_CURATED_RELEASE_ID:-}
+      RAG_V2_STORAGE_PREFIX: ${RAG_V2_STORAGE_PREFIX:-agro-rag/v2}
+      RAG_V2_ALLOWED_CROPS: ${RAG_V2_ALLOWED_CROPS:-cai_xanh,xa_lach,rau_muong,ngo,cai_cuc}
+      RAG_V2_TOP_K: ${RAG_V2_TOP_K:-6}
+      RAG_V2_SCORE_THRESHOLD: ${RAG_V2_SCORE_THRESHOLD:-0.35}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-intfloat/multilingual-e5-base}
+      EMBEDDING_SERVICE_URL: ${EMBEDDING_SERVICE_URL:-}
+      EMBEDDING_SERVICE_TIMEOUT_SECONDS: ${EMBEDDING_SERVICE_TIMEOUT_SECONDS:-5}
+      EMBEDDING_DIMENSION: ${EMBEDDING_DIMENSION:-768}
+      RAG_TOP_K: ${RAG_TOP_K:-6}
+      RAG_SCORE_THRESHOLD: ${RAG_SCORE_THRESHOLD:-0.35}
+      S3_ENDPOINT_URL: http://minio:9000
+      S3_ACCESS_KEY: ${S3_ACCESS_KEY:?copy .env.example to .env}
+      S3_SECRET_KEY: ${S3_SECRET_KEY:?copy .env.example to .env}
+      S3_BUCKET: ${S3_BUCKET:-agro-data}
+      S3_SECURE: ${S3_SECURE:-false}
+      MINIO_CONSOLE_PUBLIC_URL: ${MINIO_CONSOLE_PUBLIC_URL:-http://localhost:9001}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173,http://localhost:8080}
+      LOCATION_SEARCH_URL: ${LOCATION_SEARCH_URL:-https://nominatim.openstreetmap.org/search}
+      LOCATION_COUNTRY_CODES: ${LOCATION_COUNTRY_CODES:-vn}
+      LOCATION_USER_AGENT: ${LOCATION_USER_AGENT:-AgroWeatherDecisionEngine/1.0 (local location search)}
+      LOCATION_TIMEOUT_SECONDS: ${LOCATION_TIMEOUT_SECONDS:-8}
+      WEATHER_MODEL_VERSION: ${WEATHER_MODEL_VERSION:-weather-mos-v14-c9269f2b7d46}
+      WEATHER_AI_RESEARCH_ENABLED: ${WEATHER_AI_RESEARCH_ENABLED:-true}
+      WEATHER_AI_CURRENT_ENABLED: ${WEATHER_AI_CURRENT_ENABLED:-true}
+      WEATHER_PROCESSING_VERSION: ${WEATHER_PROCESSING_VERSION:-forecast-import-v1}
+      WEATHER_STALE_AFTER_HOURS: ${WEATHER_STALE_AFTER_HOURS:-36}
+      WEATHER_OVERVIEW_CACHE_TTL_SECONDS: ${WEATHER_OVERVIEW_CACHE_TTL_SECONDS:-60}
+      WEATHER_OVERVIEW_STALE_TTL_SECONDS: ${WEATHER_OVERVIEW_STALE_TTL_SECONDS:-300}
+      DEFAULT_WEATHER_DAYS: ${DEFAULT_WEATHER_DAYS:-3}
+      WEATHER_AFTERNOON_START_HOUR: ${WEATHER_AFTERNOON_START_HOUR:-12}
+      WEATHER_AFTERNOON_END_HOUR: ${WEATHER_AFTERNOON_END_HOUR:-18}
+      WEATHER_OPERATIONAL_SOURCE: ${WEATHER_OPERATIONAL_SOURCE:-ecmwf_open_data_ifs_control}
+      WEATHER_OPERATIONAL_POLL_SECONDS: ${WEATHER_OPERATIONAL_POLL_SECONDS:-900}
+      WEATHER_OPERATIONAL_MIN_READY_MINUTES: ${WEATHER_OPERATIONAL_MIN_READY_MINUTES:-540}
+      WEATHER_DOWNLOAD_MAX_ATTEMPTS: ${WEATHER_DOWNLOAD_MAX_ATTEMPTS:-3}
+      WEATHER_DOWNLOAD_RETRY_SECONDS: ${WEATHER_DOWNLOAD_RETRY_SECONDS:-60}
+      HOURLY_WEATHER_ENABLED: ${HOURLY_WEATHER_ENABLED:-true}
+      HOURLY_WEATHER_PROVIDER_URL: ${HOURLY_WEATHER_PROVIDER_URL:-https://api.open-meteo.com/v1/forecast}
+      HOURLY_WEATHER_TIMEZONE: ${HOURLY_WEATHER_TIMEZONE:-Asia/Ho_Chi_Minh}
+      HOURLY_WEATHER_DEFAULT_HOURS: ${HOURLY_WEATHER_DEFAULT_HOURS:-72}
+      HOURLY_WEATHER_MAX_HOURS: ${HOURLY_WEATHER_MAX_HOURS:-168}
+      HOURLY_WEATHER_CACHE_TTL_SECONDS: ${HOURLY_WEATHER_CACHE_TTL_SECONDS:-900}
+      HOURLY_WEATHER_STALE_TTL_SECONDS: ${HOURLY_WEATHER_STALE_TTL_SECONDS:-21600}
+      HOURLY_WEATHER_CACHE_MAX_ENTRIES: ${HOURLY_WEATHER_CACHE_MAX_ENTRIES:-256}
+      HOURLY_WEATHER_TIMEOUT_SECONDS: ${HOURLY_WEATHER_TIMEOUT_SECONDS:-8}
+      HOURLY_WEATHER_MAX_RETRIES: ${HOURLY_WEATHER_MAX_RETRIES:-1}
+      HOURLY_WEATHER_RETRY_SECONDS: ${HOURLY_WEATHER_RETRY_SECONDS:-0.25}
+      HOURLY_WEATHER_RATE_LIMIT_PER_MINUTE: ${HOURLY_WEATHER_RATE_LIMIT_PER_MINUTE:-60}
+      HOURLY_WEATHER_RAINY_HOUR_MIN_MM: ${HOURLY_WEATHER_RAINY_HOUR_MIN_MM:-0.1}
+      HOURLY_WEATHER_SNAPSHOT_ENABLED: ${HOURLY_WEATHER_SNAPSHOT_ENABLED:-true}
+      HOURLY_WEATHER_SNAPSHOT_PREFIX: ${HOURLY_WEATHER_SNAPSHOT_PREFIX:-weather/hourly/open-meteo}
+      HOURLY_WEATHER_SNAPSHOT_SERVE_ENABLED: ${HOURLY_WEATHER_SNAPSHOT_SERVE_ENABLED:-true}
+      HOURLY_WEATHER_SNAPSHOT_MAX_AGE_SECONDS: ${HOURLY_WEATHER_SNAPSHOT_MAX_AGE_SECONDS:-64800}
+      HOURLY_WEATHER_SNAPSHOT_MAX_GRID_DISTANCE_DEGREES: ${HOURLY_WEATHER_SNAPSHOT_MAX_GRID_DISTANCE_DEGREES:-0.4}
+      HOURLY_WEATHER_LIVE_FALLBACK_ENABLED: ${HOURLY_WEATHER_LIVE_FALLBACK_ENABLED:-true}
+      UPLOAD_MAX_MB: ${UPLOAD_MAX_MB:-25}
+      METRICS_ENABLED: ${METRICS_ENABLED:-true}
+      METRICS_REFRESH_SECONDS: ${METRICS_REFRESH_SECONDS:-15}
+      MONITORING_ALERTS_ENABLED: ${MONITORING_ALERTS_ENABLED:-false}
+      WEATHER_SCHEDULER_EXPECTED: ${WEATHER_SCHEDULER_EXPECTED:-false}
+      WEATHER_ALERT_JOB_STUCK_SECONDS: ${WEATHER_ALERT_JOB_STUCK_SECONDS:-7200}
+      PROMETHEUS_PUBLIC_URL: ${PROMETHEUS_PUBLIC_URL:-http://localhost:9090}
+      GRAFANA_PUBLIC_URL: ${GRAFANA_PUBLIC_URL:-http://localhost:3000}
+      ALERTMANAGER_PUBLIC_URL: ${ALERTMANAGER_PUBLIC_URL:-http://localhost:9093}
+      LOKI_PUBLIC_URL: ${LOKI_PUBLIC_URL:-http://localhost:3100}
+      GRAFANA_LOKI_EXPLORE_URL: ${GRAFANA_LOKI_EXPLORE_URL:-http://localhost:3000/explore?orgId=1&left=%7B%22datasource%22%3A%22agro-loki%22%7D}
+      MLFLOW_PUBLIC_URL: ${MLFLOW_PUBLIC_URL:-http://localhost:5000}
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+      # The upstream Qdrant image has neither curl nor wget.  Retrieval opens
+      # its client lazily; a real HTTP readiness probe is run in verification.
+      qdrant: { condition: service_started }
+      minio: { condition: service_healthy }
+    volumes:
+      - hf_cache:/home/app/.cache/huggingface
+      - ./data/agri_rag/canonical:/app/data/agri_rag/canonical:ro
+      - ./reports/agricultural_canonical/crop_knowledge:/app/reports/agricultural_canonical/crop_knowledge:ro
+      - ./reports/agricultural_canonical/qdrant_evaluation_index.json:/app/reports/agricultural_canonical/qdrant_evaluation_index.json:ro
+      - ./.runtime/canonical_retrieval/review_complete:/app/.runtime/canonical_retrieval/review_complete:ro
+      - ./.runtime/reference_rag:/app/.runtime/reference_rag:ro
+      - ./.runtime/reference_generation:/app/.runtime/reference_generation
+      - ./.runtime/work_advice_v4:/app/.runtime/work_advice_v4:ro
+      # Accepted AI replay only; code and existing artifacts stay read-only.
+      - ./pipelines:/app/pipelines:ro
+      - ./training:/app/training:ro
+      - ./reports/weather_ai:/app/reports/weather_ai:ro
+      - ./.runtime/weather_ai_current:/app/.runtime/weather_ai_current:ro
+      - ./.runtime/weather_ai_operations:/app/.runtime/weather_ai_operations:ro
+      - ./.runtime/system_evaluation:/app/.runtime/system_evaluation:ro
+      - ./reports/system_evaluation:/app/reports/system_evaluation:ro
+      - ./data/weather/learning:/app/data/weather/learning:ro
+      - ./data/weather/research/era5_state/era5_surface_6h_v1_20261121:/app/data/weather/research/era5_state/era5_surface_6h_v1_20261121:ro
+      # Admin enqueues fixed local training jobs; the host worker owns execution.
+      - ./.runtime/weather_surface_training:/app/.runtime/weather_surface_training
+    ports: ["127.0.0.1:8000:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/ready')"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    restart: unless-stopped
+    logging: *default-logging
+
+  frontend:
+    build: { context: ., dockerfile: infra/frontend.Dockerfile, args: { VITE_API_BASE_URL: /api } }
+    depends_on:
+      backend: { condition: service_healthy }
+    ports: ["127.0.0.1:8080:8080"]
+    restart: unless-stopped
+    logging: *default-logging
+
+  embedding:
+    image: ghcr.io/huggingface/text-embeddings-inference:cpu-1.9
+    command: ["--model-id", "intfloat/multilingual-e5-base", "--auto-truncate"]
+    volumes: [tei_cache:/data]
+    restart: unless-stopped
+    profiles: ["scale"]
+    logging: *default-logging
+
+  mlflow:
+    build: { context: ., dockerfile: infra/mlflow.Dockerfile }
+    command: server --host 0.0.0.0 --port 5000 --backend-store-uri postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/mlflow --default-artifact-root s3://${S3_BUCKET}/mlflow
+    environment:
+      MLFLOW_S3_ENDPOINT_URL: ${MLFLOW_S3_ENDPOINT_URL:-http://minio:9000}
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:?copy .env.example to .env}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:?copy .env.example to .env}
+    depends_on:
+      postgres: { condition: service_healthy }
+      minio: { condition: service_healthy }
+    ports: ["127.0.0.1:5000:5000"]
+    logging: *default-logging
+
+  pipeline:
+    build: { context: ., dockerfile: infra/pipeline.Dockerfile }
+    environment:
+      DATABASE_URL: ${DATABASE_URL:?copy .env.example to .env}
+      QDRANT_URL: http://qdrant:6333
+      QDRANT_COLLECTION: ${QDRANT_COLLECTION:-agri_knowledge}
+      RAG_V1_WRITES_ENABLED: ${RAG_V1_WRITES_ENABLED:-false}
+      RAG_V2_ENABLED: ${RAG_V2_ENABLED:-false}
+      RAG_V2_WRITE_ENABLED: ${RAG_V2_WRITE_ENABLED:-false}
+      RAG_V2_COLLECTION: ${RAG_V2_COLLECTION:-agro_knowledge_v2}
+      RAG_V2_RELEASE_ID: ${RAG_V2_RELEASE_ID:-agro_v2_r1}
+      RAG_V2_STORAGE_PREFIX: ${RAG_V2_STORAGE_PREFIX:-agro-rag/v2}
+      RAG_V2_ALLOWED_CROPS: ${RAG_V2_ALLOWED_CROPS:-cai_xanh,xa_lach,rau_muong,ngo,cai_cuc}
+      RAG_V2_TOP_K: ${RAG_V2_TOP_K:-6}
+      RAG_V2_SCORE_THRESHOLD: ${RAG_V2_SCORE_THRESHOLD:-0.35}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-intfloat/multilingual-e5-base}
+      S3_ENDPOINT_URL: http://minio:9000
+      S3_ACCESS_KEY: ${S3_ACCESS_KEY:?copy .env.example to .env}
+      S3_SECRET_KEY: ${S3_SECRET_KEY:?copy .env.example to .env}
+      S3_BUCKET: ${S3_BUCKET:-agro-data}
+      S3_SECURE: ${S3_SECURE:-false}
+      WEATHER_MODEL_VERSION: ${WEATHER_MODEL_VERSION:-weather-mos-v14-c9269f2b7d46}
+      WEATHER_PROCESSING_VERSION: ${WEATHER_PROCESSING_VERSION:-forecast-import-v1}
+      WEATHER_OPERATIONAL_SOURCE: ${WEATHER_OPERATIONAL_SOURCE:-ecmwf_open_data_ifs_control}
+      WEATHER_OPERATIONAL_POLL_SECONDS: ${WEATHER_OPERATIONAL_POLL_SECONDS:-900}
+      WEATHER_OPERATIONAL_MIN_READY_MINUTES: ${WEATHER_OPERATIONAL_MIN_READY_MINUTES:-540}
+      WEATHER_DOWNLOAD_MAX_ATTEMPTS: ${WEATHER_DOWNLOAD_MAX_ATTEMPTS:-3}
+      WEATHER_DOWNLOAD_RETRY_SECONDS: ${WEATHER_DOWNLOAD_RETRY_SECONDS:-60}
+      HOURLY_WEATHER_ENABLED: ${HOURLY_WEATHER_ENABLED:-true}
+      HOURLY_WEATHER_PROVIDER_URL: ${HOURLY_WEATHER_PROVIDER_URL:-https://api.open-meteo.com/v1/forecast}
+      HOURLY_WEATHER_TIMEZONE: ${HOURLY_WEATHER_TIMEZONE:-Asia/Ho_Chi_Minh}
+      HOURLY_WEATHER_MAX_HOURS: ${HOURLY_WEATHER_MAX_HOURS:-168}
+      HOURLY_WEATHER_TIMEOUT_SECONDS: ${HOURLY_WEATHER_TIMEOUT_SECONDS:-8}
+      HOURLY_WEATHER_MAX_RETRIES: ${HOURLY_WEATHER_MAX_RETRIES:-1}
+      HOURLY_WEATHER_RETRY_SECONDS: ${HOURLY_WEATHER_RETRY_SECONDS:-0.25}
+      HOURLY_WEATHER_SNAPSHOT_ENABLED: ${HOURLY_WEATHER_SNAPSHOT_ENABLED:-true}
+      HOURLY_WEATHER_SNAPSHOT_PREFIX: ${HOURLY_WEATHER_SNAPSHOT_PREFIX:-weather/hourly/open-meteo}
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      # MLflow uses boto3 directly for S3 artifacts, rather than the S3_* names
+      # used by the application object store.
+      MLFLOW_S3_ENDPOINT_URL: ${MLFLOW_S3_ENDPOINT_URL:-http://minio:9000}
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:?copy .env.example to .env}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:?copy .env.example to .env}
+      # The worker image intentionally has no Git binary; source revision is
+      # supplied by CI/release metadata rather than inferred by MLflow.
+      GIT_PYTHON_REFRESH: quiet
+    depends_on:
+      postgres: { condition: service_healthy }
+      qdrant: { condition: service_started }
+      minio: { condition: service_healthy }
+    volumes:
+      # Crawl artifacts remain local/ignored and are mounted read-only only for
+      # the explicit one-way importer; they are not baked into an image.
+      - ./data/agri_rag:/app/data/agri_rag:ro
+      # Preserve the verified embedding-model cache across explicit worker
+      # commands; downloaded model weights never enter the repository/image.
+      - hf_cache:/home/app/.cache/huggingface
+    profiles: ["workers"]
+    logging: *default-logging
+
+  weather-scheduler:
+    build: { context: ., dockerfile: infra/pipeline.Dockerfile }
+    command: python -m pipelines.weather.operational scheduler
+    environment:
+      DATABASE_URL: ${DATABASE_URL:?copy .env.example to .env}
+      QDRANT_URL: http://qdrant:6333
+      QDRANT_COLLECTION: ${QDRANT_COLLECTION:-agri_knowledge}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-intfloat/multilingual-e5-base}
+      S3_ENDPOINT_URL: http://minio:9000
+      S3_ACCESS_KEY: ${S3_ACCESS_KEY:?copy .env.example to .env}
+      S3_SECRET_KEY: ${S3_SECRET_KEY:?copy .env.example to .env}
+      S3_BUCKET: ${S3_BUCKET:-agro-data}
+      S3_SECURE: ${S3_SECURE:-false}
+      WEATHER_MODEL_VERSION: ${WEATHER_MODEL_VERSION:-weather-mos-v14-c9269f2b7d46}
+      WEATHER_PROCESSING_VERSION: ${WEATHER_PROCESSING_VERSION:-forecast-import-v1}
+      WEATHER_OPERATIONAL_SOURCE: ${WEATHER_OPERATIONAL_SOURCE:-ecmwf_open_data_ifs_control}
+      WEATHER_OPERATIONAL_POLL_SECONDS: ${WEATHER_OPERATIONAL_POLL_SECONDS:-900}
+      WEATHER_OPERATIONAL_MIN_READY_MINUTES: ${WEATHER_OPERATIONAL_MIN_READY_MINUTES:-540}
+      WEATHER_DOWNLOAD_MAX_ATTEMPTS: ${WEATHER_DOWNLOAD_MAX_ATTEMPTS:-3}
+      WEATHER_DOWNLOAD_RETRY_SECONDS: ${WEATHER_DOWNLOAD_RETRY_SECONDS:-60}
+      HOURLY_WEATHER_ENABLED: ${HOURLY_WEATHER_ENABLED:-true}
+      HOURLY_WEATHER_PROVIDER_URL: ${HOURLY_WEATHER_PROVIDER_URL:-https://api.open-meteo.com/v1/forecast}
+      HOURLY_WEATHER_TIMEZONE: ${HOURLY_WEATHER_TIMEZONE:-Asia/Ho_Chi_Minh}
+      HOURLY_WEATHER_MAX_HOURS: ${HOURLY_WEATHER_MAX_HOURS:-168}
+      HOURLY_WEATHER_TIMEOUT_SECONDS: ${HOURLY_WEATHER_TIMEOUT_SECONDS:-8}
+      HOURLY_WEATHER_MAX_RETRIES: ${HOURLY_WEATHER_MAX_RETRIES:-1}
+      HOURLY_WEATHER_RETRY_SECONDS: ${HOURLY_WEATHER_RETRY_SECONDS:-0.25}
+      HOURLY_WEATHER_SNAPSHOT_ENABLED: ${HOURLY_WEATHER_SNAPSHOT_ENABLED:-true}
+      HOURLY_WEATHER_SNAPSHOT_PREFIX: ${HOURLY_WEATHER_SNAPSHOT_PREFIX:-weather/hourly/open-meteo}
+      GIT_PYTHON_REFRESH: quiet
+    depends_on:
+      postgres: { condition: service_healthy }
+      qdrant: { condition: service_started }
+      minio: { condition: service_healthy }
+    profiles: ["workers"]
+    logging: *default-logging
+
+  weather-mlops:
+    # Delayed ERA5T/CDS work is isolated from the serving scheduler. A slow
+    # reference request therefore cannot make current forecasts stale.
+    extends:
+      service: pipeline
+    command: python -m pipelines.weather.mlops scheduler
+    environment:
+      WEATHER_MLOPS_ENABLED: ${WEATHER_MLOPS_ENABLED:-false}
+      WEATHER_MLOPS_POLL_SECONDS: ${WEATHER_MLOPS_POLL_SECONDS:-21600}
+      WEATHER_MLOPS_MAX_LABEL_RUNS_PER_CYCLE: ${WEATHER_MLOPS_MAX_LABEL_RUNS_PER_CYCLE:-1}
+      WEATHER_MLOPS_RETRY_HOURS: ${WEATHER_MLOPS_RETRY_HOURS:-24}
+      WEATHER_MLOPS_REFERENCE_PREFIX: ${WEATHER_MLOPS_REFERENCE_PREFIX:-weather/reference/era5t}
+      WEATHER_MLOPS_EVALUATION_PREFIX: ${WEATHER_MLOPS_EVALUATION_PREFIX:-weather/mlops/evaluation}
+      CDS_API_URL: ${CDS_API_URL:-https://cds.climate.copernicus.eu/api}
+      CDS_API_KEY: ${CDS_API_KEY:-}
+    profiles: ["workers"]
+    logging: *default-logging
+
+  admin-worker:
+    extends:
+      service: pipeline
+    command: python -m pipelines.admin_worker
+    environment:
+      ADMIN_WORKER_POLL_SECONDS: ${ADMIN_WORKER_POLL_SECONDS:-5}
+    profiles: ["workers"]
+    logging: *default-logging
+
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    restart: unless-stopped
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --storage.tsdb.path=/prometheus
+      - --web.enable-lifecycle
+    volumes:
+      - ./infra/monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./infra/monitoring/alerts.yml:/etc/prometheus/alerts.yml:ro
+      - prometheus_data:/prometheus
+    ports: ["127.0.0.1:9090:9090"]
+    depends_on:
+      backend: { condition: service_healthy }
+      alertmanager: { condition: service_started }
+    logging: *default-logging
+
+  alertmanager:
+    image: prom/alertmanager:v0.27.0
+    restart: unless-stopped
+    command:
+      - --config.file=/etc/alertmanager/alertmanager.yml
+      - --storage.path=/alertmanager
+    volumes:
+      - ./infra/monitoring/alertmanager.yml:/etc/alertmanager/alertmanager.yml:ro
+      - alertmanager_data:/alertmanager
+    ports: ["127.0.0.1:9093:9093"]
+    logging: *default-logging
+
+  # Centralised Docker logs.  This is deliberately separate from the
+  # application: the backend has no Docker socket or host filesystem mount.
+  loki:
+    image: grafana/loki:3.2.0
+    command: -config.file=/etc/loki/config.yml
+    volumes:
+      - ./infra/monitoring/loki.yml:/etc/loki/config.yml:ro
+      - loki_data:/loki
+    ports: ["127.0.0.1:3100:3100"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+    logging: *default-logging
+
+  tempo:
+    image: grafana/tempo:2.7.1
+    command: ["-config.file=/etc/tempo.yml"]
+    volumes:
+      - ./infra/monitoring/tempo.yml:/etc/tempo.yml:ro
+      - tempo_data:/var/tempo
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+    profiles: ["observability"]
+    logging: *default-logging
+
+  # Promtail is the only service allowed to inspect Docker's log metadata.
+  # The socket is mounted read-only and never into backend/frontend.  Docker
+  # socket access is still sensitive; keep this local stack loopback-only.
+  promtail:
+    image: grafana/promtail:3.2.0
+    command: -config.file=/etc/promtail/config.yml
+    read_only: true
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+    volumes:
+      - ./infra/monitoring/promtail.yml:/etc/promtail/config.yml:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - /var/lib/docker/containers:/var/lib/docker/containers:ro
+      - promtail_positions:/tmp/positions
+    depends_on:
+      loki: { condition: service_started }
+    logging: *default-logging
+
+  grafana:
+    image: grafana/grafana:11.4.0
+    environment:
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_ADMIN_USER:-admin}
+      # A local-only fallback keeps the base Compose file renderable for an
+      # existing .env; operators should set GRAFANA_ADMIN_PASSWORD before
+      # exposing Grafana beyond localhost.
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:-agro-local-grafana}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_AUTH_ANONYMOUS_ENABLED: "false"
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./infra/monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./infra/monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on:
+      prometheus: { condition: service_started }
+      loki: { condition: service_started }
+    logging: *default-logging
+
+volumes:
+  postgres_data:
+  qdrant_data:
+  minio_data:
+  hf_cache:
+  tei_cache:
+  prometheus_data:
+  grafana_data:
+  alertmanager_data:
+  loki_data:
+  tempo_data:
+  promtail_positions:

@@ -1,0 +1,15 @@
+# Scope metadata only. This file intentionally contains no agronomic
+# thresholds, pesticide advice, or assumed crop stages. Quantitative conditions
+# may be evaluated only when an approved, release-scoped AgroFact supplies the
+# condition and its evidence locator.
+schema_version: agro-rag-v2-profiles/v1
+crops:
+  cai_xanh:
+    scientific_name: "Brassica juncea"
+    accepted_production_systems: [upland, protected]
+  xa_lach:
+    scientific_name: "Lactuca sativa"
+    accepted_production_systems: [upland, protected]
+  rau_muong:
+    scientific_name: "Ipomoea aquatica"
+    accepted_production_systems: [upland]

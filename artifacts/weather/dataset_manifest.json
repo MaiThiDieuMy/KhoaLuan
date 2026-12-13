@@ -1,0 +1,513 @@
+{
+  "schema_version": 2,
+  "files": [
+    {
+      "year": 2018,
+      "month": 1,
+      "rows": 234360,
+      "bytes": 7672782,
+      "relative_path": "year=2018/month=01/training_rows.parquet"
+    },
+    {
+      "year": 2018,
+      "month": 2,
+      "rows": 211680,
+      "bytes": 8029872,
+      "relative_path": "year=2018/month=02/training_rows.parquet"
+    },
+    {
+      "year": 2018,
+      "month": 3,
+      "rows": 234360,
+      "bytes": 7856523,
+      "relative_path": "year=2018/month=03/training_rows.parquet"
+    },
+    {
+      "year": 2018,
+      "month": 4,
+      "rows": 226800,
+      "bytes": 8545900,
+      "relative_path": "year=2018/month=04/training_rows.parquet"
+    },
+    {
+      "year": 2018,
+      "month": 5,
+      "rows": 234360,
+      "bytes": 7784576,
+      "relative_path": "year=2018/month=05/training_rows.parquet"
+    },
+    {
+      "year": 2018,
+      "month": 6,
+      "rows": 226800,
+      "bytes": 8407896,
+      "relative_path": "year=2018/month=06/training_rows.parquet"
+    },
+    {
+      "year": 2018,
+      "month": 7,
+      "rows": 234360,
+      "bytes": 7872504,
+      "relative_path": "year=2018/month=07/training_rows.parquet"
+    },
+    {
+      "year": 2018,
+      "month": 8,
+      "rows": 234360,
+      "bytes": 7794222,
+      "relative_path": "year=2018/month=08/training_rows.parquet"
+    },
+    {
+      "year": 2018,
+      "month": 9,
+      "rows": 226800,
+      "bytes": 8724599,
+      "relative_path": "year=2018/month=09/training_rows.parquet"
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "rows": 234360,
+      "bytes": 7955374,
+      "relative_path": "year=2018/month=10/training_rows.parquet"
+    },
+    {
+      "year": 2019,
+      "month": 1,
+      "rows": 234360,
+      "bytes": 7696465,
+      "relative_path": "year=2019/month=01/training_rows.parquet"
+    },
+    {
+      "year": 2019,
+      "month": 3,
+      "rows": 234360,
+      "bytes": 7810903,
+      "relative_path": "year=2019/month=03/training_rows.parquet"
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "rows": 226800,
+      "bytes": 8296653,
+      "relative_path": "year=2019/month=04/training_rows.parquet"
+    },
+    {
+      "year": 2019,
+      "month": 5,
+      "rows": 234360,
+      "bytes": 7742723,
+      "relative_path": "year=2019/month=05/training_rows.parquet"
+    },
+    {
+      "year": 2019,
+      "month": 6,
+      "rows": 226800,
+      "bytes": 8444361,
+      "relative_path": "year=2019/month=06/training_rows.parquet"
+    },
+    {
+      "year": 2019,
+      "month": 7,
+      "rows": 234360,
+      "bytes": 7781483,
+      "relative_path": "year=2019/month=07/training_rows.parquet"
+    },
+    {
+      "year": 2019,
+      "month": 8,
+      "rows": 234360,
+      "bytes": 7804195,
+      "relative_path": "year=2019/month=08/training_rows.parquet"
+    },
+    {
+      "year": 2019,
+      "month": 9,
+      "rows": 226800,
+      "bytes": 8733398,
+      "relative_path": "year=2019/month=09/training_rows.parquet"
+    },
+    {
+      "year": 2019,
+      "month": 10,
+      "rows": 234360,
+      "bytes": 7982604,
+      "relative_path": "year=2019/month=10/training_rows.parquet"
+    },
+    {
+      "year": 2019,
+      "month": 11,
+      "rows": 226800,
+      "bytes": 8770462,
+      "relative_path": "year=2019/month=11/training_rows.parquet"
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "rows": 234360,
+      "bytes": 7921041,
+      "relative_path": "year=2020/month=01/training_rows.parquet"
+    },
+    {
+      "year": 2020,
+      "month": 2,
+      "rows": 219240,
+      "bytes": 8364502,
+      "relative_path": "year=2020/month=02/training_rows.parquet"
+    },
+    {
+      "year": 2020,
+      "month": 3,
+      "rows": 234360,
+      "bytes": 7717610,
+      "relative_path": "year=2020/month=03/training_rows.parquet"
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "rows": 226800,
+      "bytes": 8552036,
+      "relative_path": "year=2020/month=04/training_rows.parquet"
+    },
+    {
+      "year": 2020,
+      "month": 5,
+      "rows": 234360,
+      "bytes": 7551373,
+      "relative_path": "year=2020/month=05/training_rows.parquet"
+    },
+    {
+      "year": 2020,
+      "month": 6,
+      "rows": 226800,
+      "bytes": 8384463,
+      "relative_path": "year=2020/month=06/training_rows.parquet"
+    },
+    {
+      "year": 2020,
+      "month": 7,
+      "rows": 234360,
+      "bytes": 7815370,
+      "relative_path": "year=2020/month=07/training_rows.parquet"
+    },
+    {
+      "year": 2020,
+      "month": 8,
+      "rows": 234360,
+      "bytes": 7739188,
+      "relative_path": "year=2020/month=08/training_rows.parquet"
+    },
+    {
+      "year": 2020,
+      "month": 9,
+      "rows": 226800,
+      "bytes": 8692604,
+      "relative_path": "year=2020/month=09/training_rows.parquet"
+    },
+    {
+      "year": 2020,
+      "month": 10,
+      "rows": 234360,
+      "bytes": 7989117,
+      "relative_path": "year=2020/month=10/training_rows.parquet"
+    },
+    {
+      "year": 2020,
+      "month": 11,
+      "rows": 226800,
+      "bytes": 8717817,
+      "relative_path": "year=2020/month=11/training_rows.parquet"
+    },
+    {
+      "year": 2020,
+      "month": 12,
+      "rows": 234360,
+      "bytes": 7970033,
+      "relative_path": "year=2020/month=12/training_rows.parquet"
+    },
+    {
+      "year": 2021,
+      "month": 1,
+      "rows": 234360,
+      "bytes": 7974449,
+      "relative_path": "year=2021/month=01/training_rows.parquet"
+    },
+    {
+      "year": 2021,
+      "month": 2,
+      "rows": 211680,
+      "bytes": 8013389,
+      "relative_path": "year=2021/month=02/training_rows.parquet"
+    },
+    {
+      "year": 2021,
+      "month": 3,
+      "rows": 234360,
+      "bytes": 7876552,
+      "relative_path": "year=2021/month=03/training_rows.parquet"
+    },
+    {
+      "year": 2021,
+      "month": 4,
+      "rows": 226800,
+      "bytes": 8624718,
+      "relative_path": "year=2021/month=04/training_rows.parquet"
+    },
+    {
+      "year": 2021,
+      "month": 5,
+      "rows": 234360,
+      "bytes": 7810162,
+      "relative_path": "year=2021/month=05/training_rows.parquet"
+    },
+    {
+      "year": 2021,
+      "month": 6,
+      "rows": 226800,
+      "bytes": 8345909,
+      "relative_path": "year=2021/month=06/training_rows.parquet"
+    },
+    {
+      "year": 2021,
+      "month": 7,
+      "rows": 234360,
+      "bytes": 7744689,
+      "relative_path": "year=2021/month=07/training_rows.parquet"
+    },
+    {
+      "year": 2021,
+      "month": 8,
+      "rows": 234360,
+      "bytes": 7838022,
+      "relative_path": "year=2021/month=08/training_rows.parquet"
+    },
+    {
+      "year": 2021,
+      "month": 9,
+      "rows": 226800,
+      "bytes": 8726236,
+      "relative_path": "year=2021/month=09/training_rows.parquet"
+    },
+    {
+      "year": 2021,
+      "month": 10,
+      "rows": 234360,
+      "bytes": 7886417,
+      "relative_path": "year=2021/month=10/training_rows.parquet"
+    },
+    {
+      "year": 2021,
+      "month": 11,
+      "rows": 226800,
+      "bytes": 8566193,
+      "relative_path": "year=2021/month=11/training_rows.parquet"
+    },
+    {
+      "year": 2021,
+      "month": 12,
+      "rows": 234360,
+      "bytes": 7834814,
+      "relative_path": "year=2021/month=12/training_rows.parquet"
+    },
+    {
+      "year": 2022,
+      "month": 1,
+      "rows": 234360,
+      "bytes": 7910235,
+      "relative_path": "year=2022/month=01/training_rows.parquet"
+    },
+    {
+      "year": 2022,
+      "month": 2,
+      "rows": 211680,
+      "bytes": 8048114,
+      "relative_path": "year=2022/month=02/training_rows.parquet"
+    },
+    {
+      "year": 2022,
+      "month": 3,
+      "rows": 234360,
+      "bytes": 7818916,
+      "relative_path": "year=2022/month=03/training_rows.parquet"
+    },
+    {
+      "year": 2022,
+      "month": 4,
+      "rows": 226800,
+      "bytes": 8630186,
+      "relative_path": "year=2022/month=04/training_rows.parquet"
+    },
+    {
+      "year": 2022,
+      "month": 6,
+      "rows": 226800,
+      "bytes": 8355066,
+      "relative_path": "year=2022/month=06/training_rows.parquet"
+    },
+    {
+      "year": 2022,
+      "month": 7,
+      "rows": 234360,
+      "bytes": 7708252,
+      "relative_path": "year=2022/month=07/training_rows.parquet"
+    },
+    {
+      "year": 2022,
+      "month": 8,
+      "rows": 234360,
+      "bytes": 7776216,
+      "relative_path": "year=2022/month=08/training_rows.parquet"
+    },
+    {
+      "year": 2022,
+      "month": 9,
+      "rows": 226800,
+      "bytes": 8653900,
+      "relative_path": "year=2022/month=09/training_rows.parquet"
+    },
+    {
+      "year": 2022,
+      "month": 10,
+      "rows": 234360,
+      "bytes": 7791982,
+      "relative_path": "year=2022/month=10/training_rows.parquet"
+    },
+    {
+      "year": 2022,
+      "month": 11,
+      "rows": 226800,
+      "bytes": 8486902,
+      "relative_path": "year=2022/month=11/training_rows.parquet"
+    },
+    {
+      "year": 2022,
+      "month": 12,
+      "rows": 234360,
+      "bytes": 7755110,
+      "relative_path": "year=2022/month=12/training_rows.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 1,
+      "rows": 234360,
+      "bytes": 7592722,
+      "relative_path": "year=2023/month=01/training_rows.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 2,
+      "rows": 211680,
+      "bytes": 8133861,
+      "relative_path": "year=2023/month=02/training_rows.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 3,
+      "rows": 234360,
+      "bytes": 7727909,
+      "relative_path": "year=2023/month=03/training_rows.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 4,
+      "rows": 226800,
+      "bytes": 8518221,
+      "relative_path": "year=2023/month=04/training_rows.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 5,
+      "rows": 234360,
+      "bytes": 7767941,
+      "relative_path": "year=2023/month=05/training_rows.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 6,
+      "rows": 226800,
+      "bytes": 8484785,
+      "relative_path": "year=2023/month=06/training_rows.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 7,
+      "rows": 234360,
+      "bytes": 7716232,
+      "relative_path": "year=2023/month=07/training_rows.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 8,
+      "rows": 234360,
+      "bytes": 7693607,
+      "relative_path": "year=2023/month=08/training_rows.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 9,
+      "rows": 226800,
+      "bytes": 8706797,
+      "relative_path": "year=2023/month=09/training_rows.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 10,
+      "rows": 234360,
+      "bytes": 7913839,
+      "relative_path": "year=2023/month=10/training_rows.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 11,
+      "rows": 226800,
+      "bytes": 8736735,
+      "relative_path": "year=2023/month=11/training_rows.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 12,
+      "rows": 234360,
+      "bytes": 7797524,
+      "relative_path": "year=2023/month=12/training_rows.parquet"
+    }
+  ],
+  "features": [
+    "feature_10u",
+    "feature_10v",
+    "feature_2d",
+    "feature_2t",
+    "feature_gh_500hpa",
+    "feature_q_850hpa",
+    "feature_sp",
+    "feature_ssr",
+    "feature_str",
+    "feature_t_850hpa",
+    "feature_tcc",
+    "feature_tcw",
+    "feature_tp",
+    "feature_u_850hpa",
+    "feature_v_850hpa"
+  ],
+  "targets": [
+    "10u",
+    "10v",
+    "2d",
+    "2t",
+    "ssr",
+    "str",
+    "tp"
+  ],
+  "split": [
+    "2018-01-01 00:00:00",
+    "2022-01-01 00:00:00",
+    "2023-01-01 00:00:00",
+    "2024-01-01 00:00:00"
+  ],
+  "lead": [
+    6,
+    360
+  ],
+  "eda_rows": 5000,
+  "seed": 42,
+  "qa_version": 3
+}

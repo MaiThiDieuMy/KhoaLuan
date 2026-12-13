@@ -1,0 +1,100 @@
+[
+  {
+    "destination": "frozen/reference_validation.npy",
+    "original": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\reports\\weather_ai\\phase2\\phase2_kaggle_v2_20261122\\predictions\\reference_validation.npy",
+    "sha256": "f84ec38b93444d6e497c46585f45d0d38acfcb5fdbbe60aef80c0cc06101286c",
+    "experiment": "phase2_kaggle_v2_20261122",
+    "role": "scoring only, never model input"
+  },
+  {
+    "destination": "frozen/origins_validation.parquet",
+    "original": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\reports\\weather_ai\\phase2\\phase2_kaggle_v2_20261122\\predictions\\origins_validation.parquet",
+    "sha256": "8ea068a157f34aab77d84cf8f32e68206c4636a664ba8748d38401ff5a14979f",
+    "experiment": "phase2_kaggle_v2_20261122",
+    "role": "scoring only, never model input"
+  },
+  {
+    "destination": "frozen/B0__validation.npy",
+    "original": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\reports\\weather_ai\\phase2\\phase2_kaggle_v2_20261122\\predictions\\B0__validation.npy",
+    "sha256": "bf4eb9c32ab6c3ec8b98348024fb2adfa1006a06b663b4067ee400bccad8feee",
+    "experiment": "phase2_kaggle_v2_20261122",
+    "role": "scoring only, never model input"
+  },
+  {
+    "destination": "frozen/B0_daily__validation.npy",
+    "original": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\reports\\weather_ai\\phase2\\phase2_kaggle_v2_20261122\\predictions\\B0_daily__validation.npy",
+    "sha256": "c7a7f818b3396ddf2ec3e722578a575c60562060bb2e5927e8ab008674043a43",
+    "experiment": "phase2_kaggle_v2_20261122",
+    "role": "scoring only, never model input"
+  },
+  {
+    "destination": "frozen/B1__validation.npy",
+    "original": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\reports\\weather_ai\\phase2\\phase2_kaggle_v2_20261122\\predictions\\B1__validation.npy",
+    "sha256": "61f7a6195a6afede006fb64a1e046390a340fe83f00a27d26c11d3ebc2d6829e",
+    "experiment": "phase2_kaggle_v2_20261122",
+    "role": "scoring only, never model input"
+  },
+  {
+    "destination": "frozen/B2_selected__validation.npy",
+    "original": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\reports\\weather_ai\\phase2\\phase2_kaggle_v2_20261122\\predictions\\B2_selected__validation.npy",
+    "sha256": "3dfef562082b5c6cf2787f2e2797f620b7fc192d434b91393c52eefc8e6f6e3d",
+    "experiment": "phase2_kaggle_v2_20261122",
+    "role": "scoring only, never model input"
+  },
+  {
+    "destination": "frozen/TCN_frozen__validation.npy",
+    "original": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\reports\\weather_ai\\phase3\\phase3_kaggle_v1_20261122\\predictions\\TCN_ensemble__validation.npy",
+    "sha256": "46d5b45832aba9bb096f0540412f86b2e233717544f9644f59a132e6f2d9f5d8",
+    "experiment": "phase3_kaggle_v1_20261122",
+    "role": "scoring only, never model input"
+  },
+  {
+    "destination": "frozen/reference_test.npy",
+    "original": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\reports\\weather_ai\\phase2\\phase2_kaggle_v2_20261122\\predictions\\reference_test.npy",
+    "sha256": "436c4788eaf89e92f88b948e6a1a1c15dd86bc2ca89fe69bdeebc2c0e6cc2c58",
+    "experiment": "phase2_kaggle_v2_20261122",
+    "role": "scoring only, never model input"
+  },
+  {
+    "destination": "frozen/origins_test.parquet",
+    "original": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\reports\\weather_ai\\phase2\\phase2_kaggle_v2_20261122\\predictions\\origins_test.parquet",
+    "sha256": "b3185aae30436d369d4a285eccfb075da5c1a26ed43c8984089b9043339b36a2",
+    "experiment": "phase2_kaggle_v2_20261122",
+    "role": "scoring only, never model input"
+  },
+  {
+    "destination": "frozen/B0__test.npy",
+    "original": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\reports\\weather_ai\\phase2\\phase2_kaggle_v2_20261122\\predictions\\B0__test.npy",
+    "sha256": "8d06738c1e71bc06be21ac97a6b6d30b69d1d4be24496aff520fc0c7a11a295a",
+    "experiment": "phase2_kaggle_v2_20261122",
+    "role": "scoring only, never model input"
+  },
+  {
+    "destination": "frozen/B0_daily__test.npy",
+    "original": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\reports\\weather_ai\\phase2\\phase2_kaggle_v2_20261122\\predictions\\B0_daily__test.npy",
+    "sha256": "56d275e8f938e54ba47ef34e801e7c918881f24a092fcfd6b6dd84450eaf8e4d",
+    "experiment": "phase2_kaggle_v2_20261122",
+    "role": "scoring only, never model input"
+  },
+  {
+    "destination": "frozen/B1__test.npy",
+    "original": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\reports\\weather_ai\\phase2\\phase2_kaggle_v2_20261122\\predictions\\B1__test.npy",
+    "sha256": "80a2274bf923628e3479affd4bdd70d61e8eea54346ae27d1a9186b7f2db93fc",
+    "experiment": "phase2_kaggle_v2_20261122",
+    "role": "scoring only, never model input"
+  },
+  {
+    "destination": "frozen/B2_selected__test.npy",
+    "original": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\reports\\weather_ai\\phase2\\phase2_kaggle_v2_20261122\\predictions\\B2_selected__test.npy",
+    "sha256": "23ab8d07cefd1660e7fe0506ecf2508ab568ed2caefd3b8758af43f111b8f185",
+    "experiment": "phase2_kaggle_v2_20261122",
+    "role": "scoring only, never model input"
+  },
+  {
+    "destination": "frozen/TCN_frozen__test.npy",
+    "original": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\reports\\weather_ai\\phase3\\phase3_kaggle_v1_20261122\\predictions\\TCN_ensemble__test.npy",
+    "sha256": "dadaa0c373e1aed5e33a8b094b08aa05b5ac1a5731d3ea3f70723e2c69f01efc",
+    "experiment": "phase3_kaggle_v1_20261122",
+    "role": "scoring only, never model input"
+  }
+]

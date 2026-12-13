@@ -1,0 +1,580 @@
+{
+  "status": "PREPARED_FOR_KAGGLE",
+  "created_at": "2026-11-21T19:33:28.451113+00:00",
+  "dataset_version": "era5_surface_6h_v1_20261121",
+  "dataset_manifest_sha256": "7a6a0d3665bea211d0a7ea0d784153a7d1da9df64b6a79580a0c567f338f68ad",
+  "files": {
+    "AGENTS.md": {
+      "bytes": 5955,
+      "sha256": "e9b94c421828f493a75c24f83877a82ef77138cc2347b3378b652be28b1da396"
+    },
+    "data/weather/research/era5_state/era5_surface_6h_v1_20261121/lineage.npy": {
+      "bytes": 6175472,
+      "sha256": "f6b5f25cc93ef505183e3434a39c08fa5dc9c0c294cd21a8404ae2d30dd7deee"
+    },
+    "data/weather/research/era5_state/era5_surface_6h_v1_20261121/manifest.json": {
+      "bytes": 2326,
+      "sha256": "7a6a0d3665bea211d0a7ea0d784153a7d1da9df64b6a79580a0c567f338f68ad"
+    },
+    "data/weather/research/era5_state/era5_surface_6h_v1_20261121/normalization.json": {
+      "bytes": 1911007,
+      "sha256": "82dcc98f7bd6a4cd078c0bb42482c3bc740ac1911b4ed936b537a51c9d36b66f"
+    },
+    "data/weather/research/era5_state/era5_surface_6h_v1_20261121/qc.npy": {
+      "bytes": 2315882,
+      "sha256": "c55c6cb24ae83463b4da833b876697637c7edf5f4d7328eb00645c3c14332796"
+    },
+    "data/weather/research/era5_state/era5_surface_6h_v1_20261121/raw_lineage.parquet": {
+      "bytes": 10207117,
+      "sha256": "7523a265f29a22b608ed5042db763c9ef051bc74dd21dbe8e02cf674a869b085"
+    },
+    "data/weather/research/era5_state/era5_surface_6h_v1_20261121/schema.json": {
+      "bytes": 2446,
+      "sha256": "2424544c8e250dd30971b5be80f3afef4b07ab184f0904f41e50e595003e2e59"
+    },
+    "data/weather/research/era5_state/era5_surface_6h_v1_20261121/sources.json": {
+      "bytes": 382898,
+      "sha256": "34c7a038462868f6a1108b368b3000dde65bfa9333936cb7a2954e3ceea4b56d"
+    },
+    "data/weather/research/era5_state/era5_surface_6h_v1_20261121/states.npy": {
+      "bytes": 18526160,
+      "sha256": "7ed151b3f4237d953b51f0fe7149508d8efa3acc248dc526e0d8c09e746a7a01"
+    },
+    "data/weather/research/era5_state/era5_surface_6h_v1_20261121/time_metadata.parquet": {
+      "bytes": 628692,
+      "sha256": "6f7ae81a316e25b3b9b663a66207e77e56b07217b26bc2e3eb3a2d891524ba24"
+    },
+    "data/weather/research/era5_state/era5_surface_6h_v1_20261121/valid_hour.npy": {
+      "bytes": 147160,
+      "sha256": "b81c11ee4a459b53478fbc1be64c68a07e280b22556356c0e61a98d8ba4f7950"
+    },
+    "data/weather/research/era5_state/era5_surface_6h_v1_20261121/windows.parquet": {
+      "bytes": 3453257,
+      "sha256": "b1dfd578402cb6608117315f9895adc49c8824b53a91be7b39dce4a45e53cd75"
+    },
+    "docs/weather/WEATHER_AI_RESEARCH_REPORTING.md": {
+      "bytes": 8053,
+      "sha256": "3f5aa20b9ab9b3ea372577dbd91837aea9373a49c5e258565e24df23f12e13f0"
+    },
+    "kaggle/weather_ai/phase2/config.json": {
+      "bytes": 3582,
+      "sha256": "25a0895934f2b4bb523a68f7ad711ef56cf62328b2e9f0a8bda13edcf0b339cf"
+    },
+    "kaggle/weather_ai/phase2/import_kaggle_results.py": {
+      "bytes": 355,
+      "sha256": "c0d0e2aaa563cff6c153783e2c22b5a4530e4cbda6678fbc805df11941ee9439"
+    },
+    "kaggle/weather_ai/phase2/inference.py": {
+      "bytes": 5189,
+      "sha256": "1a848eded09d25ebb62f0c257d84dc1927dd96f1405f3d44d5b33d9f6b53984c"
+    },
+    "kaggle/weather_ai/phase2/notebook.py": {
+      "bytes": 12065,
+      "sha256": "98748fdd02969bcc6f28c2974a602f311f7c0b043dbfcf368d8cc105cd267636"
+    },
+    "kaggle/weather_ai/phase2/pipeline.py": {
+      "bytes": 40370,
+      "sha256": "edcb044e94ddc6c818be382abe567038c6aa0cd04237e954eae92f17d0745ea8"
+    },
+    "kaggle/weather_ai/phase2/prepare_kaggle_dataset.py": {
+      "bytes": 354,
+      "sha256": "86891c7c49d11dd43bcefd1b78aec4301829c417d167a1bc63fddc366e0cf778"
+    },
+    "kaggle/weather_ai/phase2/README_KAGGLE.md": {
+      "bytes": 17202,
+      "sha256": "c8ee17e3281a4af6346c23f3a54cb027c52d4f21f084744916ec2552e4845c41"
+    },
+    "kaggle/weather_ai/phase2/requirements_kaggle.txt": {
+      "bytes": 583,
+      "sha256": "99eb9bbc479beddc25bbf2fa1818bc8ed59d1c5f72a2a131bd9e8eef255a6391"
+    },
+    "kaggle/weather_ai/phase2/verify_kaggle_dataset.py": {
+      "bytes": 360,
+      "sha256": "d70d84c14eb6adf71adefa2ce45e2ae235f3524781a3dd96b944ffaeb4055f9e"
+    },
+    "kaggle/weather_ai/phase2/weather_ai_phase2.ipynb": {
+      "bytes": 27759,
+      "sha256": "1a5e8682b6ddccb395f459c48e0bc6d8af4296558df112d41b14fc314eac6365"
+    },
+    "kaggle/weather_ai/phase2/worker.py": {
+      "bytes": 2372,
+      "sha256": "2ba3aa7cd9498d25782daec1fc7410165cbbfa3efea6d2f09613df79af50fb7d"
+    },
+    "pipelines/weather/era5_state_dataset.py": {
+      "bytes": 44518,
+      "sha256": "a1fc3ff281830ac6e4526cfe48cd9ad8f3892375cb0475f6d660af3b43ccc4b0"
+    },
+    "pipelines/weather/research_reporting.py": {
+      "bytes": 52836,
+      "sha256": "41dccd073d0ad53d2606cb9293d64c814494607577410f2e509e5929bf808a18"
+    },
+    "README.md": {
+      "bytes": 166964,
+      "sha256": "ef91652663bd8ab7b2f9dca6eed751f12def2f78a340c157d682d2b719f3a2de"
+    },
+    "reports/weather_ai/data_inventory.csv": {
+      "bytes": 7019181,
+      "sha256": "b0313c3b76c7bc3a43fbbd24a3a7ab10d561f6d443fff405794ab08cc06b5e2f"
+    },
+    "reports/weather_ai/data_readiness_audit.md": {
+      "bytes": 32175,
+      "sha256": "07f58995d85e079f412c69eabb1c9eb20302a262ef8d6dee41b5c0eac1fb9289"
+    },
+    "reports/weather_ai/model_feasibility.md": {
+      "bytes": 16836,
+      "sha256": "2c4739290497b3a5b67f626d0118d21fc1bce8d8b705f4786074124dc648e3c4"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/config.json": {
+      "bytes": 1100,
+      "sha256": "c5e3c6bbdcb7ee74d525c6cfe14c311380f711c27d7955d04821bcb40ac4696b"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/configuration_comparison.csv": {
+      "bytes": 581,
+      "sha256": "aa0f42a56e2ad700871cd6d24a30f4a251abfcb672f5f19f549320cd9cc21bfd"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/environment.json": {
+      "bytes": 10993,
+      "sha256": "3eca5c04e9f72dbe538906198c1eb8d719987292236751669636adcaeecf6738"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/experiment_manifest.json": {
+      "bytes": 6740,
+      "sha256": "cd75fafdcefc45bccf97647a24d12fb2a95268a4c87c94a9e332a78a90d04254"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/figure_index.csv": {
+      "bytes": 786,
+      "sha256": "7d89b5c82c023f7414a1e1fcc688a9ddd225419697694910c9e349f5a96df6d8"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/figures/01_source_inventory.png": {
+      "bytes": 192700,
+      "sha256": "8f0ef30d1d284abe09e42e96545618a1b74f23863c396e0cf40b2f6cdb07c12a"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/figures/02_era5_duplicate_messages.png": {
+      "bytes": 169498,
+      "sha256": "94cd01d056de704895041e804a2bd994a91c99b24395825d738f2662ef158f67"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/limitations.csv": {
+      "bytes": 897,
+      "sha256": "ac01e477e86dbab39ccf41051ad34bf0a796482447ff6ac7d84d013f2eb69733"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/methods_report.md": {
+      "bytes": 3980,
+      "sha256": "e2759a39eb298b19cca09effbd25bd896c38bd31e13dee136e181f74b924947c"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/metric_dictionary.csv": {
+      "bytes": 6252,
+      "sha256": "b7e3edb6fee2ebc0acd2c1af9c029f7f585ddeeec554705cb3d46321b69158f2"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/model_comparison.csv": {
+      "bytes": 6613,
+      "sha256": "5f04b2fd3978c0811f43c6c06f79e9c48bab673a41e6aaca4a131cd61ac5aee3"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/original_run_evidence.json": {
+      "bytes": 540,
+      "sha256": "bbda08a08b15101b97c5ccc89342cbd2ab44b14741a82012994667db65d8cae3"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/prior_reporting_attempts.csv": {
+      "bytes": 243,
+      "sha256": "a2cc920edb4091ce41c74070ea3d037d8f62a78010352e9d5456dd0ace95f6e3"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/processing_metrics.csv": {
+      "bytes": 814,
+      "sha256": "cf4ee6d5a7e25c2b37886331e052c20357bc27dbf84eccb060c17df2d65de92d"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/production_guard_check.json": {
+      "bytes": 4801,
+      "sha256": "71e5bb88fad360b8cc5b2160f3e3f74d4568c117895cbe6e29221611a19d97d1"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/reporting_validation.json": {
+      "bytes": 237,
+      "sha256": "d6caadc0f24c71b06199ea6e06d40dd000987acb548d965a19e50a0b584fe774"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/reproduction_check.json": {
+      "bytes": 303,
+      "sha256": "c406387fe10e3e7f19f23d6d1133a5ca11b11482c91b332213e82ff5975dcf93"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/results_report.md": {
+      "bytes": 3947,
+      "sha256": "081a630c36197d100288e69539797716a1c1ee28120ae9dcb4967db4338e454d"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/source_inventory_summary.csv": {
+      "bytes": 778,
+      "sha256": "be4bf5a65d04bcf3223f131a0ad6f60a5214f42b2672c3a756b1d51c9328ae5a"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/sources/code/AGENTS.md": {
+      "bytes": 5955,
+      "sha256": "e9b94c421828f493a75c24f83877a82ef77138cc2347b3378b652be28b1da396"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/sources/code/docs/weather/WEATHER_AI_RESEARCH_REPORTING.md": {
+      "bytes": 8053,
+      "sha256": "3f5aa20b9ab9b3ea372577dbd91837aea9373a49c5e258565e24df23f12e13f0"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/sources/code/pipelines/weather/data_readiness_audit.py": {
+      "bytes": 41341,
+      "sha256": "a26e48c00cc657be8e47553df1af1f5ab1e35bc7db58ea869b6ab406ac27860a"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/sources/code/pipelines/weather/era5_state_dataset.py": {
+      "bytes": 44518,
+      "sha256": "a1fc3ff281830ac6e4526cfe48cd9ad8f3892375cb0475f6d660af3b43ccc4b0"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/sources/code/pipelines/weather/research_reporting.py": {
+      "bytes": 52836,
+      "sha256": "41dccd073d0ad53d2606cb9293d64c814494607577410f2e509e5929bf808a18"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/sources/code/tests/test_era5_state_dataset.py": {
+      "bytes": 7060,
+      "sha256": "fff8987f012103da345a5d4c82a1c21a4c2beb1e6d1b843f1d40416002e80442"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/sources/code/tests/test_weather_research_reporting.py": {
+      "bytes": 4110,
+      "sha256": "cc6d5905d58617d6b5c271c09c6881108148ac3a0900f190e9cc0ea1f74f8f63"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/sources/inputs/data_inventory.csv": {
+      "bytes": 7019181,
+      "sha256": "b0313c3b76c7bc3a43fbbd24a3a7ab10d561f6d443fff405794ab08cc06b5e2f"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/sources/inputs/data_readiness_audit.md": {
+      "bytes": 32175,
+      "sha256": "07f58995d85e079f412c69eabb1c9eb20302a262ef8d6dee41b5c0eac1fb9289"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/sources/inputs/model_feasibility.md": {
+      "bytes": 16836,
+      "sha256": "2c4739290497b3a5b67f626d0118d21fc1bce8d8b705f4786074124dc648e3c4"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/sources/inputs/research_plan.md": {
+      "bytes": 15210,
+      "sha256": "1dba6511d6b6aa6fb60a030f916dba1f6fc3fc574cbb1be144666394b6054bbc"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/sources/inputs/variable_coverage.csv": {
+      "bytes": 314492,
+      "sha256": "342dcb4c5bb3291214befdf86ac43446967bda3694278d15a4356187d8d7bda3"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/sources/pre_review_manifest.json": {
+      "bytes": 6145,
+      "sha256": "b78e13b9180d40ec04b0ca1b81f4f678501aaa2ac2362f07858ebc7cdcd50f7c"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/sources/test_results.txt": {
+      "bytes": 277,
+      "sha256": "68ef4d5c94343b2b87e9d51ca3bd9040dfbe2e35e517affa1f39c7d56075c4eb"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/variable_metrics.csv": {
+      "bytes": 11195,
+      "sha256": "7d15c783b96a64ece2ee6ab8dca2001e92e8048d3f9c3454cdc30ac7ac7a6bf8"
+    },
+    "reports/weather_ai/phase0/research_reporting_v2_20261122/visual_qa.json": {
+      "bytes": 1019,
+      "sha256": "16a234710c172020fd57c36575ff4ea56461ce99b0769e37558b8437bcc338fe"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/dataset_manifest.json": {
+      "bytes": 2643,
+      "sha256": "a3fda4acb7b46844b15a269c0900c2e5cd880712d0a112b8a08554d455877c39"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/dataset_report.md": {
+      "bytes": 11810,
+      "sha256": "17778b536f8fbf0301f688571ee5521c863d2cd381a4aa0723ab1b4766b6cac3"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/final_acceptance.json": {
+      "bytes": 897,
+      "sha256": "5b41e018ad9247f73f183426566bde261980fad89533afffd7c7534b595da91f"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/grib_sample_checks.json": {
+      "bytes": 194061,
+      "sha256": "9a47c543da89175f7ebc9b74fea5646322fb948e0bc45d4f277ad012b97c2689"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/grid_coverage.csv": {
+      "bytes": 29586,
+      "sha256": "76bd9fff14b6e1fba8cf92cb294fcf5124c4c2bbc22bf036a4cabfc738da3d45"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/observed_ranges.csv": {
+      "bytes": 938,
+      "sha256": "596f74f70f9d5911cebd90a76e8a5f0900dba5539a86b2a6465c058527ebfe5c"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/rejected_samples.csv": {
+      "bytes": 2737,
+      "sha256": "521a58af48b231f25f38bc1e2858f5ee2b293bacda0077bc58b58a03320c69d2"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/common_cohort_origins.csv": {
+      "bytes": 517006,
+      "sha256": "64111aabc6ff7fa54f7aa6e44dca801d45fc85f28bd5c8561f6260aed4c037fd"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/config.json": {
+      "bytes": 1106,
+      "sha256": "03f8d7414d1adf8fb97164a75d2d492181670596ab41a1ef837ed795b77625bb"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/configuration_comparison.csv": {
+      "bytes": 10054,
+      "sha256": "724ec4ca70432a58b0a346ebd55f4ae512eb6869d45bf70ed754b9163d1cf3c7"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/distribution_quantiles.csv": {
+      "bytes": 3022,
+      "sha256": "0b6a0d046362f2af7eddd8652c513095a45ee7dda350b13d4cd7c7d908c86468"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/environment.json": {
+      "bytes": 10993,
+      "sha256": "89cd928d92ce37dd7a9159d00b2143792e760aaecfcdb786ca256e368b368159"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/experiment_manifest.json": {
+      "bytes": 49893,
+      "sha256": "d95c551ebe945cb80dd1d492be2fd17304333d0750f454ae11384a1f71f4a89c"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/figure_index.csv": {
+      "bytes": 2162,
+      "sha256": "2de14e7f8911be9fe9f67c4abe81ecbcdc82e379fc64f206b4eb1814276529ad"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/figures/01_monthly_state_coverage.png": {
+      "bytes": 217201,
+      "sha256": "19e86b9e74907258021b1c0d518893a0eba20d8cb8b94f9cc47d4c26177f43e0"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/figures/02_window_counts.png": {
+      "bytes": 198739,
+      "sha256": "d1fe6dca571fe8d9fa91980f141918f719711968edf4a2858fe93a9c76c4af25"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/figures/03_window_rejections.png": {
+      "bytes": 220413,
+      "sha256": "f29a3d15d0a97c0c0349a1639f13e35e0e7370f0d2c59dcdc9c40b09d78aeb55"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/figures/04_variable_distributions.png": {
+      "bytes": 280257,
+      "sha256": "3c87ef3c08533d8dc9a78be3716d4b74a85497bdd9f39cdfe614194d08495440"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/figures/05_grid_coverage.png": {
+      "bytes": 206344,
+      "sha256": "8be19897810423314ef78bd0f56e9d41cd20e22f2532451e5a35bc1b570cc067"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/grib_validation_comparisons.csv": {
+      "bytes": 9761,
+      "sha256": "62def4e2f3b6b9560ffa82f18fdb364f2f8721ab09a262f97fc6668b2bb411a6"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/grid_coverage.csv": {
+      "bytes": 661,
+      "sha256": "20502a37e4194a66c9b218ab45eaf0476f427ec1b4b15e09587e7d5897f3b2f3"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/limitations.csv": {
+      "bytes": 897,
+      "sha256": "ac01e477e86dbab39ccf41051ad34bf0a796482447ff6ac7d84d013f2eb69733"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/methods_report.md": {
+      "bytes": 5062,
+      "sha256": "63cbef5636368a64c59cc4b70dc2d8589477de650c55c30f09204e9ad947f56a"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/metric_dictionary.csv": {
+      "bytes": 6252,
+      "sha256": "b7e3edb6fee2ebc0acd2c1af9c029f7f585ddeeec554705cb3d46321b69158f2"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/model_comparison.csv": {
+      "bytes": 6613,
+      "sha256": "5f04b2fd3978c0811f43c6c06f79e9c48bab673a41e6aaca4a131cd61ac5aee3"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/monthly_coverage.csv": {
+      "bytes": 5196,
+      "sha256": "758ed7bbebf6e89b4962ed3445f41503eebfd56930c02b9b0655cccedf2c68a8"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/original_run_evidence.json": {
+      "bytes": 1494,
+      "sha256": "54227db5a73e8eda6874a8168b119eb3b68c1a471a3cb1abe11665f2257913d3"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/prior_reporting_attempts.csv": {
+      "bytes": 229,
+      "sha256": "6bbf7eefd7e048f3b66b799c5b3aa3f09a19a37c4d2257e0c1101524dc3159b4"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/processing_metrics.csv": {
+      "bytes": 1508,
+      "sha256": "2300ae34f1fcedafc85d914b888d8673d155c8261e80c641c5f8339662815bb2"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/production_guard_check.json": {
+      "bytes": 4801,
+      "sha256": "71e5bb88fad360b8cc5b2160f3e3f74d4568c117895cbe6e29221611a19d97d1"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/rejected_samples.csv": {
+      "bytes": 2737,
+      "sha256": "521a58af48b231f25f38bc1e2858f5ee2b293bacda0077bc58b58a03320c69d2"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/reporting_validation.json": {
+      "bytes": 237,
+      "sha256": "c433325199826cd22b1999d0c9772747abe90aaa7cd111c86a8601faeb0f1fca"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/reproduction_check.json": {
+      "bytes": 303,
+      "sha256": "8be0fdbbcf38c2a3a916dd1d7b9faa17d92506ec88685e8887a63940d0f9a605"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/results_report.md": {
+      "bytes": 6125,
+      "sha256": "cc573a749540ab5338fcfb409b683d2867197731ebb0578fd6dcb01c7e4df4de"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/source_deduplication.csv": {
+      "bytes": 252,
+      "sha256": "22c3dce7c12be64142ef7e87f8d3e220912d70f32457b4ac1b710bcd0aafae4c"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/code/AGENTS.md": {
+      "bytes": 5955,
+      "sha256": "e9b94c421828f493a75c24f83877a82ef77138cc2347b3378b652be28b1da396"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/code/docs/weather/WEATHER_AI_RESEARCH_REPORTING.md": {
+      "bytes": 8053,
+      "sha256": "3f5aa20b9ab9b3ea372577dbd91837aea9373a49c5e258565e24df23f12e13f0"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/code/pipelines/weather/data_readiness_audit.py": {
+      "bytes": 41341,
+      "sha256": "a26e48c00cc657be8e47553df1af1f5ab1e35bc7db58ea869b6ab406ac27860a"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/code/pipelines/weather/era5_state_dataset.py": {
+      "bytes": 44518,
+      "sha256": "a1fc3ff281830ac6e4526cfe48cd9ad8f3892375cb0475f6d660af3b43ccc4b0"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/code/pipelines/weather/research_reporting.py": {
+      "bytes": 52836,
+      "sha256": "41dccd073d0ad53d2606cb9293d64c814494607577410f2e509e5929bf808a18"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/code/tests/test_era5_state_dataset.py": {
+      "bytes": 7060,
+      "sha256": "fff8987f012103da345a5d4c82a1c21a4c2beb1e6d1b843f1d40416002e80442"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/code/tests/test_weather_research_reporting.py": {
+      "bytes": 4110,
+      "sha256": "cc6d5905d58617d6b5c271c09c6881108148ac3a0900f190e9cc0ea1f74f8f63"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/inputs/data_inventory.csv": {
+      "bytes": 7019181,
+      "sha256": "b0313c3b76c7bc3a43fbbd24a3a7ab10d561f6d443fff405794ab08cc06b5e2f"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/inputs/data_readiness_audit.md": {
+      "bytes": 32175,
+      "sha256": "07f58995d85e079f412c69eabb1c9eb20302a262ef8d6dee41b5c0eac1fb9289"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/inputs/final_acceptance.json": {
+      "bytes": 897,
+      "sha256": "5b41e018ad9247f73f183426566bde261980fad89533afffd7c7534b595da91f"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/inputs/grib_sample_checks.json": {
+      "bytes": 194061,
+      "sha256": "9a47c543da89175f7ebc9b74fea5646322fb948e0bc45d4f277ad012b97c2689"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/inputs/manifest.json": {
+      "bytes": 2326,
+      "sha256": "7a6a0d3665bea211d0a7ea0d784153a7d1da9df64b6a79580a0c567f338f68ad"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/inputs/model_feasibility.md": {
+      "bytes": 16836,
+      "sha256": "2c4739290497b3a5b67f626d0118d21fc1bce8d8b705f4786074124dc648e3c4"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/inputs/research_plan.md": {
+      "bytes": 15210,
+      "sha256": "1dba6511d6b6aa6fb60a030f916dba1f6fc3fc574cbb1be144666394b6054bbc"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/inputs/schema.json": {
+      "bytes": 2446,
+      "sha256": "2424544c8e250dd30971b5be80f3afef4b07ab184f0904f41e50e595003e2e59"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/inputs/sources.json": {
+      "bytes": 382898,
+      "sha256": "34c7a038462868f6a1108b368b3000dde65bfa9333936cb7a2954e3ceea4b56d"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/inputs/variable_coverage.csv": {
+      "bytes": 314492,
+      "sha256": "342dcb4c5bb3291214befdf86ac43446967bda3694278d15a4356187d8d7bda3"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/inputs/verification.json": {
+      "bytes": 488,
+      "sha256": "7e912e0ff8ba6fcbe432e608986d1f2707da19b865b79c329b796567005a5d3f"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/pre_review_manifest.json": {
+      "bytes": 49297,
+      "sha256": "7534d6803576dd113f4a784e4d1b2a174aa4867f02ded1a16ff1e90a2c8b0a1b"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/sources/test_results.txt": {
+      "bytes": 277,
+      "sha256": "68ef4d5c94343b2b87e9d51ca3bd9040dfbe2e35e517affa1f39c7d56075c4eb"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/split_label_boundaries.csv": {
+      "bytes": 2577,
+      "sha256": "f52943582651512d282f3a0d8c89c7c17de5621144d0be0ca0b6cc08c4a9a5a4"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/variable_month_statistics.csv": {
+      "bytes": 93489,
+      "sha256": "e608d2dca418b05b153638e83ee40fbb677ae34686823191b4bba325bf96f72d"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/variable_split_grid_statistics.csv": {
+      "bytes": 59315,
+      "sha256": "71496a19f9c5dd7ee02d55e4a381833174a8f2d29d4f16e035b561d06c19e36a"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/visual_qa.json": {
+      "bytes": 1766,
+      "sha256": "6d9fbb3d6d5ec9e7d6acd5fcf9e570a062e76f60e95edc2522a25ef442351228"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/window_month_coverage.csv": {
+      "bytes": 39571,
+      "sha256": "6bfe0d7c53e9e62ce119ffc05f40bb3853139036e15eae16a527caba7f27bcfb"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122/window_season_coverage.csv": {
+      "bytes": 3914,
+      "sha256": "8eb94e9c8c50c9ae41bdc2d62a305ba689a7ad843e1f8ff41233512531d99733"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/sample_counts.csv": {
+      "bytes": 841,
+      "sha256": "1b2d247c3caf85b50d0e08a6759eb8bc74785fa5555ea9ed772831769b9d6999"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/split_label_boundaries.csv": {
+      "bytes": 2577,
+      "sha256": "f52943582651512d282f3a0d8c89c7c17de5621144d0be0ca0b6cc08c4a9a5a4"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/state_month_coverage.csv": {
+      "bytes": 2913,
+      "sha256": "4d3d5695d313b8b98b2703af428192d5d5eb6c86d99cd02ff8bd4d203a40b6a4"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/validation.json": {
+      "bytes": 2203435,
+      "sha256": "e48dcf98015552d66374ff5ee22268e2d0e5b8f31ded288cfee769e38adea498"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/verification.json": {
+      "bytes": 488,
+      "sha256": "7e912e0ff8ba6fcbe432e608986d1f2707da19b865b79c329b796567005a5d3f"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/window_month_coverage.csv": {
+      "bytes": 161311,
+      "sha256": "9f2d8a4ff459c9183fa108cf14205b174bbc8b5deed1cc734df4fd682153d741"
+    },
+    "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/window_season_coverage.csv": {
+      "bytes": 3914,
+      "sha256": "8eb94e9c8c50c9ae41bdc2d62a305ba689a7ad843e1f8ff41233512531d99733"
+    },
+    "reports/weather_ai/research_plan.md": {
+      "bytes": 15210,
+      "sha256": "1dba6511d6b6aa6fb60a030f916dba1f6fc3fc574cbb1be144666394b6054bbc"
+    },
+    "reports/weather_ai/variable_coverage.csv": {
+      "bytes": 314492,
+      "sha256": "342dcb4c5bb3291214befdf86ac43446967bda3694278d15a4356187d8d7bda3"
+    },
+    "tests/test_era5_state_dataset.py": {
+      "bytes": 7060,
+      "sha256": "fff8987f012103da345a5d4c82a1c21a4c2beb1e6d1b843f1d40416002e80442"
+    },
+    "tests/test_weather_ai_kaggle.py": {
+      "bytes": 20329,
+      "sha256": "33861f0d85ef3f02668e64d3a90527796208035124fd931ac8609bddda4249c9"
+    },
+    "tests/test_weather_ai_phase2.py": {
+      "bytes": 7383,
+      "sha256": "1c6bc25fd1ba763b296ce4ac7a4109893a3ec236fb53bf12990afc251d0a62f6"
+    },
+    "tests/test_weather_research_reporting.py": {
+      "bytes": 4110,
+      "sha256": "cc6d5905d58617d6b5c271c09c6881108148ac3a0900f190e9cc0ea1f74f8f63"
+    },
+    "training/weather_ai_baseline/evaluation.py": {
+      "bytes": 75622,
+      "sha256": "b2bd2f8cdd04ba03a2d1df92840f0a491cccc6c1849baab1d850ba1a56aae278"
+    },
+    "training/weather_ai_baseline/experiment.py": {
+      "bytes": 30721,
+      "sha256": "0c393c33484b093a015de9714c1009de0647449d19963ab83046ac4abc9d8906"
+    }
+  },
+  "no_raw_weather_files": true,
+  "numerical_experiment_status": "NOT_AVAILABLE; Kaggle has not executed",
+  "source_values": "Canonical arrays copied byte-for-byte; no reconstruction or normalization applied",
+  "archive": {
+    "path": "C:\\Data\\khoaluan\\code1\\KhoaLuan\\.runtime\\weather_ai_kaggle\\phase2_upload_v5_20261122\\weather_ai_phase2_input.zip",
+    "bytes": 17384207,
+    "sha256": "60ab1a5810ba194236c8e9cb3dae16708cfc533f30c3797ddfed407585e6d2a7"
+  }
+}

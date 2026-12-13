@@ -1,0 +1,29 @@
+{
+  "experiment_id": "phase4b_surface18_v1_20261124",
+  "phase": "4B_SURFACE_ONLY",
+  "files": {
+    "canonical/lineage.npy": "f6b5f25cc93ef505183e3434a39c08fa5dc9c0c294cd21a8404ae2d30dd7deee",
+    "canonical/normalization.json": "82dcc98f7bd6a4cd078c0bb42482c3bc740ac1911b4ed936b537a51c9d36b66f",
+    "canonical/qc.npy": "c55c6cb24ae83463b4da833b876697637c7edf5f4d7328eb00645c3c14332796",
+    "canonical/raw_lineage.parquet": "7523a265f29a22b608ed5042db763c9ef051bc74dd21dbe8e02cf674a869b085",
+    "canonical/schema.json": "2424544c8e250dd30971b5be80f3afef4b07ab184f0904f41e50e595003e2e59",
+    "canonical/sources.json": "34c7a038462868f6a1108b368b3000dde65bfa9333936cb7a2954e3ceea4b56d",
+    "canonical/states.npy": "7ed151b3f4237d953b51f0fe7149508d8efa3acc248dc526e0d8c09e746a7a01",
+    "canonical/time_metadata.parquet": "6f7ae81a316e25b3b9b663a66207e77e56b07217b26bc2e3eb3a2d891524ba24",
+    "canonical/valid_hour.npy": "b81c11ee4a459b53478fbc1be64c68a07e280b22556356c0e61a98d8ba4f7950",
+    "canonical/windows.parquet": "b1dfd578402cb6608117315f9895adc49c8824b53a91be7b39dce4a45e53cd75",
+    "canonical/manifest.json": "7a6a0d3665bea211d0a7ea0d784153a7d1da9df64b6a79580a0c567f338f68ad",
+    "pipelines/weather/surface_forecast.py": "5deeb9694fd03d9abdbe67563d1e87ce6a16ad9c03a052abea597edbb63694c1",
+    "training/weather_ai_surface/__init__.py": "6425f95a4097bc9c37f623646b417b7885e5c86020b0df65c836b07c449fe3a0",
+    "training/weather_ai_surface/model.py": "b7edaa08641ecb955d6ef5e085bb6de8543bf7c712332ca74227fc2e025501f7",
+    "training/weather_ai_surface/experiment.py": "512a5317740e0fe4d8dfa04f5cb8436e1bec28a15265cde9722cf1d75dfd0cd4",
+    "training/weather_ai_phase3/model.py": "60c5419c3d662d8637875c8b165c2fcbe22fef1a4f4b9f5f096dcb440d5dbadd",
+    "bootstrap/pipeline.py": "edcb044e94ddc6c818be382abe567038c6aa0cd04237e954eae92f17d0745ea8",
+    "requirements_kaggle.txt": "4d9aba3532ae39cab52600c906df9a895a2074589a7709556084d47fefa1226e",
+    "config.json": "14e278fc4c1a04d92c3ca6576efbc6d49ce42feb28cfbe0b71f22dd8427a672d",
+    "PROTOCOL.md": "6ab81ea2f42ba9cc6a4901edfed29b68e7974c13072f8a4f4d5d1f7939621d08"
+  },
+  "dataset_manifest_sha256": "7a6a0d3665bea211d0a7ea0d784153a7d1da9df64b6a79580a0c567f338f68ad",
+  "training_gate": "PENDING_MATCHED_EVALUATOR",
+  "no_new_weather_acquisition": true
+}

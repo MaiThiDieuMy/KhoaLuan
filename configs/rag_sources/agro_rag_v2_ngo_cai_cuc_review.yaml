@@ -1,0 +1,88 @@
+# Research candidates verified against the public original on 2026-11-15.
+# Import creates REVIEW_REQUIRED evidence only. Neither source is an approved
+# 15-day coriander stage or an automatically usable crop threshold.
+schema_version: agro-rag-v2-review-candidates/v1
+sources:
+  - title: "Canh tác ngò rí (Phần 1: Kỹ thuật trồng)"
+    canonical_url: "https://coa.ctu.edu.vn/khuyen-nong-khct/539-canh-tac-ngo-ri-phan-1-ky-thuat-trong.html"
+    source_org: "Khoa Nông nghiệp, Đại học Cần Thơ"
+    source_type: html
+    asset_filename: ngo-ri-ctu.html
+    crop_id: ngo
+    scientific_name: "Coriandrum sativum"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Vietnam university agronomy guidance for coriander"
+      discovered_at: "2026-11-15"
+    validation:
+      crop_identity_checked: true
+      geography: "Đồng bằng sông Cửu Long; cần thẩm định khi chuyển sang vùng Gia Lai"
+      scope_warning: "Nguồn tập trung vào sản xuất ngò rí lấy hạt; không dùng chu kỳ 80–90 ngày cho ngò ăn lá 15 ngày."
+      usage_restriction: "Chỉ lưu bản gốc phục vụ review nội bộ, giữ nguyên nguồn và không phát hành nội dung trước khi kiểm tra quyền sử dụng."
+    license_notes: "Trang học thuật công khai; cần kiểm tra điều khoản tái sử dụng trước khi xuất bản."
+    evidence_seeds:
+      - evidence_kind: climate_context
+        statement: "Cây ngò Rí mọc tốt ở nơi có nhiều ánh sáng mặt trời hoặc ngay cả ở những nơi có ít ánh sáng, nhưng cây không thích thời tiết ẩm, mưa nhiều."
+        locator:
+          section: "Điều kiện tự nhiên để trồng ngò Rí — Khí hậu"
+
+  - title: "Quy trình kỹ thuật sản xuất cây rau cải cúc trên địa bàn tỉnh Hưng Yên"
+    canonical_url: "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf"
+    source_org: "UBND tỉnh Hưng Yên, Quyết định 2699/QĐ-UBND (04/12/2024)"
+    source_type: pdf
+    asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+    crop_id: cai_cuc
+    scientific_name: "Glebionis coronaria"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Vietnam government technical production procedure for edible chrysanthemum"
+      discovered_at: "2026-11-15"
+    validation:
+      crop_identity_checked: true
+      geography: "Hưng Yên; cần thẩm định khả năng áp dụng tại Gia Lai"
+      scope_warning: "Mốc thu hoạch là tham khảo theo quy trình địa phương, chưa phải giai đoạn đã duyệt cho mọi giống."
+      usage_restriction: "Chỉ lưu bản gốc phục vụ review nội bộ, giữ nguyên nguồn và không phát hành nội dung trước khi kiểm tra quyền sử dụng."
+    license_notes: "Văn bản công khai trên cổng cơ quan nhà nước; cần kiểm tra quyền tái sử dụng trước khi xuất bản."
+    evidence_seeds:
+      - evidence_kind: harvest_window
+        statement: "Rau cải cúc phát triển nhanh, thời gian từ khi gieo hạt cho đến khi thu hoạch khoảng từ 30 đến 40 ngày."
+        age_basis: DAS
+        age_min_days: 30
+        age_max_days: 40
+        # Harvest-window observation, not a biological growth-stage interval.
+        locator:
+          section: "Quy trình kỹ thuật sản xuất cây rau cải cúc — VI. Thu hoạch"
+          printed_page: 235
+          pdf_page_zero_based: 243
+
+  - title: "Quy trình sản xuất rau mùi trên địa bàn tỉnh Hưng Yên"
+    canonical_url: "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf"
+    source_org: "UBND tỉnh Hưng Yên, Quyết định 2699/QĐ-UBND (04/12/2024)"
+    source_type: pdf
+    asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+    crop_id: ngo
+    scientific_name: "Coriandrum sativum"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Vietnam government production procedure for leaf coriander"
+      discovered_at: "2026-11-15"
+    validation:
+      crop_identity_checked: true
+      geography: "Hưng Yên; cần thẩm định khả năng áp dụng tại Gia Lai"
+      scope_warning: "Khoảng 35–65 ngày là cửa sổ thu hoạch rộng, không xác nhận giai đoạn của cây ngò 15 ngày."
+      usage_restriction: "Chỉ lưu bản gốc phục vụ review nội bộ, giữ nguyên nguồn và không phát hành nội dung trước khi kiểm tra quyền sử dụng."
+    license_notes: "Văn bản công khai trên cổng cơ quan nhà nước; cần kiểm tra quyền tái sử dụng trước khi xuất bản."
+    evidence_seeds:
+      - evidence_kind: harvest_window
+        statement: "Rau mùi có thể gieo làm nhiều đợt, vì thời gian từ gieo hạt đến thu hoạch của rau mùi chỉ từ 35-65 ngày."
+        age_basis: DAS
+        age_min_days: 35
+        age_max_days: 65
+        # Do not infer the stage of a 15-DAS plant from this harvest window.
+        locator:
+          section: "Quy trình sản xuất rau mùi — III. Kỹ thuật gieo trồng — 1. Thời vụ"
+          printed_page: 410
+          pdf_page_zero_based: 418

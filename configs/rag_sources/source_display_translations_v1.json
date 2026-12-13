@@ -1,0 +1,21 @@
+{
+  "schema": "source_span_display_translations_v1",
+  "serving_enabled": false,
+  "records": [
+    {
+      "translation_id": "osu-cilantro-shading-vi-1",
+      "source_url": "https://extension.oregonstate.edu/news/how-grow-cilantro-leaves-or-coriander-seeds",
+      "source_statement_sha256": "e5f2db245cbb98faed7d3ec85ea8f98e752d2ee9a7224701f82f06b2c1ebd30c",
+      "start": 0,
+      "end": 211,
+      "source_text": "If leafy harvest is the goal, grow cilantro in a cool or semi-shaded location during the warm season. The herb grows best from direct seeding or from starts, though its long taproot makes transplanting difficult",
+      "display_text_vi": "Nếu trồng ngò rí để thu lá, trong mùa ấm nên chọn nơi mát hoặc có bóng che một phần. Có thể trồng từ hạt hoặc cây giống; rễ cọc dài khiến việc chuyển cây đi trồng khó hơn.",
+      "review": {
+        "reviewer": "CODEX_AUTHOR",
+        "date": "2026-12-08",
+        "status": "AUTHOR_TRANSLATION_REVIEW_NOT_EXPERT_GOLD",
+        "scope": "Bản dịch hiển thị; giữ điều kiện thu lá/mùa ấm và phạm vi nguồn Oregon. Không thêm ngưỡng nóng, tuổi cây, thiết kế che hoặc quyền áp dụng tại Việt Nam."
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "surface_operations_v1",
+  "ifs_check_hours": 1,
+  "ifs_origin_lookback_hours": 360,
+  "era5_check_hours": 24,
+  "era5_pending_retry_hours": 1,
+  "era5_poll_seconds": 60,
+  "era5_max_requests_per_tick": 6,
+  "era5_max_catchup_days": 2,
+  "minimum_free_disk_bytes": 4294967296,
+  "forecast_stale_hours": 36,
+  "automatic_training": false,
+  "automatic_promotion": false,
+  "reference_policy": "retain preliminary ERA5T separately; final reconciliation never overwrites originals",
+  "training_policy": "old accepted ERA5 train split plus newly acquired versioned ERA5; IFS initial states retained for source-transfer ablation; chronological purge and prospective evaluation before any promotion"
+}

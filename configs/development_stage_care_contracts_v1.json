@@ -1,0 +1,96 @@
+{
+  "schema": "stage_care_component_contracts_v1",
+  "scope": "Five software component contexts reused from tests on two actual retained-source rows; not new farmer benchmark questions, independent agronomic gold, forecasts or end-to-end answers",
+  "label_origin": "SOURCE_CONTEXT_INTERPRETATION_AND_AUTHORED_SOFTWARE_CONTRACT",
+  "timing": "Written after source review and implementation, before paired component execution; not preregistered before code editing",
+  "baseline_module": "reports/development/20261205_stage_context_after04/sources/backend/app/services/agronomy/canonical_reference.py",
+  "baseline_module_sha256": "2182699fac626f68bfa501715fce2cedabc383f8ee5843d781d1cbfc8a5ebcb0",
+  "view_sha256": "a64a5d7957b7a85348abc864d1075686b5de674ca5169230e93ae0795fb1fb95",
+  "cases": [
+    {
+      "case_id": "age_is_not_planting_event",
+      "row_id": "03bdf028615328eee2d09092",
+      "input": {
+        "production_system": "upland",
+        "production_goal": "leaf",
+        "question": "Cây con 12 ngày sau gieo cần che nắng không?",
+        "crop": "cai_xanh",
+        "crop_age_days": 12,
+        "age_basis": "DAS",
+        "growth_stage": "SEEDLING"
+      },
+      "topics": [
+        "LIGHT"
+      ],
+      "stage_context": null,
+      "expected_accept": false
+    },
+    {
+      "case_id": "explicit_planting_event_reference",
+      "row_id": "03bdf028615328eee2d09092",
+      "input": {
+        "production_system": "upland",
+        "production_goal": "leaf",
+        "question": "Tôi vừa cấy rau, có cần che nắng không?",
+        "crop": "cai_xanh"
+      },
+      "topics": [
+        "LIGHT"
+      ],
+      "stage_context": null,
+      "expected_accept": true
+    },
+    {
+      "case_id": "inferred_stage_explicit_planting_topic",
+      "row_id": "03bdf028615328eee2d09092",
+      "input": {
+        "production_system": "upland",
+        "production_goal": "leaf",
+        "question": "Tôi vừa cấy rau, có cần che nắng không?",
+        "crop": "cai_xanh",
+        "crop_age_days": 12,
+        "age_basis": "DAS"
+      },
+      "topics": [
+        "LIGHT"
+      ],
+      "stage_context": {
+        "applied_to_retrieval": true,
+        "stage_code": "SEEDLING"
+      },
+      "expected_accept": true
+    },
+    {
+      "case_id": "nursery_selection_is_not_diagnosis",
+      "row_id": "caa2699e7895dc47508e8e34",
+      "input": {
+        "production_system": "upland",
+        "production_goal": "leaf",
+        "question": "Cây con bị sâu bệnh, phải làm gì?",
+        "crop": "xa_lach",
+        "growth_stage": "SEEDLING"
+      },
+      "topics": [
+        "PEST"
+      ],
+      "stage_context": null,
+      "expected_accept": false
+    },
+    {
+      "case_id": "retain_nursery_selection",
+      "row_id": "caa2699e7895dc47508e8e34",
+      "input": {
+        "production_system": "upland",
+        "production_goal": "leaf",
+        "question": "Chọn cây con sạch sâu bệnh trước khi đem trồng thế nào?",
+        "crop": "xa_lach",
+        "growth_stage": "SEEDLING"
+      },
+      "topics": [
+        "PEST"
+      ],
+      "stage_context": null,
+      "expected_accept": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Apply after compose.yaml and compose.work-advice.yaml; keeps the reviewed chat route.
+# Training remains on the host worker. This changes admin UI/API, not serving weights.
+services:
+  backend:
+    image: agro-weather-backend:mlops-operator-20261212
+  frontend:
+    image: agro-weather-frontend:mlops-operator-20261212

@@ -1,0 +1,71 @@
+.current-weather { display: grid; gap: 24px; min-width: 0; }
+.current-weather #du-bao, .current-location-panel { scroll-margin-top: 120px; }
+.current-location-panel fieldset { min-width: 0; }
+.current-weather h2 { font-size: 20px; font-weight: 700; letter-spacing: -.025em; color: var(--text); }
+.current-weather p { line-height: 1.65; }
+.current-location, .current-source, .current-section-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.current-location > div { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; min-width: 0; }
+.current-location strong { overflow-wrap: anywhere; }
+.current-location span, .current-source p, .current-section-heading p, .current-days > p, .current-hours > p { color: #526559; font-size: 14px; }
+.current-location button, .current-source button { flex-shrink: 0; gap: 8px; }
+.current-top-grid { display: grid; grid-template-columns: minmax(260px, .8fr) minmax(0,1.7fr); gap: 24px; }
+.current-now { background: #edf5e9; }
+.current-now-label { display: flex; align-items: center; justify-content: space-between; color: #365747; font-size: 14px; gap: 12px; }
+.current-temperature { display: flex; align-items: baseline; font-size: 64px; font-weight: 600; letter-spacing: -.05em; line-height: 1.25; font-variant-numeric: tabular-nums; }
+.current-temperature > span { font-size: 28px; font-weight: 400; margin-left: 4px; }
+.current-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0 16px; }
+.current-metrics dt { color: #526559; font-size: 14px; }
+.current-metrics dd { font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.current-caption { font-size: 14px; color: #365747; }
+.current-hours { display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+.current-hour-scroll { overflow-x: auto; scrollbar-width: thin; min-width: 0; padding-bottom: 12px; }
+.current-hour-strip { display: flex; width: max-content; }
+.current-hour-strip button { display: flex; flex-direction: column; align-items: center; gap: 12px; min-width: 88px; padding: 16px 12px; border-right: 1px solid var(--border); border-radius: 8px; }
+.current-hour-strip button:last-child { border-right: 0; }
+.current-hour-strip button:hover, .current-hour-strip button[aria-pressed="true"], .current-day-grid button:hover { background: #edf5e9; }
+.current-hour-strip button:disabled, .current-day-grid button:disabled { cursor: not-allowed; opacity: .65; }
+.current-hour-strip time, .current-hour-strip span { font-size: 14px; color: #526559; }
+.current-hour-strip strong { font-size: 20px; font-variant-numeric: tabular-nums; }
+.current-hour-strip small { font-size: 13px; color: #286b99; }
+.current-days > p { margin: 8px 0 24px; }
+.current-day-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(130px,1fr)); gap: 16px; }
+.current-day-grid button { border-left: 2px solid #d8e7d2; padding: 8px 12px 8px 16px; text-align: left; border-radius: 8px; }
+.current-day-grid h3 { font-size: 14px; font-weight: 600; }
+.current-day-grid strong { display: block; margin-top: 12px; font-size: 20px; font-variant-numeric: tabular-nums; }
+.current-day-grid strong span { color: #637569; font-weight: 400; }
+.current-day-grid p { color: #286b99; font-size: 14px; margin-top: 8px; }
+.current-day-grid small { display: block; margin-top: 8px; font-size: 13px; line-height: 1.6; color: #526559; }
+.current-section-heading { margin-bottom: 24px; align-items: end; }
+.current-section-heading label { display: grid; gap: 8px; font-size: 14px; flex-shrink: 0; }
+.current-section-heading select { min-height: 44px; border: 1px solid var(--border); border-radius: 12px; background: white; padding: 8px 12px; }
+.current-plots, .current-ai-plots { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; }
+.current-plot header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.current-plot h3 { font-size: 18px; font-weight: 700; }
+.current-plot header span { font-size: 14px; color: #526559; }
+.current-chart { width: 100%; height: 228px; margin-top: 16px; }
+.current-plot > p { color: #365747; font-size: 14px; margin-top: 12px; }
+.current-plot > small { display: block; font-size: 13px; color: #526559; margin-top: 8px; }
+.current-empty { display: grid; align-items: center; color: #526559; padding: 24px; }
+.current-alert { padding: 16px; border: 1px solid #dec795; border-radius: 12px; color: #79551d; background: #fffbef; }
+.current-data-table summary { cursor: pointer; min-height: 44px; padding-block: 12px; font-weight: 600; }
+.current-data-table > p { font-size: 14px; color: #526559; margin-bottom: 12px; overflow-wrap: anywhere; }
+.current-table-scroll { overflow-x: auto; max-height: 440px; margin-block: 16px; }
+.current-data-table table { min-width: 760px; width: 100%; text-align: left; font-size: 14px; }
+.current-data-table td, .current-data-table th { padding: 12px; border-bottom: 1px solid var(--border); }
+.current-data-table a { color: var(--accent-strong); text-decoration: underline; }
+.current-ai-heading { margin-top: 16px; border-top: 1px solid var(--border); padding-top: 32px; }
+.current-ai-heading h2 { font-size: 22px; font-weight: 700; }
+.current-ai-heading p { color: #526559; line-height: 1.65; margin-top: 8px; }
+.current-ai-plots .shadow-chart { overflow: hidden; }
+.current-ai-plots .shadow-chart svg { width: 100%; min-width: 0; min-height: 0; }
+.current-ai-plots .shadow-chart text { font-size: 14px; }
+@media (max-width: 1023px) { .current-top-grid { grid-template-columns: 1fr; } }
+@media (max-width: 639px) {
+  .current-plots, .current-ai-plots { grid-template-columns: 1fr; gap: 16px; }
+  .current-weather { gap: 16px; }
+  .current-location, .current-source, .current-section-heading { align-items: flex-start; flex-direction: column; }
+  .current-section-heading label { display: flex; align-items: center; }
+  .current-day-grid { grid-template-columns: 1fr 1fr; row-gap: 24px; }
+  .current-chart { height: 218px; }
+  .current-temperature { font-size: 56px; }
+}

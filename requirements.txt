@@ -1,11 +1,2 @@
-PyYAML>=6.0,<7.0
-ddgs>=9.0,<10.0
-beautifulsoup4>=4.12,<5.0
-requests>=2.31,<3.0
-trafilatura>=1.12,<3.0
-pypdf>=4.0,<7.0
-cdsapi>=0.7.7,<1.0
-eccodes>=2.38,<3.0
-cfgrib>=0.9.15,<1.0
-xarray>=2024.1,<2027.0
-pandas>=2.0,<3.0
+# Install a role-specific locked environment instead of mixing API and model dependencies.
+-r backend/requirements.txt

@@ -1,0 +1,75 @@
+# These entries are post-discovery candidates, not a discovery-domain
+# allow-list. Each was manually checked for a stable public URL, crop identity,
+# Vietnam applicability, and an exact excerpt before being eligible for the
+# review-only importer. Importing creates REVIEW_REQUIRED records only; it does
+# not approve, publish, embed, or expose advice.
+schema_version: agro-rag-v2-review-candidates/v1
+sources:
+  - title: "Quy trình kỹ thuật sản xuất cải xanh hữu cơ"
+    canonical_url: "https://khuyennonghanoi.gov.vn/vi/bai-viet/quy-trinh-ky-thuat-san-xuat-cai-xanh-huu-co-ban-hanh-kem-theo-quyet-dinh-so-2660-qd-snn-ngay-29-12-2017--"
+    source_org: "Trung tâm Khuyến nông Hà Nội"
+    source_type: html
+    asset_filename: cai-xanh-huu-co.html
+    crop_id: cai_xanh
+    scientific_name: "Brassica juncea"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Vietnam technical production guidance for Brassica juncea"
+      discovered_at: "2026-11-01"
+    validation:
+      crop_identity_checked: true
+      geography: "Vietnam; local organic production procedure"
+      usage_restriction: "Review legal/reuse terms and local applicability before publication."
+    license_notes: "Public technical page; preserve URL and attribution, review reuse terms before publication."
+    evidence_seeds:
+      - evidence_kind: seasonality
+        statement: "Cải xanh có thể gieo trồng quanh năm. Nên áp dụng biện pháp che vòm nilon khi gieo trồng vào mùa mưa."
+        locator:
+          section: "1. Thời vụ"
+
+  - title: "Sổ tay hướng dẫn kỹ thuật canh tác một số loại rau ăn lá thích ứng với biến đổi khí hậu"
+    canonical_url: "https://apictt.tuyenquang.gov.vn/uploads/attachments/cay-rau-an-la-final.pdf"
+    source_type: pdf
+    asset_filename: so-tay-rau-an-la.pdf
+    crop_id: xa_lach
+    scientific_name: "Lactuca sativa"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Vietnam VietGAP technical source for Lactuca sativa"
+      discovered_at: "2026-11-01"
+    validation:
+      crop_identity_checked: true
+      geography: "Vietnam; safe leafy-vegetable production context"
+      usage_restriction: "Review the source's stated application scope and reuse terms before publication."
+    license_notes: "Public government-hosted PDF; retain locator and review reuse terms before publication."
+    evidence_seeds:
+      - evidence_kind: crop_identity
+        statement: "Cây xà lách (Lactuca sativa L.) Lettuce"
+        locator:
+          section: "Phần I. Quy định chung — Đối tượng cây trồng"
+
+  - title: "Quy trình sản xuất cây rau muống"
+    canonical_url: "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf"
+    source_org: "Cổng thông tin điện tử thành phố Đà Nẵng"
+    source_type: pdf
+    asset_filename: quy-trinh-rau-muong-da-nang.pdf
+    crop_id: rau_muong
+    scientific_name: "Ipomoea aquatica"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Vietnam public technical procedure explicitly distinguishing upland water spinach"
+      discovered_at: "2026-11-01"
+    validation:
+      crop_identity_checked: true
+      production_system_checked: "Source explicitly distinguishes rau muống cạn from rau muống nước."
+      geography: "Vietnam; Da Nang procedure with locality-specific applicability"
+      usage_restriction: "Review locality applicability and reuse terms before publication."
+    license_notes: "Public local-government PDF; retain attribution and review applicability/reuse terms before publication."
+    evidence_seeds:
+      - evidence_kind: production_system
+        statement: "Rau muống cạn: được trồng trên luống đất, không cần nhiều nước."
+        locator:
+          section: "II. Nội dung quy trình — 1.b Yêu cầu về mưa và độ ẩm"

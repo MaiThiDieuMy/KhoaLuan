@@ -1,0 +1,287 @@
+{
+  "experiment_id": "phase4b_surface18_v2_20261124",
+  "phase": "4B_SURFACE_ONLY",
+  "report_date": "2026-11-24",
+  "dataset": "era5_surface_6h_v1_20261121",
+  "seeds": [
+    20261124,
+    20261125,
+    20261126
+  ],
+  "candidates": [
+    {
+      "trial_id": "L4_own",
+      "L": 4,
+      "spatial": false,
+      "width": 32,
+      "dilations": [
+        1,
+        2,
+        4
+      ],
+      "kernel_size": 3,
+      "dropout": 0.1,
+      "decoder_width": 64,
+      "loss": "scaled_huber"
+    },
+    {
+      "trial_id": "L4_neighbor",
+      "L": 4,
+      "spatial": true,
+      "width": 32,
+      "dilations": [
+        1,
+        2,
+        4
+      ],
+      "kernel_size": 3,
+      "dropout": 0.1,
+      "decoder_width": 64,
+      "loss": "scaled_huber"
+    },
+    {
+      "trial_id": "L8_own",
+      "L": 8,
+      "spatial": false,
+      "width": 32,
+      "dilations": [
+        1,
+        2,
+        4
+      ],
+      "kernel_size": 3,
+      "dropout": 0.1,
+      "decoder_width": 64,
+      "loss": "scaled_huber"
+    },
+    {
+      "trial_id": "L8_neighbor",
+      "L": 8,
+      "spatial": true,
+      "width": 32,
+      "dilations": [
+        1,
+        2,
+        4
+      ],
+      "kernel_size": 3,
+      "dropout": 0.1,
+      "decoder_width": 64,
+      "loss": "scaled_huber"
+    },
+    {
+      "trial_id": "L28_own",
+      "L": 28,
+      "spatial": false,
+      "width": 32,
+      "dilations": [
+        1,
+        2,
+        4
+      ],
+      "kernel_size": 3,
+      "dropout": 0.1,
+      "decoder_width": 64,
+      "loss": "scaled_huber"
+    },
+    {
+      "trial_id": "L28_neighbor",
+      "L": 28,
+      "spatial": true,
+      "width": 32,
+      "dilations": [
+        1,
+        2,
+        4
+      ],
+      "kernel_size": 3,
+      "dropout": 0.1,
+      "decoder_width": 64,
+      "loss": "scaled_huber"
+    }
+  ],
+  "feature_contract": {
+    "version": "surface18_causal_neighbor_tcn_v1",
+    "channels": [
+      "2t",
+      "2d",
+      "10u",
+      "10v",
+      "tp",
+      "ssr",
+      "str"
+    ],
+    "latitude": [
+      14.75,
+      14.5,
+      14.25,
+      14.0,
+      13.75,
+      13.5
+    ],
+    "longitude": [
+      108.75,
+      109.0,
+      109.25
+    ],
+    "graph_sha256": "9123ef4baafa88acb2a107166037fd14cba4e5b8a9777e636443a45f207425ae",
+    "neighbors": "orthogonal, excludes own cell, row-normalized mean, no wrap",
+    "time": "oldest to origin; 6h; instant first4 and complete previous6h last3",
+    "output_shape": [
+      60,
+      7,
+      6,
+      3
+    ],
+    "inactive_control": "neighbor feature slots zero after normalization",
+    "parameter_control": "same model shape/parameter count for all L and spatial flags",
+    "hypothesis": "Local contemporary neighborhood states may improve forecasts beyond own-grid history; longer history may or may not help",
+    "source": "existing ERA5 surface only; no upper-air/expanded domain/future forecasts"
+  },
+  "lead_hours": [
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90,
+    96,
+    102,
+    108,
+    114,
+    120,
+    126,
+    132,
+    138,
+    144,
+    150,
+    156,
+    162,
+    168,
+    174,
+    180,
+    186,
+    192,
+    198,
+    204,
+    210,
+    216,
+    222,
+    228,
+    234,
+    240,
+    246,
+    252,
+    258,
+    264,
+    270,
+    276,
+    282,
+    288,
+    294,
+    300,
+    306,
+    312,
+    318,
+    324,
+    330,
+    336,
+    342,
+    348,
+    354,
+    360
+  ],
+  "targets": [
+    "2t",
+    "2d",
+    "10u",
+    "10v",
+    "tp",
+    "ssr",
+    "str"
+  ],
+  "forecast_shape": [
+    60,
+    7,
+    6,
+    3
+  ],
+  "histories": [
+    4,
+    8,
+    28
+  ],
+  "scientific_fits": 18,
+  "max_epochs": 30,
+  "early_stopping_patience": 5,
+  "minimum_validation_improvement": 1e-05,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "batch_origins": 32,
+  "prediction_batch_origins": 64,
+  "threads": 4,
+  "torch_version": "2.9.1",
+  "session_seconds": 21600,
+  "resources": {
+    "available_ram_gib": 4,
+    "free_disk_gib": 10,
+    "device": "cuda",
+    "actual_runtime_seconds": null,
+    "actual_peak_bytes": null
+  },
+  "normalization": "existing L28_H60 unique train-X stats, identical across controlled arms",
+  "selection": "mean full-validation scaled-MAE across all three seeds; lexical tie; never historical test",
+  "match": "same frozen L28/H60 origins, 18 grids, 7 targets, 60 leads and training budget",
+  "matched_evaluator_ready": true,
+  "execution_gate": "CONDITIONAL_ON_KAGGLE_MEASURED_PREFLIGHT",
+  "controls": [
+    "own vs neighbor with same parameter count",
+    "L4/L8/L28 with same model shape",
+    "frozen accepted LightGBM/TCN references retained, not refit"
+  ],
+  "bootstrap": {
+    "block_days": [
+      30,
+      60
+    ],
+    "replicates": 1000,
+    "confidence_level": 0.95,
+    "policy": "paired non-overlapping calendar-origin blocks split on missing6h cycles; raw weights/deltas retained; nominal unadjusted"
+  },
+  "rain_thresholds_mm_6h": [
+    0.1,
+    1,
+    5,
+    10
+  ],
+  "test_status": "2025-2026 historical already exposed; exploratory, not blind",
+  "science_outputs": [
+    "all trials/failures/curves",
+    "NPZ weights/optimizer/commits",
+    "registry/selection lock",
+    "all seed/mean validation and test predictions with cohort/reference hashes",
+    "matched metric/ablation/month/season/grid tables",
+    "paired origin-block 30/60day nominal CI and raw replicates",
+    "PNG300DPI/source tables/captions",
+    "methods/results/limits/GO-NO-GO"
+  ],
+  "exclusions": [
+    "Aurora removed from implementation scope",
+    "upper-air/D1 acquisition archived, no more requests",
+    "no local scientific training/full evaluation",
+    "no production MOS/RAG routing/release changes",
+    "no soil"
+  ],
+  "independent_ai_inputs": "Historical ERA5 surface only; known calendar/grid/lead; no future ECMWF/TIGGE/MOS/Gold predictors",
+  "evaluator_version": "surface18_matched_evaluation_v1",
+  "resource_status": "PROPOSED_BUDGET; actual post-install preflight required"
+}

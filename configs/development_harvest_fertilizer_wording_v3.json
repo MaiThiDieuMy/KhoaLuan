@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-05",
+  "scope": "50 frozen development answers; reference retrieval and Weather/Decision snapshots unchanged",
+  "packets": "reports/development/20261204_baseline02/judge_packets.jsonl",
+  "source_run": "reports/system_evaluation/daily_20261204T013001414666Z",
+  "baseline_labels": "reports/development/20261204_codex_review01/judgments.jsonl",
+  "candidate": "One presentation-only candidate: cite each harvest claim scope/precondition next to its own statement; expose fertilizer conditions as separate paragraphs; preserve every condition, number, citation and Decision state.",
+  "primary": "Readability and correct attachment of conditions to source references; same50 development cohort",
+  "secondary": [
+    "answer body characters",
+    "repeated action occurrences",
+    "remaining untranslated passages"
+  ],
+  "guardrails": [
+    "No new agronomic threshold/dose",
+    "Source identities and knowledge IDs unchanged",
+    "Keep source conditions/restrictions",
+    "Keep refusal and missing Weather status",
+    "Report all regressions/unknowns, do not relabel old judgments"
+  ],
+  "acceptance": "All frozen source/Weather/Engine identities preserved; explicit source measurement limits adjacent to affected values; transfer answer stays on task. Review readability separately, no invented agronomic accuracy.",
+  "replay": "Current ChatService assembler with archived reference packet, Weather and archived Engine output; no DB, provider, embedding or reranker calls",
+  "review_origin": "CODEX_AGENT_SOURCE_REVIEW_NOT_EXPERT_OR_INDEPENDENT_GOLD",
+  "candidate_count": 1,
+  "retrieval_k_changed": false,
+  "model_training": false,
+  "baseline_replay": "reports/development/20261205_scope_wording_after03",
+  "targeted_cases": [
+    "cai_xanh-08",
+    "xa_lach-08",
+    "ngo-08",
+    "cai_cuc-08",
+    "xa_lach-06",
+    "ngo-06",
+    "cai_cuc-06"
+  ],
+  "new_expert_labels": false
+}

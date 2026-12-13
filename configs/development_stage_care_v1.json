@@ -1,0 +1,174 @@
+{
+  "schema": "stage_care_source_review_v1",
+  "date": "2026-12-05",
+  "corpus": "data/agri_rag/canonical",
+  "views": "reports/agricultural_canonical/crop_knowledge",
+  "data_inputs": {
+    "data/agri_rag/canonical/corpus_manifest.json": "0afda0c63313b3852fe4b51196a041668fd5c0ed8944317627de4179837270f1",
+    "reports/agricultural_canonical/crop_knowledge/view_receipt.json": "b333a4f7f85031f10cb93e78b87e699cb230199792607603865edcde42e72386",
+    "reports/development/20261205_task_groups_after04/manifest.json": "ac1c8d8b0526bd794d0c1ef37b074e850545c20129e4e46bd443f2f90da5468e",
+    "data/agri_rag/canonical/facts.parquet": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+    "data/agri_rag/canonical/fact_semantic_mappings.parquet": "186200a19f3c11b84529cc342fcd7384be90743eea847c50ac4db4e57670df16",
+    "data/agri_rag/canonical/growth_stages.parquet": "61d24ae607ae5b9dff657565f51eff79351af896ba2e7e5f83b9b327cb4ff917",
+    "data/agri_rag/canonical/environmental_requirements.parquet": "19ec8cf80340d27bb8c76bf836cf667765db84f7896e419e16895029abae9c1f",
+    "data/agri_rag/canonical/care_practices.parquet": "e22eace9770f04eeb81b07e3a40f07c94c0f47cd6a528d058d4751a5f3a35e6b",
+    "data/agri_rag/canonical/evidence.parquet": "0fc40190989dcc070e2c7cbb7d3750351a5a61f8072ce79092ce7a49d0b12337",
+    "data/agri_rag/canonical/source_versions.parquet": "cdc0e97f4ece6cf84582a3a54c3c77803be85e119d68208e7671e2e608c3976b",
+    "data/agri_rag/canonical/sources.parquet": "50981e4c27909115253b6e9680c38213299ae91cd9d231e217a6b94107ca89a8"
+  },
+  "source_audit": "reports/development/20261205_stage_chain_audit02",
+  "source_audit_manifest_sha256": "7ac75b4ab74a672e2b777480290350ca8dfc3a9e9bed0881453fce166b3dd844",
+  "frozen_source_pairs": [
+    {
+      "crop_id": "xa_lach",
+      "stage_fact_id": "fact-df1399fc32c730eaa91438873414",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-075c1ad2cd23e68f697dc854cf8f",
+      "target_view_ids": [
+        "a28c15754ba8950e1f1cef43",
+        "cf235e2afeb92895cb93a2c8"
+      ]
+    },
+    {
+      "crop_id": "xa_lach",
+      "stage_fact_id": "fact-df1399fc32c730eaa91438873414",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-191c4420f6aefb3c75b5ed4230dc",
+      "target_view_ids": [
+        "061abf605a9f45e23b90189d",
+        "38230826f850d75b48fdb817",
+        "9e16dd5d35c1b00a6c10f9d2",
+        "cb1323df51f4f3bca0b4cad5"
+      ]
+    },
+    {
+      "crop_id": "xa_lach",
+      "stage_fact_id": "fact-df1399fc32c730eaa91438873414",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-44bd8a45a91560c696d5d7a498d8",
+      "target_view_ids": [
+        "caa2699e7895dc47508e8e34",
+        "cecf19b54e33fb5a3432beae"
+      ]
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-d75fa005ebef06c3e8f887d5d1a5",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-014ffbdc81b0a0fc7ab2f570b759",
+      "target_view_ids": [
+        "48a994979d4ff222571d845e"
+      ]
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-d75fa005ebef06c3e8f887d5d1a5",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-4d934423aef64fbd592c151731be",
+      "target_view_ids": [
+        "98839b92972a1482944456eb",
+        "f75f3176e5fd7a7c56504ba3"
+      ]
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-d75fa005ebef06c3e8f887d5d1a5",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-53220f4723e9c0f0009dd15ed7cf",
+      "target_view_ids": [
+        "03bdf028615328eee2d09092",
+        "e9b3f8ef7bc5509d4a964de8"
+      ]
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-d75fa005ebef06c3e8f887d5d1a5",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-89dfc11cc9ed23c3803108c4cdb6",
+      "target_view_ids": [
+        "3d54997c3d087c496fd26ac3",
+        "a8a12988efe4260fb46cf0e1",
+        "d47ed7b976bc775a4b0cbb39",
+        "fc1a7483ad62467790748579"
+      ]
+    },
+    {
+      "crop_id": "rau_muong",
+      "stage_fact_id": "fact-7abbb3063bd662104b8784cd7835",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-c2847a42463eaba4c1ea2a7e3fe7",
+      "target_view_ids": [
+        "6fd495da93818e9849dc8b32"
+      ]
+    },
+    {
+      "crop_id": "rau_muong",
+      "stage_fact_id": "fact-7abbb3063bd662104b8784cd7835",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-dbd8d1e2d3d8ec66a7090cc2babb",
+      "target_view_ids": [
+        "40348f6eefa328bdf68b7e6f"
+      ]
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-270782c8c2c9867dff4ee29c906a",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-014ffbdc81b0a0fc7ab2f570b759",
+      "target_view_ids": [
+        "48a994979d4ff222571d845e"
+      ]
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-270782c8c2c9867dff4ee29c906a",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-4d934423aef64fbd592c151731be",
+      "target_view_ids": [
+        "98839b92972a1482944456eb",
+        "f75f3176e5fd7a7c56504ba3"
+      ]
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-270782c8c2c9867dff4ee29c906a",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-53220f4723e9c0f0009dd15ed7cf",
+      "target_view_ids": [
+        "03bdf028615328eee2d09092",
+        "e9b3f8ef7bc5509d4a964de8"
+      ]
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-270782c8c2c9867dff4ee29c906a",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-89dfc11cc9ed23c3803108c4cdb6",
+      "target_view_ids": [
+        "3d54997c3d087c496fd26ac3",
+        "a8a12988efe4260fb46cf0e1",
+        "d47ed7b976bc775a4b0cbb39",
+        "fc1a7483ad62467790748579"
+      ]
+    }
+  ],
+  "negative_control_evidence_ids": [
+    "evidence-dbd8d1e2d3d8ec66a7090cc2babb",
+    "evidence-c2847a42463eaba4c1ea2a7e3fe7"
+  ],
+  "baseline_replay": "reports/development/20261205_stage_context_after04",
+  "scope": "Finite all nonempty same-stage care candidates from retained source audit; existing50 regression and original source-context review. No new benchmark questions or automatic stage-equivalence labels.",
+  "metrics": {
+    "source_pair_review_coverage": "higher, inventory only",
+    "source_prerequisite_contracts": "higher, authored software/source interpretation not expert gold",
+    "same50_weather_engine_and_general_source_guards": "preserve"
+  },
+  "gates": [
+    "Source A and B keep definitions and source identities",
+    "No age required in B",
+    "Nursery selection, transplant-ready and newly-planted events stay distinct",
+    "No ordinal/same-label equivalence or chemical/dosage approval",
+    "No API/E5/BGE/Weather training"
+  ],
+  "label_origin": "CODEX_REVIEW_OF_RETAINED_SOURCE_CONTEXT_NOT_EXPERT_GOLD"
+}

@@ -1,0 +1,230 @@
+version: 1
+
+study_area:
+  name: old_binh_dinh_province
+  description: Former Binh Dinh province, Vietnam (current Gia Lai study area)
+  # N/W/S/E on the canonical 0.25-degree grid. This is the established
+  # retrieval area in data/weather/geography/binh_dinh_geography_metadata.json.
+  bounding_box: [14.75, 108.75, 13.50, 109.25]
+
+grid:
+  latitude_degrees: 0.25
+  longitude_degrees: 0.25
+
+forecast:
+  dataset: tigge-forecasts
+  origin: ecmf
+  origin_name: ECMWF
+  forecast_type: cf
+  forecast_type_name: control_forecast
+  run_time_utc: "00:00:00"
+  lead_time_hours:
+    start: 6
+    end: 360
+    step: 6
+
+# This is deliberately a separate source/product from the historical TIGGE
+# contract above.  TIGGE is retained for model provenance only: its public
+# delivery has a 48-hour delay and is not a current-forecast feed.  The
+# scheduler obtains ECMWF IFS control forecasts from ECMWF Open Data, validates
+# this mapping field-by-field, and records the source name in PostgreSQL.
+# No historical TIGGE or ERA5 field may be substituted at inference time.
+operational:
+  source: ecmwf_open_data_ifs_control
+  provider: ecmwf_open_data
+  product: "ECMWF IFS medium-range control, Open Data class=od stream=oper type=fc"
+  product_transition: "TIGGE ecmf/cf -> Open Data IFS oper/fc; fields are technically validated per run, statistical revalidation remains required before decision use."
+  model: ifs
+  resolution: 0p25
+  stream: oper
+  type: fc
+  run_hours_utc: [0, 12]
+  # Conservative readiness: ECMWF publishes the 360h medium-range tail after
+  # the operational dissemination, and Open Data follows afterwards.
+  min_ready_minutes_after_run: 540
+  raw_prefix: weather/open-data/ifs-control
+  surface_parameters: [2t, 2d, 10u, 10v, sp, tcc, tcw, tp, ssr, str]
+  pressure_requests:
+    - {level_hpa: 850, parameters: [t, q, u, v]}
+    - {level_hpa: 500, parameters: [gh]}
+  # Open Data encodes total precipitation in metres whereas the trained
+  # TIGGE-derived feature and target contract uses kg m**-2.  Water-equivalent
+  # conversion is explicit, source-specific, and is never applied to uploads.
+  unit_transforms:
+    tp: {source: m, canonical: kg m**-2, multiplier: 1000.0}
+  expected_units:
+    2t: K
+    2d: K
+    10u: m s**-1
+    10v: m s**-1
+    sp: Pa
+    tcc: (0 - 1)
+    tcw: kg m**-2
+    tp: m
+    ssr: J m**-2
+    str: J m**-2
+    t: K
+    q: kg kg**-1
+    u: m s**-1
+    v: m s**-1
+    gh: gpm
+  # Verified from the 2026-10-23T00Z Open Data run. These are metadata
+  # assertions, not aliases: a different vertical definition is rejected
+  # before the trained feature key is normalised.
+  expected_vertical:
+    2t: {type_of_level: heightAboveGround, level: 2}
+    2d: {type_of_level: heightAboveGround, level: 2}
+    10u: {type_of_level: heightAboveGround, level: 10}
+    10v: {type_of_level: heightAboveGround, level: 10}
+    sp: {type_of_level: surface, level: 0}
+    tcc: {type_of_level: entireAtmosphere, level: 0}
+    tcw: {type_of_level: entireAtmosphere, level: 0}
+    tp: {type_of_level: surface, level: 0}
+    ssr: {type_of_level: surface, level: 0}
+    str: {type_of_level: surface, level: 0}
+    t: {type_of_level: isobaricInhPa, level: 850}
+    q: {type_of_level: isobaricInhPa, level: 850}
+    u: {type_of_level: isobaricInhPa, level: 850}
+    v: {type_of_level: isobaricInhPa, level: 850}
+    gh: {type_of_level: isobaricInhPa, level: 500}
+
+splits:
+  training:
+    start: "2014-01-01"
+    end: "2022-12-31"
+  validation:
+    start: "2023-01-01"
+    end: "2024-12-31"
+  test:
+    start: "2025-01-01"
+    end: "2026-06-30"
+
+# request_param_id is the ECDS/MARS identifier sent to cdsapi. short_name is
+# the canonical ecCodes GRIB shortName expected back; no fallback substitution
+# is permitted. TIGGE GRIB2 uses 228228 (not ERA-style 228) for tp.
+predictors:
+  surface_instantaneous:
+    level_type: sfc
+    expected_step_type: instant
+    variables:
+      - {short_name: 2t, request_param_id: 167, api_name: 2m_temperature}
+      - {short_name: 2d, request_param_id: 168, api_name: 2m_dewpoint_temperature}
+      - {short_name: 10u, request_param_id: 165, api_name: 10m_u_component_of_wind}
+      - {short_name: 10v, request_param_id: 166, api_name: 10m_v_component_of_wind}
+      - {short_name: sp, request_param_id: 134, api_name: surface_pressure}
+      - {short_name: tcc, request_param_id: 164, api_name: total_cloud_cover}
+      - {short_name: tcw, request_param_id: 136, api_name: total_column_water}
+
+  surface_accumulated:
+    level_type: sfc
+    expected_step_type: accum
+    variables:
+      - {short_name: tp, request_param_id: 228228, api_name: total_precipitation}
+      - {short_name: ssr, request_param_id: 176, api_name: surface_net_solar_radiation}
+      - {short_name: str, request_param_id: 177, api_name: surface_net_thermal_radiation}
+
+  pressure_levels:
+    level_type: pl
+    expected_step_type: instant
+    variables:
+      - {short_name: t, request_param_id: 130, api_name: temperature, levels_hpa: [850]}
+      - {short_name: q, request_param_id: 133, api_name: specific_humidity, levels_hpa: [850]}
+      - {short_name: u, request_param_id: 131, api_name: u_component_of_wind, levels_hpa: [850]}
+      - {short_name: v, request_param_id: 132, api_name: v_component_of_wind, levels_hpa: [850]}
+      - {short_name: gh, request_param_id: 156, api_name: geopotential_height, levels_hpa: [500]}
+
+probe:
+  dates: ["2022-01-01", "2022-01-02"]
+  lead_time_hours: [6, 12, 24, 72, 168, 360]
+  accumulation_interval_hours: 6
+  accumulation_preceding_lead_hours: [0, 6, 18, 66, 162, 354]
+  raw_directory: data/raw/tigge/probe
+  inventory_path: data/audit/tigge_inventory.csv
+
+# ERA5 is reference/verification data at TIGGE valid_time, not another
+# forecast. Accumulated ERA5 fields below cover the preceding one-hour period;
+# they are not directly equivalent to TIGGE forecast accumulations from step 0.
+era5_reference:
+  dataset: reanalysis-era5-single-levels
+  product_type: reanalysis
+  data_format: grib
+  download_format: unarchived
+  raw_directory: data/raw/era5/probe
+  inventory_path: data/audit/era5_inventory.csv
+  variables:
+    - api_name: 2m_temperature
+      short_name: 2t
+      tigge_target: 2t
+      field_kind: instantaneous
+      expected_step_type: instant
+      expected_units: K
+    - api_name: 2m_dewpoint_temperature
+      short_name: 2d
+      tigge_target: 2d
+      field_kind: instantaneous
+      expected_step_type: instant
+      expected_units: K
+    - api_name: 10m_u_component_of_wind
+      short_name: 10u
+      tigge_target: 10u
+      field_kind: instantaneous
+      expected_step_type: instant
+      expected_units: m s**-1
+    - api_name: 10m_v_component_of_wind
+      short_name: 10v
+      tigge_target: 10v
+      field_kind: instantaneous
+      expected_step_type: instant
+      expected_units: m s**-1
+    - api_name: total_precipitation
+      short_name: tp
+      tigge_target: tp
+      field_kind: preceding_hour_accumulation
+      expected_step_type: accum
+      expected_units: m
+    - api_name: surface_net_solar_radiation
+      short_name: ssr
+      tigge_target: ssr
+      field_kind: preceding_hour_accumulation
+      expected_step_type: accum
+      expected_units: J m**-2
+    - api_name: surface_net_thermal_radiation
+      short_name: str
+      tigge_target: str
+      field_kind: preceding_hour_accumulation
+      expected_step_type: accum
+      expected_units: J m**-2
+
+alignment_probe:
+  instantaneous_targets: [2t, 2d, 10u, 10v]
+  accumulated_targets: [tp, ssr, str]
+  unit_contract:
+    2t: {tigge: K, era5: K, canonical: K, era5_scale: 1.0}
+    2d: {tigge: K, era5: K, canonical: K, era5_scale: 1.0}
+    10u: {tigge: m s**-1, era5: m s**-1, canonical: m s**-1, era5_scale: 1.0}
+    10v: {tigge: m s**-1, era5: m s**-1, canonical: m s**-1, era5_scale: 1.0}
+    tp: {tigge: kg m**-2, era5: m, canonical: kg m**-2, era5_scale: 1000.0}
+    ssr: {tigge: J m**-2, era5: J m**-2, canonical: J m**-2, era5_scale: 1.0}
+    str: {tigge: J m**-2, era5: J m**-2, canonical: J m**-2, era5_scale: 1.0}
+  pairs_path: data/canonical/probe/tigge_era5_pairs.parquet
+  report_path: data/audit/tigge_era5_alignment_report.csv
+
+# A signed additive MOS correction can cross the physical lower bound for
+# precipitation and net shortwave radiation. ``str`` is net thermal radiation
+# and its sign remains meaningful, so it must not be clipped mechanically.
+physical_constraints:
+  non_negative_targets: [tp, ssr]
+
+
+# The production ingestion unit is one TIGGE run month. ERA5 spill-over valid
+# times (up to run + 360h) are stored inside the same run-month partition.
+historical:
+  raw_tigge_directory: data/raw/tigge/historical
+  raw_era5_directory: data/raw/era5/historical
+  canonical_directory: data/canonical/historical
+  audit_directory: data/audit/historical
+  manifest_path: data/audit/historical_manifest.json
+  retry:
+    max_attempts: 5
+    initial_delay_seconds: 15
+    backoff_multiplier: 2

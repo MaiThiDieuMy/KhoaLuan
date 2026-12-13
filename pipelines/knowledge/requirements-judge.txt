@@ -1,0 +1,7 @@
+# Isolated DEV research dependencies. Do not add this to the backend image.
+openai==2.38.0
+pydantic==2.12.0
+pydantic-settings==2.13.1
+python-dotenv==1.0.1
+tiktoken==0.13.0
+matplotlib==3.10.6

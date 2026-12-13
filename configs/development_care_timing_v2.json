@@ -1,0 +1,99 @@
+{
+  "schema": "development_care_timing_v2",
+  "scope": "All retained watering/fertilization GENERAL view rows across five crops; component render checks, not farmer accuracy or independent labels",
+  "population": {
+    "view_rows": 58,
+    "unique_evidence": 51
+  },
+  "data_inputs": {
+    "data/agri_rag/canonical/facts.parquet": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+    "data/agri_rag/canonical/evidence.parquet": "0fc40190989dcc070e2c7cbb7d3750351a5a61f8072ce79092ce7a49d0b12337",
+    "data/agri_rag/canonical/source_versions.parquet": "cdc0e97f4ece6cf84582a3a54c3c77803be85e119d68208e7671e2e608c3976b",
+    "data/agri_rag/canonical/sources.parquet": "50981e4c27909115253b6e9680c38213299ae91cd9d231e217a6b94107ca89a8",
+    "data/agri_rag/canonical/sections.parquet": "c380138789aa11e80d76f5ae0c1c6c4127bb058e6436cec23049a6c264d36b6a",
+    "reports/agricultural_canonical/crop_knowledge/crop_care_practices.parquet": "a64a5d7957b7a85348abc864d1075686b5de674ca5169230e93ae0795fb1fb95",
+    "data/agri_rag/canonical/corpus_manifest.json": "0afda0c63313b3852fe4b51196a041668fd5c0ed8944317627de4179837270f1",
+    "reports/agricultural_canonical/crop_knowledge/view_receipt.json": "b333a4f7f85031f10cb93e78b87e699cb230199792607603865edcde42e72386"
+  },
+  "baseline_module": "reports\\development\\20261205_care_timing_before01\\sources\\backend\\app\\services\\agronomy\\canonical_reference.py",
+  "baseline_module_sha256": "2e56ac5976fec8498f16cec855bd462600964c00962b893ba680c8eec3cab83f",
+  "baseline_replay": "reports/development/20261205_stage_care_after02",
+  "metric_direction": {
+    "source_timing_visible": "higher",
+    "source_conditions_attached": "higher",
+    "scope_citation_weather_engine_regressions": "zero"
+  },
+  "cases": [
+    {
+      "evidence_id": "evidence-9fdc83a61222777f1e1a49d9b9b2",
+      "required_fragments": [
+        "25–30 ngày sau cấy"
+      ]
+    },
+    {
+      "evidence_id": "evidence-2d666edcd0fa39aff7e0e5fcc5da",
+      "required_fragments": [
+        "12–15 ngày sau cấy"
+      ]
+    },
+    {
+      "evidence_id": "evidence-8c7bf61891311c76962de3891e33",
+      "required_fragments": [
+        "5–7 ngày sau cấy"
+      ]
+    },
+    {
+      "evidence_id": "evidence-91d61c76ab6d60106b1ebcf5f612",
+      "required_fragments": [
+        "gieo trực tiếp",
+        "4–5 lá thật",
+        "10–15 ngày sau cấy"
+      ]
+    },
+    {
+      "evidence_id": "evidence-6c8b5cc0e103807c7d2911ebd7bd",
+      "required_fragments": [
+        "10–15 ngày sau lần bón thúc thứ nhất"
+      ]
+    },
+    {
+      "evidence_id": "evidence-722a7af6c90647d5157ca3dde749",
+      "required_fragments": [
+        "ít nhất",
+        "10–15 ngày trước thu hoạch"
+      ]
+    },
+    {
+      "evidence_id": "evidence-4e71a08178156e86b1289647cba9",
+      "required_fragments": [
+        "7–10 ngày sau cấy"
+      ]
+    },
+    {
+      "evidence_id": "evidence-13924f89f48d8f673b83b7d13927",
+      "required_fragments": [
+        "7 ngày trước thu hoạch"
+      ]
+    },
+    {
+      "evidence_id": "evidence-885038d4d5ee082ebd0aa1b7adde",
+      "required_fragments": [
+        "8–10 ngày",
+        "lần thúc thứ nhất"
+      ]
+    }
+  ],
+  "contract_timing": "Written after inspecting retained source rows and before application implementation; development software contracts, not expert gold",
+  "non_goals": [
+    "No new age-stage ranges",
+    "No application authorization or date/amount computation",
+    "No API, E5/BGE or Weather training"
+  ],
+  "known_gap": "Raw source may contain timing absent from structured metadata; do not infer missing metadata by unrestricted numeric extraction",
+  "measurement_amendment": {
+    "parent_protocol": "configs\\development_care_timing_v1.json",
+    "parent_sha256": "70aa5f41e9cb133eaf1b4cdd6b2a25978e6e576713f57f265a7e92faf4fc79a7",
+    "timing": "After implementation and first paired audit; no application change",
+    "reason": "Cai cuc source already displays 8–10 days from first topdress and explicitly distinguishes DAS/DAT. Do not require the exact alternative phrase khong phai sau gieo to count an already visible origin. Retain it as a positive control."
+  }
+}

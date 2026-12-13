@@ -1,0 +1,31 @@
+{
+  "schema": "stage_context_integration_v1",
+  "date": "2026-12-05",
+  "corpus": "data/agri_rag/canonical",
+  "views": "reports/agricultural_canonical/crop_knowledge",
+  "cohort": "reports/development/20261205_task_groups_after04",
+  "source_audit": "reports/development/20261205_stage_chain_audit02",
+  "data_inputs": {
+    "data/agri_rag/canonical/corpus_manifest.json": "0afda0c63313b3852fe4b51196a041668fd5c0ed8944317627de4179837270f1",
+    "reports/agricultural_canonical/crop_knowledge/view_receipt.json": "b333a4f7f85031f10cb93e78b87e699cb230199792607603865edcde42e72386",
+    "reports/development/20261205_task_groups_after04/manifest.json": "ac1c8d8b0526bd794d0c1ef37b074e850545c20129e4e46bd443f2f90da5468e",
+    "data/agri_rag/canonical/facts.parquet": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+    "data/agri_rag/canonical/fact_semantic_mappings.parquet": "186200a19f3c11b84529cc342fcd7384be90743eea847c50ac4db4e57670df16",
+    "data/agri_rag/canonical/growth_stages.parquet": "61d24ae607ae5b9dff657565f51eff79351af896ba2e7e5f83b9b327cb4ff917",
+    "data/agri_rag/canonical/environmental_requirements.parquet": "19ec8cf80340d27bb8c76bf836cf667765db84f7896e419e16895029abae9c1f",
+    "data/agri_rag/canonical/care_practices.parquet": "e22eace9770f04eeb81b07e3a40f07c94c0f47cd6a528d058d4751a5f3a35e6b",
+    "data/agri_rag/canonical/evidence.parquet": "0fc40190989dcc070e2c7cbb7d3750351a5a61f8072ce79092ce7a49d0b12337",
+    "data/agri_rag/canonical/source_versions.parquet": "cdc0e97f4ece6cf84582a3a54c3c77803be85e119d68208e7671e2e608c3976b",
+    "data/agri_rag/canonical/sources.parquet": "50981e4c27909115253b6e9680c38213299ae91cd9d231e217a6b94107ca89a8"
+  },
+  "source_audit_manifest_sha256": "7ac75b4ab74a672e2b777480290350ca8dfc3a9e9bed0881453fce166b3dd844",
+  "primary_metric": "Existing source-resolved contexts forwarded to source retrieval with their original status and source citations; higher is better, not agronomic accuracy",
+  "guardrails": [
+    "Weather/archived Engine/actions unchanged",
+    "No age-basis conversion or invented interval",
+    "No different-source same-label match promoted to reviewed stage equivalence",
+    "General care remains available when stage unresolved",
+    "Source bindings retained; no additional API/E5/BGE/training"
+  ],
+  "scope": "Same50 development context, questions, clocks, canonical and frozen Weather/Engine. No independent semantic labels or held-out claims."
+}

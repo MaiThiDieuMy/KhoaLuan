@@ -1,0 +1,279 @@
+# Review-only fact proposals anchored to existing V2 evidence UUIDs.
+# This manifest never approves evidence/facts, publishes a release, or writes
+# vectors.  Every general context row explicitly says that it is not an
+# age-specific stress threshold.
+schema_version: agro-rag-v2-staged-fact-drafts/v1
+facts:
+  - evidence_id: 143f380d-5b37-4146-b98f-53956a38a5c6
+    fact_type: seasonal_rain_protection_context
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: source_management_context
+      weather_dimensions: [rain]
+      impact: "Nguồn khuyến nông Hà Nội nêu che vòm nilon khi gieo trồng cải xanh vào mùa mưa."
+      recommendation: "Chỉ là biện pháp được nêu trong nguồn, cần reviewer xác định điều kiện áp dụng tại vườn."
+      applicability: "Cải xanh hữu cơ theo quy trình nguồn tại Hà Nội; không có DAS/DAT hoặc stage."
+      limitations: "Nguồn không xác lập mùa mưa hiện tại ở Gia Lai, không nêu tuổi cây hay ngưỡng lượng mưa."
+      inference_risk: "Không suy ra rằng forecast có mưa là đủ để áp dụng che vòm hoặc thay đổi tưới."
+      weather_advisory_usefulness: "Ngữ cảnh chung về bảo vệ khi mùa mưa; không phải trigger theo forecast hay tuổi cây."
+      coverage_dimensions: [rain, care]
+  - evidence_id: 4aa30ab7-4bdf-4c44-b241-e9392e9fdf3d
+    fact_type: water_stress_flowering_context
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: reference_physiology_context
+      weather_dimensions: [water_stress, soil_fertility]
+      impact: "Nguồn PROTA ghi nhận water stress hoặc đất có độ phì thấp thúc đẩy ra hoa sớm."
+      recommendation: "Không có khuyến nghị định lượng trong statement."
+      applicability: "Brassica juncea trồng cạn theo nguồn tham khảo nhiệt đới châu Phi; không có DAS/DAT hoặc stage."
+      limitations: "Không có phép đo ẩm đất, giống hay điều kiện Việt Nam."
+      inference_risk: "Không được thay air humidity/rain forecast bằng water stress hay tạo ngưỡng tưới."
+      weather_advisory_usefulness: "Giải thích sinh lý chung nếu người trồng quan sát stress nước; không là ngưỡng tư vấn theo tuổi."
+      coverage_dimensions: [water, physiology]
+  - evidence_id: 63f5ceb6-e8c2-4cf2-9cbe-7f6949d98334
+    fact_type: heat_flowering_context
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: reference_physiology_context
+      weather_dimensions: [temperature]
+      impact: "Nguồn PROTA ghi nhận nhiệt độ cao làm cây nhanh ra hoa và năng suất thấp hơn, dù vẫn có thể sản xuất."
+      recommendation: "Không có ngưỡng nhiệt độ hay hành động quản lý trong statement."
+      applicability: "Brassica juncea theo nguồn tham khảo nhiệt đới châu Phi; không có DAS/DAT hoặc stage."
+      limitations: "High temperatures không được định lượng; giống và điều kiện Việt Nam không xác định."
+      inference_risk: "Không chuyển câu mô tả thành phân mức stress nhẹ/vừa/nặng hoặc cảnh báo theo ngày tuổi."
+      weather_advisory_usefulness: "Ngữ cảnh tác động nhiệt chung; chỉ dùng diễn giải có điều kiện sau review."
+      coverage_dimensions: [temperature, physiology]
+
+  - evidence_id: ec4997e1-d55c-40f3-bc11-c221cf447d60
+    fact_type: upland_water_context
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: production_system_context
+      weather_dimensions: [water]
+      impact: "Quy trình Đà Nẵng xác định rau muống cạn trồng trên luống đất và không cần nhiều nước."
+      recommendation: "Không có lượng, chu kỳ tưới hoặc điều kiện đất cụ thể trong statement."
+      applicability: "Rau muống cạn trồng luống đất; không áp dụng cho rau muống nước."
+      limitations: "Không có DAS/DAT, độ ẩm đất, loại đất hoặc lượng mưa."
+      inference_risk: "Không suy ra mức tưới hoặc hoãn tưới từ câu 'không cần nhiều nước'."
+      weather_advisory_usefulness: "Xác nhận bối cảnh rau muống cạn; không phải quy tắc tưới theo tuổi."
+      coverage_dimensions: [water, production_system]
+  - evidence_id: 8678757a-cb75-4587-bc50-cbefda1982e5
+    fact_type: temperature_reference_context
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: international_technical_reference
+      weather_dimensions: [temperature]
+      measurements: [{variable: source_optimal_temperature, min: 20, max: 30, unit: "°C"}]
+      impact: "Bài kỹ thuật ICAR nêu rau muống phản ứng tốt ở 20–30°C."
+      recommendation: "Không có khuyến nghị hành động theo forecast trong statement."
+      applicability: "Rau muống theo bài kỹ thuật Ấn Độ, scope trồng cạn được nguồn xác định; không có DAS/DAT."
+      limitations: "Nguồn quốc tế, không phải hiệu chuẩn địa phương hoặc ngưỡng stress."
+      inference_risk: "Không gán dải này cho riêng một tuổi cây, cũng không phân loại stress ngoài dải."
+      weather_advisory_usefulness: "Ngữ cảnh nhiệt độ chung để reviewer cân nhắc đối chiếu nguồn Việt Nam."
+      coverage_dimensions: [temperature]
+  - evidence_id: 6554e11c-6630-429e-9980-c9f75cf3155d
+    fact_type: rainfall_wind_light_context
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: international_technical_reference
+      weather_dimensions: [rain, wind, light, temperature]
+      impact: "Bài ICAR mô tả chịu mưa cao, ưa nắng và cần chắn gió mạnh; nhiệt mùa hè rất cao được nêu như điều kiện trồng xen che phủ."
+      recommendation: "Không có ngưỡng mưa, gió, nắng hay hành động tự động cho forecast."
+      applicability: "Rau muống cạn theo nguồn kỹ thuật Ấn Độ; không có DAS/DAT hoặc stage."
+      limitations: "Nhiều điều kiện nằm trong một câu, không định lượng và chưa được hiệu chuẩn Việt Nam."
+      inference_risk: "Không tách các mô tả thành ngưỡng độc lập hoặc suy ra biện pháp che phủ cho mọi vườn."
+      weather_advisory_usefulness: "Ngữ cảnh quan sát thời tiết chung, cần nguồn địa phương trước khi biến thành tư vấn."
+      coverage_dimensions: [rain, wind, light]
+  - evidence_id: a46e1a78-1f01-4e2e-a040-c3b169f45013
+    fact_type: upland_production_scope
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: production_system_scope
+      weather_dimensions: []
+      impact: "Bài ICAR nêu rau muống có thể trồng điều kiện ruộng cạn, không cần ngập nước."
+      recommendation: "Không cung cấp hành động chăm sóc."
+      applicability: "Chỉ rau muống cạn/upland; không áp dụng cho hệ canh tác ngập nước."
+      limitations: "Không có DAS/DAT, stage hoặc điều kiện địa phương."
+      inference_risk: "Không dùng fact scope này để suy luận nhu cầu nước."
+      weather_advisory_usefulness: "Ràng buộc production system để tránh truy xuất nhầm rau muống nước."
+      coverage_dimensions: [production_system]
+  - evidence_id: e2c2144c-5323-48ca-95e1-9ce88a3e6162
+    fact_type: rainy_season_raised_bed_context
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: source_management_context
+      weather_dimensions: [rain, drainage]
+      measurements: [{variable: raised_bed_width, min: 1.2, max: 1.5, unit: m}, {variable: raised_bed_height, min: 12, max: 15, unit: cm}, {variable: rainy_season_bed_height, min: 20, unit: cm}]
+      impact: "Nguồn TP.HCM mô tả kích thước luống cho rau muống cạn và luống cao hơn trong mùa mưa."
+      recommendation: "Giữ nguyên như hướng dẫn điều kiện mùa mưa của nguồn; không có xác nhận mùa hiện tại."
+      applicability: "Rau muống cạn gieo hạt theo hướng dẫn kỹ thuật TP.HCM; không có DAS/DAT."
+      limitations: "Kích thước luống phụ thuộc đất, thoát nước và địa điểm; statement không quy định lượng mưa."
+      inference_risk: "Forecast mưa không tự xác nhận mùa mưa hoặc áp dụng kích thước luống tại Gia Lai."
+      weather_advisory_usefulness: "Ngữ cảnh thoát nước có điều kiện mùa mưa; không phải trigger tự động."
+      coverage_dimensions: [rain, drainage, care]
+  - evidence_id: 1050d8e6-fc98-462f-b2d5-0c966b8dfdae
+    fact_type: temperature_light_context
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: source_environment_context
+      weather_dimensions: [temperature, light]
+      measurements: [{variable: source_suitable_temperature, min: 25, max: 30, unit: "°C"}]
+      impact: "Quy trình Đà Nẵng mô tả rau muống ưa nhiệt độ cao, đủ ánh sáng và nêu 25–30°C là nhiệt độ thích hợp sinh trưởng."
+      recommendation: "Không có hành động theo forecast hoặc theo tuổi trong statement."
+      applicability: "Rau muống cạn trong quy trình Đà Nẵng; không có DAS/DAT hoặc stage."
+      limitations: "Cần review khả năng áp dụng Gia Lai; statement không nêu ngưỡng stress."
+      inference_risk: "Không tạo phân mức stress hay coi 25–30°C là ngưỡng riêng theo tuổi."
+      weather_advisory_usefulness: "Ngữ cảnh nhiệt/ánh sáng chung, cần diễn giải thận trọng."
+      coverage_dimensions: [temperature, light]
+  - evidence_id: af8946cb-87e4-4689-a7df-9a43feefabc6
+    fact_type: rainy_season_disease_context
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: source_disease_context
+      weather_dimensions: [rain]
+      impact: "Quy trình Đà Nẵng ghi nhận rau muống trồng mùa mưa thường bị nhiễm bệnh nhiều."
+      recommendation: "Không có chẩn đoán, thuốc, liều lượng hoặc hành động theo forecast trong statement."
+      applicability: "Rau muống theo quy trình Đà Nẵng; không có DAS/DAT hoặc stage."
+      limitations: "Mùa mưa không được xác lập bằng forecast ngày và không có loại bệnh cụ thể."
+      inference_risk: "Không kết luận có bệnh, không suy ra tính hợp pháp hay liều lượng thuốc."
+      weather_advisory_usefulness: "Bối cảnh rủi ro bệnh theo mùa, chỉ dùng làm giới hạn/quan sát sau review."
+      coverage_dimensions: [rain, physiology]
+  - evidence_id: 1cb272ad-766b-40ea-ab89-562a7f8c08fb
+    fact_type: thinning_leaf_stage
+    fact_payload:
+      fact_scope: STAGE_SPECIFIC
+      claim_type: source_management_stage
+      weather_dimensions: []
+      measurements: [{variable: leaf_count, min: 4, max: 5, unit: leaves}, {variable: plant_spacing, min: 10, max: 15, unit: cm}]
+      impact: "Nguồn Đà Nẵng nêu tỉa bớt cây rau muống khi cây con có khoảng 4–5 lá."
+      recommendation: "Tỉa theo stage 4–5 lá như statement nguồn; không có DAS/DAT."
+      applicability: "Rau muống cạn theo quy trình Đà Nẵng, chỉ khi stage 4–5 lá được quan sát/xác lập bằng evidence khác."
+      limitations: "Không suy ra ngày tuổi tương ứng; khoảng cách là ngữ cảnh của quy trình nguồn."
+      inference_risk: "Không áp dụng cho rau muống 20 ngày chỉ vì tuổi nếu chưa xác định stage."
+      weather_advisory_usefulness: "Hữu ích cho chăm sóc theo stage, không phải ngưỡng thời tiết."
+      coverage_dimensions: [plant_age_stage, care]
+
+  - evidence_id: 14551981-4baf-413b-8d3b-847d1f89c3f4
+    fact_type: heat_dry_bolting_context
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: extension_physiology_context
+      weather_dimensions: [temperature, water]
+      measurements: [{variable: source_high_temperature, min: 70, max: 80, unit: "°F"}]
+      impact: "Nguồn NCSU nêu nhiệt độ cao 70–80°F và đất khô có thể kích hoạt bolting/ra hoa, lá đắng và ngừng tạo lá."
+      recommendation: "Không có khuyến nghị thao tác hoặc age scope trong statement."
+      applicability: "Leaf lettuce theo extension North Carolina; không có DAS/DAT hoặc stage."
+      limitations: "Nguồn Hoa Kỳ; soil dry không suy ra từ forecast, giống/mùa Việt Nam khác."
+      inference_risk: "Không xem 70–80°F là ngưỡng stress cho xà lách 15 ngày hoặc tạo mức nặng/nhẹ."
+      weather_advisory_usefulness: "Ngữ cảnh nhiệt và đất khô chung; không phải cảnh báo theo tuổi."
+      coverage_dimensions: [temperature, water, physiology]
+  - evidence_id: a7f027f5-ab0a-47a8-9c04-6b20e9ae9b41
+    fact_type: growth_stage_duration_reference
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: reference_stage_table
+      weather_dimensions: [water]
+      measurements: [{variable: indicative_total_duration, value: 75, unit: days}, {variable: initial_duration, value: 20, unit: days}, {variable: development_duration, value: 30, unit: days}, {variable: mid_season_duration, value: 15, unit: days}, {variable: late_season_duration, value: 10, unit: days}]
+      impact: "Bảng FAO đưa tổng và thời lượng các giai đoạn chỉ thị cho lettuce."
+      recommendation: "Không map trực tiếp các giai đoạn này sang DAS/DAT của một vườn."
+      applicability: "Bảng tham khảo FAO cho lettuce; không có giống, địa điểm hay production calendar Việt Nam."
+      limitations: "Dữ liệu bảng là tham chiếu tổng quát, không phải evidence xác định stage cá thể."
+      inference_risk: "Không dùng bảng để resolver suy đoán stage từ tuổi hoặc để chọn STAGE_SPECIFIC fact."
+      weather_advisory_usefulness: "Tài liệu nền để reviewer đối chiếu Kc/giai đoạn, không dùng trực tiếp cho tư vấn tuổi."
+      coverage_dimensions: [plant_age_stage, water]
+  - evidence_id: edb0018f-aecf-4811-9492-fdd2ff2e7a32
+    fact_type: crop_coefficient_reference
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: reference_crop_coefficient_table
+      weather_dimensions: [water]
+      measurements: [{variable: Kc_initial, value: 0.45, unit: coefficient}, {variable: Kc_development, value: 0.60, unit: coefficient}, {variable: Kc_mid_season, value: 1.00, unit: coefficient}, {variable: Kc_late_season, value: 0.90, unit: coefficient}]
+      impact: "Bảng FAO liệt kê Kc theo initial/development/mid-season/late-season cho Lettuce/Spinach."
+      recommendation: "Không dùng trực tiếp để tính lượng tưới khi chưa có ET0, stage xác lập và hiệu chuẩn địa phương."
+      applicability: "Bảng tham chiếu FAO gộp Lettuce/Spinach; không có DAS/DAT hoặc stage riêng của vườn."
+      limitations: "Không phải lịch tưới, không xác định xà lách lá riêng và chưa hiệu chuẩn Việt Nam."
+      inference_risk: "Không map Kc sang ngày tuổi hoặc tạo lượng nước/threshold tự động."
+      weather_advisory_usefulness: "Tài liệu nền nước tưới cho review chuyên môn; không trực tiếp tạo khuyến nghị forecast."
+      coverage_dimensions: [water, plant_age_stage]
+  - evidence_id: 0e600f12-a67d-41ee-8f07-1c6809cfdc1e
+    fact_type: temperature_environment_context
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: source_environment_context
+      weather_dimensions: [temperature]
+      measurements: [{variable: source_growth_temperature, min: 15, max: 25, unit: "°C"}]
+      impact: "Quy trình Đà Nẵng nêu xà lách sinh trưởng phát triển tốt ở 15–25°C."
+      recommendation: "Không có hành động theo forecast hoặc age scope trong statement."
+      applicability: "Xà lách theo quy trình Đà Nẵng; không có DAS/DAT hoặc stage."
+      limitations: "Cần review điều kiện áp dụng tại Gia Lai; source không mô tả ngưỡng stress."
+      inference_risk: "Không gán dải nhiệt này là ngưỡng riêng cho xà lách 15 ngày hoặc phân độ stress."
+      weather_advisory_usefulness: "Ngữ cảnh nhiệt chung để diễn giải thận trọng sau review."
+      coverage_dimensions: [temperature]
+  - evidence_id: 466bdcbb-06d2-40e1-a0dd-ebca96019020
+    fact_type: moisture_flood_rh_context
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: source_water_environment_context
+      weather_dimensions: [water, rain, humidity]
+      measurements: [{variable: source_field_moisture, min: 70, max: 80, unit: percent}, {variable: source_air_relative_humidity, min: 65, max: 75, unit: percent}]
+      impact: "Quy trình Đà Nẵng mô tả xà lách ưa ẩm, không chịu hạn/ngập; nêu 70–80% độ ẩm đồng ruộng và 65–75% RH không khí."
+      recommendation: "Cung cấp nước đầy đủ được nêu trong nguồn, nhưng không có lượng, chu kỳ hay cách đo đồng ruộng."
+      applicability: "Xà lách theo quy trình Đà Nẵng; không có DAS/DAT hoặc stage."
+      limitations: "Độ ẩm đất không suy ra từ RH, mưa hay forecast; cách đo và điều kiện đất không xác định."
+      inference_risk: "Không dùng RH/forecast để kết luận đất khô/úng hoặc tạo lượng tưới."
+      weather_advisory_usefulness: "Ngữ cảnh nước/RH chung và giới hạn diễn giải; không phải trigger theo tuổi."
+      coverage_dimensions: [water, humidity, rain]
+  - evidence_id: 76910c37-4183-4c7a-ab21-9edfea36fcb8
+    fact_type: light_environment_context
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: source_environment_context
+      weather_dimensions: [light]
+      measurements: [{variable: source_daylight_duration, min: 10, max: 12, unit: hours_per_day}]
+      impact: "Quy trình Đà Nẵng nêu xà lách yêu cầu 10–12 giờ chiếu sáng/ngày để sinh trưởng tốt."
+      recommendation: "Không có thao tác che sáng hoặc ánh sáng đo tại vườn trong statement."
+      applicability: "Xà lách theo quy trình Đà Nẵng; không có DAS/DAT hoặc stage."
+      limitations: "Thời lượng ngày không đồng nghĩa bức xạ/nắng thực đo và không có hiệu chuẩn tuổi cây."
+      inference_risk: "Không chuyển số giờ này thành ngưỡng bức xạ hoặc stress theo forecast."
+      weather_advisory_usefulness: "Ngữ cảnh ánh sáng chung, không phải fact theo tuổi."
+      coverage_dimensions: [light]
+  - evidence_id: 33524973-e0a8-4875-a1b7-c43a5e868544
+    fact_type: rainy_season_protection_context
+    fact_payload:
+      fact_scope: CROP_GENERAL
+      claim_type: source_management_context
+      weather_dimensions: [rain]
+      impact: "Quy trình Đà Nẵng nêu mùa mưa cần làm giàn che để bảo vệ xà lách, tránh dập lá."
+      recommendation: "Giữ nguyên điều kiện mùa mưa từ nguồn; không có xác nhận mùa hiện tại."
+      applicability: "Xà lách theo quy trình Đà Nẵng; không có DAS/DAT hoặc stage."
+      limitations: "Không có ngưỡng lượng mưa, gió hoặc thiết kế giàn che."
+      inference_risk: "Không coi forecast mưa một ngày là bằng chứng mùa mưa hoặc tự khuyến nghị lắp giàn."
+      weather_advisory_usefulness: "Ngữ cảnh bảo vệ theo mùa, cần áp dụng có điều kiện."
+      coverage_dimensions: [rain, care]
+  - evidence_id: 1ccb02d6-53b2-4dc3-90e2-96323c970bd6
+    fact_type: transplant_leaf_stage
+    fact_payload:
+      fact_scope: STAGE_SPECIFIC
+      claim_type: source_management_stage
+      weather_dimensions: []
+      measurements: [{variable: true_leaf_count, min: 2, max: 3, unit: leaves}]
+      impact: "Quy trình Đà Nẵng nêu cấy cây xà lách khi cây con có 2–3 lá thật."
+      recommendation: "Cấy theo stage 2–3 lá thật như source; không có DAS/DAT."
+      applicability: "Xà lách theo quy trình Đà Nẵng, chỉ khi stage 2–3 lá thật được quan sát/xác lập bằng evidence khác."
+      limitations: "Không suy ra ngày tuổi từ số lá và không áp dụng cho stage khác."
+      inference_risk: "Không dùng age input đơn lẻ để nói cây 15 ngày đã ở 2–3 lá thật."
+      weather_advisory_usefulness: "Hữu ích chăm sóc theo stage, không phải ngưỡng thời tiết."
+      coverage_dimensions: [plant_age_stage, care]
+  - evidence_id: 09c8ef8a-6e64-4585-a3b4-e004fdf525e1
+    fact_type: post_transplant_moisture_stage
+    fact_payload:
+      fact_scope: STAGE_SPECIFIC
+      claim_type: source_management_stage
+      weather_dimensions: [water]
+      impact: "Quy trình Đà Nẵng nêu tưới đủ ẩm hằng ngày sau khi trồng cây con và trồng dặm cây chết kịp thời."
+      recommendation: "Chỉ áp dụng ở stage sau trồng cây con theo source; không có lượng tưới."
+      applicability: "Xà lách sau trồng cây con theo quy trình Đà Nẵng; stage POST_TRANSPLANT_ESTABLISHMENT."
+      limitations: "Không có DAS/DAT, thể tích nước, loại đất hay độ ẩm đo được."
+      inference_risk: "Không tạo lịch/lượng tưới hoặc kéo dài khuyến nghị ra ngoài giai đoạn sau trồng."
+      weather_advisory_usefulness: "Ngữ cảnh chăm sóc sau trồng theo stage, chỉ khi stage được xác lập."
+      coverage_dimensions: [plant_age_stage, water, care]

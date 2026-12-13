@@ -1,0 +1,29 @@
+# P2 — Related work and evaluation frame
+
+This table distinguishes a method or evaluation convention in prior work from
+the results actually measured in this repository. No numerical result below is
+borrowed as a result for this project.
+
+| Work | Method / data | Metrics or decision frame | Published finding used here | Similarity / boundary for P2 |
+| --- | --- | --- | --- | --- |
+| Allen, Pereira, Raes & Smith (1998), [FAO-56](https://www.fao.org/4/x0490E/x0490e00.htm) | Standardized Penman–Monteith reference evapotranspiration; crop ET is related to reference ET through crop coefficients and local conditions. | Meteorological forcing, ET0 and Kc/ETc workflow. | Establishes the FAO-56 method and the need to keep ET0 separate from crop-specific ETc. | P2 uses the daily PM equation for a paired sensitivity calculation only. The frozen test set lacks pressure/elevation and farm inputs, so it fixes pressure at 101.3 kPa and does **not** calculate production ETc or irrigation volume. |
+| [FAO Crop-ET technical summary](https://www.fao.org/land-water/land/land-governance-and-planning/land-resources-planning-toolbox/detail/crop-evapotranspiration-%28crop-et0%29/en) | FAO describes reference/crop ET computation from weather data and crop coefficients. | Input completeness and crop-stage applicability. | Climate, crop characteristics, and local conditions are separate contributors to water use. | Supports P2's refusal to infer soil water or irrigation solely from rain/RH/ET0. |
+| [ECMWF forecast evaluation](https://www.ecmwf.int/en/research/modelling-and-prediction/forecast-evaluation) | Operational forecast verification against appropriate references with multiple scores. | Continuous and event-based verification by lead and season. | No one score establishes operational utility. | P2 retains P1's exact forecast identity and reports ET0 error by lead/season plus contingency metrics; it does not transfer TIGGE skill to Open Data IFS. |
+| [NOAA/NWS contingency-metric training](https://www.weather.gov/media/owp/oh/rfcdev/docs/dohVerif_edwin.pdf) | Two-by-two event verification. | POD = hits/(hits+misses), FAR = false alarms/(hits+false alarms), CSI = hits/(hits+misses+false alarms). | Detection and false alarms must both be visible. | P2 applies these definitions to six-hour precipitation presence and source-backed temperature-reference comparisons; the rain event is explicitly not a crop-damage threshold. |
+| Tolomio & Casa (2020), [*Dynamic Crop Models and Remote Sensing Irrigation Decision Support Systems: A Review of Water Stress Concepts for Improved Estimation of Water Requirements*](https://doi.org/10.3390/rs12233945) | Review of dynamic crop models and remote-sensing irrigation DSS, framed around the soil–plant–atmosphere continuum. | Crop-water requirements, water stress, irrigation scheduling and local-system inputs. | Weather forcing alone is insufficient to establish field water status or an irrigation prescription. | P2 has weather and limited crop context but no root-zone moisture, effective rainfall, irrigation or field outcome labels; therefore it cannot validate irrigation advice. |
+| Calera, Campos, Osann, D’Urso & Menenti (2017), [*Remote Sensing for Crop Water Management: From ET Modelling to Services for the End Users*](https://doi.org/10.3390/s17051104) | Review of remote-sensing ET and crop-water-management services. | ET modelling, crop-water information and operational services require contextual local inputs. | ET-derived information is not itself a farm-level net-irrigation measurement. | Confirms that ERA5-derived ET0 and weather-only rules are not farm irrigation measurements. |
+| Baars & Mass (2005), [MOS evaluation](https://doi.org/10.1175/WAF896.1) | Published MOS comparison evaluated for specific forecast periods/locations. | Conditional forecast skill, not a universal property. | MOS performance is product- and sample-dependent. | P2 calls its result a historical TIGGE/ERA5 finding only, not a validation of the current ECMWF Open Data runtime. |
+
+## Primary crop evidence used in P2
+
+P2 uses only facts currently marked `PUBLISHED` in PostgreSQL, preserving their
+scope and limitations. It does not use `REVIEW_REQUIRED` or `REJECTED` facts.
+
+| Crop | Published source / fact use | P2 boundary |
+| --- | --- | --- |
+| Cải xanh | [Hà Nội organic-production guidance](https://khuyennonghanoi.gov.vn/vi/bai-viet/quy-trinh-ky-thuat-san-xuat-cai-xanh-huu-co-ban-hanh-kem-theo-quyet-dinh-so-2660-qd-snn-ngay-29-12-2017--) provides rainy-season protection context; one Vietnamese experiment provides age-specific protocol checkpoints. | No published numerical weather threshold, Kc, root-zone moisture or wind rule supports age-specific weather advice at 7/12/25 DAS. |
+| Xà lách lá | [Đà Nẵng production procedure](https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf) provides a 15–25 °C general growing-condition reference, rainy-season protection, moisture/flooding context and observed-stage management. | The range is a `CROP_GENERAL` reference comparison, not an age-specific stress band. Soil moisture / flood status cannot be inferred from forecast RH or rainfall. |
+| Rau muống cạn | [Đà Nẵng production procedure](https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf) provides a 25–30 °C general suitable-temperature context, upland water context and a 4–5-leaf thinning stage; [TP.HCM technical guidance](https://chicucttbvtvhcm.gov.vn/chuyen-de-ky-thuat/ky-thuat-trong-cay-rau-muong-338.html) provides rainy-season raised-bed context. | No age may be mapped to 4–5 leaves. No numerical rainfall, wind or irrigation rule is published for P2 to test. |
+
+The related-work sources describe methods and limitations; they are not used as
+labels for crop-yield, water-use efficiency or farmer benefit in this project.

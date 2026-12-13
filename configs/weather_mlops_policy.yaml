@@ -1,0 +1,229 @@
+version: 1
+policy_status: active_for_collection_validation_and_candidate_gating
+automatic_training: false
+automatic_promotion: false
+
+scope:
+  region_id: old_binh_dinh_current_gia_lai_study_area
+  forecast_grid_degrees: 0.25
+  polygon_intersecting_cells: 16
+  acquisition_rectangle_cells: 18
+  buffer_cells: 2
+  geography_registry: data/weather/geography/binh_dinh_weather_grid_025.geojson
+  contract: configs/weather_contract.yaml
+  rule: all_16_polygon_cells_must_be_present_in_every_complete_run
+
+sources:
+  forecast:
+    provider: ECMWF Open Data
+    product: IFS control oper/fc 0.25 degree
+    issue_cycles_utc: [0, 12]
+    lead_hours: {start: 6, end: 360, step: 6}
+    source_retention_warning: rolling_12_runs_about_2_to_3_days
+    immutable_raw_prefix: weather/open-data/ifs-control
+    persist_before_parse: true
+  hourly_forecast:
+    provider: Open-Meteo Forecast API
+    role: near_term_action_timing_not_mos
+    requested_horizon_hours: {default: 72, maximum: 168}
+    temporal_resolution_hours: 1
+    snapshot_schedule: each_operational_issue_cycle_and_before_decision_use
+    immutable_snapshot_prefix: weather/hourly/open-meteo
+    required_provenance: [provider, request_url_without_secrets, requested_coordinates, provider_coordinates, fetched_at, timezone, variables, units]
+    verification_reference: ERA5_hourly_or_station_observations_when_available
+    model_or_provider_equivalence_assumed: false
+    mos_correction_applied: false
+  fast_reference:
+    provider: ERA5T
+    expected_latency_days: 5
+    maturity: preliminary_quality_assured_not_final
+  final_reference:
+    provider: ERA5
+    expected_latency_days: {minimum: 60, maximum: 100}
+    maturity: final_reconciled_reference
+  historical_bootstrap:
+    forecast: TIGGE ECMWF control
+    reference: ERA5
+    operational_source_equivalence_assumed: false
+
+data_maturity:
+  states:
+    - FORECAST_ONLY
+    - PARTIAL_ERA5T
+    - COMPLETE_ERA5T
+    - RECONCILED_ERA5_FINAL
+  full_horizon_reference_delay_days_after_issue: 20
+  explanation: 15_day_forecast_horizon_plus_5_day_era5t_latency
+  never_train_on_states: [FORECAST_ONLY, PARTIAL_ERA5T]
+  final_reference_reconciliation_required: true
+
+storage:
+  raw_global_grib:
+    system: MinIO_hot_then_external_S3_or_NAS_cold
+    hot_retention_days: 90
+    cold_retention_years: 7
+    observed_size_gb_per_run: 0.44
+    expected_runs_per_day: 2
+    estimated_hot_storage_gb: 79.2
+    estimated_annual_storage_gb: 321.2
+    local_deletion_allowed_only_after_cold_copy_checksum_and_restore_test: true
+  study_area_subset:
+    format: GRIB2_or_Parquet_with_original_message_provenance
+    retention: indefinite
+  hourly_forecast_snapshots:
+    format: compressed_JSON_and_canonical_Parquet
+    retention: indefinite
+    purpose: serving_replay_provider_monitoring_and_future_hourly_evaluation
+    rule: never_replace_hourly_values_with_interpolated_six_hour_mos
+  canonical_feature_label_lake:
+    format: partitioned_Parquet
+    partition_keys: [source, issue_year, issue_month, issue_cycle]
+    retention: indefinite
+    required_manifest_fields:
+      - dataset_id
+      - source_product
+      - issue_time_range
+      - valid_time_range
+      - grid_id
+      - feature_schema_version
+      - label_maturity
+      - row_count
+      - checksums
+      - known_gaps
+  postgresql:
+    purpose: serving_metadata_jobs_and_recent_forecast_values
+    retain_run_metadata: indefinite
+    forecast_value_hot_days: 400
+    archive_before_delete: true
+  mlflow_minio:
+    purpose: experiments_metrics_models_manifests_and_registry
+    retention: indefinite
+
+schedules:
+  forecast_collection: each_00_and_12_utc_cycle_after_publication_delay
+  hourly_snapshot_collection: each_00_and_12_utc_cycle_and_on_bounded_user_refresh
+  era5t_label_backfill: daily
+  final_era5_reconciliation: monthly
+  data_quality_report: daily
+  skill_monitoring: weekly_after_labels_mature
+  retraining_eligibility_check: monthly
+  regular_candidate_training: quarterly_when_eligible
+  emergency_candidate_training: source_cycle_schema_or_packing_change
+
+training_policy:
+  current_algorithm_family: sklearn_HistGradientBoosting
+  current_family_supports_incremental_partial_fit: false
+  update_method: full_retrain_from_versioned_snapshot
+  fine_tune_policy: only_for_future_model_families_that_support_incremental_training_and_pass_separate_ablation
+  daily_retraining: prohibited
+  first_open_data_specific_full_candidate:
+    research_recalibration_minimum_issue_days: 90
+    minimum_label_complete_issue_days: 365
+    minimum_issue_runs: 730
+    required_calendar_months: 12
+    note: earlier_90_day_runs_may_support_research_recalibration_but_not_full_seasonal_claims
+  routine_retrain_trigger_any:
+    minimum_new_complete_issue_runs_since_champion: 180
+    minimum_new_issue_days_since_champion: 90
+    source_product_or_ifs_cycle_changed: true
+    source_schema_packing_or_unit_contract_changed: true
+    sustained_skill_degradation_triggered: true
+  source_handling:
+    retain_source_id_as_explicit_feature_or_stratum: true
+    evaluate_tigge_and_open_data_separately: true
+    pooled_training_requires_ablation: true
+    never_transfer_historical_tigge_claim_to_open_data_without_open_data_holdout: true
+    hourly_is_a_separate_forecast_product: true
+    hourly_native_correction_requires_its_own_matched_forecast_reference_dataset: true
+    six_hour_mos_must_not_be_interpolated_or_applied_to_hourly_provider_values: true
+
+dataset_split_policy:
+  unit: forecast_issue_time
+  random_row_split: prohibited
+  purge_hours: 360
+  tuning_window: historical_or_rolling_origin_train
+  validation_window_minimum_days: 90
+  prospective_test_window_minimum_days: 90
+  prospective_test_minimum_issue_runs: 180
+  test_reuse_for_model_selection: prohibited
+  rolling_origin_folds_minimum: 3
+
+evaluation_policy:
+  continuous_targets: [10u, 10v, 2d, 2t, tp, ssr, str]
+  continuous_metrics: [MAE, RMSE, Bias, RMSE_skill]
+  coupled_metrics: [wind_speed_10m, relative_humidity_2m, net_radiation_6h, ET0_sensitivity]
+  rain_thresholds_mm_per_6h: [0.1, 1.0, 5.0, 10.0]
+  rain_metrics: [Brier, average_precision, POD, FAR, CSI, ETS, frequency_bias]
+  uncertainty_unit: issue_day_block
+  bootstrap_replicates: 10000
+  minimum_observed_events_for_release_metric: 100
+  insufficient_event_action: NOT_EVALUATED_and_keep_existing_or_RAW_event_route
+  physical_gates:
+    tp_non_negative: true
+    ssr_non_negative: true
+    ssr_full_night_zero: true
+    dewpoint_not_above_temperature: true
+    str_signed: true
+  continuous_acceptance:
+    aggregate_rmse_skill_vs_champion_must_be_positive: true
+    aggregate_mae_must_not_regress: true
+    paired_issue_block_ci_lower_bound_must_not_be_negative: true
+    material_lead_regression_percent_limit: 2.0
+    material_lead_regression_action: route_that_lead_to_champion_or_RAW
+    coupled_metrics_must_not_regress: true
+  rain_acceptance:
+    no_post_hoc_threshold_selection: true
+    csi_and_ets_must_not_regress_when_event_count_is_sufficient: true
+    probability_calibration_must_be_reported: true
+
+registry_and_release:
+  registry: MLflow_Model_Registry
+  registered_model_group: agro-weather-weather-mos
+  aliases: [challenger, shadow, champion, rollback]
+  artifact_store: MinIO
+  release_unit: signed_component_manifest
+  component_scopes: [continuous_per_target, rain_amount, rain_event_heads, calibrators, physical_guards]
+  manual_approval_required: true
+  minimum_shadow_issue_days: 30
+  shadow_accuracy_waits_for_label_maturity: true
+  promotion_changes_runtime_only_after_image_and_checksum_verification: true
+  rollback_keeps_previous_champion_artifact: true
+
+monitoring:
+  immediate_per_run:
+    expected_target_count: 7
+    expected_lead_count: 60
+    expected_acquisition_grid_count: 18
+    expected_forecast_value_rows: 7560
+    schema_unit_interval_and_packing_qc: required
+    missing_or_nonfinite: fail_run
+  service:
+    seven_day_ingestion_success_alert_below_percent: 98
+    latest_ready_run_age_alert_hours: 36
+    hourly_provider_fields: [availability, latency, stale_rate, missing_variable_rate, provider_grid_shift]
+    hourly_mos_overlap_rule: compare_only_exact_complete_six_hour_blocks
+    hourly_mos_overlap_is_not_verification: true
+  delayed_skill:
+    windows_days: [30, 90, 365]
+    compare_against: [RAW, champion]
+    group_by: [target, lead_time, month, issue_cycle, grid_cell]
+    sustained_degradation_definition: rmse_worse_than_champion_or_RAW_by_5_percent_for_3_consecutive_weekly_checks
+    action: open_retraining_investigation_not_automatic_promotion
+  data_drift:
+    group_by: [feature, lead_time, month, source_product]
+    action: diagnose_source_or_seasonality_before_training
+
+governance:
+  experiment_must_record:
+    - git_commit
+    - code_package_sha256
+    - dataset_manifest_sha256
+    - feature_schema_version
+    - source_products_and_model_cycles
+    - split_boundaries_and_purge
+    - random_seed
+    - dependency_versions
+    - metrics_and_figures
+    - acceptance_decision
+  production_promotion_actor: human_operator
+  scientific_claim_scope: only_the_exact_source_period_region_leads_and_targets_evaluated

@@ -1,0 +1,19 @@
+{
+  "candidate_version": "v14",
+  "split": {
+    "train_end_exclusive": "2024-01-01T00:00:00Z",
+    "validation_start_inclusive": "2024-01-16T00:00:00Z",
+    "validation_end_exclusive": "2025-01-01T00:00:00Z",
+    "test_start_inclusive": "2025-01-16T00:00:00Z",
+    "test_end_exclusive": "2026-07-01T00:00:00Z",
+    "purge_hours": 360,
+    "rain_selection_end_exclusive": "2024-07-01T00:00:00Z",
+    "rain_calibration_end_exclusive": "2024-10-01T00:00:00Z",
+    "rain_threshold_end_exclusive": "2024-11-16T00:00:00Z",
+    "continuous_selection_end_exclusive": "2024-09-01T00:00:00Z",
+    "continuous_calibration_fit_end_exclusive": "2024-11-01T00:00:00Z"
+  },
+  "original_spec_path": "data/weather/candidate_artifacts/full_20261111_v14/candidate_spec.json",
+  "original_spec_sha256": "fd44d7fbd3fd36938b9cf536f4cd9758e47137370d44a44b1c93e2fd5955ea3a",
+  "scope": "Metadata-only exclusion audit; no V14 predictions or model loaded"
+}

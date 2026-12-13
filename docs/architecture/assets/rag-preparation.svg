@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120" role="img" aria-labelledby="title desc">
+  <title id="title">Luồng chuẩn bị kho tri thức RAG</title>
+  <desc id="desc">Sơ đồ thể hiện cách các file advisory và archive clean được quét, lưu MinIO, quản lý Document ở PostgreSQL, parse, chunk, embedding E5 và lưu point active vào Qdrant.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#8057b0"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#315fbe"/></marker>
+    <style>.t{font:700 32px 'Segoe UI',Arial,sans-serif;fill:#10233f}.s{font:400 18px 'Segoe UI',Arial,sans-serif;fill:#42526b}.h{font:700 18px 'Segoe UI',Arial,sans-serif;fill:#11243d}.p{font:400 15px 'Segoe UI',Arial,sans-serif;fill:#2e4564}.l{font:600 14px 'Segoe UI',Arial,sans-serif;fill:#6a3f9b}.db{font:700 18px 'Segoe UI',Arial,sans-serif;fill:#18356b}</style>
+  </defs>
+  <rect width="1500" height="1120" fill="#f4f7fb"/>
+  <text x="65" y="64" class="t">RAG: từ file đã crawl đến đoạn văn có thể truy xuất</text>
+  <text x="65" y="95" class="s">File gốc, metadata và vector có vai trò khác nhau; retrieval chỉ đọc point active trong Qdrant.</text>
+  <rect x="55" y="135" width="1390" height="170" rx="16" fill="#f8f1ff" stroke="#bca3db" stroke-width="2"/>
+  <text x="85" y="175" class="h">1. Đồng bộ file và xác định việc cần làm</text>
+  <rect x="85" y="200" width="275" height="72" rx="12" fill="#fff" stroke="#8057b0" stroke-width="2"/><text x="108" y="230" class="h">Corpus hiện có</text><text x="108" y="254" class="p">advisory + archive/clean</text>
+  <path d="M360 236H440" stroke="#8057b0" stroke-width="3" marker-end="url(#a)"/><text x="370" y="221" class="l">bytes + metadata</text>
+  <rect x="455" y="190" width="330" height="92" rx="12" fill="#fff" stroke="#8057b0" stroke-width="2"/><text x="480" y="223" class="h">sync_archive_clean</text><text x="480" y="248" class="p">quét file, nhận diện rỗng/lỗi</text><text x="480" y="270" class="p">tính SHA-256 content_hash</text>
+  <path d="M785 236H865" stroke="#8057b0" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="880" y="180" width="260" height="112" rx="12" fill="#fff8df" stroke="#d5a72b" stroke-width="2"/><text x="905" y="214" class="h">Kế hoạch sync</text><text x="905" y="240" class="p">không đổi → reuse</text><text x="905" y="262" class="p">mới/đổi → ingest/version</text><text x="905" y="284" class="p">xóa → retire retrieval</text>
+  <path d="M1140 236H1220" stroke="#8057b0" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="1235" y="190" width="180" height="92" rx="12" fill="#f4eaff" stroke="#8057b0" stroke-width="2"/><text x="1258" y="223" class="h">Summary</text><text x="1258" y="248" class="p">empty/read error</text><text x="1258" y="270" class="p">không dừng batch</text>
+
+  <rect x="55" y="350" width="1390" height="275" rx="16" fill="#eef4ff" stroke="#89a8dc" stroke-width="2"/>
+  <text x="85" y="390" class="h">2. Lưu provenance và quản lý trạng thái Document</text>
+  <path d="M1010 305V450H480" stroke="#315fbe" stroke-width="3" marker-end="url(#b)"/><text x="700" y="435" class="l">file mới hoặc version mới</text>
+  <rect x="105" y="455" width="315" height="125" rx="12" fill="#fff" stroke="#315fbe" stroke-width="2"/><text x="130" y="490" class="db">MinIO: object gốc</text><text x="130" y="518" class="p">giữ file để audit/provenance</text><text x="130" y="542" class="p">không phải vector database</text><text x="130" y="566" class="p">object_path</text>
+  <path d="M420 517H505" stroke="#315fbe" stroke-width="3" marker-end="url(#b)"/>
+  <rect x="520" y="430" width="470" height="175" rx="12" fill="#fff" stroke="#315fbe" stroke-width="2"/><text x="548" y="465" class="db">PostgreSQL: Document</text><text x="548" y="493" class="p">document_id, version, hash, title, URL, crop tags, scope</text><text x="548" y="517" class="p">object_path, clean_text_path, active vector metadata</text><text x="548" y="541" class="p">queued → processing → ready / failed / needs_ocr</text><text x="548" y="565" class="p">file xóa: lịch sử giữ lại, scope/vector không còn retrieval</text>
+  <path d="M990 517H1075" stroke="#315fbe" stroke-width="3" marker-end="url(#b)"/>
+  <rect x="1090" y="455" width="290" height="125" rx="12" fill="#fff" stroke="#0f766e" stroke-width="2"/><text x="1115" y="490" class="h">Ingestion worker</text><text x="1115" y="518" class="p">đọc đúng Document queued</text><text x="1115" y="542" class="p">resume sau lỗi/ngắt</text><text x="1115" y="566" class="p">không chạy trong chat</text>
+
+  <rect x="55" y="670" width="1390" height="290" rx="16" fill="#f8f1ff" stroke="#bca3db" stroke-width="2"/>
+  <text x="85" y="710" class="h">3. Parse, chunk, embedding và kích hoạt vector</text>
+  <rect x="85" y="750" width="245" height="145" rx="12" fill="#fff" stroke="#8057b0" stroke-width="2"/><text x="110" y="785" class="h">Parse + clean</text><text x="110" y="813" class="p">PDF text, HTML, TXT, JSON,</text><text x="110" y="836" class="p">JSONL, CSV; giữ page/section</text><text x="110" y="860" class="p">chỉ bỏ login/footer rõ ràng</text><text x="110" y="883" class="p">PDF không text → needs_ocr</text>
+  <path d="M330 822H405" stroke="#8057b0" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="420" y="750" width="230" height="145" rx="12" fill="#fff" stroke="#8057b0" stroke-width="2"/><text x="445" y="785" class="h">Chunk</text><text x="445" y="813" class="p">~1.000 ký tự</text><text x="445" y="836" class="p">overlap 150</text><text x="445" y="860" class="p">text + page/section</text>
+  <path d="M650 822H725" stroke="#8057b0" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="740" y="750" width="235" height="145" rx="12" fill="#fff" stroke="#8057b0" stroke-width="2"/><text x="765" y="785" class="h">E5 local</text><text x="765" y="813" class="p">encode “passage: …”</text><text x="765" y="836" class="p">normalize embedding</text><text x="765" y="860" class="p">không gọi Gemini</text>
+  <path d="M975 822H1050" stroke="#8057b0" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="1065" y="735" width="320" height="175" rx="12" fill="#eee5fb" stroke="#8057b0" stroke-width="2"/><text x="1090" y="770" class="h">Qdrant: agri_knowledge</text><text x="1090" y="798" class="p">upsert vector + chunk text + source ID</text><text x="1090" y="822" class="p">title, URL, tags, scope, version</text><text x="1090" y="846" class="p">point mới: is_active=false</text><text x="1090" y="870" class="p">batch đủ → true; version cũ → false</text>
+  <path d="M1100 910V930H275V895" stroke="#315fbe" stroke-width="3" marker-end="url(#b)"/><text x="530" y="950" class="l">ghi clean.txt vào MinIO, rồi cập nhật Document ready + active_vector_count</text>
+  <rect x="55" y="1005" width="1390" height="55" rx="12" fill="#fff8df" stroke="#d5a72b" stroke-width="2"/><text x="82" y="1039" class="h">Khi trả lời: E5 chỉ embedding câu hỏi; Qdrant chỉ trả point active thuộc advisory/archive_clean; không đưa toàn bộ tài liệu vào Gemini.</text>
+</svg>

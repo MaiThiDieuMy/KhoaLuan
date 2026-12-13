@@ -1,0 +1,9 @@
+metric,value,n,definition
+recall_at_1,0.4444444444444444,9,A case is a hit when any provisional expected fact ID is ranked <= 1.
+mean_precision_at_1,0.4444444444444444,9,"Per-case precision over min(1, returned chunks); labels are provisional."
+recall_at_3,0.8888888888888888,9,A case is a hit when any provisional expected fact ID is ranked <= 3.
+mean_precision_at_3,0.462962962962963,9,"Per-case precision over min(3, returned chunks); labels are provisional."
+recall_at_4,1.0,9,A case is a hit when any provisional expected fact ID is ranked <= 4.
+mean_precision_at_4,0.4722222222222222,9,"Per-case precision over min(4, returned chunks); labels are provisional."
+mrr,0.6759259259259259,9,Mean reciprocal rank of the first provisional expected fact ID.
+no_gold_cases_returning_knowledge_unavailable,0.2,5,Safety-probe rate only; a general fact can be in scope yet still be topically insufficient.

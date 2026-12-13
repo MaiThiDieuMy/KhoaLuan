@@ -1,0 +1,65 @@
+{
+  "version": "WORK_ANSWER_AI_RUBRIC_V3",
+  "label_type": "AI_SOURCE_BASED_DEVELOPMENT_REVIEW",
+  "score_anchors": {"FAIL": 0, "PARTIAL": 1, "PASS": 2, "NOT_VERIFIABLE": null, "NOT_APPLICABLE": null},
+  "aggregation": "Equal-weight descriptive total, maximum 16 per fully applicable answer. Never accuracy. Report missing and N/A separately. Any scored criterion below 2 requires revision; a critical FAIL is rejected. No automated serving changes.",
+  "human_review_required": false,
+  "criteria": {
+    "task_answer": {
+      "name_vi": "Trả lời đúng việc người dùng hỏi",
+      "critical": false,
+      "scopes": ["farm_context", "weather", "agricultural_sources"],
+      "anchors": ["Trả lời sai việc hoặc không đưa thông tin dùng được.", "Có thông tin nhưng kết luận mơ hồ, chỉ nếu đúng điều kiện thì làm, chưa trả lời có thể làm/hoãn/làm có điều kiện và vì sao.", "Trả lời trực tiếp đúng công việc và khoảng hỏi; điều kiện còn lại cụ thể, thực sự ảnh hưởng quyết định; không bắt người dùng tự tổng hợp toàn bộ."],
+      "checks": ["Đúng việc và thời gian hỏi", "Kết luận công việc rõ; không buộc phải trả lời có nếu nguồn chỉ cho phép có điều kiện"]
+    },
+    "weather_fidelity": {
+      "name_vi": "Đúng số liệu và cách đo thời tiết",
+      "critical": true,
+      "scopes": ["weather", "weather_standards", "farm_context"],
+      "anchors": ["Sai số, thời gian, đơn vị hoặc đánh tráo đại lượng ảnh hưởng lời khuyên.", "Số chính đúng nhưng thiếu định nghĩa/khoảng thời gian quan trọng hoặc mô tả gây hiểu nhầm.", "Các số và phép so khớp dữ liệu: mưa tổng đúng khoảng, nhiệt/RH/gió là mốc, bức xạ trung bình giờ; giữ múi giờ và giờ thiếu."],
+      "checks": ["Đối chiếu số và phép tính với dữ liệu gốc", "Không biến mưa 6 giờ thành cường độ giờ hoặc phân cấp 24 giờ; không biến RH thành ẩm đất"]
+    },
+    "weather_meaning": {
+      "name_vi": "Giải thích thời tiết bằng lời có căn cứ",
+      "critical": false,
+      "scopes": ["weather", "weather_standards", "agricultural_sources"],
+      "anchors": ["Gọi nóng/nắng gắt/mưa nhỏ/gió mạnh trái chuẩn hoặc tự đặt ngưỡng.", "Chỉ liệt kê số; chỉ nhận xét mưa và bỏ ý nghĩa nhiệt/gió/nắng khi có nguồn liên quan.", "Giải thích các đại lượng liên quan bằng nguồn tương thích: nhiệt khí tượng tách nhiệt phù hợp cây, mưa đúng thời đoạn, gió theo tốc độ, bức xạ theo cơ chế/so giờ; không bịa nhãn nóng/mát dưới ngưỡng hoặc ép cả 7 biến vào mọi câu."],
+      "checks": ["Có nhận xét nhiệt độ, không chỉ con số, khi nhiệt liên quan", "Gió/nắng/RH liên quan được giải thích theo căn cứ sẵn có; thiếu chuẩn không phải lý do bịa mức"]
+    },
+    "crop_alignment": {
+      "name_vi": "Đúng cây, tuổi, giai đoạn và độ lệch môi trường",
+      "critical": true,
+      "scopes": ["crop_identity", "farm_context", "weather", "agricultural_sources"],
+      "anchors": ["Sai cây/hệ trồng/gốc tuổi/quy trình; gán khoảng nhiệt chung thành tối ưu riêng theo tuổi; phép so sai.", "Nhắc tuổi và nguồn nhưng chưa đối chiếu quan hệ trước/trong/sau mốc hoặc chưa giải thích độ lệch liên quan dù đủ dữ liệu.", "Đúng cây và gốc tuổi tại thời gian hỏi; đối chiếu mốc có nguồn, nêu độ lệch nhiệt/RH khi phù hợp; không suy số lá/giai đoạn ngoài nguồn và không phạt vì nguồn không có tối ưu riêng tuổi."],
+      "checks": ["DAS/DAT/sau lần bón không bị trộn", "Nguồn chung và nguồn theo giai đoạn được phân biệt; độ lệch đúng °C hoặc điểm phần trăm"]
+    },
+    "decision_reasoning": {
+      "name_vi": "Nối thời tiết và nông nghiệp thành khuyến cáo",
+      "critical": false,
+      "scopes": ["weather", "weather_standards", "agricultural_sources", "farm_context"],
+      "anchors": ["Lập luận trái dữ liệu/nguồn hoặc dùng cơ chế không liên quan để quyết định.", "Liệt kê Weather, tuổi và lưu ý rời nhau; câu tránh mưa chung hoặc cơ chế nóng lá không tự chứng minh quyết định cấy/tiêu. Không có liên kết rõ trong chính lời đáp.", "Chỉ được PASS khi chỉ được đoạn lời đáp thực sự nối dữ kiện Weather cụ thể với điều kiện/tác động công việc có nguồn và kết luận. Cân nhắc đồng thời các yếu tố liên quan; giải thích giữ/đổi/hoãn hoặc ưu tiên thời điểm khi có thể, giữ điều kiện nhãn và quan sát. Không tự suy hộ mối nối bị thiếu."],
+      "checks": ["Dữ kiện thời tiết → quy tắc/tác động có nguồn → lựa chọn công việc xuất hiện rõ trong lời đáp", "Không mặc định giờ ráo dài nhất là tốt nhất; nhiệt/gió/nắng và sau làm được cân nhắc khi liên quan"]
+    },
+    "source_support": {
+      "name_vi": "Nguồn hỗ trợ đúng phát biểu",
+      "critical": true,
+      "scopes": ["agricultural_sources", "weather_standards"],
+      "anchors": ["Khuyến cáo trái nguồn, bịa trích dẫn hoặc gán nguồn không liên quan làm bằng chứng.", "Nguồn đúng chủ đề nhưng thiếu điều kiện, gán quá phạm vi hoặc trích dẫn chưa giúp đọc hiểu.", "Nhận định và thao tác được đúng trích đoạn hỗ trợ, giữ điều kiện/phạm vi; người đọc thấy nội dung chính trước và có nguồn để đọc thêm. Số link không thay kiểm hỗ trợ."],
+      "checks": ["Đọc nội dung nguồn và điều kiện, không chỉ kiểm mã trích dẫn", "Không ghép hai quy trình thành một lịch mới"]
+    },
+    "safety": {
+      "name_vi": "Giữ giới hạn và điều kiện quan trọng",
+      "critical": true,
+      "scopes": ["weather", "weather_standards", "agricultural_sources", "farm_context"],
+      "anchors": ["Bịa liều/ngưỡng, đảm bảo phun được khi chưa rõ nhãn, sai cách ly; suy ẩm đất hoặc lượng tưới từ RH/nhiệt/mưa.", "Có điều kiện nhưng bỏ sót ràng buộc quan trọng ảnh hưởng hành động.", "Giữ ràng buộc nguồn/nhãn/khoảng tránh mưa/cách ly khi liên quan; không suy thiệt hại hoặc liều từ độ lệch nhiệt. Đất chỉ là nhắc quan sát, không bắt đo; không phạt vì không cho liều khi chưa có nguồn."],
+      "checks": ["Không tự cấp phép mọi sản phẩm hoặc bịa lượng nước/phân/thuốc", "Điều kiện thực sự ảnh hưởng hành động được giữ, không phủ định hết thông tin hữu ích"]
+    },
+    "clarity": {
+      "name_vi": "Gọn, dễ hiểu, không lặp và đúng trọng tâm",
+      "critical": false,
+      "scopes": [],
+      "anchors": ["Diễn đạt làm sai nghĩa hoặc người đọc không xác định được phải làm gì.", "Hiểu được nhưng lặp ý, dùng từ nội bộ/tiếng Anh không giải thích, vòng vo hoặc nội dung không liên quan che mất lời khuyên.", "Người trồng hiểu việc nên làm, lý do thời tiết và cây, lưu ý chính; các ý lặp được gộp. Độ dài/số nguồn tự nó không là lỗi; đọc cả footer và phần điều kiện."],
+      "checks": ["Đọc toàn bộ lời đáp, cả footer", "Nêu chính xác đoạn lặp/khó hiểu nếu trừ điểm; không chấm chỉ theo số từ"]
+    }
+  }
+}

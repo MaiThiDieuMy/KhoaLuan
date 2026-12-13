@@ -1,0 +1,4 @@
+# UI-only overlay, applied after compose.mlops.yaml. Backend/model weights stay selected there.
+services:
+  frontend:
+    image: agro-weather-frontend:operations-workbench-20261212

@@ -1,0 +1,28 @@
+{
+  "phase": "5A",
+  "experiment_id": "phase5a_readiness_v1_20261122",
+  "report_date": "2026-11-22",
+  "timezone": "Asia/Saigon",
+  "dataset": "era5_surface_6h_v1_20261121",
+  "seed": null,
+  "seed_reason": "Deterministic read-only availability audit; no sampling or fitting",
+  "history": 28,
+  "horizon": 60,
+  "timestep_hours": 6,
+  "purge_hours": 360,
+  "outer_fold_years": [2020, 2021, 2022, 2023],
+  "validation_calibration_end": "2024-07-01",
+  "validation_selection_start": "2024-07-16",
+  "proposed_training_seeds": [20261122, 20261123, 20261124],
+  "conditional_bias": {
+    "minimum_distinct_origins": 120,
+    "minimum_distinct_origin_days": 60,
+    "shrinkage_origin_days": 60,
+    "primary": ["target", "lead_group", "calendar_quarter", "valid_utc_hour"],
+    "fallback": ["target_lead_group_hour", "target_lead_group", "target"],
+    "grid_effect": "separate ablation with same minimum support; never 18x pseudo-replicates"
+  },
+  "bootstrap": {"blocks_calendar_days": [30, 60], "replicates": 2000},
+  "rain_thresholds_mm_6h": [0.1, 1, 5, 10],
+  "prohibitions": ["local_training", "local_full_evaluation", "local_scientific_render", "download", "CDS_poll_or_resume", "production_changes", "soil_inputs", "future_reference_features", "ECMWF_features_in_AI_correction"]
+}

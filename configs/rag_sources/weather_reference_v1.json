@@ -1,0 +1,574 @@
+{
+  "schema": "weather_interpretation_reference_v1",
+  "stage": "G6.5",
+  "review_date_local": "2026-12-08",
+  "timezone": "Asia/Saigon",
+  "status": "VERIFIED_REFERENCE_IDENTITIES_WITH_APPLICABILITY_GAPS_NOT_SERVING_RULES",
+  "runtime_enabled": false,
+  "raw_targets": [
+    {
+      "target": "2t",
+      "name": "Nhiệt độ không khí2m",
+      "canonical_unit": "K",
+      "statistic": "INSTANT",
+      "role": "Đổi°C, đối chiếu nhiệt phù hợp cây/giai đoạn hoặc đại lượng đã tổng hợp đúng thống kê",
+      "source_ids": [
+        "heat_vn",
+        "fao56"
+      ],
+      "interpretation": {
+        "status": "REFERENCE_WITH_STATISTIC_GATE",
+        "no_direct_daily_max_from_sparse_points": true,
+        "crop_thresholds": "NOT_AVAILABLE_IN_THIS_CATALOG"
+      }
+    },
+    {
+      "target": "2d",
+      "name": "Nhiệt độ điểm sương2m",
+      "canonical_unit": "K",
+      "statistic": "INSTANT",
+      "role": "Kết hợp2t cùngmốc để tínhRH; Td riêng không đủ gọi khô/nóng",
+      "source_ids": [
+        "fao56"
+      ],
+      "interpretation": {
+        "status": "DERIVE_RH_NOT_STANDALONE_DRY_THRESHOLD",
+        "saturation_when_T_equal_Td": true,
+        "requires_Td_not_above_T": true
+      }
+    },
+    {
+      "target": "10u",
+      "name": "Thành phần gió hướng đông10m",
+      "canonical_unit": "m/s",
+      "statistic": "INSTANT",
+      "role": "u>0 hướngchuyểnđộngđông,u<0 hướngtây; ghépv để lấy tốcđộ/hướng",
+      "source_ids": [
+        "u_ecmwf",
+        "wind_mean"
+      ],
+      "interpretation": {
+        "status": "VECTOR_COMPONENT_NOT_LOW_HIGH",
+        "requires_pair": "10v"
+      }
+    },
+    {
+      "target": "10v",
+      "name": "Thành phần gió hướng bắc10m",
+      "canonical_unit": "m/s",
+      "statistic": "INSTANT",
+      "role": "v>0 hướngchuyểnđộngbắc,v<0 hướngnam; ghépu để lấy tốcđộ/hướng",
+      "source_ids": [
+        "v_ecmwf",
+        "wind_mean"
+      ],
+      "interpretation": {
+        "status": "VECTOR_COMPONENT_NOT_LOW_HIGH",
+        "requires_pair": "10u"
+      }
+    },
+    {
+      "target": "tp",
+      "name": "Tổng lượng mưa theo khoảng",
+      "canonical_unit": "mm",
+      "statistic": "SUM_6H",
+      "role": "Đếm đúng khoảng/độphủ; tổng12/24/48h chỉ từ các khoảng đầyđủ liềnkề",
+      "source_ids": [
+        "rain_vn"
+      ],
+      "interpretation": {
+        "status": "REFERENCE_WITH_PERIOD_GATE",
+        "native_6h_category": "NOT_AVAILABLE_NO_6H_BANDS_IN_SELECTED_STANDARD",
+        "amount_is_not_intensity": true
+      }
+    },
+    {
+      "target": "ssr",
+      "name": "Năng lượng bức xạ sóng ngắn thuần tại bề mặt",
+      "canonical_unit": "J/m2",
+      "statistic": "SUM_6H",
+      "role": "Năng lượng giữlại sau phảnxạ, không phải GHI/SSRD,UV,PAR hoặc nhiệtđộlá",
+      "source_ids": [
+        "radiation_ecmwf",
+        "radiation_ifs",
+        "fao56"
+      ],
+      "interpretation": {
+        "status": "NO_UNIVERSAL_CROP_SAFE_LOW_HIGH_STANDARD_VERIFIED",
+        "mean_flux_conversion": "ssr_J_m2 / actual_interval_seconds",
+        "peak_sunlight_from_6h_sum": false
+      }
+    },
+    {
+      "target": "str",
+      "name": "Năng lượng bức xạ sóng dài thuần tại bề mặt",
+      "canonical_unit": "J/m2",
+      "statistic": "SUM_6H",
+      "role": "Dài xuống trừ lên; âm là mất nănglượng bứcxạdài thuần, không phải mất toàn bộnhiệt",
+      "source_ids": [
+        "radiation_ecmwf",
+        "radiation_ifs"
+      ],
+      "interpretation": {
+        "status": "SIGNED_ENERGY_NOT_SUN_INTENSITY",
+        "negative_values_allowed": true,
+        "mean_flux_conversion": "str_J_m2 / actual_interval_seconds",
+        "universal_crop_low_high_threshold": "NOT_AVAILABLE"
+      }
+    }
+  ],
+  "sources": {
+    "rain_vn": {
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/46-btnmt.pdf#page=21",
+      "title": "QCVN84:2024/BTNMT, phụ lục B",
+      "scope": "Cấp mưa theo tổng12/24/48h; không phải cường độ hoặc điều kiện bón/phun"
+    },
+    "heat_vn": {
+      "url": "https://vnmha.mae.gov.vn/pho-bien-kien-thuc/cac-khai-niem-lien-quan-den-nang-nong-15687.htm",
+      "title": "CụcKTTV: Các khái niệm liên quan đến nắng nóng,08/05/2025",
+      "scope": "Nhiệt độ cao nhất ngày tại địa phương; không phải crop stress threshold"
+    },
+    "wind_vn": {
+      "url": "https://mt.gov.vn/Images/FileVanBan/BXD_133-2026-VBHN-TT-BXD_07102026.pdf#page=31",
+      "title": "Bảng1.5.2-1, Beaufort, QCVN81:2014/BGTVT trong bản hợp nhất2026",
+      "scope": "Bảng quy đổi cấp gió/tốc độ trung bình; ngữ cảnh quy chuẩn tàu, không phải giới hạn canh tác"
+    },
+    "wind_mean": {
+      "url": "https://www.rmets.org/metmatters/beaufort-wind-scale",
+      "title": "Royal Meteorological Society: Beaufort Wind Scale",
+      "scope": "Tốc độ trung bình, thường10phút, ở10m; không giógiật"
+    },
+    "wind_context_vn": {
+      "url": "https://xaydungchinhsach.chinhphu.vn/chi-tiet-mo-ta-cap-gio-bao-va-muc-do-anh-huong-cua-bao-119250723204729342.htm",
+      "title": "Cổng Chínhphủ/NCHMF: cấp gió bão,24/07/2025",
+      "scope": "Cấp6trởlên theo m/s; mô tả gió bão, không công bố bão từ một điểm forecast"
+    },
+    "u_ecmwf": {
+      "url": "https://confluence.ecmwf.int/spaces/TIGGE/pages/51721765/10%2Bm%2Bu-component%2Bof%2Bwind",
+      "title": "ECMWF TIGGE10m u component",
+      "scope": "Eastward,10m,instantaneous"
+    },
+    "v_ecmwf": {
+      "url": "https://confluence.ecmwf.int/spaces/WLW/pages/81011808/10%2Bmetre%2BV%2Bwind%2Bcomponent",
+      "title": "ECMWF10m v component",
+      "scope": "Northward,10m,instantaneous"
+    },
+    "radiation_ecmwf": {
+      "url": "https://confluence.ecmwf.int/spaces/CKB/pages/278548151/CERRA-Land%2Bsurface%2Breanalysis%2BData%2BUser%2BGuide",
+      "title": "ECMWF/Copernicus CERRA-Land guide,sections4.1.7–4.1.10",
+      "scope": "Định nghĩa netshortwave/netlongwave và dấu; không mang chu kỳ tích lũy CERRA sang IFS/model"
+    },
+    "radiation_ifs": {
+      "url": "https://www.ecmwf.int/sites/default/files/elibrary/112024/81626-ifs-documentation-cy49r1-part-iv-physical-processes.pdf#page=38",
+      "title": "ECMWF IFS Cycle49r1,PartIV,Table2.6",
+      "scope": "SSR=down-up shortwave, STR=down-up longwave; bảng xác nhận qua trích xuất tìm kiếm, fetchPDF thấtbại"
+    },
+    "fao56": {
+      "url": "https://www.fao.org/4/X0490E/x0490e07.htm",
+      "title": "FAO56,Chapter3,Meteorological data",
+      "scope": "Dewpoint/RH/vapour pressure, radiation và wind trong nhu cầu bốc thoát hơi; không có ngưỡng phun cho mọi thuốc"
+    },
+    "spray_mechanism": {
+      "url": "https://www.canada.ca/en/health-canada/services/publications/product-safety/management-pesticide-spray-drift-applicators-summary-guide.html",
+      "title": "HealthCanada,August2023,spray drift summary",
+      "scope": "Cơ chế nóng+RHthấp,wind và drift; không nhãn/giới hạn pháp lý thuốc ViệtNam"
+    }
+  },
+  "reference_tables": {
+    "rain": [
+      {
+        "period_hours": 12,
+        "unit": "mm",
+        "label": "Lượng không đáng kể",
+        "lower": 0,
+        "lower_inclusive": false,
+        "upper": 0.3,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 12,
+        "unit": "mm",
+        "label": "Mưa nhỏ",
+        "lower": 0.3,
+        "lower_inclusive": false,
+        "upper": 3,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 12,
+        "unit": "mm",
+        "label": "Mưa",
+        "lower": 3,
+        "lower_inclusive": false,
+        "upper": 8,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 12,
+        "unit": "mm",
+        "label": "Mưa vừa",
+        "lower": 8,
+        "lower_inclusive": false,
+        "upper": 25,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 12,
+        "unit": "mm",
+        "label": "Mưa to",
+        "lower": 25,
+        "lower_inclusive": false,
+        "upper": 50,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 12,
+        "unit": "mm",
+        "label": "Mưa rất to",
+        "lower": 50,
+        "lower_inclusive": false,
+        "upper": null,
+        "upper_inclusive": false,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 24,
+        "unit": "mm",
+        "label": "Lượng không đáng kể",
+        "lower": 0,
+        "lower_inclusive": false,
+        "upper": 0.6,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 24,
+        "unit": "mm",
+        "label": "Mưa nhỏ",
+        "lower": 0.6,
+        "lower_inclusive": false,
+        "upper": 6,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 24,
+        "unit": "mm",
+        "label": "Mưa",
+        "lower": 6,
+        "lower_inclusive": false,
+        "upper": 16,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 24,
+        "unit": "mm",
+        "label": "Mưa vừa",
+        "lower": 16,
+        "lower_inclusive": false,
+        "upper": 50,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 24,
+        "unit": "mm",
+        "label": "Mưa to",
+        "lower": 50,
+        "lower_inclusive": false,
+        "upper": 100,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 24,
+        "unit": "mm",
+        "label": "Mưa rất to",
+        "lower": 100,
+        "lower_inclusive": false,
+        "upper": null,
+        "upper_inclusive": false,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 48,
+        "unit": "mm",
+        "label": "Lượng không đáng kể",
+        "lower": 0,
+        "lower_inclusive": false,
+        "upper": 1.2,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 48,
+        "unit": "mm",
+        "label": "Mưa nhỏ",
+        "lower": 1.2,
+        "lower_inclusive": false,
+        "upper": 12,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 48,
+        "unit": "mm",
+        "label": "Mưa",
+        "lower": 12,
+        "lower_inclusive": false,
+        "upper": 32,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 48,
+        "unit": "mm",
+        "label": "Mưa vừa",
+        "lower": 32,
+        "lower_inclusive": false,
+        "upper": 100,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 48,
+        "unit": "mm",
+        "label": "Mưa to",
+        "lower": 100,
+        "lower_inclusive": false,
+        "upper": 200,
+        "upper_inclusive": true,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      },
+      {
+        "period_hours": 48,
+        "unit": "mm",
+        "label": "Mưa rất to",
+        "lower": 200,
+        "lower_inclusive": false,
+        "upper": null,
+        "upper_inclusive": false,
+        "source_id": "rain_vn",
+        "zero_is_separate_no_rain": true
+      }
+    ],
+    "heat": [
+      {
+        "lower": 35,
+        "upper": 37,
+        "label": "Nắng nóng",
+        "lower_inclusive": true,
+        "upper_inclusive": false,
+        "unit": "degC",
+        "statistic": "DAILY_MAX",
+        "source_id": "heat_vn"
+      },
+      {
+        "lower": 37,
+        "upper": 39,
+        "label": "Nắng nóng gay gắt",
+        "lower_inclusive": true,
+        "upper_inclusive": false,
+        "unit": "degC",
+        "statistic": "DAILY_MAX",
+        "source_id": "heat_vn"
+      },
+      {
+        "lower": 39,
+        "upper": null,
+        "label": "Nắng nóng đặc biệt gay gắt",
+        "lower_inclusive": true,
+        "upper_inclusive": false,
+        "unit": "degC",
+        "statistic": "DAILY_MAX",
+        "source_id": "heat_vn"
+      }
+    ],
+    "wind": [
+      {
+        "force": 0,
+        "lower": 0,
+        "upper": 0.2,
+        "unit": "m/s",
+        "label": "Lặng gió",
+        "source_id": "wind_vn",
+        "published_precision_decimals": 1
+      },
+      {
+        "force": 1,
+        "lower": 0.3,
+        "upper": 1.5,
+        "unit": "m/s",
+        "label": "Gió rất nhẹ",
+        "source_id": "wind_vn",
+        "published_precision_decimals": 1
+      },
+      {
+        "force": 2,
+        "lower": 1.6,
+        "upper": 3.3,
+        "unit": "m/s",
+        "label": "Gió nhẹ",
+        "source_id": "wind_vn",
+        "published_precision_decimals": 1
+      },
+      {
+        "force": 3,
+        "lower": 3.4,
+        "upper": 5.4,
+        "unit": "m/s",
+        "label": "Gió nhỏ",
+        "source_id": "wind_vn",
+        "published_precision_decimals": 1
+      },
+      {
+        "force": 4,
+        "lower": 5.5,
+        "upper": 7.9,
+        "unit": "m/s",
+        "label": "Gió vừa",
+        "source_id": "wind_vn",
+        "published_precision_decimals": 1
+      },
+      {
+        "force": 5,
+        "lower": 8,
+        "upper": 10.7,
+        "unit": "m/s",
+        "label": "Gió khá mạnh",
+        "source_id": "wind_vn",
+        "published_precision_decimals": 1
+      },
+      {
+        "force": 6,
+        "lower": 10.8,
+        "upper": 13.8,
+        "unit": "m/s",
+        "label": "Gió mạnh",
+        "source_id": "wind_vn",
+        "published_precision_decimals": 1
+      },
+      {
+        "force": 7,
+        "lower": 13.9,
+        "upper": 17.1,
+        "unit": "m/s",
+        "label": "Gió khá lớn",
+        "source_id": "wind_vn",
+        "published_precision_decimals": 1
+      },
+      {
+        "force": 8,
+        "lower": 17.2,
+        "upper": 20.7,
+        "unit": "m/s",
+        "label": "Gió lớn",
+        "source_id": "wind_vn",
+        "published_precision_decimals": 1
+      },
+      {
+        "force": 9,
+        "lower": 20.8,
+        "upper": 24.4,
+        "unit": "m/s",
+        "label": "Gió rất lớn",
+        "source_id": "wind_vn",
+        "published_precision_decimals": 1
+      },
+      {
+        "force": 10,
+        "lower": 24.5,
+        "upper": 28.4,
+        "unit": "m/s",
+        "label": "Gió bão",
+        "source_id": "wind_vn",
+        "published_precision_decimals": 1
+      },
+      {
+        "force": 11,
+        "lower": 28.5,
+        "upper": 32.6,
+        "unit": "m/s",
+        "label": "Gió bão to",
+        "source_id": "wind_vn",
+        "published_precision_decimals": 1
+      }
+    ]
+  },
+  "wind_table_limit": "Published rounded ranges, not an executable continuous classifier; force12+ omitted because source conventions differ and no current need. Do not silently fill0.2–0.3 gaps or assign10-minute classes to instantaneous wind.",
+  "derived_quantities": [
+    {
+      "name": "RH",
+      "inputs": [
+        "2t",
+        "2d"
+      ],
+      "unit": "percent",
+      "method": "100*es(Td)/es(T) using same point and reviewed FAO56 pressure relation",
+      "low_high_crop_bands": "NOT_AVAILABLE_IN_THIS_CATALOG"
+    },
+    {
+      "name": "wind_speed_10m",
+      "inputs": [
+        "10u",
+        "10v"
+      ],
+      "unit": "m/s",
+      "method": "hypot(u,v)",
+      "statistic": "INSTANT_NOT_MEAN_OR_GUST"
+    },
+    {
+      "name": "net_radiative_energy",
+      "inputs": [
+        "ssr",
+        "str"
+      ],
+      "unit": "J/m2",
+      "method": "ssr+str only same interval/source/sign convention",
+      "is_crop_water_dose": false
+    }
+  ],
+  "numerical_crop_stage_standards": [],
+  "crop_coverage": "No new audited numerical crop/stage thresholds admitted in this catalog; use existing RAG only after quantity/statistic/scope match.",
+  "admission_requirements": [
+    "source/version/locator",
+    "metric/unit",
+    "interval/statistic/height",
+    "QC/run/cutoff/availability",
+    "crop/stage/system/work/material compatibility",
+    "threshold boundary",
+    "numeric comparison provenance",
+    "no unsupported field-state or dose inference"
+  ],
+  "serving_changed": false,
+  "new_forecast_runs": 0,
+  "new_llm_requests": 0,
+  "forecast_skill": "NOT_MEASURED_REFERENCE_ASSEMBLY_ONLY",
+  "data_parent": {
+    "path": "reports/development/20261208_weather_reference_catalog01/catalog.json",
+    "sha256": "af16fed66fb9b20a90d9a80947319440c6e7d788e96851e0ffdf0e149620e313"
+  }
+}

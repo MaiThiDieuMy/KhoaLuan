@@ -1,0 +1,9 @@
+cohort,measure,n,value,unit,method_or_evidence,status
+live_v2_gemini,LLM latency range,2,6429.4-6489.5,ms,"trace execution.llm_ms for f372c719 and 958d30bc",PARTIAL
+live_v2_gemini,unsupported actions retained,2,0,count,"both completed traces have actions after validation=0",PASS
+live_v2_gemini,completed answer rate,2,2/2,count,"two selected P4 completed provider calls only; not a reliability estimate",PARTIAL
+live_v2_gemini,provider timeout rate,NA,NA,percent,"one P3 historical timeout exists, but P4 has no powered/repeated provider experiment",NOT_EVALUATED
+live_v2_safe_unavailable,topic/scope rejections,2,2/2,count,"traces 477d6fa5 and 005caf28 returned KNOWLEDGE_UNAVAILABLE without V1 fallback",PASS
+hourly_runtime,points returned,1,72,count,"live overview; status available; cache_status cached",PASS
+regression_suite,active tests,142,"141 passed; 1 skipped",count,"python -m pytest -q after pytest.ini restricted collection to maintained tests",PASS
+frontend_build,production build,1,pass,boolean,"npm run build; Vite warning only: main JS 727.29 kB",PASS

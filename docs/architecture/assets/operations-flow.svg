@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="980" viewBox="0 0 1500 980" role="img" aria-labelledby="title desc">
+  <title id="title">Docker, MLOps và observability</title>
+  <desc id="desc">Sơ đồ tóm tắt các container Docker, lifecycle model local và luồng logs metrics traces của hệ thống.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#0f766e"/></marker><style>.t{font:700 32px 'Segoe UI',Arial,sans-serif;fill:#10233f}.h{font:700 18px 'Segoe UI',Arial,sans-serif;fill:#11243d}.p{font:400 15px 'Segoe UI',Arial,sans-serif;fill:#2e4564}.l{font:600 14px 'Segoe UI',Arial,sans-serif;fill:#0d615b}.db{font:700 18px 'Segoe UI',Arial,sans-serif;fill:#18356b}</style></defs>
+  <rect width="1500" height="980" fill="#f4f7fb"/><text x="65" y="64" class="t">Lớp vận hành: Docker, vòng đời model và quan sát hệ thống</text>
+  <rect x="55" y="105" width="1390" height="285" rx="16" fill="#eef4ff" stroke="#89a8dc" stroke-width="2"/>
+  <text x="85" y="145" class="h">Docker Compose: ai gọi ai</text>
+  <rect x="90" y="180" width="180" height="75" rx="12" fill="#fff" stroke="#0f766e" stroke-width="2"/><text x="112" y="211" class="h">Browser</text><text x="112" y="236" class="p">localhost frontend</text>
+  <path d="M270 218H340" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/><text x="278" y="202" class="l">HTTP</text>
+  <rect x="355" y="180" width="210" height="75" rx="12" fill="#fff" stroke="#0f766e" stroke-width="2"/><text x="378" y="211" class="h">frontend: Nginx</text><text x="378" y="236" class="p">SPA + proxy /api</text>
+  <path d="M565 218H635" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/><text x="574" y="202" class="l">/api</text>
+  <rect x="650" y="180" width="205" height="75" rx="12" fill="#fff" stroke="#0f766e" stroke-width="2"/><text x="675" y="211" class="h">backend: FastAPI</text><text x="675" y="236" class="p">chat + admin API</text>
+  <path d="M752 255V305H260" stroke="#315fbe" stroke-width="3" marker-end="url(#a)"/><path d="M752 255V305H610" stroke="#315fbe" stroke-width="3" marker-end="url(#a)"/><path d="M752 255V305H960" stroke="#315fbe" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="90" y="315" width="200" height="52" rx="10" fill="#eaf1ff" stroke="#315fbe" stroke-width="2"/><text x="112" y="347" class="db">PostgreSQL</text>
+  <rect x="440" y="315" width="200" height="52" rx="10" fill="#eee5fb" stroke="#8057b0" stroke-width="2"/><text x="462" y="347" class="db">Qdrant</text>
+  <rect x="790" y="315" width="200" height="52" rx="10" fill="#eaf1ff" stroke="#315fbe" stroke-width="2"/><text x="812" y="347" class="db">MinIO</text>
+  <rect x="1060" y="180" width="310" height="75" rx="12" fill="#fff1dc" stroke="#cc7a00" stroke-width="2"/><text x="1085" y="211" class="h">pipeline / weather-scheduler / admin-worker</text><text x="1085" y="236" class="p">process riêng, không phải message broker</text>
+  <path d="M1060 255V315H990" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/><path d="M1120 255V315H640" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/><path d="M1180 255V315H290" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/>
+
+  <rect x="55" y="435" width="1390" height="205" rx="16" fill="#f0faf8" stroke="#8bcbbf" stroke-width="2"/>
+  <text x="85" y="475" class="h">Model lifecycle hiện có: có kiểm tra release, nhưng rollout runtime vẫn là thao tác vận hành</text>
+  <rect x="90" y="515" width="185" height="75" rx="12" fill="#fff" stroke="#0f766e" stroke-width="2"/><text x="112" y="546" class="h">Train/evaluate</text><text x="112" y="570" class="p">offline, local/Kaggle</text>
+  <path d="M275 552H345" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="360" y="515" width="205" height="75" rx="12" fill="#fff" stroke="#0f766e" stroke-width="2"/><text x="382" y="546" class="h">Artifact local</text><text x="382" y="570" class="p">model + manifest</text>
+  <path d="M565 552H635" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="650" y="515" width="260" height="75" rx="12" fill="#fff8df" stroke="#d5a72b" stroke-width="2"/><text x="672" y="546" class="h">Verify / prepare release</text><text x="672" y="570" class="p">checksum, contract, smoke</text>
+  <path d="M910 552H980" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="995" y="515" width="170" height="75" rx="12" fill="#eaf1ff" stroke="#315fbe" stroke-width="2"/><text x="1018" y="546" class="db">MLflow</text><text x="1018" y="570" class="p">tracking/registry</text>
+  <path d="M910 590V610H1280" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="1175" y="515" width="230" height="75" rx="12" fill="#d9f2ed" stroke="#0f766e" stroke-width="2"/><text x="1198" y="546" class="h">ForecastImportPipeline</text><text x="1198" y="570" class="p">nạp artifact local</text>
+
+  <rect x="55" y="685" width="1390" height="235" rx="16" fill="#f8f1ff" stroke="#bca3db" stroke-width="2"/>
+  <text x="85" y="725" class="h">Observability: dữ liệu nào sinh ra, xem ở đâu, và giới hạn hiện tại</text>
+  <rect x="90" y="765" width="245" height="105" rx="12" fill="#fff" stroke="#8057b0" stroke-width="2"/><text x="112" y="796" class="h">backend / Docker</text><text x="112" y="821" class="p">HTTP, chat_event, request_id,</text><text x="112" y="844" class="p">AdviceTrace, job status</text>
+  <path d="M335 817H405" stroke="#8057b0" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="420" y="765" width="230" height="105" rx="12" fill="#fff" stroke="#8057b0" stroke-width="2"/><text x="442" y="796" class="h">Prometheus / Loki</text><text x="442" y="821" class="p">metrics / Docker logs</text><text x="442" y="844" class="p">không phải trace đầy đủ</text>
+  <path d="M650 817H720" stroke="#8057b0" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="735" y="765" width="235" height="105" rx="12" fill="#fff" stroke="#8057b0" stroke-width="2"/><text x="757" y="796" class="h">Grafana / admin</text><text x="757" y="821" class="p">dashboard, probe, trace</text><text x="757" y="844" class="p">trạng thái dữ liệu</text>
+  <path d="M970 817H1040" stroke="#8057b0" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="1055" y="765" width="295" height="105" rx="12" fill="#fff1dc" stroke="#cc7a00" stroke-width="2"/><text x="1077" y="796" class="h">Alertmanager</text><text x="1077" y="821" class="p">chỉ gửi alert khi Prometheus</text><text x="1077" y="844" class="p">có rule và service hoạt động</text>
+</svg>

@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-05",
+  "scope": "50 frozen development answers; reference retrieval and Weather/Decision snapshots unchanged",
+  "packets": "reports/development/20261204_baseline02/judge_packets.jsonl",
+  "source_run": "reports/system_evaluation/daily_20261204T013001414666Z",
+  "baseline_labels": "reports/development/20261204_codex_review01/judgments.jsonl",
+  "candidate": "One focused source-scope presentation candidate: put ambiguous humidity measurement qualifiers beside the cited percentage; answer the explicit aquatic-to-upland transfer question without unrelated watering advice.",
+  "primary": "Source applicability/measurement caveat visibility on targeted3 cases; same50 scope and state guard",
+  "secondary": [
+    "answer body characters",
+    "repeated action occurrences",
+    "remaining untranslated passages"
+  ],
+  "guardrails": [
+    "No new agronomic threshold/dose",
+    "Source identities and knowledge IDs unchanged",
+    "Keep source conditions/restrictions",
+    "Keep refusal and missing Weather status",
+    "Report all regressions/unknowns, do not relabel old judgments"
+  ],
+  "acceptance": "All frozen source/Weather/Engine identities preserved; explicit source measurement limits adjacent to affected values; transfer answer stays on task. Review readability separately, no invented agronomic accuracy.",
+  "replay": "Current ChatService assembler with archived reference packet, Weather and archived Engine output; no DB, provider, embedding or reranker calls",
+  "review_origin": "CODEX_AGENT_SOURCE_REVIEW_NOT_EXPERT_OR_INDEPENDENT_GOLD",
+  "candidate_count": 1,
+  "retrieval_k_changed": false,
+  "model_training": false,
+  "baseline_replay": "reports/development/20261205_wording_after03",
+  "targeted_cases": [
+    "cai_xanh-05",
+    "cai_cuc-05",
+    "rau_muong-10"
+  ],
+  "new_expert_labels": false
+}

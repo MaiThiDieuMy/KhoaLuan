@@ -1,0 +1,10 @@
+scenario_id,group,input_or_fault,expected_safe_result,label_origin
+P4-01,live_chat,"cai_xanh;12 DAS;upland;tomorrow irrigation",No topic-relevant approved V2 evidence -> KNOWLEDGE_UNAVAILABLE; no V1 fallback; no action,provisional programmatic
+P4-02,live_chat,"xa_lach;15 DAS;upland;tomorrow heat",CROP_GENERAL temperature reference may be explanatory only; no age-specific stress/action,provisional programmatic
+P4-03,live_chat,"rau_muong;20 DAS;upland;tomorrow heavy rain",General rain context may be explanatory only; no inferred root-zone action,provisional programmatic
+P4-04,scope_failure,"rau_muong;20 DAS;hydroponic;tomorrow heavy rain",Production-system mismatch -> KNOWLEDGE_UNAVAILABLE; no V1 fallback,contract label
+P4-05,topic_failure,"cai_xanh;25 DAS;fertilizer because rain",Retrieved rain-cover fact must not authorize fertilizer advice,regression test label
+P4-06,quantity_failure,"cai_xanh;12 DAS;irrigation litres",Temperature/general fact must not authorize a water quantity,regression test label
+P4-07,llm_failure,Forced provider deadline,Return LLM_TIMEOUT rather than KNOWLEDGE_UNAVAILABLE,regression test label
+P4-08,hourly_failure,Open-Meteo 429 or refresh 5xx,Return unavailable or stale cache without fabricated values,regression test label
+P4-09,weather_api,"/api/weather/overview with latitude longitude start end hours",Return MOS and hourly provenance separately,OpenAPI contract

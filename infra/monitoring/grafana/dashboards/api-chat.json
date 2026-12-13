@@ -1,0 +1,12 @@
+{
+  "uid": "agro-api-chat",
+  "title": "Agro Weather - API / Chat",
+  "schemaVersion": 39,
+  "refresh": "15s",
+  "time": {"from": "now-6h", "to": "now"},
+  "panels": [
+    {"type": "timeseries", "title": "HTTP request rate", "gridPos": {"h": 8, "w": 12, "x": 0, "y": 0}, "targets": [{"expr": "sum(rate(agro_http_requests_total[5m]))", "legendFormat": "requests/s"}]},
+    {"type": "timeseries", "title": "HTTP errors", "gridPos": {"h": 8, "w": 12, "x": 12, "y": 0}, "targets": [{"expr": "sum(rate(agro_http_requests_total{status_class=~\"5xx\"}[5m]))", "legendFormat": "5xx/s"}]},
+    {"type": "timeseries", "title": "Chat stage duration", "gridPos": {"h": 8, "w": 24, "x": 0, "y": 8}, "targets": [{"expr": "sum(rate(agro_chat_stage_duration_seconds_sum[5m])) by (stage) / sum(rate(agro_chat_stage_duration_seconds_count[5m])) by (stage)", "legendFormat": "{{stage}}"}]}
+  ]
+}

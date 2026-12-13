@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "model_version": "weather-mos-v14-c9269f2b7d46",
+  "release_type": "seven_target_candidate_v14",
+  "artifact_path": "data/weather/candidate_artifacts/runtime_releases/weather-mos-v14-c9269f2b7d46",
+  "activation_mode": "limited_operational",
+  "required_files": [
+    "candidate_spec.json",
+    "continuous_models.joblib",
+    "continuous_calibration.json",
+    "rain_occurrence_model.joblib",
+    "rain_amount_model.joblib",
+    "rain_probability_calibrator.joblib",
+    "rain_amount_calibrator.joblib",
+    "validation_event_route_selection.csv",
+    "validation_rain_amount_lead_blend.csv",
+    "release_manifest.json"
+  ],
+  "decision_policy": {
+    "rain_event_route": "calibrated_head",
+    "automatic_irrigation_deferral": false,
+    "rain_probabilities_are_advisory_only": true
+  },
+  "previous_release": {
+    "model_version": "weather-mos-v12-72cfbbc2488f",
+    "artifact_path": "data/weather/candidate_artifacts/runtime_releases/weather-mos-v12-72cfbbc2488f"
+  }
+}

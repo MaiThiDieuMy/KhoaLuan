@@ -1,0 +1,234 @@
+# Deliberately narrow additions after source-by-source review.  Every excerpt
+# below is re-validated against the acquired original before any REVIEW_REQUIRED
+# row is written.  These are review proposals, never approvals or vectors.
+schema_version: agro-rag-v2-review-enrichment/v1
+sources:
+  - title: "Brassica juncea (PROTA)"
+    canonical_url: "https://plantuse.plantnet.org/en/Brassica_juncea_(PROTA)"
+    source_org: "Plant Resources of Tropical Africa / Pl@ntUse"
+    source_type: html
+    asset_filename: brassica-juncea-prota.html
+    crop_id: cai_xanh
+    scientific_name: "Brassica juncea"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Fill lifecycle gaps only with locatable statements in the already acquired full source."
+      discovered_at: "2026-11-01"
+    validation:
+      crop_identity_checked: true
+      geography: "Tropical African reference; indirect for Vietnam and subject to cultivar/local validation."
+      usage_restriction: "Public reference page; retain URL and review reuse terms before publication."
+    license_notes: "International reference only; review age, cultivar and Vietnam applicability separately."
+    evidence_seeds:
+      - evidence_kind: thinned_seedling_harvest_window
+        statement: "The first harvest can be in the form of thinned-out seedlings, collected after about 35 days from sowing."
+        locator: {section: "Propagation and planting", source_locator: "paragraph 1"}
+        age_basis: DAS
+        age_min_days: 35
+        age_max_days: 35
+        stage_code: THINNED_SEEDLING_FIRST_HARVEST
+        fact_drafts:
+          - fact_type: thinned_seedling_harvest_window
+            fact_payload:
+              claim_type: lifecycle_observation
+              cultivar: "Not specified"
+              weather_dimensions: []
+              measurements: [{variable: first_thinned_seedling_harvest, value: 35, unit: DAS}]
+              impact: "The source describes a possible first harvest of thinned seedlings at about this sowing-based age."
+              recommendation: "Not provided by this source."
+              applicability: "Direct-sown Brassica juncea when the market accepts thinned seedlings."
+              limitations: "Tropical African reference; market form, cultivar, density and Vietnam season are unspecified."
+              inference_risk: "This is not a whole-plant harvest date or a weather threshold."
+              coverage_dimensions: [plant_age_stage, care]
+      - evidence_kind: transplant_ready_stage
+        statement: "They are ready for transplanting after 20–30 days when they have 3–4 true leaves"
+        locator: {section: "Propagation and planting", source_locator: "paragraph 3"}
+        age_basis: DAS
+        age_min_days: 20
+        age_max_days: 30
+        stage_code: THREE_TO_FOUR_TRUE_LEAVES
+        fact_drafts:
+          - fact_type: transplant_ready_stage
+            fact_payload:
+              claim_type: lifecycle_observation
+              cultivar: "Not specified"
+              weather_dimensions: []
+              measurements: [{variable: transplant_ready_window, min: 20, max: 30, unit: DAS}, {variable: true_leaf_count, min: 3, max: 4, unit: leaves}]
+              impact: "The reference pairs a sowing-based window with a 3–4 true-leaf stage."
+              recommendation: "Not provided by this source."
+              applicability: "Brassica juncea seedlings raised for transplanting."
+              limitations: "Tropical African reference; nursery medium, cultivar and Vietnam weather are not matched."
+              inference_risk: "Do not transplant solely by calendar day without observing the stated leaf stage."
+              coverage_dimensions: [plant_age_stage, care]
+      - evidence_kind: leaf_harvest_window
+        statement: "Harvesting of leaves starts about 4 weeks after transplanting."
+        locator: {section: "Harvesting", source_locator: "paragraph 1"}
+        age_basis: DAT
+        age_min_days: 28
+        age_max_days: 28
+        stage_code: LEAF_HARVEST_START
+        fact_drafts:
+          - fact_type: leaf_harvest_start
+            fact_payload:
+              claim_type: lifecycle_observation
+              cultivar: "Not specified"
+              weather_dimensions: []
+              measurements: [{variable: leaf_harvest_start, value: 28, unit: DAT}]
+              impact: "The source reports leaf-harvest onset about four weeks after transplanting."
+              recommendation: "Not provided by this source."
+              applicability: "Transplanted Brassica juncea grown for leaves."
+              limitations: "Tropical African reference; cultivar, market size and Vietnam management conditions are not stated."
+              inference_risk: "DAT is kept distinct from DAS and is not a maturity guarantee."
+              coverage_dimensions: [plant_age_stage, care]
+
+  - title: "Effect of nutrient solution from soybean residue on the growth and yield of mustard green"
+    canonical_url: "https://jst.tnu.edu.vn/jst/article/download/11102/pdf"
+    source_org: "TNU Journal of Science and Technology / Kien Giang University"
+    source_type: pdf
+    asset_filename: tnu-mustard-green-soybean-residue.pdf
+    crop_id: cai_xanh
+    scientific_name: "Brassica juncea"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Vietnam experiment with explicitly stated mustard-green seedling and harvest ages."
+      discovered_at: "2026-11-01"
+    validation:
+      crop_identity_checked: true
+      geography: "Chau Thanh, Kien Giang, Vietnam; pot/nutrient-solution experiment, not a Gia Lai field protocol."
+      usage_restriction: "Public journal PDF; retain article/page locators and review reuse terms before publication."
+    license_notes: "Experimental protocol and observed timing only; no nutrient treatment, dose or pesticide instruction is drafted."
+    evidence_seeds:
+      - evidence_kind: seedling_light_moisture_protocol
+        statement: "Sau khi gieo hạt 2 ngày, lấy giấy cứng ra và đưa khay ươm ra vị trí có nắng nhẹ, có lưới che cho bớt nắng để tránh cây con héo và tưới ẩm 2 lần/ngày."
+        locator: {page: 485, section: "Materials and methods — seedling preparation"}
+        age_basis: DAS
+        age_min_days: 2
+        age_max_days: 2
+        stage_code: EARLY_SEEDLING
+        fact_drafts:
+          - fact_type: seedling_light_moisture_protocol
+            fact_payload:
+              claim_type: experimental_care_protocol
+              cultivar: "Not specified"
+              weather_dimensions: [radiation, soil_moisture]
+              measurements: [{variable: sowing_age, value: 2, unit: DAS}, {variable: irrigation_frequency, value: 2, unit: times_per_day}]
+              impact: "This Vietnam experiment used light shade and two daily moisture applications at two days after sowing."
+              recommendation: "Protocol statement only; no universal recommendation is inferred."
+              applicability: "Brassica juncea seedling trays in the experiment's covered setup."
+              limitations: "One pot experiment; light level, substrate moisture and cultivar were not quantified for field transfer."
+              inference_risk: "Do not turn the frequency into a universal irrigation schedule or a rainfall threshold."
+              coverage_dimensions: [plant_age_stage, radiation, soil_moisture, care]
+      - evidence_kind: experimental_transplant_timing
+        statement: "Cải xanh sau khi gieo được 7 ngày thì tiến hành chọn những cây có chiều cao đồng đều nhau và thực hiện việc chuyển cây con từ khay ươm hạt qua chậu thí nghiệm (50 x 20 cm)."
+        locator: {page: 485, section: "Materials and methods — care"}
+        age_basis: DAS
+        age_min_days: 7
+        age_max_days: 7
+        stage_code: EXPERIMENTAL_TRANSPLANT
+        fact_drafts:
+          - fact_type: experimental_transplant_timing
+            fact_payload:
+              claim_type: experimental_care_protocol
+              cultivar: "Not specified"
+              weather_dimensions: []
+              measurements: [{variable: experimental_transplant_timing, value: 7, unit: DAS}]
+              impact: "The study transferred selected uniform seedlings to experiment pots at seven days after sowing."
+              recommendation: "Protocol statement only; no field transplant timing is inferred."
+              applicability: "Brassica juncea seedlings in the cited Kien Giang pot experiment."
+              limitations: "Selection criteria, pot size and nutrient experiment do not establish a general field calendar."
+              inference_risk: "Do not use this as a farmer transplant prescription without local validation."
+              coverage_dimensions: [plant_age_stage, care]
+      - evidence_kind: experimental_harvest_timing
+        statement: "Sau 35 ngày sau khi gieo (NSKG) thì thu hoạch bằng cách nhổ cả cây cải xanh và cắt bỏ rễ."
+        locator: {page: 485, section: "Materials and methods — harvest"}
+        age_basis: DAS
+        age_min_days: 35
+        age_max_days: 35
+        stage_code: EXPERIMENTAL_WHOLE_PLANT_HARVEST
+        fact_drafts:
+          - fact_type: experimental_whole_plant_harvest_timing
+            fact_payload:
+              claim_type: experiment_measurement_protocol
+              cultivar: "Not specified"
+              weather_dimensions: []
+              measurements: [{variable: experimental_harvest_timing, value: 35, unit: DAS}]
+              impact: "The cited experiment harvested whole mustard-green plants at 35 days after sowing."
+              recommendation: "Protocol statement only; no harvest-date recommendation is inferred."
+              applicability: "Brassica juncea in the cited Kien Giang pot/nutrient experiment."
+              limitations: "Experimental harvest definition and treatment setting may differ from commercial leaf-harvest practice."
+              inference_risk: "Do not equate this protocol endpoint with all cultivars' market maturity."
+              coverage_dimensions: [plant_age_stage, care]
+
+  - title: "Quy trình sản xuất cây xà lách — Đà Nẵng"
+    canonical_url: "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf"
+    source_org: "UBND thành phố Đà Nẵng"
+    source_type: pdf
+    asset_filename: danang-production-procedures.pdf
+    crop_id: xa_lach
+    scientific_name: "Lactuca sativa"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Vietnam official leafy-lettuce procedure for environment, rain, light and seedling-stage evidence."
+      discovered_at: "2026-11-01"
+    validation:
+      crop_identity_checked: true
+      geography: "Da Nang, Vietnam; requires season/local applicability review for Gia Lai."
+      usage_restriction: "Official public PDF; preserve document/page locator and review reuse terms before publication."
+    license_notes: "Only the cited environmental and stage statements are staged; no fertilizer or plant-protection prescription is drafted."
+    evidence_seeds:
+      - evidence_kind: temperature_environment
+        statement: "Cây xà lách có nguồn gốc vùng ôn đới ưa nhiệt độ thấp. Cây sinh trưởng phát triển tốt ở nhiệt độ 15 - 25oC."
+        locator: {page: 25, section: "QTSX: 05 — 1.a Yêu cầu về nhiệt độ"}
+      - evidence_kind: moisture_flood_environment
+        statement: "Cây xà lách là cây ưa ẩm, không chịu được hạn và cũng không chịu ngập úng; độ ẩm đồng ruộng thích hợp nhất là 70 - 80%, độ ẩm không khí là 65 - 75%. Thiếu nước lá sẽ héo và rũ xuống, cần chú ý cung cấp đầy đủ nước cho cây."
+        locator: {page: 25, section: "QTSX: 05 — 1.b Yêu cầu về mưa và độ ẩm"}
+      - evidence_kind: light_environment
+        statement: "Cây xà lách yêu cầu thời gian chiếu sáng ngày 10 - 12 giờ/ngày để cây sinh trưởng và phát triển tốt và cho năng suất cao."
+        locator: {page: 25, section: "QTSX: 05 — 1.c Yêu cầu về ánh sáng"}
+      - evidence_kind: rainy_season_protection
+        statement: "Có thể trồng quanh năm nhưng phù hợp nhất ở vụ Đông Xuân, chú ý mùa mưa cần làm giàn che để bảo vệ cây tránh làm dập lá."
+        locator: {page: 26, section: "QTSX: 05 — 2.c Thời vụ"}
+      - evidence_kind: transplant_leaf_stage
+        statement: "Sau khi gieo cây con được 2 - 3 lá thật đem cấy. Có thể gieo hạt trực tiếp rồi tỉa dần."
+        locator: {page: 26, section: "QTSX: 05 — 2.d Kỹ thuật trồng cây"}
+        stage_code: TWO_TO_THREE_TRUE_LEAVES
+      - evidence_kind: post_transplant_moisture
+        statement: "Khi trồng cây con lấp đất và nén nhẹ. Tránh trồng cây quá sâu hoặc quá cạn. Trồng xong cần tưới nước đủ ẩm hàng ngày. Trồng dặm kịp thời những cây bị chết."
+        locator: {page: 26, section: "QTSX: 05 — 2.d Kỹ thuật trồng cây"}
+        stage_code: POST_TRANSPLANT_ESTABLISHMENT
+
+  - title: "Quy trình sản xuất cây rau muống — Đà Nẵng"
+    canonical_url: "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf"
+    source_org: "UBND thành phố Đà Nẵng"
+    source_type: pdf
+    asset_filename: danang-production-procedures.pdf
+    crop_id: rau_muong
+    scientific_name: "Ipomoea aquatica"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Enrich existing Vietnam upland water-spinach source with exact climate, rainfall and stage excerpts."
+      discovered_at: "2026-11-01"
+    validation:
+      crop_identity_checked: true
+      production_system_checked: "Source explicitly distinguishes rau muống cạn on raised soil beds."
+      geography: "Da Nang, Vietnam; requires local applicability review for Gia Lai."
+      usage_restriction: "Official public PDF; preserve document/page locator and review reuse terms before publication."
+    license_notes: "No fertilizer or plant-protection recommendation is staged."
+    evidence_seeds:
+      - evidence_kind: temperature_light_environment
+        statement: "Rau muống là cây ngắn ngày, sinh trưởng nhanh, cho năng suất cao, sống được ở nhiệt độ cao và đủ ánh sáng. Nhiệt độ thích hợp cho cây sinh trưởng phát triển 25 - 30oC."
+        locator: {page: 40, section: "QTSX: 08 — 1.a Nhiệt độ"}
+      - evidence_kind: upland_water_scope
+        statement: "Rau muống cạn: được trồng trên luống đất, không cần nhiều nước."
+        locator: {page: 40, section: "QTSX: 08 — 1.b Yêu cầu về mưa và độ ẩm"}
+      - evidence_kind: rainy_season_disease_context
+        statement: "Rau muống có thể tiến hành trồng quanh năm, thích hợp trồng trong mùa hè và thu, trồng mùa mưa thường bị nhiễm bệnh nhiều."
+        locator: {page: 41, section: "QTSX: 08 — 2.c Thời vụ"}
+      - evidence_kind: thinning_leaf_stage
+        statement: "Thời điểm cây con có khoảng 4 - 5 lá, tiến hành tỉa bớt cây con, đảm bảo giữa các hàng, các cây cách nhau 10 - 15cm là thích hợp."
+        locator: {page: 41, section: "QTSX: 08 — 2.d Kỹ thuật trồng"}
+        stage_code: FOUR_TO_FIVE_LEAVES

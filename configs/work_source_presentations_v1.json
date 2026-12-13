@@ -1,0 +1,305 @@
+{
+  "version": "farmer-source-reading-v1",
+  "purpose": "Reviewed presentation only; original source evidence remains unchanged",
+  "reviewer": "Codex development agent, not independent expert",
+  "sources": [
+    {
+      "quote_sha256": "a361f93a6dffc7f36bae56ebedce3b28158f30d230ae467985fd95fc78928b62",
+      "urls": [
+        "https://open-meteo.com/en/docs#weathervariables"
+      ],
+      "excerpt": "Solar radiation is averaged over the past hour.",
+      "explanation_vi": "Bức xạ được tính trung bình trong giờ vừa qua."
+    },
+    {
+      "quote_sha256": "adc8e9b77b542a90914da4123f7e88d16a199c3853597232b99bebecb3d70b3a",
+      "urls": [
+        "https://www.fao.org/4/ac662e/ac662e0d.htm"
+      ],
+      "excerpt": "Incoming solar radiation is the fundamental driver of\n\nhydrological processes and leaf and soil temperature.",
+      "explanation_vi": "Bức xạ Mặt Trời ảnh hưởng đến nhiệt độ lá, đất và các quá trình liên quan đến nước."
+    },
+    {
+      "quote_sha256": "87fe4d3c571bfe04a6fe3de1e297eb5007cea740041f7a7b9e412b371354aa1e",
+      "urls": [
+        "https://my.ucanr.edu/repository/fileaccess.cfm?article=54044&p=+FNKNIP#page=1"
+      ],
+      "excerpt": "Temperatures between 50˚ and 85˚F (10˚ and 30˚C) provide optimum growing conditions.",
+      "explanation_vi": "Nguồn nêu nhiệt độ thuận lợi cho ngò rí là 10–30°C."
+    },
+    {
+      "quote_sha256": "0a583ae6636a60a054248950693d0d73e36bb7f54a375644aa1de610249dabcb",
+      "urls": [
+        "https://uccalfresh.ucdavis.edu/sites/g/files/dgvnsk2286/files/inline-files/Cilantro_Fact%20Sheet.pdf#page=1"
+      ],
+      "excerpt": "Overwatering can lead to leaf diseases\n•\nDrip irrigation or furrows are preferrable to overhead watering",
+      "explanation_vi": "Tưới thừa có thể tăng bệnh lá; nguồn ưu tiên tưới nhỏ giọt hoặc tưới rãnh hơn tưới lên lá."
+    },
+    {
+      "quote_sha256": "6a7d7c6a93e571dc3305587d64d1372ef012d32a36460a78fa2eb9cbf43d92dd",
+      "urls": [
+        "https://www.fao.org/4/x0490e/x0490e04.htm"
+      ],
+      "excerpt": "solar radiation, air temperature, air humidity and wind speed",
+      "explanation_vi": "Bức xạ, nhiệt độ, độ ẩm không khí và gió cùng ảnh hưởng đến bốc hơi nước."
+    },
+    {
+      "quote_sha256": "c6610d7f1054705c6be4c2323a544f57765d3d94fe2c274f060d9a7e2b888937",
+      "urls": [
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-the-vegetable-garden"
+      ],
+      "excerpt": "do not wait to water when plants are wilting and under drought stress.",
+      "explanation_vi": "Nên tưới sớm trong ngày; nếu cây đang héo do thiếu nước thì không đợi đến hôm sau."
+    },
+    {
+      "quote_sha256": "1fecabb60fd438f8c2ec67a700199e1e3c5617cd11b9b44fb12f54536d3b3513",
+      "urls": [
+        "https://www.nodc.noaa.gov/gtspp/document/codetbls/gtsppcodes/gtspp_sc_wfbs.html"
+      ],
+      "excerpt": "METERS/SEC 1.6-3.3 KM/H 6-11",
+      "explanation_vi": "Bảng phân cấp gió theo tốc độ; dùng để mô tả gió, không thay giới hạn phun trên nhãn sản phẩm."
+    },
+    {
+      "quote_sha256": "87b8aff3ed51b902e5b5df0adf7f00996c79ab7cb9ea49fe7a3524ecab5a2701",
+      "urls": [
+        "https://epubs.icar.org.in/index.php/IndHort/article/download/105361/41243#page=2"
+      ],
+      "excerpt": "Water spinach responds well at optimal temperature of 20-30ºC.",
+      "explanation_vi": "Nguồn nêu khoảng nhiệt độ thuận lợi cho rau muống là 20–30°C."
+    },
+    {
+      "quote_sha256": "15db3312f9cba46bd83f199d2f0aa816d6e306a956433b406118a7be265a44bb",
+      "urls": [
+        "https://extension.oregonstate.edu/news/how-grow-cilantro-leaves-or-coriander-seeds"
+      ],
+      "excerpt": "If leafy harvest is the goal, grow cilantro in a cool or semi-shaded location",
+      "explanation_vi": "Với ngò lấy lá trong mùa nóng, nguồn gợi ý nơi mát hoặc có bóng râm một phần."
+    },
+    {
+      "quote_sha256": "fbe090d91027d18639d3abaf1c04689b74cbd7c0f10c5cf6700e4d5621f4c056",
+      "urls": [
+        "https://extension.oregonstate.edu/imported-publication/cilantro"
+      ],
+      "excerpt": "Cilantro bolts quickly when temperatures are above 80 degrees F.",
+      "explanation_vi": "Ngò dễ lên ngồng khi nhiệt độ trên 80°F (khoảng 26,7°C); trồng nơi mát hơn giúp làm chậm lên ngồng."
+    },
+    {
+      "quote_sha256": "a7745e5ecff9483650eae258c5b52ef263fd730b5f2de8df261ca2407edf512f",
+      "urls": [
+        "https://extension.oregonstate.edu/news/how-grow-cilantro-leaves-or-coriander-seeds"
+      ],
+      "excerpt": "If leafy harvest is the goal, grow cilantro in a cool or semi-shaded location",
+      "explanation_vi": "Với ngò lấy lá trong mùa nóng, nguồn gợi ý nơi mát hoặc có bóng râm một phần."
+    },
+    {
+      "quote_sha256": "9e5910618cc2dacce8d2f6a0fc1d66b1394b6423ede9fc4cfbe8d831e077c91a",
+      "urls": [
+        "https://content.ces.ncsu.edu/lettuce"
+      ],
+      "excerpt": "Optimal temperatures for vegetative growth generally range from 60 to 65°F.",
+      "explanation_vi": "Nguồn nêu nhiệt độ sinh trưởng thân lá thuận lợi 60–65°F. Nóng kéo dài, nhất là đêm ấm, thúc đẩy lên ngồng; khả năng chịu nóng còn tùy giống, nước và nhiệt độ ban đêm."
+    },
+    {
+      "quote_sha256": "41ff9390a9a0dd1782b753be88fff8967c4b62e3b6c889c0508a1c25f766db25",
+      "urls": [
+        "https://ipm.missouri.edu/meg/2018/3/rainfastness_pesticides/"
+      ],
+      "excerpt": "Rainfall or irrigation soon after application can dilute or remove the pesticide",
+      "explanation_vi": "Mưa hoặc tưới sớm sau phun có thể làm loãng hoặc rửa trôi thuốc trên bề mặt cây."
+    },
+    {
+      "quote_sha256": "6356a14acf82ceb026509305602d35476c02d8b2c393095970e8d33a82c986a8",
+      "urls": [
+        "https://plantuse.plantnet.org/en/Ipomoea_aquatica_(PROSEA)"
+      ],
+      "excerpt": "lateral branches from cotyledonary buds 2-3 weeks after sowing.",
+      "explanation_vi": "Nguồn mô tả nhánh bên từ chồi ở lá mầm xuất hiện khoảng 2–3 tuần sau gieo."
+    }
+  ],
+  "scope_equivalents": {
+    "Biết ngày gieo và quy trình ươm; kiểm tra lá": "Biết ngày gieo và cách ươm; kiểm tra lá của cây con.",
+    "Buổi sáng/chiều là gợi ý nguồn, không là khung giờ ráo đã kiểm bằng dự báo; không suy ẩm đất từ mưa hoặc RH.": "Sáng hoặc chiều là gợi ý chung; xem giờ mưa dự báo và tình trạng ruộng khi chọn giờ tưới.",
+    "Bài có cả quy trình lấy hạt; không chuyển mốc 90 ngày hay ngừng tưới trước thu hạt sang ngò ăn lá.": "Với ngò lấy lá, không áp lịch ngừng tưới trước thu hạt của ngò lấy hạt.",
+    "Chỉ dùng thao tác gieo hạt cơ bản cho ngò trồng cạn; vật liệu phủ cần được kiểm tra vệ sinh vì nguồn cảnh báo rơm rạ có thể mang mầm bệnh.": "Dùng cho ngò trồng cạn; chọn rơm phủ sạch vì rơm có thể mang mầm bệnh.",
+    "Chỉ ghép khi mốc tuổi/gốc tuổi và cây/hệ trồng khớp nguồn; đây là tham chiếu, không xác nhận cây ngoài ruộng.": "Đối chiếu đúng cây, cách trồng, tuổi và mốc tính tuổi của tài liệu.",
+    "Chỉ áp dụng cho phun phân bón lá; chọn đúng loại cho cây và theo hướng dẫn sản phẩm.": "Phun phân bón lá đúng cây và theo hướng dẫn sản phẩm.",
+    "Chỉ áp dụng cho thuốc bảo vệ thực vật; phải xác định đối tượng gây hại và nhu cầu phòng trừ thực tế.": "Chỉ phun thuốc khi đã xác định sâu bệnh và cần phòng trừ.",
+    "Chỉ áp dụng khi nước tưới làm ướt bề mặt cây vừa được phun thuốc.": "Lưu ý này áp dụng khi nước tưới làm ướt cây vừa phun thuốc.",
+    "Chỉ đối chiếu khi giai đoạn trong bối cảnh phù hợp; đây là khoảng tham chiếu theo nguồn.": "Chỉ dùng khoảng tham khảo này khi đúng giai đoạn cây trong tài liệu.",
+    "Confirm upland leaf/tender-shoot water spinach and actual field conditions.": "Dùng cho rau muống cạn lấy lá hoặc ngọn non; đối chiếu tình trạng ruộng.",
+    "Có nhật ký bón và ngày gieo được xác nhận; kiểm tra cây thực tế.": "Đối chiếu ngày gieo, nhật ký bón và tình trạng cây.",
+    "Có nhật ký lần thúc đầu, tổng kế hoạch phân, tình trạng sinh trưởng và xác nhận quy trình.": "Đối chiếu lần bón đầu, kế hoạch phân và tình trạng cây với quy trình đang dùng.",
+    "Hướng dẫn cho ngò lấy lá; đối chiếu giống và điều kiện địa phương khi áp dụng nguồn Hoa Kỳ.": "Dùng cho ngò lấy lá; đối chiếu giống và điều kiện địa phương khi tham khảo nguồn Hoa Kỳ.",
+    "Hướng dẫn chung cho rau, không phải nhãn thuốc hay xác nhận một sản phẩm phù hợp.": "Đây là hướng dẫn chung cho rau; sản phẩm cụ thể phải theo nhãn.",
+    "Hướng dẫn chung trong đoạn tưới ngò rí, không gán riêng tuổi 15 ngày hoặc số lần tưới.": "Đây là hướng dẫn tưới chung cho ngò, không phải lịch tưới riêng theo tuổi.",
+    "Hướng dẫn chọn thời điểm chung, không tự xác nhận đã tới lịch bón hoặc đúng loại phân.": "Cần đúng lịch bón và loại phân; thời tiết chỉ giúp chọn thời điểm làm.",
+    "Không chuyển thành phun phân lá, thuốc sâu hoặc xác nhận mọi cách tưới phân đều phù hợp.": "Hướng dẫn tưới phân này không thay hướng dẫn phun phân lá hoặc thuốc.",
+    "Không coi tổng 1,57/4/5,23 mm là chắc chắn rửa trôi hoặc chắc chắn không thất thoát.": "Lượng mưa dự báo không cho biết chắc phân sẽ bị cuốn trôi bao nhiêu.",
+    "Không lấy hướng dẫn bón gốc làm liều phun lá.": "Không dùng liều bón gốc để pha phun phân lá.",
+    "Không suy ngày thu thực tế từ một khoảng tuổi chung.": "Đối chiếu ngày thu hoạch thực tế; tuổi cây chỉ là tham khảo.",
+    "Không tự đặt số ngày cách ly; không dùng mốc ngừng đạm thay cho cách ly thuốc.": "Thời gian cách ly thuốc phải theo nhãn; khác với thời gian ngừng bón đạm.",
+    "Không đưa liều khi chưa có đúng sản phẩm.": "Liều dùng phải theo đúng sản phẩm.",
+    "Không đổi thành khoảng giờ ráo cụ thể chỉ từ tổng mưa sáu giờ; không đặt thời gian hấp thu của sản phẩm.": "Tổng mưa nhiều giờ không cho biết giờ tạnh; thời gian tránh mưa sau phun phải theo sản phẩm.",
+    "Kiểm tra nhu cầu nước thực tế": "Xem cây và ruộng có thực sự cần nước trước khi tưới.",
+    "Lịch bón và mốc ngừng bón vẫn đối chiếu nguồn cây/quy trình đã chọn; không tự xác nhận từ nguồn chung này.": "Lịch bón và ngừng bón phải theo quy trình của cây, không suy từ hướng dẫn về mưa.",
+    "Nguồn Bắc Carolina mô tả khả năng chịu nóng thay đổi theo giống, độ ẩm và nhiệt độ ban đêm; không dùng khoảng sinh trưởng này làm giới hạn chịu nóng.": "Khả năng chịu nóng còn tùy giống, nước và nhiệt độ ban đêm; khoảng sinh trưởng không phải giới hạn chịu nóng.",
+    "Nguồn bàn ảnh hưởng bất lợi khi nhiệt độ cao kéo dài, không nêu số giờ để tự xác nhận điều kiện này.": "Nguồn nói đến nóng kéo dài nhưng không quy định số giờ; không tự đặt mốc thời gian.",
+    "Nguồn giải thích cơ chế chung, không cho ngưỡng mưa, tỷ lệ mất phân, liều hoặc thời gian tránh mưa.": "Nguồn giải thích mưa cuốn trôi phân, không cho liều, ngưỡng mưa hay thời gian tránh mưa.",
+    "Nguồn không cho ngưỡng gió số hoặc số giờ tránh mưa; dùng hướng dẫn của sản phẩm để kiểm cụ thể.": "Giới hạn gió và thời gian tránh mưa khi phun phải theo nhãn sản phẩm.",
+    "Quan sát đất, kiểm tra hệ thống tưới và xác nhận nhu cầu cây.": "Quan sát ruộng, cây và hệ thống tưới trước khi tưới bổ sung.",
+    "Rau đã đến độ thu; quan sát nước trên rau trước khi thu, không suy từ độ ẩm không khí.": "Chỉ thu khi rau đã đến độ thu và ráo nước; độ ẩm không khí không cho biết rau đã ráo.",
+    "Xác nhận cây và trạng thái nước tại ruộng.": "Xem cây và ruộng có thực sự cần nước trước khi tưới.",
+    "Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.": "Áp dụng khi đúng cây và cách canh tác; đối chiếu tình trạng ruộng.",
+    "Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.": "Áp dụng khi đúng giống và cách canh tác của quy trình; đối chiếu điều kiện ruộng.",
+    "phương tiện tưới và tình trạng lá.": "Kiểm tra phương tiện tưới và tình trạng lá.",
+    "rễ và sâu bệnh thực tế.": "Kiểm tra rễ và sâu bệnh thực tế.",
+    "Áp dụng cho gieo hạt trên luống trồng cạn; không dùng cho cấy cây con hoặc rau muống nước.": "Dùng cho gieo hạt trên luống cạn, không áp cho cấy cây con hoặc rau muống nước.",
+    "Áp dụng cho rau trồng cạn lấy lá; hướng dẫn thao tác không thay lịch hoặc liều của quy trình đang áp dụng.": "Dùng cho rau cạn lấy lá; lịch và liều vẫn theo quy trình đang dùng.",
+    "Áp dụng cho rau trồng cạn lấy lá; việc chuẩn bị thoát nước không xác nhận ruộng đang ngập.": "Dùng cho rau cạn lấy lá; chuẩn bị thoát nước khác với xác nhận ruộng đang ngập.",
+    "Áp dụng khi cây thực sự thiếu nước hoặc héo do thiếu nước; không tự coi mọi trường hợp héo là thiếu nước.": "Chỉ áp dụng khi cây thực sự thiếu nước; cây héo còn có thể do nguyên nhân khác.",
+    "Áp dụng khi đối chiếu cây con ươm để cấy theo mốc 20–25 ngày sau gieo của cùng quy trình.": "Dùng cho cây con ươm để cấy ở 20–25 ngày sau gieo theo cùng quy trình.",
+    "Đã xác nhận độ thu hoạch, yêu cầu an toàn và ngày cách ly nếu có dùng đầu vào.": "Chỉ thu khi cây đến độ thu, bảo đảm an toàn và đã đủ thời gian cách ly nếu có dùng thuốc.",
+    "Đối chiếu áp dụng từ ĐBSCL sang vùng nghiên cứu; đất chỉ là lưu ý, không yêu cầu đo.": "Đối chiếu điều kiện địa phương khi áp dụng hướng dẫn ĐBSCL; không cần nhập số đo đất.",
+    "Bài có cả ngò lấy lá và lấy hạt; không chuyển lịch bón, mốc 90 ngày hay liều thuốc, vôi trong bài thành khuyến cáo cho ngò ăn lá.": "Với ngò lấy lá, không áp lịch, liều và thời điểm thu hạt của phần hướng dẫn ngò lấy hạt.",
+    "Bảng là lịch rau ăn lá chung, chưa đủ căn cứ để áp liều cho riêng xà lách.": "Lịch này dùng chung cho rau ăn lá, chưa xác định liều riêng cho xà lách.",
+    "Chưa được kiểm chứng độc lập tại Bình Định/Gia Lai.": "Nguồn tham khảo chưa được kiểm chứng riêng tại Bình Định/Gia Lai.",
+    "Cách gieo không xác nhận mọi khung thời tiết đều phù hợp; không suy đất đủ ẩm từ dự báo.": "Cách gieo không bảo đảm mọi thời tiết đều phù hợp; cần xem ruộng thực tế.",
+    "Câu này không cung cấp tuổi thu hoạch hoặc thời gian cách ly; không dùng dự báo để tự xác nhận sẵn sàng thu.": "Tuổi thu và thời gian cách ly cần kiểm tra riêng trước khi thu.",
+    "Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp dụng.": "Đối chiếu giống, ruộng và quy trình tại địa phương trước khi áp dụng.",
+    "Do not infer field condition, disease or fertilizer/water amount from forecast.": "Quan sát ruộng để quyết định; dự báo không xác định bệnh hay lượng phân, nước cần dùng.",
+    "Dự báo tại từng giờ không xác nhận cây đã lên ngồng; không suy giai đoạn sinh trưởng hay độ ẩm đất.": "Đây là nguy cơ lên ngồng khi nóng, chưa xác nhận cây đã lên ngồng.",
+    "Hướng dẫn tham chiếu; không thay nhãn sản phẩm hoặc quy trình canh tác tại ruộng.": "Dùng để tham khảo; thực hiện theo nhãn sản phẩm và quy trình đang dùng.",
+    "Khoảng 8–10 ngày tính từ lần thúc thứ nhất, không phải DAS/DAT; không bón khi thiếu nhật ký, không suy nồng độ pha.": "Mốc 8–10 ngày tính từ lần bón thúc đầu, không tính từ gieo hay cấy; đối chiếu nhật ký, không tự pha liều.",
+    "Khoảng môi trường là mô tả chung của nguồn, không được gán thành khoảng tối ưu riêng theo tuổi.": "Khoảng môi trường này dùng chung cho cây, không phải khoảng riêng theo tuổi.",
+    "Khoảng môi trường áp dụng chung cho cây trong quy trình, không phải ngưỡng tối ưu riêng cho cây con.": "Khoảng môi trường này dùng chung cho cây, không phải khoảng riêng cho cây con.",
+    "Không biến hướng dẫn tưới nhẹ thành liều nước hoặc lịch phun sương tự động; cần cân nhắc tình trạng lá ướt và bệnh tại ruộng.": "Tưới nhẹ không có nghĩa phải tưới theo lịch cố định; chú ý lá ướt và bệnh tại ruộng.",
+    "Không cấm mọi cách tưới gốc hoặc áp dụng cho thuốc cần nước để hoạt hóa; phải theo nhãn sản phẩm.": "Lưu ý rửa trôi không cấm mọi cách tưới gốc; thuốc cần nước để hoạt hóa vẫn phải theo nhãn.",
+    "Không dùng liều hoặc thuốc trong bài năm 2019 khi chưa được thẩm định.": "Không áp liều hoặc thuốc trong bài năm 2019 khi chưa được thẩm định.",
+    "Không nhập lịch phun cố định, cách pha chung hoặc liều từ hướng dẫn chung.": "Lịch phun, cách pha và liều phải theo đúng sản phẩm.",
+    "Không suy 17–20 DAS là một giai đoạn sinh trưởng; không suy hình thái cây 20 DAS.": "17–20 ngày sau gieo là mốc bón trong nguồn, không phải tên giai đoạn hay mô tả hình thái cây.",
+    "Không suy liều lượng hoặc hiện trạng ruộng chỉ từ dự báo thời tiết.": "Quan sát ruộng để quyết định; dự báo không xác định bệnh hay lượng phân, nước cần dùng.",
+    "Không suy lượng tưới từ số độ vượt khoảng nhiệt; không dùng hướng dẫn chung để đặt lịch tưới cố định cho từng cây.": "Số độ vượt khoảng phù hợp không cho biết lượng nước cần tưới; không tự đặt lịch tưới cố định.",
+    "Không suy mức gây hại, độ ẩm đất, liều tưới hoặc quyền phun/bón từ phép so này.": "Chênh lệch với khoảng phù hợp chưa xác nhận cây bị hại, ruộng thiếu nước hoặc đủ điều kiện phun, bón.",
+    "Không suy ngưỡng gây hại, liều nước, ẩm đất hoặc quyền phun/bón từ phép so.": "Chênh lệch với khoảng phù hợp chưa xác nhận cây bị hại, ruộng thiếu nước hoặc đủ điều kiện phun, bón.",
+    "Không suy nhu cầu nước, liều hoặc tình trạng ngoài ruộng chỉ từ phép so.": "Phép so này không xác định nhu cầu nước, liều hoặc tình trạng ruộng.",
+    "Không suy ruộng sẽ úng, thời gian mưa liên tục, lượng tưới hoặc số giờ phải hoãn gieo chỉ từ lượng mưa dự báo.": "Lượng mưa dự báo không xác nhận ruộng bị úng, mưa liên tục hoặc số giờ cần hoãn gieo.",
+    "Không suy tuổi thu hoạch hoặc ngưỡng độ ẩm từ hướng dẫn bảo quản này.": "Hướng dẫn bảo quản này không quy định tuổi thu hoặc ngưỡng độ ẩm để thu.",
+    "Không suy đất thiếu ẩm hoặc lượng tưới từ dự báo; không dùng lá nhỏ như chẩn đoán duy nhất.": "Quan sát ruộng và cây để biết nhu cầu nước; lá nhỏ không đủ để kết luận thiếu nước.",
+    "Không suy độ ẩm đất, chẩn đoán sâu bệnh, số lần tưới hoặc liều từ dự báo.": "Quan sát ruộng để quyết định; dự báo không xác định bệnh hay lượng phân, nước cần dùng.",
+    "Không tự tạo ngưỡng, liều hoặc khẳng định chắc chắn phù hợp.": "Theo đúng quy trình và sản phẩm; hướng dẫn chung không xác nhận mọi điều kiện đều phù hợp.",
+    "Không tự đặt ngưỡng sâu bệnh, liều, thời gian cách ly hoặc số giờ tránh mưa cho một sản phẩm.": "Ngưỡng phòng trừ, liều, thời gian cách ly và tránh mưa phải theo đúng sản phẩm, hướng dẫn chuyên môn.",
+    "Không tự đặt số giờ chờ hoặc khuyến cáo phun lại.": "Khoảng chờ và việc có cần phun lại phải theo đúng nhãn thuốc.",
+    "Không ấn định lượng tưới chỉ từ forecast.": "Dự báo không đủ để ấn định lượng nước tưới.",
+    "Mưa dự báo không xác nhận ruộng đã ngập; chỉ vào ruộng khi an toàn.": "Chỉ tiêu khi thực tế cần thoát nước; chỉ vào ruộng khi an toàn.",
+    "Mốc 80°F nói về xu hướng lên ngồng khi nóng, không phải ngưỡng gây hại, mức nắng gắt hoặc tỷ lệ lưới che.": "80°F là mốc tham khảo về lên ngồng, không phải ngưỡng gây hại, nắng gắt hay tỷ lệ che lưới.",
+    "Mốc đủ điều kiện cân nhắc cấy không xác định toàn bộ stage SEEDLING; không thay thế quy trình khác bằng cách lấy trung bình số lá.": "Tuổi cấy này không xác định toàn bộ giai đoạn cây con; không trộn số lá giữa các quy trình.",
+    "Nguồn cơ chế tham khảo, không xác nhận sản phẩm được phép dùng tại Việt Nam.": "Nguồn giải thích cơ chế, chưa xác nhận sản phẩm được phép dùng tại Việt Nam.",
+    "Nguồn tham khảo ngoài khu vực nghiên cứu; chưa có kiểm chứng nông học độc lập tại ruộng.": "Nguồn tham khảo ngoài khu vực nghiên cứu, chưa được kiểm chứng riêng tại ruộng.",
+    "Source observation only; cultivar and local transfer require review; not a stage interval.": "Đối chiếu giống và điều kiện địa phương; thông tin này không xác định khoảng tuổi của giai đoạn."
+  },
+  "audit_only_scope": {
+    "Khoảng môi trường là mô tả chung của nguồn, không được gán thành khoảng tối ưu riêng theo tuổi.": "General versus age-specific reference is already represented by typed comparison scope.",
+    "Khoảng môi trường áp dụng chung cho cây trong quy trình, không phải ngưỡng tối ưu riêng cho cây con.": "General versus seedling reference is already represented by typed comparison scope.",
+    "Không suy 17–20 DAS là một giai đoạn sinh trưởng; không suy hình thái cây 20 DAS.": "Management milestone is not a stage label; this constrains the stage resolver.",
+    "Không suy mức gây hại, độ ẩm đất, liều tưới hoặc quyền phun/bón từ phép so này.": "Numeric difference alone never authorizes an action; enforced by candidate conditions.",
+    "Không suy ngưỡng gây hại, liều nước, ẩm đất hoặc quyền phun/bón từ phép so.": "Numeric difference alone never authorizes an action; enforced by candidate conditions.",
+    "Không suy ruộng sẽ úng, thời gian mưa liên tục, lượng tưới hoặc số giờ phải hoãn gieo chỉ từ lượng mưa dự báo.": "Aggregation does not establish continuous rain or flooding; the planner must not infer these.",
+    "Không suy tuổi thu hoạch hoặc ngưỡng độ ẩm từ hướng dẫn bảo quản này.": "Preservation source does not define harvest age; harvest age is sourced separately.",
+    "Không tự tạo ngưỡng, liều hoặc khẳng định chắc chắn phù hợp.": "No invented thresholds or doses is a generator constraint, not a farm operation.",
+    "Mốc đủ điều kiện cân nhắc cấy không xác định toàn bộ stage SEEDLING; không thay thế quy trình khác bằng cách lấy trung bình số lá.": "Stage extent and mixing source protocols are resolver constraints."
+  },
+  "scope_coverage_phrases": {
+    "Chỉ áp dụng cho phun phân bón lá; chọn đúng loại cho cây và theo hướng dẫn sản phẩm.": [
+      [
+        "Chọn phân bón lá đúng cây và dùng theo hướng dẫn trên bao bì."
+      ]
+    ],
+    "Chỉ áp dụng cho thuốc bảo vệ thực vật; phải xác định đối tượng gây hại và nhu cầu phòng trừ thực tế.": [
+      [
+        "Trước khi phun thuốc, kiểm tra sâu bệnh thực tế và chỉ phun khi cần phòng trừ; thời tiết thuận lợi chưa phải lý do để phun."
+      ]
+    ],
+    "Chỉ áp dụng khi nước tưới làm ướt bề mặt cây vừa được phun thuốc.": [
+      [
+        "Nếu tưới làm ướt bề mặt cây vừa phun, nước có thể làm loãng hoặc rửa trôi thuốc."
+      ]
+    ],
+    "Không suy ngày thu thực tế từ một khoảng tuổi chung.": [
+      [
+        "Nếu cây thực tế đã đến độ thu",
+        "nếu cây thực tế đã đến độ thu"
+      ]
+    ],
+    "Kiểm tra nhu cầu nước thực tế": [
+      [
+        "Khi cây thiếu nước, nên tưới bổ sung",
+        "khi cây cần nước",
+        "Khi ruộng thực sự cần tưới"
+      ]
+    ],
+    "Nguồn không cho ngưỡng gió số hoặc số giờ tránh mưa; dùng hướng dẫn của sản phẩm để kiểm cụ thể.": [
+      [
+        "Khi phun, kiểm tra gió tại ruộng và hướng dẫn trên nhãn của đúng sản phẩm."
+      ],
+      [
+        "nếu nhãn sản phẩm cho phép khoảng"
+      ]
+    ],
+    "Rau đã đến độ thu; quan sát nước trên rau trước khi thu, không suy từ độ ẩm không khí.": [
+      [
+        "Khi đã đến độ thu, chọn lúc rau ráo nước; hạn chế thu khi đang mưa hoặc vừa mưa"
+      ]
+    ],
+    "Xác nhận cây và trạng thái nước tại ruộng.": [
+      [
+        "Khi cây thiếu nước, nên tưới bổ sung",
+        "khi cây cần nước",
+        "Khi ruộng thực sự cần tưới"
+      ]
+    ],
+    "phương tiện tưới và tình trạng lá.": [
+      [
+        "kiểm tra phương pháp tưới và lực nước để tránh làm dập lá",
+        "kiểm tra phương tiện tưới và tình trạng lá"
+      ]
+    ],
+    "rễ và sâu bệnh thực tế.": [
+      [
+        "Kiểm tra số lá thật, bộ rễ và sức khỏe cây con"
+      ]
+    ],
+    "Áp dụng khi cây thực sự thiếu nước hoặc héo do thiếu nước; không tự coi mọi trường hợp héo là thiếu nước.": [
+      [
+        "nếu cây đang héo do thiếu nước thì tưới kịp thời"
+      ]
+    ],
+    "Dự báo tại từng giờ không xác nhận cây đã lên ngồng; không suy giai đoạn sinh trưởng hay độ ẩm đất.": [
+      [
+        "để hạn chế lên ngồng sớm"
+      ]
+    ],
+    "Hướng dẫn tham chiếu; không thay nhãn sản phẩm hoặc quy trình canh tác tại ruộng.": [
+      [
+        "đồng thời đáp ứng các điều kiện khác trên nhãn."
+      ]
+    ],
+    "Không nhập lịch phun cố định, cách pha chung hoặc liều từ hướng dẫn chung.": [
+      [
+        "Chọn phân bón lá đúng cây và dùng theo hướng dẫn trên bao bì."
+      ]
+    ],
+    "Không tự đặt số giờ chờ hoặc khuyến cáo phun lại.": [
+      [
+        "đối chiếu khoảng chờ trên nhãn của đúng thuốc trước khi ghép hai việc."
+      ]
+    ]
+  },
+  "action_presentations": [
+    {
+      "quote_sha256": "15db3312f9cba46bd83f199d2f0aa816d6e306a956433b406118a7be265a44bb",
+      "url": "https://extension.oregonstate.edu/news/how-grow-cilantro-leaves-or-coriander-seeds",
+      "original_action": "cool or semi-shaded position when leafy harvest is the goal",
+      "display_vi": "Nếu trồng ngò để lấy lá, nguồn gợi ý nơi mát hoặc có bóng râm một phần vào mùa nóng."
+    }
+  ]
+}

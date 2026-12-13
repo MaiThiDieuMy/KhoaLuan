@@ -1,0 +1,712 @@
+{
+  "schema_version": "agro-canonical-coverage-v2",
+  "authority": "AGENT_SCHEMA_RECONCILIATION_NOT_HUMAN_LOCAL_APPROVAL",
+  "input_sha256": {
+    "sources.parquet": "50981e4c27909115253b6e9680c38213299ae91cd9d231e217a6b94107ca89a8",
+    "source_versions.parquet": "cdc0e97f4ece6cf84582a3a54c3c77803be85e119d68208e7671e2e608c3976b",
+    "sections.parquet": "c380138789aa11e80d76f5ae0c1c6c4127bb058e6436cec23049a6c264d36b6a",
+    "evidence.parquet": "0fc40190989dcc070e2c7cbb7d3750351a5a61f8072ce79092ce7a49d0b12337",
+    "facts.parquet": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+    "fact_semantic_mappings.parquet": "186200a19f3c11b84529cc342fcd7384be90743eea847c50ac4db4e57670df16"
+  },
+  "related_variable_families": {
+    "growth_stage": {
+      "variables": [
+        "growth_stage",
+        "germination_days",
+        "true_leaf_days",
+        "harvest_age",
+        "sowing_age",
+        "transplant_age",
+        "reported_crop_duration",
+        "development_duration",
+        "indicative_total_duration",
+        "initial_duration",
+        "mid_season_duration",
+        "late_season_duration",
+        "leaf_serration_days",
+        "reference_et_stage_durations",
+        "reference_et_phase_durations",
+        "plant_age_caption",
+        "transplant_leaf_criterion",
+        "seedling_quality_leaf_criterion",
+        "thinning_leaf_criterion",
+        "first_harvest_reference",
+        "regrowth_harvest_interval_reference",
+        "leaf_harvest_after_one_month_reference",
+        "harvest_age_origin_unspecified_reference",
+        "transplant_age_reference_weeks",
+        "bibb_cupping_harvest_criterion_reference",
+        "romaine_overlapping_head_harvest_criterion_reference",
+        "cultivar_ferny_leaf_morphology_reference",
+        "source_bbch_morphology_criterion_reference",
+        "reported_crop_maturity_weeks",
+        "final_harvest_duration_reported",
+        "generic_seedling_leaf_number_transfer_reference",
+        "mustard_two_leaf_based_thinning_events_reference",
+        "direct_seeded_mustard_cover_transition_reference",
+        "mustard_leaf_height_management_criterion_reference",
+        "cotyledon_sprout_cycle_reference"
+      ],
+      "search_terms": "phenology growth stage age basis morphology",
+      "semantics": "Screening alternatives only; not variable/organ/unit/stage equivalence or coverage fulfillment"
+    },
+    "leaf_count": {
+      "variables": [
+        "leaf_count",
+        "unfolded_leaf_count",
+        "main_stem_leaf_count",
+        "node_count",
+        "transplant_leaf_criterion",
+        "seedling_quality_leaf_criterion",
+        "thinning_leaf_criterion",
+        "source_bbch_morphology_criterion_reference",
+        "generic_seedling_leaf_number_transfer_reference",
+        "mustard_two_leaf_based_thinning_events_reference",
+        "mustard_leaf_height_management_criterion_reference"
+      ],
+      "search_terms": "true leaf count plant age sowing transplant observations",
+      "semantics": "Screening alternatives only; not variable/organ/unit/stage equivalence or coverage fulfillment"
+    },
+    "harvest_age": {
+      "variables": [
+        "harvest_age",
+        "reported_crop_duration",
+        "first_harvest_reference",
+        "wet_first_harvest_reference",
+        "regrowth_harvest_interval_reference",
+        "ratoon_cut_interval_reference",
+        "plant_age_caption",
+        "leaf_harvest_after_one_month_reference",
+        "harvest_age_origin_unspecified_reference",
+        "head_lettuce_harvest_sowing_reference",
+        "head_lettuce_harvest_transplant_reference",
+        "maturity_duration_origin_unspecified_reference",
+        "leaf_harvest_duration_origin_unspecified_reference",
+        "cultivar_leaf_harvest_sowing_reference",
+        "mixed_salad_greens_regrowth_reference",
+        "reported_crop_maturity_weeks",
+        "final_harvest_duration_reported",
+        "headed_harvest_months_sowing_reference",
+        "headed_harvest_after_planting_reference",
+        "bunching_harvest_sowing_reference",
+        "cultivar_mayur_leaf_harvest_reference",
+        "cultivar_laguna_harvest_heat_bolting_reference",
+        "cultivar_suehlihung_transplant_harvest_reference",
+        "green_sprout_harvest_sowing_reference"
+      ],
+      "search_terms": "leaf harvest age sowing transplant maturity",
+      "semantics": "Screening alternatives only; not variable/organ/unit/stage equivalence or coverage fulfillment"
+    },
+    "air_temperature": {
+      "variables": [
+        "air_temperature",
+        "day_night_temperature",
+        "germination_temperature",
+        "germination_temperature_reference",
+        "temperature_reference_group",
+        "incubation_temperature",
+        "temperature_compartment_unspecified",
+        "hot_weather_bolting_hard_freeze_reference",
+        "light_frost_heavy_freeze_protection_reference",
+        "heat_daylength_bolting_reference",
+        "slow_bolting_not_heat_daylength_immunity_reference",
+        "broad_annual_climate_envelope_reference",
+        "source_day_night_temperature_reference",
+        "headed_type_heat_head_formation_reference",
+        "reported_2018_monthly_temperature_context",
+        "closed_net_house_temperature_increment_reference"
+      ],
+      "search_terms": "air temperature field response exposure duration",
+      "semantics": "Screening alternatives only; not variable/organ/unit/stage equivalence or coverage fulfillment"
+    },
+    "air_relative_humidity": {
+      "variables": [
+        "air_relative_humidity",
+        "moisture_unspecified",
+        "source_field_moisture",
+        "leaf_wetness_reduction_not_epidemic_prevention_reference"
+      ],
+      "search_terms": "air relative humidity field crop response",
+      "semantics": "Screening alternatives only; not variable/organ/unit/stage equivalence or coverage fulfillment"
+    },
+    "vpd": {
+      "variables": [
+        "vpd",
+        "vpd_amplitude",
+        "vpd_phase_durations",
+        "conceptual_vpd_temperature_transpiration_reference"
+      ],
+      "search_terms": "vapor pressure deficit crop response field validation",
+      "semantics": "Screening alternatives only; not variable/organ/unit/stage equivalence or coverage fulfillment"
+    },
+    "radiation": {
+      "variables": [
+        "radiation",
+        "ppfd",
+        "dli",
+        "photoperiod",
+        "solar_radiation",
+        "light_reference",
+        "general_crop_shade_net_reference",
+        "lettuce_partial_shade_direct_sun_reference",
+        "summer_shade_heat_caution_reference",
+        "greenhouse_light_heat_difference_reference",
+        "sprout_house_illuminance_reference"
+      ],
+      "search_terms": "solar radiation PPFD DLI photoperiod response",
+      "semantics": "Screening alternatives only; not variable/organ/unit/stage equivalence or coverage fulfillment"
+    },
+    "heavy_rainfall": {
+      "variables": [
+        "heavy_rainfall",
+        "young_plant_flooding_caution",
+        "rainy_season_bed_height",
+        "raised_bed_height",
+        "wet_cultivation_water_depth",
+        "rain_drainage_caution_reference",
+        "storm_due_harvest_protection_reference",
+        "post_flood_drainage_reference",
+        "broad_annual_climate_envelope_reference",
+        "mustard_wet_weather_drainage_reference",
+        "low_tunnel_heat_rain_protection_reference",
+        "hydroponic_rain_dilution_shelter_reference",
+        "reported_2018_total_rainfall_context"
+      ],
+      "search_terms": "heavy rainfall drainage flooding duration crop response",
+      "semantics": "Screening alternatives only; not variable/organ/unit/stage equivalence or coverage fulfillment"
+    },
+    "wind": {
+      "variables": [
+        "wind",
+        "moist_period_wind_spore_dispersal_reference",
+        "open_roof_storm_wind_pest_limit_reference",
+        "open_sided_net_rain_wind_insect_limit_reference",
+        "flowering_hot_dry_wind_flower_loss_reference",
+        "wind_cross_pollination_reference"
+      ],
+      "search_terms": "wind exposure crop response protection field",
+      "semantics": "Related references include spore dispersal and shelter exposure,not measured crop mechanical wind tolerance or numeric wind threshold. Neither exact coverage nor local applicability follows."
+    },
+    "kc_etc": {
+      "variables": [
+        "kc_etc",
+        "kc",
+        "crop_evapotranspiration",
+        "cycle_water_volume_as_reported",
+        "reference_et_stage_durations",
+        "reference_et_phase_durations",
+        "water_requirement",
+        "source_evapotranspiration_development_reference"
+      ],
+      "search_terms": "crop coefficient Kc crop evapotranspiration ETc growth phases leaf production",
+      "semantics": "Related ETreferences without identified method/referenceclimate are not calibratedKc/ETc or irrigation amounts; no exactcoverage from a generic ETdevelopment range."
+    },
+    "care_practice": {
+      "variables": [
+        "care_practice",
+        "irrigation",
+        "shading",
+        "nutrition",
+        "ipm",
+        "harvest_practice",
+        "regrowth",
+        "plant_spacing",
+        "raised_bed_width",
+        "raised_bed_height",
+        "rainy_season_bed_height",
+        "plant_density",
+        "thinning_leaf_criterion",
+        "protective_cover_vent_gap",
+        "pest_disease",
+        "rain_drainage_caution_reference",
+        "general_crop_shade_net_reference",
+        "post_flood_drainage_reference",
+        "spacing_density_unresolved_reference",
+        "storm_due_harvest_protection_reference",
+        "morning_leaf_drying_care_reference",
+        "summer_shade_heat_caution_reference",
+        "row_cover_growth_pest_protection_reference",
+        "leaf_wetness_reduction_not_epidemic_prevention_reference",
+        "race_dynamic_resistant_cultivar_limit_reference",
+        "low_tunnel_heat_rain_protection_reference",
+        "open_roof_storm_wind_pest_limit_reference",
+        "closed_net_house_temperature_increment_reference",
+        "hydroponic_rain_dilution_shelter_reference",
+        "nursery_shade_gradual_acclimation_reference",
+        "mustard_hot_rain_shading_reference",
+        "mustard_wet_weather_drainage_reference",
+        "mustard_senescent_diseased_leaf_removal_reference",
+        "mustard_unrelated_crop_rotation_reference",
+        "direct_seeded_mustard_cover_transition_reference"
+      ],
+      "search_terms": "cultivation care conditional weather guidance leaf production",
+      "semantics": "Screening alternatives only; not variable/organ/unit/stage equivalence or coverage fulfillment"
+    },
+    "harvest_practice": {
+      "variables": [
+        "harvest_practice",
+        "harvest_age",
+        "cutting_height",
+        "cutting_frequency",
+        "first_harvest_reference",
+        "wet_first_harvest_reference",
+        "ratoon_cut_interval_reference",
+        "regrowth_harvest_interval_reference",
+        "retained_stem_nodes_reference",
+        "regrowth",
+        "storm_due_harvest_protection_reference",
+        "harvest_age_origin_unspecified_reference",
+        "baby_leaf_length_harvest_reference",
+        "outer_leaf_harvest_central_growth_reference",
+        "bibb_cupping_harvest_criterion_reference",
+        "romaine_overlapping_head_harvest_criterion_reference",
+        "leaf_height_prebolting_harvest_reference",
+        "weekly_leaf_cut_reference",
+        "harvest_weather_handling_reference",
+        "mustard_harvest_leaf_handling_reference",
+        "aquatic_shoot_cutting_reference",
+        "postharvest_wilting_moisture_wind_caution_reference"
+      ],
+      "search_terms": "leaf harvest criteria cutting practice regrowth",
+      "semantics": "Screening alternatives only; not variable/organ/unit/stage equivalence or coverage fulfillment"
+    },
+    "regrowth": {
+      "variables": [
+        "regrowth",
+        "regrowth_harvest_interval_reference",
+        "ratoon_cut_interval_reference",
+        "plant_regrowth_fraction",
+        "cutting_height",
+        "cutting_frequency",
+        "retained_stem_nodes_reference",
+        "vine_emergence_after_10_cuttings",
+        "cumulative_harvest_fresh_yield",
+        "conditional_second_cut_regrowth_reference",
+        "mixed_salad_greens_regrowth_reference",
+        "cultivar_multiple_harvest_reference",
+        "weekly_leaf_cut_reference"
+      ],
+      "search_terms": "regrowth ratoon leaf harvest cutting node age observations",
+      "semantics": "Screening alternatives only; not variable/organ/unit/stage equivalence or coverage fulfillment"
+    },
+    "fresh_biomass": {
+      "variables": [
+        "fresh_biomass",
+        "biomass_yield_unspecified",
+        "biomass_ten_plant_sample",
+        "herbage_yield",
+        "reported_leaf_yield_per_hectare",
+        "shoot_fresh_weight",
+        "leaf_fresh_weight",
+        "whole_plant_fresh_weight",
+        "fresh_weight"
+      ],
+      "search_terms": "sampled plant fresh biomass organ mass dry basis harvested leaf yield plot area",
+      "semantics": "Screening links only. Area/plot harvested yield is not plant fresh biomass; ten-plant pooled mass is not individual plant mass; unspecified fresh/dry basis remains unspecified. No stage/type/unit equivalence or inferred conversion."
+    }
+  },
+  "source_context_reviews": [
+    {
+      "source_id": "source-4f9b52c773fddd2fe2ddf855",
+      "context_sha256": "a86f644c376f695ff93fe51e73826918591df03737a7c9a9a19d3339c5507c7d",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for S09. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-d0e50be514b3d0d713920c07",
+      "context_sha256": "9c62f191f0685a811659087b85a3e6544b0a79a22b610e35685e9462a90cc275",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing explicit full-original priority review HISTORICAL_WATER_SPINACH_FULL_ORIGINAL_REVIEW_RIGHTS_HELD. Rights/local transfer remain held; no human approval inferred."
+    },
+    {
+      "source_id": "source-4aa0e57c9721b5d90868302c",
+      "context_sha256": "3a461f95fdd94c10dadd8e1329865adaeadff0eee752e92271c3a115e054329d",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for S07. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-f9c9584ad299c7fb741275f9",
+      "context_sha256": "f9b92b8edfaf72c53a65950213b9fdaba2437249c42cda98c955fcc3d0db188c",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for S20. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-62a99418e888d49d1f144d40",
+      "context_sha256": "f8b03f5c1f2fe71db43992c6d16b488bb597192bb20e4f27dec1d00fdb8252f2",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for S01. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-5e55e8a256408f264c042ede",
+      "context_sha256": "399103c810ffd31b7316381b290fe61576eb5b5f53f04f0244c1ba1e88be0d3a",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for S04. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-bffab176703c1b08ca601644",
+      "context_sha256": "bbe37de460b1e09e39c74f51a41ef67b4df983a431b011a8e5e94beeda0b349c",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for N02. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-5a2dcea98e9b362b0fd81a69",
+      "context_sha256": "c7bd1530158c6105d27ece289a6b6922ccd1c6bf3e693d1c690f27398120114b",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for N03. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-354787ca2b1d894919452154",
+      "context_sha256": "d4d153f01630db24d504ed0c6e827fa609d50698972a53f4e93e0d788fe7c774",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for N04. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-fc7482e6de01e6d5d009214e",
+      "context_sha256": "f132011a7f15169917a5a911d32d5267dc9d3967866885b9b73de814f49d8024",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition PRIMARY_PRIORITY_REVIEW_COMPLETE_SUPPLEMENT_ACCESS_HOLD for P01. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-930b7c6a6270cafdaae1f905",
+      "context_sha256": "d893b3fa07428b2cb05f0c01e1462d3120b9ab9853549d2de8f387d15ed44199",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for P03. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-ba49bc3ddead15ab95601eb2",
+      "context_sha256": "c9f6792065b4c81e41df1e16c518d4fdf13f49b0bdc601bf0202fbebfc91b899",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for P04. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-5e4d3e2c4c19cc2c97e4a65c",
+      "context_sha256": "70643915e4784870675142b84c6142c72e88f008df0fb06655d25eefee857b8a",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for P05. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-b9ec7dd8870ff48ee4085bb3",
+      "context_sha256": "868af942c7ccb00c0bfabb027f523a6395f8efe1585bbefdbeab9d15bbe98092",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for P07. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-3f234da0067b147a34b0ab55",
+      "context_sha256": "53a27ca88901333e33edd4e34ecd83e57da0c4059d50f77b596905e7397d47a1",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for P08. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-efbab0c9eca451d561b02fe4",
+      "context_sha256": "c5aac7470b42058913ac4d3f25361fa94958de6bcb2bc8db0b6a3288eb00d1df",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for P09. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-d9a940950321341f41e5f71e",
+      "context_sha256": "caca095800390e08dd7d9e70c17d32439baa4dceb49c2f29c00b32836ed1d6b7",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for P10. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-871b096fc67fc00a8ae0b40e",
+      "context_sha256": "ba14ca3604d5532774ad4e3d1844854c84da48e1477266c5a6d702e8f3353c96",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for P11. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-21d3eecfb47dcb79236cf565",
+      "context_sha256": "8dc07d1af5c57cda5e6c6094d930971c5e94890db34b2ed4516d09f35a80daf1",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for P12. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-cc7680071b2b27c6d637a5b2",
+      "context_sha256": "50ddae939975d08a8a4709f7f3fec9a8101ee5336c7a0d08dfc1839293c5cc6e",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for P13. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-4ec6a61c7066b74dcb2eb494",
+      "context_sha256": "1762188f80ae1cacd4daf54355cd8a7a818844dd7dc2dfce5dd207d4baa32795",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for S02. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-11b63f35d6e045311f94084a",
+      "context_sha256": "93997bb99aba4a4cd334c56618a6a2c0bfc9c0b67d5f2aaef934b15d1d64ad30",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for S08. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-620b20744967c91176e7f794",
+      "context_sha256": "b02fe1e66ac46c9a3f76c25d52edbbc1795f93b0a537b425e4401ed25b167ed1",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for S14. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-74d7d05cb1fd2fa18298bcdc",
+      "context_sha256": "2c26734839397fb08458aa8f759e697b2cc1409b60a38446e301024c6ff10f4b",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for S16. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-07615516e757789f841a93f2",
+      "context_sha256": "adaa68fb2c7e505bf5b1d307726e05726f410dd369e581e1bd36242c6a5fd28e",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing checksum-bound priority_scope_review disposition COMPLETE_WITHIN_PRIORITY_SCOPE_WITH_SOURCE_LIMITATIONS for S17. Retain all source/asset/rights/local-transfer limitations; not a new human review."
+    },
+    {
+      "source_id": "source-74a830bd94f01ce32815f9b3",
+      "context_sha256": "6dee3ef1396a4db1930d23984709e31c7e695f6d10d6730cfb4607f78115b731",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reuse existing explicit full-original priority review FAO_CH3_FULL_ORIGINAL_REFERENCE_CONTEXT_REVIEWED_RIGHTS_HELD. Rights/local transfer remain held; no human approval inferred."
+    },
+    {
+      "source_id": "source-0e0f5f3f13dfb49749bee84c",
+      "context_sha256": "3db955483106de0c68e70f77e8c150e6b3eba1fd61bd7e2bb4c9ce8103efa2ca",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all35 original parts, including author Nguyen Bao Ve/CTU, cultivation table and harvest/storage text. Leaf harvest is more than1month after sowing;80-90/~90days and2/3brown fruits refer to seed production. No fixed30day leaf threshold inferred from a calendar month. Ngo Chi/Ngo Bui are source-described groups; not independently measured cultivar trials. Hot-dry flowering wind, season/yield and preharvest drying/storage humidity concern seed production, not leaf warning thresholds. Nursery/irrigation frequencies are conditional source instructions, not local watering schedules;6cm is a management marker without age. Fertilizer table, soil properties and historical chemical names/doses not product inputs or legality claims. Keep only explicit source-reference leaf harvest and drainage caveats; no reuse rights/local calibration assumed."
+    },
+    {
+      "source_id": "source-95046f62b795ec5ff81310be",
+      "context_sha256": "eedd6f8d3b0403826dbf680fbeb708684027e8af4d7a570b4856509350323f92",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all29 original parts.7-10DAS with1-2true leaves is a first-topdress observation, not a complete seedling stage.17-20DAS is a second fertilizer event, not morphology. Existing8 legacy assertions retained, no duplicate facts. Rainy-season cover/reduced watering is qualitative and needs actual crop/site verification. Title calls disease soft rot while body names Rhizoctonia/collar lesions/sclerotia; preserve source terminology without diagnosing pathogen or correcting ontology from guess. Seed soaking35-37C is water-treatment temperature, not air optimum. Fertilizer amounts/preharvest intervals, pesticide names/doses and historical prices are not validated current recommendations. No rainfall/wind/VPD threshold or local validation inferred."
+    },
+    {
+      "source_id": "source-06e411fffd3a6b8aa14b04f2",
+      "context_sha256": "f512c5b740b681e353f0313502320f646eb1b197cc2f9a28d0fd53f922b5d7e2",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all19 original parts. Rau muong(can) is upland, not aquatic;12-15days after first harvest is a repeat-harvest reference, not a whole regrowth-stage interval. Season statement is qualitative; source source-spelling1-2 bud nodes retained in existing care fact. Dry2-3days/no-water wording is source guidance, not current product soil input or irrigation schedule. Existing3 atomic facts retained without duplication. Fertilizer rates, pesticide names and legal status excluded; rau day and Malabar spinach sections are outside the five-crop scope. No new experiment, numeric weather threshold or local validation."
+    },
+    {
+      "source_id": "source-f9d7ba606e1b48fc497a8e27",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read original87parts; primaryarticle1-55 and5photo captions screened,remainingcontrols/relatedlinks/nav excluded. DaNang generalized vegetables/flowers/perennials,not Brassicajuncea trial.50-70percent is proposed shade-net guidance,not measuredPPFD attenuation or cultivar optimum;3-5C is claimed soil-temperature reduction,not air-temperature effect or productsoilinput. LowRH/evaporation qualitative,noVPD computed/no leafwater deficit inferred. Sourcewateringfrequency/nutrient/chemical instructions notlocal schedules, doses orverifiedlegality. Existingmulchassertionretainedwithoutduplication;one independent literalshade-referenceadded. Posted2026-04-22/authorBuiDucHanh capturedinoriginal,notcurrentforecast;localGiaLaitransferandrightsheld.",
+      "context_sha256": "b12f67c58358e80fdb3ca6081261929e999bef00a59002664952cd210fae681f"
+    },
+    {
+      "source_id": "source-a8370b7f3da94df0aed2df09",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read2025-09-23articlecrop/forestrysectorandphaseboundaries112-141;navigation/metadata andanimal/aquaculture sectors excluded fromfivecroppriorityscope. Ragasa/cap17/24-26Septemberand4storms/2landfalls are historicalnews,notcurrentWeatherorplantwindthresholds. Beforestorm: inspectstructuresandonlydue-for-harvestvegetables/nylonprotection;neverimmatureharvestbyforecastalone. Duringstorm:nofieldwork. Afterstorm:drain onlyalreadywaterloggedplots,notinferredfloodingfromforecast. Treepruning/forestrycrops/liming/fertilizer/animalchemicals notleafcropinstructions. Existingstructureinspectionassertion retained;newdueharvest/protectionandactualwaterloggingdrainagereferenceskeepconditions. No numericrain/windlimit,fieldexperiment,rightsgrantorlocalvalidation.",
+      "context_sha256": "570f1da4750951f6e4249088721dd9880ffb84b3ffdefd95367ddebe153edf95"
+    },
+    {
+      "source_id": "source-2a80ee8ed52be8d348c339ff",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read20originalpartsincludingfullsections1-6andfeedbackmetadata. Trongsourced30-40daysdoesnotidentifyDASversusDAT;retainliteralharvestreferencewithoutdaybasisbounds. Yield3000-4500kg/ha is extensionreferencewithoutreplication/cultivar/measurementcycle;notobservedexperiment.15-18cmspacingdoesnotspecifyrow/plantaxis,and7000-10000plants/sao lacksreportedarea;noautomatic360m2conversionordensityreconciliation. Rain-tolerantcultivar/coverguidance and actualdiseasedplant eveningwateringcaution retainedin3legacyassertions;dailywateringschedule notproductinput. Pesticidetradenames/pathogentreatmentclaimsnotlegalityorvalidateddiagnosis. No genericairRH/temperature/rainfallthreshold;sourceH ungYencontextnotlocalGiaLaicalibration.",
+      "context_sha256": "5754507502a9ce82a4d7d7c51ed86374fd5b47da52161400cfd46a8023ad3473"
+    },
+    {
+      "source_id": "source-9f0bfde1a9da1d266bf33c13",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all three original PDF pages and inspected all three source-bound renders. Section2 requires vegetables not yet due for harvest, observed flooding less than48hours, and plants still green/recoverable after recession. This is an extension decision category, not experimentally measured flood tolerance. Drainage/washing legacy assertions retained; rainfall forecasts alone cannot establish flooding. Source covers vegetables generally, not crop-specific replicated response. Food-sale/consumption after flooding is not validated by this source review. Chemical names/doses, soil amendments, irrigation pipe disinfection and calendar watering are retained only in the original source, excluded from runtime; no current legality or food safety approval. Section1 minimum15day drying and section3 minimum7day drying concern different management contexts. Footer identifies LamDong extension department; PDF metadata date is not assumed publication date. Rights and GiaLai field transfer remain unverified.",
+      "context_sha256": "430a2caa30730fd599548951bb9302f72c2d9105e461db61b409c8e60752d9a9"
+    },
+    {
+      "source_id": "source-dbaf2fb0528bcf73c4ced159",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read complete priority article physical pages17-18, inspected both original three-column page renders, and screened all28 pages for priority crop context. This is issue06/2023 continuation of issue05 and related vegetable handbook lineage, not an independent replicated trial. Native PDF text order retained with block geometry because globally coordinate-sorted text interleaves columns. The70-85percent reference is soil moisture with denominator/method unspecified, not air RH or VPD. Irrigation phase10-12days to3 unspecified leaves is a weak broad-rau-cai source reference, not a true-leaf stage interval;30-35days may be duration or age and remains unresolved. Existing5-6true-leaf thinning is direct-sowing guidance, not automatic age mapping. Heat-tolerant cultivar AND roof protection qualify year-round mustard caption. Lettuce20-30x20cm/30x30cm and220000-240000plants/ha retain their unresolved mismatch and handbook lineage; no arithmetic repair or new independent observation. Trap50x30cm size,15-20cm height and10m spacing are equipment geometry, not plant morphology/wind limits. Preplant10day flooding is pest management, not crop flood tolerance. Chemicals, old legality claims, soil inputs and watering schedules are not runtime recommendations. Other bulletin pages concern livestock, mulberry/silkworm, fruit trees, aquaculture, extension institutions and markets. Rights and GiaLai transfer remain unverified.",
+      "context_sha256": "5f8176e57276158b73fb926aaedcfc51fa5fa6b32f83e89176a59eb8e5f253b3"
+    },
+    {
+      "source_id": "source-34fc463dabda5dc4fd4db628",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Reviewed all six priority crop chapters in the single547-page HungYen decision2699/QD-UBND dated04Dec2024 appendix: QTSX24 water spinach physical207-210;25 cai canh210-213;28 cai be220-223;34 garland chrysanthemum241-244;39 lettuce259-262;82 coriander418-421. Both mustard chapters explicitly Brassica juncea; other Brassica rapa/oleracea, sesame, woody sweet-leaf, mint and Eryngium boundary text is outside these crop assertions. All23 selected original pages read and visually checked including fertilizer tables; table doses remain source-only, not runtime recommendations. This is one official extension work and its five historical crop aliases, not six experiments. Mustard canh20-30/20-35DAS and be30-50/30-40DAS refer to different chapter contexts; do not average. Water-grown/cutting spinach harvest20-25days after planting and18-25day repeated intervals with2-3nodes above water are not direct-seeded upland age stages. Lettuce20-25DAS/4-6true leaves requires balanced healthy rooted seedlings;35-40days after planting remains separate. Garland15-20C/<12C/>28C are source references without exposure/statistics,30-40DAS harvest and contextual after45days toughness are not universal stage intervals;70-80percent moisture lacks explicit compartment/denominator. Seed soaking30-40C/3-6hours is water treatment, not air temperature. Coriander7-10DAS emergence differs from30-40DAE leaf harvest;sectionIV says10day successive intervals whileVI says7-10days, and35-65DAS broad harvest reference is retained separately. Seed90days/brown fruit/under15percent seed moisture do not describe leaf-harvest age or airRH. Soil fertility, pesticide legality/doses and irrigation calendars are excluded from runtime. Rights and GiaLai field transfer remain unverified. Whole547-page content is not claimed reviewed; the target six chapters and original contents screening define the priority scope.",
+      "context_sha256": "ff7134c438d01ea56cbbaacd73d383edeb8b9fa8cc291731602ff9f59bd62b94"
+    },
+    {
+      "source_id": "source-6bf1e9eefb8b03ce02502f5d",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all36 primary original NParks HTML parts: identity/taxonomy, morphology/cultivation, care/propagation, foliar/floral/fruit descriptors and disclaimer. Glebionis coronaria correct; related G.segetum/navigation not target evidence. Maximum0.7m is botanical description without age/cultivar/leaf-harvest stage, not measured trial or harvest threshold. Annual lifespan is Singapore context. FullSun/SemiShade, ModerateWater/Fast are qualitative categories, not PPFD/RH/doses. Existing before-flowering harvest/immature-inflorescence removal retained. Botanical photo repository is not a quantified experimental plot; no values inferred from images. No medicinal approval, rights grant or GiaLai transfer.",
+      "context_sha256": "cbc5a0c36779358884710c8768879f5babb86a340b5f2a7417ab6ddadb42fb55"
+    },
+    {
+      "source_id": "source-5f24cd6f55945402a1eda8ea",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all20 primary original Oregon extension HTML parts, including timing, succession, planting directions, edible parts, prior-title/footer. Warm midsummer4-6weeks describes accelerated flowering/seed formation, not universal leaf harvest or DAS.55-68F explicitly soil germination temperature, not air. Cool/semi-shade leaf-production and taproot transplant caution conditional nonexperimental references. Leaf/seed/root goals distinct; spring/autumn and June/July are Oregon seasons. Existing two shading assertions not duplicated. No quantified weather threshold, irrigation schedule, soil input or local field approval.",
+      "context_sha256": "7c937f7f1bb5a8a73cdec30e9fa9482ec8571ae48c6476c41bd150f1416c1eb6"
+    },
+    {
+      "source_id": "source-7dc1cd429949de8291061374",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all53 primary original Utah extension HTML parts: Summary/Introduction, varieties, soils, Plants, spacing, water/fertilization, both pest/disease tables, leaf versus seed harvest, nutrition, all FAQs, authors and related cards. ColtMiller/DanDrost August2018 garden fact sheet is not replicated Vietnam trial. About21day germination already recorded;1-3foot mature whole-plant description differs from leaves4-6inches tall harvest wording. Intro leaves6inches long versus harvest leaves4-6inches tall not silently unified. Correct candidate plant_height to leaf_height_source_reference, retaining numeric value/unit and original metadata. Leaf2inch versus seed8-10inch spacing goal-dependent. Indoor below75F is soil, not air; no weather limit. Chemical doses, watering calendars and unrelated apple/blackberry/broccoli/comfrey cards excluded. Rights/local transfer held.",
+      "context_sha256": "43deaf3d94c73bd3d30205d19e37f903345f98de8f604b087c913151ac467db4"
+    },
+    {
+      "source_id": "source-b7e4cdb4c39821e7b7fc2125",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read both full-body original primary views, same article with whitespace variation, all five numbered results and image caption. More-than30days is model duration, not verified crop age.2500kg/sao is harvested yield with sao area unresolved; profit250m2 must not define yield denominator.3392L/55minute savings are model aggregates with unspecified period, not daily water doses. Root2cm difference is relative to farmer control, not absolute depth. Equivalent-yield claim lacks replication/variance/tests. Soil-specific simplified-irrigation demonstration remains research-only. Correct fresh_biomass label to harvested_fresh_yield_reference; preserve value,unit,quote. No soil-sensor input, irrigation schedule or current legality/weather claim.",
+      "context_sha256": "41d275950708c8e33419b4ad21a01c6d93b5e6ac4fae35b71e98c778074c3a5e"
+    },
+    {
+      "source_id": "source-f5ca48cc6e8c6c2029d5f673",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all original120 parsed HTML parts, including complete sections1-9, pest descriptions and source author/date. The119 current primary parts plus separately audited visible controls cover this original. QuangNam extension2015, author PhanVanPhuoc. Broad cai-xanh/cai-ngot/lettuce guide is not an independent trial.15-17DAS mustard versus20-25DAS lettuce are transplant-management references, not observed leaf counts or automatic stage boundaries. Healthy seedlings remain prerequisites. Harvest25-35days after trong retains source wording: no universalDAS/DAT because source also covers direct sowing. Shade for newly planted seedlings in heat and protection from sun/heavy rain qualitative, no temperature/rain/wind threshold. Row/bed/seed depths not plant morphology; warm-water seed treatment or52-55C pathogen treatment not air weather conditions. Pest larval age1/2 and seedling leaf-pair2/3 descriptions not crop age stages; no current pesticide legality, recipes, doses, irrigation calendar or disease diagnosis promoted. QuangNam context is not GiaLai calibration; reuse rights held. Related-news/current site announcements excluded.",
+      "context_sha256": "987d30c8470012530091b334fbe6cbd85ade30ce5e5e9a659aaa8c0aa7fb1f89"
+    },
+    {
+      "source_id": "source-fe725ff28013e14e65a47307",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all106 original parsed HTML parts, including full sectionsa-i, fertilizer table, all three original captions and author/date. Three binary versions have identical106 kind/heading/text sequences except the view-count metadata part2 (5175/5131/5130); no duplicated primary body or study counted. PhanDangDanh/QuangNam2022 extension guidance, related to2015 S05 content, not independent experimental corroboration.15-17DAS mustard and20-25DAS lettuce are nursery transplant-management references with healthy-seedling prerequisites. Harvest25-35days sau-trong has unspecified sowing/transplant origin and is not universalDAS/DAT. Photo lettuce32days ready-harvest and mustard25days do not state age origin; existing caption references not repeated. Malabar-spinach21days outside five crops. Seed-soak30-35 numeral/unit typo and2boiling/3cold formula do not supply measured seed-water or air optimum. Table after-cay3-5/10-15/25-30days are manure application timings, not growth stages;500m2 denominator retained, no crop dosing. Heat shade applies newly planted seedlings, no weather threshold. Organic/food-safety claims not independently validated; chemicals, soil and watering calendars excluded; rights/local transfer held.",
+      "context_sha256": "d7a7605985a3671581688ac013c04c490f69d4124818f7931850d870e3921be7"
+    },
+    {
+      "source_id": "source-e54ff0608d6304eb1ede9c1b",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all53 parsed original parts: entire Hanoi organic-mustard2017 procedure, published2018, sectionsseason/seed/bed/sowing/fertilizer/water/care/IPM/harvest and related news. Both stored HTML versions have exactly the same parsed kind/heading/text digest8ba01a6cf5207af7bac4c3ab81301a9cdc1864993a70995746586e943e5c28f1; recover one full structural primary body only. Existing7 assertions retained without duplicate extraction.2-3 and4-5true-leaf thinning is management, not DAS interval. Rainy-season cover and actual-waterlogging drainage are qualitative conditional guidance; forecast rain alone not observed flood. Bed height>30cm, trap50x30cm,15-20cm above bed and10m spacing are infrastructure, not plant morphology. Preplant/intercrop10day bed flooding is pest management, not mustard flood tolerance. Historic chemical recipes/doses/pest-count thresholds and2017 legality not promoted; no soil or watering schedule runtime inputs, field validation or rights grant. Harvest has no numerical age window; do not fabricate one.",
+      "context_sha256": "dab8800a08210bdb388b63b9c8d77ed2978916123421b2fb41095aa9417c6b65"
+    },
+    {
+      "source_id": "source-cf3160ae7b0b1922920bfabe",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all140 parsed original HTML parts, including complete2023 ThuanNghia/TaySon formerBinhDinh demonstration report, one photo-caption table, author/source frame and navigation. Community65households/36ha and19.05haVietGAP are organization context, not replicate sample size. Compost45-50days is decomposition time, leachate5-7day application interval is management; neither is crop age. Reported mustard height20-22cm and10-12leaves have no explicit measurement age, leaf type, cultivar, replication, dispersion or statistical tests. Separate reported sowing-to-harvest25days does not date those morphology measurements. Report claims traditional-equivalent harvest duration without a comparative experimental design. Record descriptive source references only, not verified field observations/optimal intervals or GiaLai-wide stage. No chemical/soil/leachate dose, irrigation calendar or food-safety approval; source safety assertion is not independently established. Photograph not used to infer numerical measurements; rights/local transfer remain unvalidated.",
+      "context_sha256": "628812d62c17f5661f41c86a70d8d427fcf688bdb59f6b7f7b4eee0626526d37"
+    },
+    {
+      "source_id": "source-2e6ca58a931096feb3b1dee3",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Screened all223 original parsed parts, read common applicability/date and complete water-spinach sectionc (parts149-160). May2021 northern-Vietnam fertilizer guide; six named crops, not six experiments. Tomato/cucumber/Malabar-spinach/cabbage/radish rate programs outside water-spinach scope, excluded. Water-spinach two alternatives (organic versus compost substitution50percent) retain separate formulation/rate context; do not average or sum. Seedling and after-each-harvest fertilizer timing does not define an age, regrowth interval, observed leaf count or harvest threshold. Four existing management assertions retained, no duplicate numeric dose facts. No new priority Weather temperature/RH/VPD/radiation/rain/wind threshold appears. Source website clock2026 is retrieval page chrome, not publication/experiment year. Missing referenced appendix1 compost procedure not obtained or claimed reviewed; excluded soil-preparation topic, not an assumed source of crop-growth results. Fertilizer doses, soil and watering calendars not runtime inputs; rights and local transfer held.",
+      "context_sha256": "1dd827b772a3079ab28ff1bf875562cfdcb0f5fdaa4cedd8f8c97c46989b0897"
+    },
+    {
+      "source_id": "source-19829b6b79bd59ac9cbd3e6c",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all7 original pages, all4 tables and original photograph Fig1; registered source-bound renders. DOI10.34238/tnu-jst.11102, online18Dec2024, studyFeb-Aug2024 ChauThanh/KienGiang. Experiment1 fermentation is separate from experiment2 RADO57 mustard, CRD7treatments/3replicates,20plants per replicate,5plants observed per replicate (plant subsamples not independent n15). Coconut coir25percent/rice-husk ash75percent, rain cover, seedling shade;7DAS selected-seedling transfer and35DAS root-removed harvest are protocol endpoints, not field calendars. Legacy cultivar unspecified corrected to RADO57. Tables2/3 harvest means and Table4 dry-content cells retained with letters/CV; no SE/SD derived. Table1 phosphorus prose ranks CPVS2 highest although tableCPVS3=.28 versusCPVS2=.19; source ambiguity retained. Dry-content prose calls both5.33 and7.26 lowest; table numeric cells preserved, no prose ranking promoted. Nitrate prose59.03 differs Table4 control59.30; food-safety/current-legality claim not validated. Fig1 is a photograph with ruler, not digitized growth curve; numeric values come from tables only. No measured weather/radiation/RH/VPD thresholds. Formulation ratios are experiment identity, not farmer fertilizer prescriptions. Rights/local transfer remain held.",
+      "context_sha256": "83cf2005d3ef9889d34a66b3d492bb9c5c3eac0e168c6a1600b4bfc157a185ce"
+    },
+    {
+      "source_id": "source-ef319469e80f823720ddf9db",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all8 original pages and5 tables; inspected and registered every original page. HueUniversityJournal52(2009), spring-summer2008 local seeded water-spinach field experiment, RCBD7levels/3replicates, seed soak8hours. Tables1-5 retain treatment-specific outcomes, not GA3 advice or current legality. Legacy three control assertions already contain10 atomic measurements; these are excluded from new extractions. Table1 reported germination-time statistic/formula unspecified; not GT50/MGT. Crop duration from sowing to harvest differs by treatment; table2-5 morphology/biomass measurement age not explicitly stated and is NOT bound to the36day control duration. Table3 area is total leaf area dm2/plant, not LAI or one-leaf area; g/dm2 is specific leaf mass, not its inverse. Leaf type and chlorophyll fresh/dry basis unspecified. Table4 whole fresh biomass/organ masses, whole dry mass and dry percentage remain distinct. Table5 theoretical yield, actual biological yield, economic yield, reported percentages and economic coefficient are separate; dash is missing, not zero. No pooled means/new percentages/SD/SE invented; LSD and source letters preserved. English summary GA1/Ipomoea aquatic typos and singular-index prose versus table metric not corrected into new claims. Historical control-only display title corrected to original full-paper title with preserved history; same work/ID, no new source or experiment. No weather optimum or source recommendation promoted; rights/GiaLai transfer held.",
+      "context_sha256": "ff1f4704bdd789bbd0a7851c294731c634e08bd2f307a481bac156391f2f88fc"
+    },
+    {
+      "source_id": "source-8a9e5158720d016f99193ef8",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read and visually inspected complete single-page HS582 by JamesMStephens, originalMay1994/revisedSep2015/reviewedOct2018. Edible Chrysanthemum coronarium/Glebionis coronaria, not ornamental-use inference. Florida fall/spring and SouthFlorida winter are geographic seasonal guidance, not Vietnam calendar. Existing about-one-month-after-sowing tender-leaf harvest reference retained without converting a month to fixed30days. Small-leaved varieties said more cold-tolerant than broad-leaf type is qualitative, cultivar unnamed, no numerical temperature threshold or replicated trial. Photograph not used to derive dimensions/stage. Rights/local transfer unverified.",
+      "context_sha256": "c8ede77de4742289c9fbfd6cff45549471787d94870a85d8d7eb8583097f4eea"
+    },
+    {
+      "source_id": "source-e5305d483d2956957d7073aa",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Screened all173 original PDF pages as a bibliographic table; every page has referenced numeric filenames (3774 filename mentions,16-23/page). Inspected original layout on pages1/145/173, including all primary crop leads on145. Columns are MSTL/catalog ID, author, title, page count, filename; no full agronomic Methods/Results or crop-response data.34995 is coriander technical leaflets34995.pdf,35001 is mustard/cai-ngot35001.pdf,34997 is lettuce34997.pdf, all listed2pages; that2 is page count, not crop age or replication. Referenced leaflets are NOT acquired/reviewed by reading this catalog, and are not new independent corpus works. Listed maizeLVN10/DK999 is not Coriandrum; xalach-son/xalach-bien or other similarly named vegetables not automatically Lactuca. Chapter rows sharing one filename are not independent studies. Catalog references remain discovery leads only; no arbitrary reconstructed URL, download attempt, source absence, agronomic threshold, current legal validation or runtime promotion. All173 source sections remain metadata-only/excluded from retrieval.",
+      "context_sha256": "7929cea1b15b182b88216dd9042f83a1c0976c2addb7d5ee1f3837201dd4e39d"
+    },
+    {
+      "source_id": "source-0b5fad108fc6d78457959129",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read complete34-page DCP/MARD-JICA TOTGAP basic training Module3 and visually inspected all34 original page renders, including compliance tables, examples, legal screenshots, photographs and water-risk guidance. Generic northern-Vietnam vegetable production hygiene/records training, not a lettuce experiment or cultivar-specific upland trial. No weather temperature/RH/VPD/radiation/rain/wind/Kc response thresholds or stage observations. Page22 explicitly is example farm diary for cabbageKAKACROSS planted5Sep2010, not observed lettuce cohort, experiment year or crop-age evidence. Well-wall30cm is infrastructure, not plant height; compost2months, preharvest10day nitrogen stop and5day overhead-irrigation caution are source management schedules, not crop growth windows and are not runtime inputs. Source references old2009-2013 regulations without establishing current law; publication year not inferred from screenshot/example dates. Page32 post-storm/well-inundation water contamination is conditional risk and may require testing/alternate supply, not a forecast-based contamination diagnosis or automatic water-treatment advice. Chlorine statement has no product dosage/current authorization and is excluded. Three existing quotes retained as generic source references, not field-validated lettuce instructions; no soil input, fertilizer plan, irrigation calendar or runtime promotion. Rights/GiaLai applicability unverified.",
+      "context_sha256": "e0a971f54de131ae7b63a16c573d3dc8eaa9cc13d5c3cade3f5ca224e1a62247"
+    },
+    {
+      "source_id": "source-2cebcc9e0a08ff8a133f6a37",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all8 original1991 pages, five tables and3 Figure1 panels and the same-work J-STAGE abstract/metadata.29 named cultivars,50 seeds per temperature, moist filter-paper dishes,10/15/20/25C controlled incubation; cotyledons with normal roots define germination, daily counts3-14DAS. Existing349 records retain actual cultivar/temperature percentages,onset and reportedGT50. GT50 values even when final germination below50percent are reported-source values with unresolved denominator, never repaired to absolute50percent or MGT. SGI and cumulativeGI are relative indices versus25C; Table3groupings and Figure1curves are not additional germinated percentages or outdoor air thresholds; full original tables/figures retained, no invented curve digitization. Seed size/100seed weight and bibliography outside priority scope. Original seed-production environments uncertain; cultivar origin is not field applicability.1990received/1991publication/2010platform date separated. No universal stage window, optimal field temperature, local approval or retrieval-rights promotion.",
+      "context_sha256": "2979bc4030ecce749ebe0c81c79b8e3c9269c76802a8525c767fcaf542fc1e4e"
+    },
+    {
+      "source_id": "source-46638947bd3114c99cf43e84",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all5 original pages and all7 tables plus same-work OJS abstract/bibliography. Kerala October-December2016RBD,5varieties x2environments,4replicates. All70 existing priority cultivar-by-environment cells match source tables1-5: germination,leaves30DAS and harvest,herbage,biomass,height60DAS,leaf serration. Harvest age unspecified;60DAS dates height only. Herbage g/plant differs from whole biomass g/plant with fresh/dry basis unspecified; not area yield. Pooled means/CD/NS are statistics not new replicates; Tables6-7oil/vitaminC/chlorophyll outside requested priority remain original, not food-safety claims or weather response.2017issue versus4Apr2018OJSpublication retained without invented study year. No measured temperature/RH/VPD/radiation/wind/rain/Kc threshold, universal cultivar stage or irrigation schedule. Rights and GiaLai transfer unverified.",
+      "context_sha256": "d24fa79f40dd2e04eae69901c5d38f1b2d1bd87fccc0233869124ccb3db13469"
+    },
+    {
+      "source_id": "source-b6b07fb2ce0988398cc0c156",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all4 original2011 pages, all3 tables including raster summary/correlation tables and same-work OJS. Sadhana coriander at RARS Lam,Guntur,May2007; paper also labels summer2007-08. Nine co-varying microclimate systems,10plant growth samples,16m2yield plots,replication not stated. Canopy air/RH sampled30cm; soil5/10/15cm is study context only, not runtime input. Growth samples35DAS,source35-40DAS wording and harvest40DAS distinct. Table1biomass is g per10plants, mean leaf weight mg, shoot length cm; area yield t/ha is not fresh biomass. Table1means/SD pooled across systems, not within-treatment error or independent replicates. Table2correlations and regression are associational under coupled soil/air/wetting, not causal climate thresholds; all original coefficients retained in registered image, no invented unreported system-level growth series. Table1 and Table3 both report air39.5-42.2C; prose gives39.0-42.5C; prose soil28-32/28-32.5 versus reported systems retained without pooling. Landing license saysCCBY4 but terms includeNonCommercial/ShareAlike: rights ambiguity retained. No air-optimal range, field irrigation dose, current chemical/legal claim or local/runtime promotion.",
+      "context_sha256": "e617b26b2d2845d59d59b47755824d734d7c3e8949d8c16ac79d07910f2375bb"
+    },
+    {
+      "source_id": "source-6c89d9853416f7ec6d3163ac",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all4 original2018 pages and all3 tables. Coimbatore2017-18,CO(CR)4,FRBD3replicates,9sowing months x open/shade,5tagged plants/plot,raised1x2m plots. Tables1-2individual cells retained;15 primary-branch cells and15 separately reported hectare-yield cells added. March-May openNA denotes crop failure, not measured zero or a Vietnamese calendar. Methods mention35DAS and harvest without resolving every table endpoint; no universal harvest age. Table1height pooled24.16/24.16 conflicts prose27.94/27.70 and individual rows; held without recomputed means. Table2kg/plot and Table3t/ha not consistently interchangeable even with stated plot area: retain original values and table identity, no derived conversion or pooled yield. Table3income columns/benefit-cost prose inconsistent; economic data excluded from agronomic assertions. Air22-27/21-32C statements are narrative context, not measured treatment response or local optimum. New leaf-yield labels replace fresh-biomass labels without altering numeric values/units/evidence/IDs; original metadata retained. No soil runtime input, chemical dosage, model run or rights/local/runtime promotion.",
+      "context_sha256": "b6c06422cb1ca7bf188c93abe56f098d16fb68f80c2d7e5ef510ebd11a0bf8b2"
+    },
+    {
+      "source_id": "source-d3b9e564f6458664ad063d31",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read complete original NC State Lactuca plant-profile HTML, including cultivation,harvest,traits,duplicate cultivar lists,image credit captions and navigation. Nonexperimental US home/landscape extension, not Vietnam field trial. Head/romaine/leaf/butterhead differ; head70-80DAS/60-70DAT versus already-recorded leaf50-60DAS/30-45DAT not interchangeable. Baby leaf2-3in is leaf length, botanical6-12in height not age observation.70-80F bolting wording is source-specific conditional heat-plus-dryness guidance, not validated air threshold or diagnosis. Summer3-4h sun is management light duration, not photoperiod/radiation response. Cultivar heat/bolt resistance and Celtuce stem crop not universal leaf-lettuce trait. Soil/pH,frost-relative sowing and successive-sowing calendars excluded from runtime. Figure captions contain names/credits,not new trial measurements; external photos/video not newly acquired or quantitatively interpreted. Image-specific licenses do not establish whole-text reuse. Rights/local transfer remain held.",
+      "context_sha256": "4d27a3c8c8b99389d5e2a284e81e6d936b474f0ccb5368038e5d4ad3753972b0"
+    },
+    {
+      "source_id": "source-f20a4ca6ca76bb1f066b3012",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read complete acquired Maryland home-garden HTML, updated25Mar2026,all lettuce types,care,harvest,cut-and-come-again,storage and related links. Extension advice not field experiment.40-80day maturity has unspecified starting origin;3-4week transplants not a universal stage. Partial-shade4-6h direct light differs radiant flux/whole-day photoperiod. Heat/increasing-day bolting,light frost/heavyfreeze protection,shade and morning leaf-drying advice conditional source references,no quantified local thresholds. Existing5-6in leaf-lettuce height and crisphead firmness not duplicated. Bibb cup-inward and romaine overlapping-head indicators retain type-specificity. Cut-and-come-again2-3weeks applies source mixed salad greens under watering/fertilizer conditions,not demonstrated universal lettuce regrowth cycle.32F/95percentRH/2-3weeks are postharvest storage,not growing environment. USmonth/overwinter dates,spacing/fertilizer/irrigation schedules excluded from runtime. Other endive/chicory species not Lactuca evidence. No acquired images/trials,rights/local/runtime promotion.",
+      "context_sha256": "e6fcfbbc202b6a0f2075574c7479eee039f7a6b217bde5076021c84ada1de71e"
+    },
+    {
+      "source_id": "source-b143218b16cba2ebea372a4d",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read complete acquired Wisconsin cilantro/coriander original HTML and captions,author SusanMahr/reviewers and revisedSep2026. Nonexperimental extension,leaf cilantro versus seed coriander goals separated. Leaf45-80days has unspecified origin;seedatleast100days not leaf maturity;SloBolt about45daysfromsowing cultivar-specific. Young broad leaves versus bolting fernlike leaves already recorded;Confetti ferny cultivar shows morphology not universal age/stage confirmation. Hot-weather/long-day bolting and hard-freeze sensitivity have no numeric threshold;slow-bolting does not mean heat-immune. Leaf-heightabout6in,beforebolting,outerleaf removal and1inaboveground second-cut reference conditional,not measured regrowth success/window. Root transplant caution is botanical reference,not soil runtime input. USspring/August/successive-sowing and watering/seed-maturity schedules not runtime calendars. Seedpostflower2-3weeks separate seed endpoint,not leaf harvest or regrowth. Culinary/medicinal/historical/seed-storage content outside priority,not medical evidence. Captions no additional numeric trial results; external photographs not newly acquired. Rights/local applicability unverified.",
+      "context_sha256": "a1c6dc5f2d7524efa8250d0d22982faf43b9ff2ff9e65756a70aff311c818bba"
+    },
+    {
+      "source_id": "source-0a40b3addd8af68122bd5bd7",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read complete acquired UC IPM lettuce downy-mildew HTML,all symptoms,biology,management and2017treatment tables/footnotes. Historical California disease reference,not current Vietnam chemical authorization or field experiment. Damp/cool/leafwetness condition already recorded;new wind-dispersed short-lived spores during moist periods not wind-damage threshold. Cotyledon/greenhouse-transplant infection may kill seedlings; visible symptoms not a forecast diagnosis. Resistance race-specific/dynamic in California,not permanent local cultivar protection. Leaf-wetness/humidity reduction may reduce severity but cannot prevent epidemics in conduciveweather; no irrigation calendar/amount or automatic treatment. Pesticide products,doses,REI/PHI,FRAC rotations and expired2018supplemental label retained only original excluded sections,not extracted prescriptions/current legal claims or crop ages.2017text/table dates not trial dates; no numeric disease threshold or local/runtime promotion.",
+      "context_sha256": "703869e0518615535a6250bf1bc6ee74946b8550b57bb43893fd6b8972fafa67"
+    },
+    {
+      "source_id": "source-d3e09c09e3131d945d9ef9e7",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read all priority water-spinach content on original physical pages1-4/printed30-33 and visually inspected all4original pages,including photographs and nutrition table. Screened remaining pages5-9 as lotus/treebean/clusterbean and general conclusions outside five-crop priority; not new water-spinach experiments. IndianHorticulture May-June2020 technical compilation,not replicated agronomic trial. VRWS-1 is discussed as upland line,not every generic observation demonstrated for that cultivar. Existing11assertions retained without duplicating transplant4trueleaves/10-15cm,harvest50-60DAS,unresolved35-40afterplanting,beforeflowering or upland-regrowth/temperature/rain/wind/light quotes. Source20-30C optimal wording has no measurement method/exposure or local calibration. Shortdayflowering qualitative,not quantified photoperiod response. Aquatic cut30cmtop/5cmabovewater and15-20cmwaterdepth differ from upland cutaboveground with nodes retained; neither is crop height or irrigation requirement.35-40t/ha aggregates3ormorecuttings,not single-cut yield,replicated mean or biomass per plant. Nutrient/fertilizer/seedsoaking protocols not weather optima or runtime inputs/calendars. Upland may reduce polluted-water exposure but does not certify safe produce. Botanicalseed4-5cm statement appears inconsistent with fruit1.27cm; retained original only,no corrected invented number. Medical/nutrition claims,lotus/otherlegumes and commercial prices outside extraction scope. Rights and GiaLai transfer remain unverified; no legal/dosage claim or runtime promotion.",
+      "context_sha256": "01e95b1aa9cc019b735b2e4d6cad5b3e7a169b45924c761c7224b2154808aa06"
+    },
+    {
+      "source_id": "source-0ba40dc898fcdb1621362dae",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read full priority PROTA monograph sections Description,botanical variation,Growth,Ecology,Propagation,Management,Diseases,Harvest,Yield,Handling,genetic resources,breeding/prospects and literalcitation. Schippers/Mnzava2007monograph,not new field experiment. Three acquiredHTML versions have identical parsed full-text SHA;one work,not independent corroboration. Other uses/nutrition/commerce/bibliography/navigation outside priority retained original. Existing12assertions not duplicated. Early3week6-8expanded-leaf harvest,35DASthinned seedlings,20-30day3-4true-leaf transplant and4weekDAT leaf harvest are different methods/market endpoints,not one stage window. Annual500-4000mm/6-37C broad reported ecological tolerance is not measured air/weather optimum or local rainfall threshold. High-temperature earlyflowering/lower yield and drought promote flowering are references,not forecast diagnosis. Mayur/Laguna/Suehlihung cultivar-specific age and bolting guidance not transferable to unspecified variety. Weekly leaf cutting,15-30cm marketed leaf length,seed4weeksfromflower and geographic yields retain endpoint/organ/goals. Near0C is postharvest cooling,not growing temperature. African brownmustard is confused with Bcarinata;oil/root/seed crop traits not automatically vegetableleaf traits. Soil/fertilizer/chemical prescriptions excluded from runtime. Rights/local transfer not verified; agent context review not author approval.",
+      "context_sha256": "470711f917b19de91bd3b104e8a0e7a612ac17f32f541c9ef5bfa417089b906d"
+    },
+    {
+      "source_id": "source-0132bd2ddd01196c6fb5a388",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read full priority PROTA monograph Description,types,Growth,Ecology,Propagation,Management,Diseases,Harvest,Yield,Handling,genetics/breeding/prospects and literalcitation. Grubben2004reference compilation,not a measured experiment or current chemical guidance. Four existing botanical/germination/rosette assertions not duplicated. Germination1-4days15-25C,youngseed dormancy and soiltempabove25C differ from field-air head formation. Wettedseed2-5C1-3day cold treatment not growing optimum. Rosette thirdweekDAE already recorded;headingtwo weekslater relative to rosette not automatically5weeksDAE/DAS. Headabout2monthsDAS,bolting2-3monthsoldunspecifiedorigin,seed9-13daysafteranthesis and transplant/nursery times have distinct origins/goals;months not converted30days. Headed60-80afterplanting remains unresolvedDAS/DAT;bunching30-50DAS explicit. Seed/stem/oil lettuce not leaf endpoints. Source15-25day/10-15nightC and25/28Cloosehead guidance are monograph references,not local optima. Crisp-versus-butterhead heat ranking differs other type categories/geographies;no universal pooled ranking. Evapotranspiration2-3mm/dayearly and6-8mmfullgrown lacks method/referenceclimate/timebasis for latter,not calibratedKc/ETc or irrigation amounts. Tipburn/water/Ca/fastgrowth explanation is source condition,not diagnosis fromforecast or request for soilruntimeinput. Chemical names/dosages,twicedaily watering/fertilizer schedules and seed treatment remain original/nonruntime;0-2Cpacking coldchain not crop environment. Cultivar/type/geography yields not independent study replicates. Rights and GiaLai applicability remain held.",
+      "context_sha256": "54ea94313fffabd612bd81b1ec3493df3d3ac428bf58e8b97de2b05f993cacea"
+    },
+    {
+      "source_id": "source-8b617712abe17ad8d648ff5d",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read original JATS title,all priority Methods/Studyarea/Sampling,statistical context,Results/Conclusion and native6tables/5figure captions. Actual2021paper is heavy-metal transfer study,not a phenology trial; original full title/author identity corrected from old descriptive display without changing work/aliases. Brunei BukitAgok2018 singlefarm/direct-seededcohort,15holes in3x5grid,3seeds/hole;samplesbulkedbyhole and analyticaltriplicates not independent fieldreplicates. Germinationapproximately6days alreadyrecorded; maturityabout5weeks and finalharvestafter36days distinct sourceendpoints,not universalstageintervals or converted5weeks=35DAS. Fig3BBCHcaption criteria adaptedfromFeller2001 are morphology definitions,not measured ages;DAPmeansafterplanting,notDAT. Fig2weeklytemperature/rainfall and Fig3photographs/age labels not obtained: officialPMCentry returned browser-checkchallenge,notbypassed;no graph digits/labels invented fromcaption. Reported2018monthlytemperature28C(min26.9max28.7) and totalrainfall3250mm(min3134max3366) are unpublishedBDMDannual/geographiccontext,not exposuretreatments,localweatheroptimaorweeklyseries. StudymentionsSep-NovgrowingperiodbutfinalharvestOct;temporal discrepancy retained. Native tables1-6are soilphysicochemistry,instrumentparameters,heavymetals,PCA/humanrisk,outside requested growth priority;chemistry/reagent/fertilizeramounts and historicalWHO/FAO/USEPA thresholds excluded from runtime and not currentVietnamlegal/safetyclaims. Three row/column fieldgrid and n15chemistrysamples not15independentexperiments. Original paragraphs retained despite inline-float overlap;separate native table rows/captionlocators recovered without rewriting oldevidence. Rights/GiaLai transfer unverified;no provider/model/soilinput orruntimepromotion.",
+      "context_sha256": "8ed2cf198d1074b7836e8eb47c97548884bba6ab9ab4efed542dfe75e483c34e"
+    },
+    {
+      "source_id": "source-49366ef1344659f53f2cc47a",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Read and visually inspected all8original2009PDFpages,2tables and9figurepanels. Batavia lettuce at Marengo/Bogota2543m,3plots300m2,8.3plants/m2,3randomplants/plot per8dayround,7rounds. Single saline-field growth analysis,not randomized salinity levels or own non-saline control;comparisons withArchila/Tei/othercrops are citations,not acquired independent observations. Actual studyyear not supplied;received2008/published2009 not experimentyear. Spanish ddt confirms daysaftertransplant versusEnglishDAP. SpanishmaximumRGR duringfirst10days conflicts English10DAP and curvehighestatstart:existingexact10daypeakageheld,not changed toinvented0-10range. Original reported endpoints/indices from logistic fittedcurves,not all direct measurement means. LeafareaLicor3000,biomass oven60C72h;oven temp not growingairtemperature. SamplingSpanish8days versusEnglishweekly retained. MethodssoilEC2.16dS/m versusResults2.6 then2.16 retained;soilEC/irrigationEC/doses not runtimeinputs or localthresholds. SLA/AFE and LAR/RAF both printedLA/W inTable2;proseRAFfraction0-1contradicts cm2/g:reportedindices/units retained,denominators unresolved,not repaired to standardformula. NAR/CGR prose/tablepercm2 perday versusFig2axispositivecm2unit conflictheld;NAR not leafgas-exchangephotosynthesis. Total/leafdrymass and leafarea maxima have unspecifiedexactage,not silently61DAT or fittedasymptotes. Publishedmodelalphas andinflectiontimes not observedplantmeans. FinalRAFtokenprinted298,62 97ambiguous,not parsed intoinventednumber. Nativepoints/curves inspected butnot digitized or recomputed;no SD/SE inferred. Annual12.6C/669.9mm/4.2sunhours are studyregioncontext,not optimum/radiationflux. No salinity-causal effectsize fromcross-studycomparisons,currentchemicallegality,soilruntimeinputs,localtransfer orruntimepromotion.",
+      "context_sha256": "f155880fddc34cb073af6cef3b3bc55370f45f9af9c4e8e824d665177575e233"
+    },
+    {
+      "source_id": "source-6188f73e2083b31c9e9a3229",
+      "status": "PRIORITY_CONTEXT_REVIEWED",
+      "reason": "Screened105originalPDFpages by chapter/cropmentions and tableofcontents;read46selected priority/contextpages1,2,4,19-54,56,61-63,100,104-105,visually inspected22originalpages with main figures/tables/cover. ForestryUniversity2014teachingbook byBuiThiCuc/KieuTriDuc,not replicated fieldtrial. General hygiene/regulation,openfield/mulch/lowtunnel/net/glasshouse,hydroponics,greensprouts,nursery,harvest and mustardchapter scoped;other cabbage/cauliflower/cucurbit/solanaceous/allium/bean chapters not targetcrops. NorthernVietnam seasonexamples not GiaLai plantingcalendar. Existing2lowtunnelquotes retained,notduplicated. Cabbage/suhao5-7day shade-establishment example not unknownmustard/lettuce stage. Directseededmustard4-5trueleaves toopen plastic and4-5trueleavesplusheight>10cm for managementmethod differ genericnursery3-5leaves(which does not explicitlysaytrueleaves),mustardfirstthinning2-3trueleaves andsecond4-5trueleaves. Neither leafcountnor10cm is ageDAS/DAT or universalstage. Leafygreensprouts cotyledon-only6-10daycategory/8-10DASharvest and2000-2500lux indoorprotocol not matureleafcropcycle/radiationoptimum or conversiontoPPFD. Hydroponics/greensprouts mentionswater-spinach/coriander too,but no separate fieldgrowth experiments for them or inferred cultivar thresholds. Genericreferences not crop-specific measurements. Closednet-house+1-2Cversusoutside is unsourcedteachingreference,not calibratedforecastadjustment;glasshouseheat/light differsopenfield weather. Roof/open-sidednet remains wind/storm/pestexposed;no storm-proof claim. Historical2007-2013law/pesticides/oxyseedtreatment,doses,watering/fertilizing calendars,food-safetythresholds andsafe/higher-yield claims not verified currentlaw or extractedruntimeprescriptions.5Ccoldstorage not growingoptimum;bed/waterdepth/househeight notplantheight. Mixedcai-xanh/cai-ngot chapter retains both names without treating speciesasidentical. Fullsource/title/reference lineage preserved;rights/GiaLai applicability unverified,no soilruntimeinputs/model/Judge/publish.",
+      "context_sha256": "209affaa6a84981a42dba009ebe7a5eab53760d2ee2821eae1f8de170a4d6b23"
+    }
+  ],
+  "gap_decisions": [
+    {
+      "coverage_id": "coverage-d8340f53bdec659032385e80",
+      "decision": "GAP_IN_ACQUIRED_PRIORITY_REVIEWED_CORPUS",
+      "reason": "All acquiredmustard prioritysources,legacyassertions/mappings and adjacentET/Kc terms reviewed. No crop-specific mustardKc/ETc record;KCin fishfertilizertable is recommendation,not coefficient. FAOlettuce/cabbage/smallvegetable coefficients not extrapolated to Brassicajuncea. Gap only in acquiredreviewedcorpus;4heldoriginalfulltexts/5linkedassets remain unknown,not global literatureabsence or localapplicability."
+    },
+    {
+      "coverage_id": "coverage-afc6fbfe4cf7278e1f6bd64d",
+      "decision": "GAP_IN_ACQUIRED_PRIORITY_REVIEWED_CORPUS",
+      "reason": "All acquiredwater-spinach prioritysources,mappings,temperature/humidity/water-grown/upland contexts reviewed. No airVPDreference or measuredVPDresponse found;leaf/tissuewater metrics and seedsoaking conditions not atmosphericVPD. Gap only in acquiredreviewedcorpus;4heldoriginalfulltexts/5linkedassets remain unknown,not global literatureabsence or localapplicability."
+    },
+    {
+      "coverage_id": "coverage-8cfa0d90df71e36e90e72aa2",
+      "decision": "GAP_IN_ACQUIRED_PRIORITY_REVIEWED_CORPUS",
+      "reason": "All acquiredcoriander prioritysources,mappings,shade/openmicroclimate and leaf/seedgoal contexts reviewed. No airVPDreference or measuredVPDresponse;RH and soiltemperature not transformed into unreported VPDoptimum. Gap only in acquiredreviewedcorpus;4heldoriginalfulltexts/5linkedassets remain unknown,not global literatureabsence or localapplicability."
+    },
+    {
+      "coverage_id": "coverage-47c3ea042c943ee39adfda22",
+      "decision": "GAP_IN_ACQUIRED_PRIORITY_REVIEWED_CORPUS",
+      "reason": "All acquiredgarland prioritysources,mappings,cutting/temperature/physiology and botanicalcontexts reviewed. No airVPDreference or measuredVPDresponse;transpiration/tissuewater/crosspollination not a VPDresponse. Gap only in acquiredreviewedcorpus;4heldoriginalfulltexts/5linkedassets remain unknown,not global literatureabsence or localapplicability."
+    }
+  ],
+  "gap_policy": "Only explicit zero-record decisions after acquired-source-context review and checksum gates. Access-held documents remain unknown. No global literature absence or invented field threshold."
+}

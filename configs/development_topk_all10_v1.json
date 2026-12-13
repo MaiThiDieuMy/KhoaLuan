@@ -1,0 +1,55 @@
+{
+  "schema": "frozen_topk_sensitivity_audit_v1",
+  "date": "2026-12-05",
+  "authorization": "User requested every integer K1..10 and whole-project priority/evaluation plan, not only K6 versus K10.",
+  "rankings": "reports/research_completion/20261202_common_view_kaggle_import01",
+  "review": "reports/research_completion/20261202_common_view_machine_review03",
+  "pool": "reports/research_completion/20261202_common_view_kaggle_analysis01/candidate_pool_blind.jsonl",
+  "historical_metrics": "reports/research_completion/20261202_common_view_ai_metrics01",
+  "cohort": "60 exposed development-pilot questions; pre-routing-fix frozen rankings",
+  "baseline_k": 6,
+  "cutoffs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "tail_available_methods": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "truncated_default_method": "F",
+  "truncated_default_max_saved_k": 6,
+  "primary_metric": "pool_ndcg",
+  "guardrails": [
+    "precision",
+    "precision_returned",
+    "pool_recall",
+    "hit",
+    "mrr_at_k",
+    "unique_relevant_evidence",
+    "context_characters"
+  ],
+  "positive_grade_threshold": 2,
+  "judgment_origin": "AI_AGENT_REVIEW_NOT_INDEPENDENT",
+  "missing_judgments": "STOP; never assume unjudged means irrelevant",
+  "short_result_lists": "Report returned count and fixed-k precision separately from precision over returned rows; do not fabricate vacant rows.",
+  "statistical_scope": "Paired descriptive deltas and win/tie/loss counts only; no significance, held-out or expert-accuracy claim.",
+  "decision_rule": "Report all tradeoffs. Do not assert K=6 dominates unless the measurements support it. Larger K alone cannot reduce recall for a prefix of one fixed ranking. Do not extrapolate A-E findings to unavailable F tails or answer quality. Report every K1..10, including ties; cutoff choice is research-only until grounded answers are evaluated.",
+  "resource_budget": {
+    "new_provider_calls": 0,
+    "new_embedding_inference": 0,
+    "new_reranker_inference": 0,
+    "new_answer_generation": 0
+  },
+  "serving_changes": false
+}

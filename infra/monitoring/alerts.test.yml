@@ -1,0 +1,49 @@
+rule_files:
+- /etc/prometheus/alerts.yml
+evaluation_interval: 1m
+tests:
+- name: host-and-worker-operational-alerts
+  interval: 1m
+  input_series:
+  - series: up{job="host-agent"}
+    values: 1+0x25
+  - series: agro_host_cpu_percent
+    values: 95+0x25
+  - series: agro_worker_heartbeat_age_seconds{worker="expected"}
+    values: 100+60x25
+  - series: agro_worker_expected{worker="expected"}
+    values: 1+0x25
+  - series: agro_worker_heartbeat_age_seconds{worker="off"}
+    values: 100+60x25
+  - series: agro_worker_expected{worker="off"}
+    values: 0+0x25
+  alert_rule_test:
+  - eval_time: 20m
+    alertname: HostCpuHigh
+    exp_alerts:
+    - exp_labels:
+        severity: warning
+      exp_annotations:
+        summary: Windows CPU above90 percent for10 minutes
+  - eval_time: 20m
+    alertname: WorkerHeartbeatStale
+    exp_alerts:
+    - exp_labels:
+        severity: warning
+        worker: expected
+      exp_annotations:
+        summary: An expected worker heartbeat is stale
+- name: agent-down
+  interval: 1m
+  input_series:
+  - series: up{job="host-agent"}
+    values: 0+0x5
+  alert_rule_test:
+  - eval_time: 3m
+    alertname: HostAgentDown
+    exp_alerts:
+    - exp_labels:
+        severity: warning
+        job: host-agent
+      exp_annotations:
+        summary: Windows host telemetry agent cannot be scraped

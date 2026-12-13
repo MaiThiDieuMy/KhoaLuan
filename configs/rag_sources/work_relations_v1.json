@@ -1,0 +1,234 @@
+{
+  "schema": "source_work_relations_v1",
+  "parent_catalog_sha256": "cc97d82cdd18d753aae5a1799d8314a42baef505ab8c647ba9c5c9ae3ab390d0",
+  "parent_catalog": "configs/rag_sources/work_weather_predicates_v1.json",
+  "records": [
+    {
+      "relation_id": "relation-source-weather-1",
+      "parent_rule_id": "source-weather-1",
+      "source_statement_sha256": "21e0a6b0d21e5ef51fa2625c7acda81029de51c80a42707c0a02c560626b14ba",
+      "condition_operator": "ANY",
+      "conditions": [
+        {
+          "condition_id": "source-weather-1-condition-1",
+          "quantity": "AIR_TEMPERATURE_RADIATION",
+          "term_quote": "trời nắng to",
+          "start": 44,
+          "end": 56,
+          "numeric_standard_id": null,
+          "missing_requirement": "SUN_EXPOSURE_STANDARD",
+          "interpretation": "SOURCE_TERM_NOT_AUTOMATICALLY_DETECTED_WEATHER_LABEL",
+          "segment_role": "CONDITION_TERM"
+        },
+        {
+          "condition_id": "source-weather-1-condition-2",
+          "quantity": "RAINFALL",
+          "term_quote": "trời sắp mưa",
+          "start": 64,
+          "end": 76,
+          "numeric_standard_id": null,
+          "missing_requirement": "PRODUCT_RAIN_FREE_INTERVAL",
+          "interpretation": "SOURCE_TERM_NOT_AUTOMATICALLY_DETECTED_WEATHER_LABEL",
+          "segment_role": "CONDITION_TERM"
+        }
+      ],
+      "effect_quote": "cháy lá, giảm hiệu lực của phân",
+      "action_quote": "Chọn thời điểm phun phù hợp, không phun khi trời nắng to và khi trời sắp mưa vì có thể gây ra cháy lá, giảm hiệu lực của phân. Tốt nhất là phun vào buổi sáng sớm hoặc chiều mát.",
+      "review": {
+        "reviewer": "CODEX_AUTHOR",
+        "role": "AUTHOR_STRUCTURED_SOURCE_ANNOTATION_NOT_EXPERT",
+        "status": "DEVELOPMENT_REVIEWED",
+        "reviewed_at_local": "2026-12-08",
+        "scope": "Logical source structure only; NOT numeric applicability or farm safety approval"
+      },
+      "joint_sequence_supported": false,
+      "relation_kind": "CONDITIONAL_GUIDANCE"
+    },
+    {
+      "relation_id": "relation-source-weather-2",
+      "parent_rule_id": "source-weather-2",
+      "source_statement_sha256": "987d610e2c2b5e96dc42b2aef1a4f7bbb9afd75656bc6c5d654784ceda34e50b",
+      "condition_operator": "ANY",
+      "conditions": [
+        {
+          "condition_id": "source-weather-2-condition-1",
+          "quantity": "WIND_SPEED",
+          "term_quote": "gió quá mạnh",
+          "start": 21,
+          "end": 33,
+          "numeric_standard_id": null,
+          "missing_requirement": "PRODUCT_WIND_LIMIT_HEIGHT_AND_STATISTIC",
+          "interpretation": "SOURCE_TERM_NOT_AUTOMATICALLY_DETECTED_WEATHER_LABEL",
+          "segment_role": "CONDITION_TERM"
+        },
+        {
+          "condition_id": "source-weather-2-condition-2",
+          "quantity": "RAINFALL",
+          "term_quote": "trời sắp mưa",
+          "start": 35,
+          "end": 47,
+          "numeric_standard_id": null,
+          "missing_requirement": "PRODUCT_RAIN_FREE_INTERVAL",
+          "interpretation": "SOURCE_TERM_NOT_AUTOMATICALLY_DETECTED_WEATHER_LABEL",
+          "segment_role": "CONDITION_TERM"
+        },
+        {
+          "condition_id": "source-weather-2-condition-3",
+          "quantity": "AIR_TEMPERATURE_RADIATION",
+          "term_quote": "trời nắng gắt",
+          "start": 49,
+          "end": 62,
+          "numeric_standard_id": null,
+          "missing_requirement": "SUN_EXPOSURE_STANDARD",
+          "interpretation": "SOURCE_TERM_NOT_AUTOMATICALLY_DETECTED_WEATHER_LABEL",
+          "segment_role": "CONDITION_TERM"
+        }
+      ],
+      "effect_quote": null,
+      "action_quote": "không phun thuốc khi gió quá mạnh, trời sắp mưa, trời nắng gắt",
+      "review": {
+        "reviewer": "CODEX_AUTHOR",
+        "role": "AUTHOR_STRUCTURED_SOURCE_ANNOTATION_NOT_EXPERT",
+        "status": "DEVELOPMENT_REVIEWED",
+        "reviewed_at_local": "2026-12-08",
+        "scope": "Logical source structure only; NOT numeric applicability or farm safety approval"
+      },
+      "joint_sequence_supported": false,
+      "relation_kind": "CONDITIONAL_GUIDANCE"
+    },
+    {
+      "relation_id": "relation-source-weather-3",
+      "parent_rule_id": "source-weather-3",
+      "source_statement_sha256": "c662f6d1518007f2400e8a03fd1ccc46282ef3a305e9635ccc7a664fa997d824",
+      "condition_operator": "ALL",
+      "conditions": [
+        {
+          "condition_id": "source-weather-3-condition-1",
+          "quantity": "WATER_APPLICATION",
+          "term_quote": "không nên tưới quá nhiều nước",
+          "start": 79,
+          "end": 108,
+          "numeric_standard_id": null,
+          "missing_requirement": "CROP_WATER_NEED_NOT_RAIN_ONLY",
+          "interpretation": "SOURCE_TERM_NOT_AUTOMATICALLY_DETECTED_WEATHER_LABEL",
+          "segment_role": "PRACTICE_TEXT"
+        }
+      ],
+      "effect_quote": null,
+      "action_quote": "Thường xuyên tưới nước cho cây đảm bảo độ ẩm đất, cây không cần nhiều nước nên không nên tưới quá nhiều nước, lượng nước cần giảm dần trong thời gian gần thu hoạch.",
+      "review": {
+        "reviewer": "CODEX_AUTHOR",
+        "role": "AUTHOR_STRUCTURED_SOURCE_ANNOTATION_NOT_EXPERT",
+        "status": "DEVELOPMENT_REVIEWED",
+        "reviewed_at_local": "2026-12-08",
+        "scope": "Logical source structure only; NOT numeric applicability or farm safety approval"
+      },
+      "joint_sequence_supported": false,
+      "relation_kind": "CARE_GUIDANCE"
+    },
+    {
+      "relation_id": "relation-source-weather-4",
+      "parent_rule_id": "source-weather-4",
+      "source_statement_sha256": "26f14f5943e8e8ede32cd2e13e3bde92605787e609414674ff014ea2b614318e",
+      "condition_operator": "ALL",
+      "conditions": [
+        {
+          "condition_id": "source-weather-4-condition-1",
+          "quantity": "DRAINAGE_PREPARATION",
+          "term_quote": "có hệ thống mương rãnh cấp, thoát nước tốt",
+          "start": 61,
+          "end": 103,
+          "numeric_standard_id": null,
+          "missing_requirement": "PREPARATION_INFORMATION_NOT_FLOOD_DETECTION",
+          "interpretation": "SOURCE_TERM_NOT_AUTOMATICALLY_DETECTED_WEATHER_LABEL",
+          "segment_role": "PRACTICE_TEXT"
+        }
+      ],
+      "effect_quote": null,
+      "action_quote": "Thường xuyên vệ sinh đồng ruộng và tiêu hủy tàn dư thực vật; có hệ thống mương rãnh cấp, thoát nước tốt; chủ động tưới tiêu.",
+      "review": {
+        "reviewer": "CODEX_AUTHOR",
+        "role": "AUTHOR_STRUCTURED_SOURCE_ANNOTATION_NOT_EXPERT",
+        "status": "DEVELOPMENT_REVIEWED",
+        "reviewed_at_local": "2026-12-08",
+        "scope": "Logical source structure only; NOT numeric applicability or farm safety approval"
+      },
+      "joint_sequence_supported": false,
+      "relation_kind": "CARE_GUIDANCE"
+    },
+    {
+      "relation_id": "relation-source-weather-5",
+      "parent_rule_id": "source-weather-5",
+      "source_statement_sha256": "0f08e9c1f271b6bb3ee21f4f79cf502f8178d9b2cb5ed36569962d92de49f9e3",
+      "condition_operator": "ALL",
+      "conditions": [
+        {
+          "condition_id": "source-weather-5-condition-1",
+          "quantity": "RAINFALL",
+          "term_quote": "mưa lớn và kéo dài",
+          "start": 106,
+          "end": 124,
+          "numeric_standard_id": null,
+          "missing_requirement": "RAIN_AMOUNT_DURATION_AND_CROP_SCOPE",
+          "interpretation": "SOURCE_TERM_NOT_AUTOMATICALLY_DETECTED_WEATHER_LABEL",
+          "segment_role": "CONDITION_TERM"
+        }
+      ],
+      "effect_quote": "cây chịu úng rất kém",
+      "action_quote": "Vì đây là cây chịu úng rất kém, nên cần phải có hệ thống thoát nước tốt để kịp thời thoát nước mỗi khi có mưa lớn và kéo dài.",
+      "review": {
+        "reviewer": "CODEX_AUTHOR",
+        "role": "AUTHOR_STRUCTURED_SOURCE_ANNOTATION_NOT_EXPERT",
+        "status": "DEVELOPMENT_REVIEWED",
+        "reviewed_at_local": "2026-12-08",
+        "scope": "Logical source structure only; NOT numeric applicability or farm safety approval"
+      },
+      "joint_sequence_supported": false,
+      "relation_kind": "CONDITIONAL_GUIDANCE"
+    },
+    {
+      "relation_id": "relation-source-weather-6",
+      "parent_rule_id": "source-weather-6",
+      "source_statement_sha256": "5a94e8e44515d0e23dc03b08fd521e9235ed11c7f2347eca3763327d43dae7cc",
+      "condition_operator": "ANY",
+      "conditions": [
+        {
+          "condition_id": "source-weather-6-condition-1",
+          "quantity": "HARVEST_CALENDAR",
+          "term_quote": "sắp đến ngày thu hoạch",
+          "start": 50,
+          "end": 72,
+          "numeric_standard_id": null,
+          "missing_requirement": "REPORTED_HARVEST_DATE",
+          "interpretation": "SOURCE_TERM_NOT_AUTOMATICALLY_DETECTED_WEATHER_LABEL",
+          "segment_role": "CONDITION_TERM"
+        },
+        {
+          "condition_id": "source-weather-6-condition-2",
+          "quantity": "PRODUCT_PHI",
+          "term_quote": "không đảm bảo thời gian cách ly",
+          "start": 74,
+          "end": 105,
+          "numeric_standard_id": null,
+          "missing_requirement": "PRODUCT_LABEL_PHI_DAYS",
+          "interpretation": "SOURCE_TERM_NOT_AUTOMATICALLY_DETECTED_WEATHER_LABEL",
+          "segment_role": "CONDITION_TERM"
+        }
+      ],
+      "effect_quote": null,
+      "action_quote": "Không phun thuốc khi cây trồng dùng làm thực phẩm sắp đến ngày thu hoạch, không đảm bảo thời gian cách ly.",
+      "review": {
+        "reviewer": "CODEX_AUTHOR",
+        "role": "AUTHOR_STRUCTURED_SOURCE_ANNOTATION_NOT_EXPERT",
+        "status": "DEVELOPMENT_REVIEWED",
+        "reviewed_at_local": "2026-12-08",
+        "scope": "Logical source structure only; NOT numeric applicability or farm safety approval"
+      },
+      "joint_sequence_supported": false,
+      "relation_kind": "CONDITIONAL_GUIDANCE"
+    }
+  ],
+  "numeric_standards": [],
+  "serving_enabled": false,
+  "seed_scope": "Six existing source predicates, not full product knowledge or all seven-target numerical standards"
+}

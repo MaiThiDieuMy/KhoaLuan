@@ -1,0 +1,16 @@
+# Runtime profiles: historical local Python 3.10-3.12, Kaggle Python 3.13.
+# Install in the notebook's isolated worker environment, binary wheels only.
+numpy==1.26.4; python_version < "3.13"
+numpy==2.2.6; python_version >= "3.13" and python_version < "3.14"
+pandas==2.1.4; python_version < "3.13"
+pandas==2.2.3; python_version >= "3.13" and python_version < "3.14"
+pyarrow==21.0.0
+lightgbm==4.6.0
+matplotlib==3.10.6
+Pillow==11.3.0
+scipy==1.15.3
+psutil==7.1.0
+eccodes==2.48.0
+pytest==8.4.2
+# Kaggle /usr/lib/python3.13/sitecustomize.py imports wrapt even inside a venv.
+wrapt==1.17.3

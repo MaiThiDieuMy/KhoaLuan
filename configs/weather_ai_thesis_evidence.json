@@ -1,0 +1,30 @@
+{
+  "run_id": "thesis_evidence_v1_20261123",
+  "report_date": "2026-11-23",
+  "timezone": "Asia/Saigon",
+  "dataset": "era5_surface_6h_v1_20261121",
+  "seed": null,
+  "seed_reason": "Deterministic consolidation of saved tables; no sampling, fitting or resampling",
+  "scope": "Read-only scientific evidence consolidation, not a new forecasting experiment",
+  "forbidden": ["training", "refit", "retune", "full evaluation", "bootstrap", "scientific rendering", "Kaggle handoff", "acquisition", "CDS resume", "production changes", "soil input"],
+  "sources": {
+    "phase0": "reports/weather_ai/phase0/research_reporting_v2_20261122",
+    "phase1": "reports/weather_ai/phase1/era5_surface_6h_v1_20261121/research_reporting_v2_20261122",
+    "phase2": "reports/weather_ai/phase2/phase2_kaggle_v2_20261122",
+    "phase2b": "reports/weather_ai/phase2b/phase2b_kaggle_v1_20261122",
+    "phase2c": "reports/weather_ai/phase2c/phase2c_kaggle_v1_20261122",
+    "phase3": "reports/weather_ai/phase3/phase3_kaggle_v1_20261122",
+    "phase3b": "reports/weather_ai/phase3b/phase3b_kaggle_v1_20261122",
+    "phase4a": "reports/weather_ai/phase4a/phase4a_readiness_v4_20261122",
+    "phase4a1": "reports/weather_ai/phase4a1/phase4a1_pilot_v1_20261122",
+    "phase5a": "reports/weather_ai/phase5a/phase5a_readiness_v4_20261122",
+    "phase5a1": "reports/weather_ai/phase5a1/phase5a1_oof_v1_20261122_run01",
+    "phase5a2": "reports/weather_ai/phase5a2/phase5a2_acceptance_v1_20261123",
+    "phase5b": "reports/weather_ai/phase5b/phase5b_correction_v2_20261123_run01",
+    "phase5c": "reports/weather_ai/phase5c/phase5c_transfer_v1_20261123_run01",
+    "phase6a": "reports/weather_ai/phase6a/phase6a_readiness_v4_20261123",
+    "phase6b": "reports/weather_ai/phase6b/phase6b_probabilistic_v1_20261123_run01",
+    "phase6c": "reports/weather_ai/phase6c/phase6c_diagnostic_v3_20261123"
+  },
+  "request_path": "C:/Users/user/.codex/attachments/5505216b-7fc7-437c-aaf8-0323cfe7c29e/Pasted text.txt"
+}

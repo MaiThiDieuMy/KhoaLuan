@@ -1,0 +1,58 @@
+# Local, explicitly selected deployment of the reviewed work-answer route.
+
+# docker compose -f compose.yaml -f compose.work-advice.yaml up -d --no-build --no-deps backend
+
+# Exact prior v34 override is retained in work_reasoning_repair01/rollback/.
+
+services:
+
+  backend:
+
+    image: agro-weather-backend:work-advice-v38
+
+    # Existing database schema was checked by the isolated HTTP acceptance.
+
+    # Switching this local answer route must not apply unrelated migrations.
+
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+
+    environment:
+
+      RAG_V2_ENABLED: "true"
+
+      RAG_CANONICAL_REFERENCE_ENABLED: "true"
+
+      HOURLY_WEATHER_ENABLED: "true"
+
+      HOURLY_WEATHER_MAX_HOURS: "384"
+
+      RAG_REFERENCE_HOURLY_PRIMARY_ENABLED: "true"
+
+      RAG_WORK_ANSWER_ENABLED: "true"
+
+      RAG_WORK_EVIDENCE_INDEX_PATH: /app/.runtime/work_evidence/v2
+
+      RAG_WORK_ANSWER_CATALOG_PATH: /app/.runtime/work_advice_v27
+
+      RAG_WORK_REFERENCE_INDEX_PATH: /app/.runtime/work_reference_delta/v1
+
+      RAG_REFERENCE_GENERATION_CACHE_PATH: /app/.runtime/work_release_v38_generation
+
+      # Work answers perform primary retrieval themselves; avoid the legacy
+
+      # gap-only supplement and the separate free-form generation branch.
+
+      RAG_CANONICAL_HYBRID_ENABLED: "false"
+
+      RAG_REFERENCE_GENERATION_ENABLED: "false"
+
+    volumes:
+
+      - ./.runtime/work_advice_v27:/app/.runtime/work_advice_v27:ro
+
+      - ./.runtime/work_reference_delta/v1:/app/.runtime/work_reference_delta/v1:ro
+
+      - ./.runtime/work_release_v38_generation:/app/.runtime/work_release_v38_generation
+
+
+      - ./.runtime/work_evidence/v2:/app/.runtime/work_evidence/v2:ro

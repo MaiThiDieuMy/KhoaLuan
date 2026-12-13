@@ -1,0 +1,12 @@
+{
+  "uid": "agro-rag",
+  "title": "Agro Weather - RAG",
+  "schemaVersion": 39,
+  "refresh": "30s",
+  "time": {"from": "now-6h", "to": "now"},
+  "panels": [
+    {"type": "timeseries", "title": "Retrieval results", "gridPos": {"h": 8, "w": 12, "x": 0, "y": 0}, "targets": [{"expr": "sum(rate(agro_rag_queries_total[5m])) by (result)", "legendFormat": "{{result}}"}]},
+    {"type": "timeseries", "title": "Candidates and selected chunks", "gridPos": {"h": 8, "w": 12, "x": 12, "y": 0}, "targets": [{"expr": "sum(rate(agro_rag_candidate_count_sum[5m])) by (kind) / sum(rate(agro_rag_candidate_count_count[5m])) by (kind)", "legendFormat": "{{kind}}"}]},
+    {"type": "timeseries", "title": "Documents by scope/status", "gridPos": {"h": 8, "w": 24, "x": 0, "y": 8}, "fieldConfig": {"defaults": {"noValue": "chưa có dữ liệu"}, "overrides": []}, "targets": [{"expr": "agro_rag_documents", "legendFormat": "{{scope}} / {{status}}"}]}
+  ]
+}

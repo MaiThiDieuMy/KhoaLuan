@@ -1,0 +1,237 @@
+/*
+ * Full-page scene handoff for the public Landing Page.
+ * This file intentionally overrides the older card-morph choreography without
+ * changing the Living Weather artwork or the product sections themselves.
+ */
+
+.landing-scroll-experience {
+  --intelligence-open: 100%;
+  --start-open: 100%;
+  --final-open: 100%;
+  --hero-depth: 1;
+  --hero-shift: 0px;
+  --hero-opacity: 1;
+  --intelligence-depth: 1;
+  --intelligence-shift: 0px;
+  --intelligence-opacity: 0;
+  --start-depth: 1;
+  --start-shift: 0px;
+  --start-opacity: 0;
+  --final-opacity: 0;
+  height: 500svh !important;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.landing-scroll-stage {
+  isolation: isolate;
+  overflow: clip;
+}
+
+.landing-scroll-experience > .landing-scroll-anchor {
+  top: 20%;
+}
+
+.landing-scroll-experience > .landing-scroll-anchor-start {
+  top: 40%;
+}
+
+.landing-scroll-garden {
+  z-index: 1 !important;
+  opacity: var(--hero-opacity) !important;
+  transform: translate3d(0, var(--hero-shift), 0)
+    scale(var(--hero-depth)) !important;
+  transform-origin: 50% 48%;
+  will-change: transform, opacity;
+}
+
+.landing-scroll-intelligence {
+  z-index: 5 !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: #f8faf5 !important;
+  opacity: var(--intelligence-opacity) !important;
+  clip-path: inset(var(--intelligence-open) 0 0 0 round 34px 34px 0 0) !important;
+  transform: translate3d(0, var(--intelligence-shift), 0)
+    scale(var(--intelligence-depth)) !important;
+  transform-origin: 50% 42%;
+  border-radius: 0 !important;
+  will-change: clip-path, opacity;
+}
+
+.landing-scroll-start {
+  z-index: 10 !important;
+  display: grid !important;
+  align-items: center;
+  min-height: 100% !important;
+  opacity: var(--start-opacity) !important;
+  clip-path: inset(var(--start-open) 0 0 0 round 34px 34px 0 0) !important;
+  transform: translate3d(0, var(--start-shift), 0)
+    scale(var(--start-depth)) !important;
+  transform-origin: 50% 42%;
+  pointer-events: none;
+  will-change: clip-path, transform, opacity;
+}
+
+.landing-scroll-start .landing-start-content {
+  width: 100%;
+}
+
+.landing-scroll-final {
+  z-index: 15 !important;
+  display: flex !important;
+  min-height: 100% !important;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  opacity: var(--final-opacity) !important;
+  clip-path: inset(var(--final-open) 0 0 0 round 34px 34px 0 0) !important;
+  transform: translate3d(0, 0, 0) !important;
+  pointer-events: none;
+  will-change: clip-path, opacity;
+}
+
+.landing-scroll-final .landing-scope {
+  display: grid;
+  min-height: 0 !important;
+  flex: 1 1 auto;
+  align-items: center;
+}
+
+.landing-scroll-final .landing-final-cta {
+  flex: 0 0 auto;
+}
+
+.landing-scroll-final footer {
+  flex: 0 0 auto;
+}
+
+.landing-scroll-intelligence::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  z-index: 10;
+  width: 1px;
+  background: color-mix(in srgb, var(--green-700, #0f6b50) 22%, transparent);
+  box-shadow: -24px 0 54px rgb(12 92 66 / 12%);
+  pointer-events: none;
+}
+
+.landing-scroll-intelligence .landing-intelligence-surface,
+.landing-scroll-intelligence [data-scrolly-intelligence-surface] {
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  opacity: 1 !important;
+  clip-path: none !important;
+  transform: none !important;
+  border-radius: 0 !important;
+}
+
+.landing-scroll-intelligence [data-scrolly-intelligence-story],
+.landing-scroll-intelligence [data-scrolly-intelligence-visual],
+.landing-scroll-intelligence [data-scrolly-intelligence-copy],
+.landing-scroll-intelligence [data-scrolly-intelligence-card] {
+  opacity: 1 !important;
+  transform: none !important;
+  filter: none !important;
+}
+
+.landing-scroll-intelligence .landing-intelligence-copy,
+.landing-scroll-intelligence .intelligence-visual,
+.landing-scroll-intelligence .landing-story-eyebrow,
+.landing-scroll-intelligence .landing-story-rail {
+  opacity: 1 !important;
+  clip-path: none !important;
+  transform: none !important;
+  filter: none !important;
+}
+
+.landing-scroll-intelligence .intelligence-map-card {
+  opacity: 0.68 !important;
+  transform: translate3d(-13%, -7%, 0) rotate(-5deg) scale(0.86) !important;
+}
+
+.landing-scroll-intelligence .intelligence-timeline-card {
+  opacity: 1 !important;
+  transform: translate3d(-8%, -34%, 0) rotate(1.5deg) scale(1.08) !important;
+}
+
+.landing-scroll-intelligence .intelligence-answer-card {
+  opacity: 1 !important;
+  transform: translate3d(-8%, -48%, 0) scale(1.02) !important;
+}
+
+.landing-scroll-garden [data-scrolly-hero-copy],
+.landing-scroll-garden [data-scrolly-preview],
+.landing-scroll-garden [data-scrolly-weather-card] {
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+.landing-scroll-experience[data-scroll-scene="living-garden"]
+  .landing-scroll-garden {
+  pointer-events: auto;
+}
+
+.landing-scroll-experience[data-scroll-scene="weather-intelligence"]
+  .landing-scroll-intelligence {
+  pointer-events: auto;
+}
+
+.landing-scroll-experience[data-scroll-scene="start"]
+  .landing-scroll-start,
+.landing-scroll-experience[data-scroll-scene="final"]
+  .landing-scroll-final {
+  pointer-events: auto;
+}
+
+@media (max-width: 1023px) {
+  .landing-scroll-experience {
+    height: auto !important;
+    scroll-snap-align: none;
+  }
+
+  .landing-scroll-garden,
+  .landing-scroll-intelligence,
+  .landing-scroll-start,
+  .landing-scroll-final {
+    position: relative !important;
+    inset: auto !important;
+    min-height: auto !important;
+    opacity: 1 !important;
+    clip-path: none !important;
+    transform: none !important;
+    pointer-events: auto !important;
+  }
+
+  .landing-scroll-final {
+    overflow: visible;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landing-scroll-garden,
+  .landing-scroll-intelligence,
+  .landing-start,
+  .landing-closing {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .landing-scroll-experience[data-scrolly-mode="pinned-reduced"]
+    .landing-scroll-intelligence {
+    clip-path: inset(var(--intelligence-open) 0 0 0) !important;
+  }
+
+  .landing-scroll-experience[data-scrolly-mode="pinned-reduced"]
+    .landing-scroll-start {
+    clip-path: inset(var(--start-open) 0 0 0) !important;
+  }
+
+  .landing-scroll-experience[data-scrolly-mode="pinned-reduced"]
+    .landing-scroll-final {
+    clip-path: inset(var(--final-open) 0 0 0) !important;
+  }
+}

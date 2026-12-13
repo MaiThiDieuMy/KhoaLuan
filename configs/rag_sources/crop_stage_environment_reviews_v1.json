@@ -1,0 +1,443 @@
+{
+  "schema": "crop-stage-source-reviews-v1",
+  "serving_enabled": false,
+  "review": "CODEX_AUTHOR_PRIMARY_CONTEXT_REVIEW_NOT_INDEPENDENT_EXPERT",
+  "stage_observations": [
+    {
+      "id": "reviewed-stage:tayninh-cai-xanh-7-10-dat",
+      "crop": "cai_xanh",
+      "stage": "VEGETATIVE_GROWTH",
+      "age_basis": "DAT",
+      "age_min_days": 7,
+      "age_max_days": 10,
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "planting_method": "transplant",
+      "source": {
+        "excerpt_path": "reports/development/20261209_crop_stage_sources01/sources/tayninh_page_42.txt",
+        "excerpt_sha256": "59cf5f094f8224465e5a2c7e1c84e648076d1089a41ab2cc735ad21da709cdbe",
+        "start": 269,
+        "end": 363,
+        "quote": "cây con sau trồng 7 – 10 ngày cây bắt đầu hồi xanh và là thời kỳ cây \nphát triển, thân lá mạnh",
+        "quote_sha256": "88ec8dce76ba71fccfb9ac18e750b61186d70bd7fcac7a772c65e880208c0a47",
+        "url": "https://congbao.tayninh.gov.vn/index.php/laws/detail/106-2026-QD-UBND-78875/?download=1&id=0",
+        "title": "Quy trình cải xanh Tây Ninh — QTSX04, 106/2026/QĐ-UBND",
+        "page": 42,
+        "document_sha256": "5b312080749b334b329101bb35f2527538f2801224dc8456c24279721ae2ce21",
+        "acquisition_path": "reports/development/20261209_crop_stage_sources01/sources/tayninh_acquisition.json",
+        "document_path": "reports/development/20261209_crop_stage_sources01/sources/tayninh.pdf",
+        "version_hash_kind": "RAW_PDF_BYTES"
+      },
+      "date_origin_evidence": {
+        "excerpt_path": "reports/development/20261209_crop_stage_sources01/sources/tayninh_page_40.txt",
+        "excerpt_sha256": "7a4adc5e74b43105725412c0cdb84b093264b0e7754f49377337b4da7dd7a789",
+        "start": 1066,
+        "end": 1120,
+        "quote": "Cây con được 15 ngày tuổi, nhổ cây đem trồng ra ruộng.",
+        "quote_sha256": "c6f542a1aa65e9cdffd507bc22808e46e6ab9e7f5f9ccf3c538e3cfec5b51fb7",
+        "url": "https://congbao.tayninh.gov.vn/index.php/laws/detail/106-2026-QD-UBND-78875/?download=1&id=0",
+        "title": "Quy trình cải xanh Tây Ninh — QTSX04, 106/2026/QĐ-UBND",
+        "page": 40,
+        "document_sha256": "5b312080749b334b329101bb35f2527538f2801224dc8456c24279721ae2ce21",
+        "acquisition_path": "reports/development/20261209_crop_stage_sources01/sources/tayninh_acquisition.json",
+        "document_path": "reports/development/20261209_crop_stage_sources01/sources/tayninh.pdf",
+        "version_hash_kind": "RAW_PDF_BYTES"
+      },
+      "source_context": "Quy trình cải xanh Tây Ninh mô tả mốc 7–10 ngày sau trồng cây con là thời kỳ phát triển thân lá mạnh; quy trình có thiết kế nhà lưới.",
+      "conditions": [
+        "Mốc sau trồng trong chương gieo ươm cây con rồi đem trồng ra ruộng."
+      ],
+      "restrictions": [
+        "Không quy đổi DAT thành DAS bằng tuổi cấy dự kiến.",
+        "Không suy cây thực tế đã hồi xanh hoặc đã đến đợt bón chỉ từ tuổi.",
+        "Chỉ là tham chiếu mốc quan sát, chưa được hiệu chuẩn cho Bình Định/Gia Lai."
+      ],
+      "source_age_origin": "AFTER_TRANSPLANTING"
+    }
+  ],
+  "environment_profiles": [
+    {
+      "id": "mard-leaf-growth-air-rh:cai_xanh",
+      "crop": "cai_xanh",
+      "stage": "VEGETATIVE_GROWTH",
+      "metric": "AIR_RH",
+      "source_lower": "65",
+      "source_upper": "75",
+      "source_unit": "percent",
+      "scope": "STAGE_ENVIRONMENT_REFERENCE",
+      "source": {
+        "excerpt_path": "reports/development/20261209_crop_stage_sources01/sources/leaf_page_14.txt",
+        "excerpt_sha256": "d046543d2541a9b9b0be384f11a06498ab4cdaab69460ae4b5b56fe571a731fd",
+        "start": 2122,
+        "end": 2268,
+        "quote": "Cải xanh, cải ngọt, xà lách là các cây ưa ẩm, độ ẩm đồng ruộng từ 70 - \n85%, độ ẩm không khí từ 65 - 75% là thích hợp nhất cho phát triển thân lá.",
+        "quote_sha256": "ebf4de832007d1e7d4ee7fdfea3b37094b1a109810d293d3e5df82e022d29a54",
+        "url": "https://apictt.tuyenquang.gov.vn/uploads/attachments/cay-rau-an-la-final.pdf",
+        "title": "Cục Trồng trọt — Sổ tay canh tác rau ăn lá thích ứng biến đổi khí hậu",
+        "page": 14,
+        "document_sha256": "c4641012f29aa471caeb6dca8c2816d1c7a11125efda13826163e96d6a85aa3a",
+        "acquisition_path": "reports/development/20261209_crop_stage_sources01/sources/leaf_manual_acquisition.json",
+        "document_path": "reports/development/20261209_crop_stage_sources01/sources/leaf_manual.pdf",
+        "version_hash_kind": "RAW_PDF_BYTES"
+      },
+      "value_quote": "độ ẩm không khí từ 65 - 75%",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "statistic": "UNSPECIFIED",
+      "conditions": [
+        "Chỉ đối chiếu khi giai đoạn trong bối cảnh phù hợp; đây là khoảng tham chiếu theo nguồn."
+      ],
+      "restrictions": [
+        "Không suy mức gây hại, độ ẩm đất, liều tưới hoặc quyền phun/bón từ phép so này.",
+        "Nguồn tham khảo ngoài khu vực nghiên cứu; chưa có kiểm chứng nông học độc lập tại ruộng."
+      ]
+    },
+    {
+      "id": "mard-leaf-growth-air-rh:xa_lach",
+      "crop": "xa_lach",
+      "stage": "VEGETATIVE_GROWTH",
+      "metric": "AIR_RH",
+      "source_lower": "65",
+      "source_upper": "75",
+      "source_unit": "percent",
+      "scope": "STAGE_ENVIRONMENT_REFERENCE",
+      "source": {
+        "excerpt_path": "reports/development/20261209_crop_stage_sources01/sources/leaf_page_14.txt",
+        "excerpt_sha256": "d046543d2541a9b9b0be384f11a06498ab4cdaab69460ae4b5b56fe571a731fd",
+        "start": 2122,
+        "end": 2268,
+        "quote": "Cải xanh, cải ngọt, xà lách là các cây ưa ẩm, độ ẩm đồng ruộng từ 70 - \n85%, độ ẩm không khí từ 65 - 75% là thích hợp nhất cho phát triển thân lá.",
+        "quote_sha256": "ebf4de832007d1e7d4ee7fdfea3b37094b1a109810d293d3e5df82e022d29a54",
+        "url": "https://apictt.tuyenquang.gov.vn/uploads/attachments/cay-rau-an-la-final.pdf",
+        "title": "Cục Trồng trọt — Sổ tay canh tác rau ăn lá thích ứng biến đổi khí hậu",
+        "page": 14,
+        "document_sha256": "c4641012f29aa471caeb6dca8c2816d1c7a11125efda13826163e96d6a85aa3a",
+        "acquisition_path": "reports/development/20261209_crop_stage_sources01/sources/leaf_manual_acquisition.json",
+        "document_path": "reports/development/20261209_crop_stage_sources01/sources/leaf_manual.pdf",
+        "version_hash_kind": "RAW_PDF_BYTES"
+      },
+      "value_quote": "độ ẩm không khí từ 65 - 75%",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "statistic": "UNSPECIFIED",
+      "conditions": [
+        "Chỉ đối chiếu khi giai đoạn trong bối cảnh phù hợp; đây là khoảng tham chiếu theo nguồn."
+      ],
+      "restrictions": [
+        "Không suy mức gây hại, độ ẩm đất, liều tưới hoặc quyền phun/bón từ phép so này.",
+        "Nguồn tham khảo ngoài khu vực nghiên cứu; chưa có kiểm chứng nông học độc lập tại ruộng."
+      ]
+    },
+    {
+      "id": "ncsu-lettuce-vegetative-temperature",
+      "crop": "xa_lach",
+      "stage": "VEGETATIVE_GROWTH",
+      "metric": "AIR_TEMPERATURE",
+      "source_lower": "60",
+      "source_upper": "65",
+      "source_unit": "degF",
+      "scope": "STAGE_ENVIRONMENT_REFERENCE",
+      "source": {
+        "excerpt_path": "reports/development/20261209_crop_stage_sources01/sources/ncsu_lettuce.txt",
+        "excerpt_sha256": "021ab20f14b4e70e55f53c8516d1bf2360aa84a07a1e330eadb03cdb3fa70e09",
+        "start": 394,
+        "end": 773,
+        "quote": "Optimal temperatures for vegetative growth generally range from 60 to 65°F. Prolonged exposure to high temperatures, particularly when accompanied by warm nights, promotes bolting and reduces head quality. Many modern cultivars can tolerate short periods of daytime temperatures in the 80–85°F range if adequate soil moisture is maintained and nighttime temperatures remain cool.",
+        "quote_sha256": "9e5910618cc2dacce8d2f6a0fc1d66b1394b6423ede9fc4cfbe8d831e077c91a",
+        "url": "https://content.ces.ncsu.edu/lettuce",
+        "title": "NC State Extension — Lettuce Production in North Carolina",
+        "page": null,
+        "document_sha256": "021ab20f14b4e70e55f53c8516d1bf2360aa84a07a1e330eadb03cdb3fa70e09",
+        "acquisition_path": "reports/development/20261209_crop_stage_sources01/sources/ncsu_acquisition.json",
+        "document_path": "reports/development/20261209_crop_stage_sources01/sources/ncsu_lettuce.txt",
+        "version_hash_kind": "NORMALIZED_EXTRACT_TEXT"
+      },
+      "value_quote": "60 to 65°F",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "statistic": "UNSPECIFIED",
+      "conditions": [
+        "Chỉ đối chiếu khi giai đoạn trong bối cảnh phù hợp; đây là khoảng tham chiếu theo nguồn.",
+        "Nguồn Bắc Carolina mô tả khả năng chịu nóng thay đổi theo giống, độ ẩm và nhiệt độ ban đêm; không dùng khoảng sinh trưởng này làm giới hạn chịu nóng."
+      ],
+      "restrictions": [
+        "Không suy mức gây hại, độ ẩm đất, liều tưới hoặc quyền phun/bón từ phép so này.",
+        "Nguồn tham khảo ngoài khu vực nghiên cứu; chưa có kiểm chứng nông học độc lập tại ruộng."
+      ],
+      "quantity_review": "AMBIENT_GROWING_CONTEXT_NOT_SPECIFIED_SENSOR_HEIGHT",
+      "reference_region": "North Carolina, United States; gap-filling reference, not local calibration"
+    },
+    {
+      "id": "tayninh-mustard-protocol-temperature",
+      "crop": "cai_xanh",
+      "stage": "VEGETATIVE_GROWTH",
+      "metric": "AIR_TEMPERATURE",
+      "source_lower": "18",
+      "source_upper": "28",
+      "source_unit": "degC",
+      "scope": "PROTOCOL_GENERAL_INHERITED",
+      "source": {
+        "excerpt_path": "reports/development/20261209_crop_stage_sources01/sources/tayninh_page_39.txt",
+        "excerpt_sha256": "7cbee8cdc49d6469253577408f57422c9e142fb236fbb2ae948fc3d566053fbe",
+        "start": 949,
+        "end": 1176,
+        "quote": "Cải xanh sinh trưởng phát triển tốt ở nhiệt độ từ 18 - 28°C. Nếu nhiệt độ \n(>280C) và kéo dài, cây cải sẽ sinh trưởng kém, lá nhỏ, dễ bị sâu bệnh tấn công \nvà nhanh ra ngồng (ra hoa), làm giảm chất lượng và năng suất thu hoạch.",
+        "quote_sha256": "76c7c621ff47b17098e88118d5ec7176a6d28e9d9ff84dbbc8ba73191224364c",
+        "url": "https://congbao.tayninh.gov.vn/index.php/laws/detail/106-2026-QD-UBND-78875/?download=1&id=0",
+        "title": "Quy trình cải xanh Tây Ninh — QTSX04, 106/2026/QĐ-UBND",
+        "page": 39,
+        "document_sha256": "5b312080749b334b329101bb35f2527538f2801224dc8456c24279721ae2ce21",
+        "acquisition_path": "reports/development/20261209_crop_stage_sources01/sources/tayninh_acquisition.json",
+        "document_path": "reports/development/20261209_crop_stage_sources01/sources/tayninh.pdf",
+        "version_hash_kind": "RAW_PDF_BYTES"
+      },
+      "value_quote": "18 - 28°C",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "statistic": "UNSPECIFIED",
+      "conditions": [
+        "Chỉ đối chiếu khi giai đoạn trong bối cảnh phù hợp; đây là khoảng tham chiếu theo nguồn.",
+        "Nguồn bàn ảnh hưởng bất lợi khi nhiệt độ cao kéo dài, không nêu số giờ để tự xác nhận điều kiện này."
+      ],
+      "restrictions": [
+        "Không suy mức gây hại, độ ẩm đất, liều tưới hoặc quyền phun/bón từ phép so này.",
+        "Nguồn tham khảo ngoài khu vực nghiên cứu; chưa có kiểm chứng nông học độc lập tại ruộng."
+      ],
+      "required_stage_fact_id": "reviewed-stage:tayninh-cai-xanh-7-10-dat"
+    },
+    {
+      "metric": "AIR_TEMPERATURE",
+      "source_unit": "degC",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "statistic": "UNSPECIFIED",
+      "conditions": [
+        "Chỉ ghép khi mốc tuổi/gốc tuổi và cây/hệ trồng khớp nguồn; đây là tham chiếu, không xác nhận cây ngoài ruộng."
+      ],
+      "restrictions": [
+        "Không suy ngưỡng gây hại, liều nước, ẩm đất hoặc quyền phun/bón từ phép so.",
+        "Khoảng môi trường là mô tả chung của nguồn, không được gán thành khoảng tối ưu riêng theo tuổi.",
+        "Chưa được kiểm chứng độc lập tại Bình Định/Gia Lai."
+      ],
+      "id": "hungyen-cai-cuc-seedling-protocol-temperature",
+      "crop": "cai_cuc",
+      "stage": "SEEDLING",
+      "source_lower": "15",
+      "source_upper": "20",
+      "value_quote": "15°C-20°C",
+      "scope": "PROTOCOL_GENERAL_INHERITED",
+      "required_stage_fact_id": "fact-69f497a224ead110caedfbf510f6",
+      "source": {
+        "excerpt_path": "reports\\development\\20261209_stage_environment_links01\\sources\\hungyen_242.txt",
+        "excerpt_sha256": "2a3bf0b48f3b83222b188a31efe9c702dfd8a4edf45924b533b0e120b491c3e4",
+        "start": 28,
+        "end": 179,
+        "quote": "Cải cúc ưa khí hậu lạnh mát, không chịu được nóng, nhiệt độ thích hợp cho cây \nsống là 15°C-20°C, dưới 12°C phát triển chậm, vượt quá 28°C sẽ khó sống.",
+        "quote_sha256": "0532855da6e06a49a0eb7e6566c95093babb05fa18dc314579c91db37c2802bc",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "title": "Quy trình cải cúc Hưng Yên — QTSX34, 2699/QĐ-UBND",
+        "page": 242,
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "acquisition_path": "reports\\development\\20261209_stage_environment_links01\\sources\\hungyen_242.txt.receipt.json",
+        "version_hash_kind": "RAW_PDF_BYTES"
+      },
+      "stage_link": {
+        "fact_id": "fact-69f497a224ead110caedfbf510f6",
+        "crop": "cai_cuc",
+        "production_goal": "leaf",
+        "source_version_id": "version-5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "evidence_id": "evidence-854a854dc17ceba1a4f9413ecf1d",
+        "quote_sha256": "23c5ef895d9ed6fbbfead8edd16c6e6cdba9c193cf415a5b1339f541bb83fad9",
+        "relation": "SAME_DOCUMENT_GENERAL_REFERENCE",
+        "rationale": "Same QTSX34 chapter: general climate on physical242; approximate14DAS seedling/thinning observation on243. Not a14day stage duration."
+      },
+      "unit_visual_review": {
+        "path": "reports\\development\\20261209_stage_environment_links01\\sources\\hungyen_242.png",
+        "sha256": "c87a31ffe84f8f8b24fb7952e3e72aa522619a56ef5b3b6dc73cc368cca79b38"
+      }
+    },
+    {
+      "metric": "AIR_TEMPERATURE",
+      "source_unit": "degC",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "statistic": "UNSPECIFIED",
+      "conditions": [
+        "Chỉ ghép khi mốc tuổi/gốc tuổi và cây/hệ trồng khớp nguồn; đây là tham chiếu, không xác nhận cây ngoài ruộng."
+      ],
+      "restrictions": [
+        "Không suy ngưỡng gây hại, liều nước, ẩm đất hoặc quyền phun/bón từ phép so.",
+        "Khoảng môi trường là mô tả chung của nguồn, không được gán thành khoảng tối ưu riêng theo tuổi.",
+        "Chưa được kiểm chứng độc lập tại Bình Định/Gia Lai."
+      ],
+      "id": "danang-rau-muong-general-temperature-linked-prosea-branching",
+      "crop": "rau_muong",
+      "stage": "VEGETATIVE_GROWTH",
+      "source_lower": "25",
+      "source_upper": "30",
+      "value_quote": "25 - 30oC",
+      "source_unit_lexeme": "oC",
+      "scope": "CROP_GENERAL_LINKED_TO_STAGE",
+      "required_stage_fact_id": "fact-63a5c1fe31e546b4aba1515fb8f8",
+      "source": {
+        "excerpt_path": "reports\\development\\20261209_stage_environment_links01\\sources\\danang_rmuong.txt",
+        "excerpt_sha256": "ce95315876070b4d7013422b0cb3cf47b9ffe71e930b00787bdaea8d34a57197",
+        "start": 840,
+        "end": 901,
+        "quote": "Nhiệt độ thích hợp cho cây \nsinh trưởng phát triển 25 - 30oC.",
+        "quote_sha256": "9213d5c2156de782db81267211345ad244cd2a1656b8e2b77487dc557a195fd0",
+        "url": "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf",
+        "title": "Quy trình rau muống Đà Nẵng — QTSX08",
+        "page": 45,
+        "document_sha256": "f4fb7bd45a9216efc0751fb5c7bd9676027a420fcfe8b6633232a0a1d06a2207",
+        "document_path": "data/agri_rag/canonical/assets/raw/f4fb7bd45a9216efc0751fb5c7bd9676027a420fcfe8b6633232a0a1d06a2207.pdf",
+        "acquisition_path": "reports\\development\\20261209_stage_environment_links01\\sources\\danang_rmuong.txt.receipt.json",
+        "version_hash_kind": "RAW_PDF_BYTES"
+      },
+      "stage_link": {
+        "fact_id": "fact-63a5c1fe31e546b4aba1515fb8f8",
+        "crop": "rau_muong",
+        "production_goal": "leaf",
+        "source_version_id": "version-685daefd4241a7c45892da680f33029b759f2a86e38a2e09048bb8b7558019ad",
+        "evidence_id": "evidence-b9ea9f985a85b459b3cee911f380",
+        "quote_sha256": "6356a14acf82ceb026509305602d35476c02d8b2c393095970e8d33a82c986a8",
+        "relation": "CROSS_SOURCE_GENERAL_REFERENCE",
+        "rationale": "PROSEA describes lateral branching14–21DAS in water spinach, with upland scope retained in the canonical record. DaNang QTSX08 gives general25–30C climate and explicitly distinguishes upland from aquatic. Same crop/upland/leaf scope; no claim of a stage-specific optimum or common experimental protocol."
+      },
+      "unit_visual_review": {
+        "path": "reports\\development\\20261209_stage_environment_links01\\sources\\danang_rmuong.png",
+        "sha256": "4c7d8cd73ab71fbf690521810c5bcc16f70889290e8e5f17788385cffc810fb4"
+      }
+    },
+    {
+      "id": "hungyen-lettuce-seedling-protocol-air-rh",
+      "crop": "xa_lach",
+      "stage": "SEEDLING",
+      "metric": "AIR_RH",
+      "source_lower": "65",
+      "source_upper": "75",
+      "source_unit": "percent",
+      "scope": "PROTOCOL_GENERAL_INHERITED",
+      "source": {
+        "excerpt_path": "reports/development/20261210_stage_source_completion01/sources/hungyen_259.txt",
+        "excerpt_sha256": "c896ebbeac7303dee61258b09bcc988b6a3744ca9afb737f00d263242cab0012",
+        "start": 1723,
+        "end": 1979,
+        "quote": "Rau diếp, xà lách là cây ưa ẩm, không chịu được hạn và cũng không chịu ngập \núng; độ ẩm đồng ruộng thích hợp nhất là 70-80%, độ ẩm không khí là 65-75%. Thiếu \nnước lá sẽ héo và rũ xuống, do đó, cần chú ý cung cấp đầy đủ nước cho cây khi thời \ntiết khô hạn.",
+        "quote_sha256": "77e3d1ce925fa279560f594d825d982f56badb748675c795ad4bf38532ed1137",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "title": "QUY TRÌNH SẢN XUẤT CÂY RAU DIẾP, XÀ LÁCH",
+        "page": 259,
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "acquisition_path": "reports/development/20261210_stage_source_completion01/sources/reuse_receipt.json",
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "version_hash_kind": "RAW_PDF_BYTES"
+      },
+      "value_quote": "65-75%",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "statistic": "UNSPECIFIED",
+      "required_stage_fact_id": "fact-2ee7af47507569039dedc7b6d7eb",
+      "conditions": [
+        "Áp dụng khi đối chiếu cây con ươm để cấy theo mốc 20–25 ngày sau gieo của cùng quy trình."
+      ],
+      "restrictions": [
+        "Khoảng môi trường áp dụng chung cho cây trong quy trình, không phải ngưỡng tối ưu riêng cho cây con.",
+        "Không suy nhu cầu nước, liều hoặc tình trạng ngoài ruộng chỉ từ phép so."
+      ],
+      "stage_link": {
+        "fact_id": "fact-2ee7af47507569039dedc7b6d7eb",
+        "crop": "xa_lach",
+        "production_goal": "leaf",
+        "source_version_id": "version-5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "evidence_id": "evidence-e08a657400190c66bb391e47f41e",
+        "quote_sha256": "e17a402131ba1d667487da785a4c24b7acffe3b1d22e414c58b2946393bf3182",
+        "relation": "SAME_DOCUMENT_GENERAL_REFERENCE",
+        "rationale": "QTSX39: ecology on physical259, nursery transplant milestone20–25DAS on260. General range, not a biological stage duration or stage-specific optimum."
+      }
+    },
+    {
+      "id": "hungyen-lettuce-seedling-protocol-temperature",
+      "crop": "xa_lach",
+      "stage": "SEEDLING",
+      "metric": "AIR_TEMPERATURE",
+      "source_lower": "8",
+      "source_upper": "25",
+      "source_unit": "degC",
+      "scope": "PROTOCOL_GENERAL_INHERITED",
+      "source": {
+        "excerpt_path": "reports/development/20261210_stage_source_completion01/sources/hungyen_259.txt",
+        "excerpt_sha256": "c896ebbeac7303dee61258b09bcc988b6a3744ca9afb737f00d263242cab0012",
+        "start": 1322,
+        "end": 1570,
+        "quote": "Rau diếp, xà lách có nguồn gốc vùng ôn đới ưa nhiệt độ thấp. Cây sinh trưởng \nphát triển tốt ở nhiệt độ 8-250C, nhiệt độ thích hợp nhất là 13-160C. Xà lách cuốn phát \ntriển tốt ở nhiệt độ từ 15-200C, chịu được nhiệt độ 80C, còn rau diếp từ 10-270C.",
+        "quote_sha256": "097e71e53fca81fbdd8cf7baca71e7b6f514de58f9651322dfb7f96743a96743",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "title": "QUY TRÌNH SẢN XUẤT CÂY RAU DIẾP, XÀ LÁCH",
+        "page": 259,
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "acquisition_path": "reports/development/20261210_stage_source_completion01/sources/reuse_receipt.json",
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "version_hash_kind": "RAW_PDF_BYTES"
+      },
+      "value_quote": "8-250C",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "statistic": "UNSPECIFIED",
+      "required_stage_fact_id": "fact-2ee7af47507569039dedc7b6d7eb",
+      "conditions": [
+        "Áp dụng khi đối chiếu cây con ươm để cấy theo mốc 20–25 ngày sau gieo của cùng quy trình."
+      ],
+      "restrictions": [
+        "Khoảng môi trường áp dụng chung cho cây trong quy trình, không phải ngưỡng tối ưu riêng cho cây con.",
+        "Không suy nhu cầu nước, liều hoặc tình trạng ngoài ruộng chỉ từ phép so."
+      ],
+      "stage_link": {
+        "fact_id": "fact-2ee7af47507569039dedc7b6d7eb",
+        "crop": "xa_lach",
+        "production_goal": "leaf",
+        "source_version_id": "version-5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "evidence_id": "evidence-e08a657400190c66bb391e47f41e",
+        "quote_sha256": "e17a402131ba1d667487da785a4c24b7acffe3b1d22e414c58b2946393bf3182",
+        "relation": "SAME_DOCUMENT_GENERAL_REFERENCE",
+        "rationale": "QTSX39: ecology on physical259, nursery transplant milestone20–25DAS on260. General range, not a biological stage duration or stage-specific optimum."
+      },
+      "source_unit_lexeme": "0C",
+      "unit_visual_review": {
+        "path": "reports/development/20261210_stage_source_completion01/sources/hungyen_259.png",
+        "sha256": "6d135eefc23608dba45468fa9f538a64b61243ce7fdf2d141f0c83c690a5d72e"
+      }
+    }
+  ],
+  "excluded_candidate_sources": [
+    {
+      "url": "https://hesdi.vn/ky-thuat-canh-tac-va-quan-ly-dich-hai-tong-hop-ipm-tren-cay-cai-cuc-chrysanthemum-coronarium-l/",
+      "reason": "Nhiều ngưỡng và dẫn tác giả nhưng chưa truy được nghiên cứu gốc của từng số; không nhập theo mức chi tiết của bài tổng hợp."
+    },
+    {
+      "url": "https://extension.usu.edu/yardandgarden/research/grow-your-own-transplants-at-home",
+      "reason": "Nhiệt đất nảy mầm và lịch sau mọc khác T không khí/DAS ngoài ruộng."
+    },
+    {
+      "url": "https://www.aces.edu/blog/topics/crop-production/vegetable-seedlings-production/",
+      "reason": "Bảng nhiệt cây con nhà kính khác bối cảnh ngoài ruộng; không áp vào cohort upland hiện tại."
+    },
+    {
+      "url": "https://hesdi.vn/ky-thuat-canh-tac-va-quan-ly-dich-hai-tong-hop-ipm-tren-cay-cai-cuc-chrysanthemum-coronarium-l/",
+      "reason": "Reconfirmed aggregate numeric claims without verified original support; no new source-profile acceptance."
+    },
+    {
+      "url": "https://projectblue.blob.core.windows.net/media/Default/Horticulture/Publications%20Team/Optimising%20herb%20flavour/HerbCORIANDER%20_WEB2018_01_29.pdf",
+      "reason": "Useful UK fresh-herb daytime recommendation below24C; cultivar/geography and daytime-only semantics differ. Not a range for an unobserved Vietnamese15DAS stage; not imported as a universal threshold."
+    },
+    {
+      "url": "https://www.jstage.jst.go.jp/article/ecb1963/34/1/34_1_21/_article",
+      "reason": "Phototron treatment after cotyledon expansion, cultivar and photoperiod specific. Not an outdoorDAS stage-temperature table."
+    },
+    {
+      "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf#page=242",
+      "reason": "70–80% humidity under water-and-moisture heading does not establish AIR_RH. No air-humidity profile imported from this sentence."
+    }
+  ]
+}

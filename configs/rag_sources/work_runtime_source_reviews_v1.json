@@ -1,0 +1,972 @@
+{
+  "schema": "runtime-work-source-reviews-v1",
+  "reviews": [
+    {
+      "id": "vegetable_harvest_dry_weather",
+      "work": "HARVEST",
+      "crops": [
+        "cai_xanh",
+        "ngo",
+        "cai_cuc",
+        "rau_muong",
+        "xa_lach"
+      ],
+      "url": "https://khuyennongvn.gov.vn/khoa-hoc-cong-nghe/khcn-trong-nuoc/cong-nghe-bao-quan-sau-thu-hoach-rau-cu-qua-7674.html",
+      "title": "Trung tâm Khuyến nông Quốc gia — Công nghệ bảo quản sau thu hoạch rau, củ, quả",
+      "excerpt_path": "reports/development/20261209_work_runtime_finish01/sources/harvest_weather.txt",
+      "excerpt_file_sha256": "e61bb4e214c272b60e0ecab41f4718a2401291b3e8846a6bce64f1cbf9e50de8",
+      "quote": "Thu hoạch khi thời tiết khô ráo",
+      "start": 4487,
+      "end": 4518,
+      "quote_sha256": "7b9659e98f29915529f9924b74299ae5e8b0ff36d55782b4b7ece7e22f76d2ad",
+      "display": "Khi đã đến độ thu, chọn lúc rau ráo nước; hạn chế thu khi đang mưa hoặc vừa mưa để giảm nguy cơ hư hỏng sau thu.",
+      "scope": "GENERAL_VEGETABLE_HARVEST_HANDLING_NOT_CROP_MATURITY_OR_RH_THRESHOLD",
+      "review": "CODEX_AUTHOR_EXACT_SPAN_NOT_INDEPENDENT_EXPERT",
+      "fetched_at": "2026-12-09T01:43:11.330290+00:00",
+      "discovery": "UNRESTRICTED_WEB_DISCOVERY_THEN_RELEVANCE_AND_PRIMARY_SOURCE_VALIDATION",
+      "conditions": [
+        "Rau đã đến độ thu; quan sát nước trên rau trước khi thu, không suy từ độ ẩm không khí."
+      ],
+      "restrictions": [
+        "Không suy tuổi thu hoạch hoặc ngưỡng độ ẩm từ hướng dẫn bảo quản này."
+      ]
+    },
+    {
+      "id": "core-sow-cai-xanh",
+      "work": "SOWING",
+      "crops": [
+        "cai_xanh"
+      ],
+      "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf#page=211",
+      "title": "Hưng Yên — hướng dẫn đúng công việc, trang 211",
+      "excerpt_path": "reports/development/20261210_core_work_evidence01/sources/hungyen_211.txt",
+      "excerpt_file_sha256": "1a23e79c3ba84e882a1805a9534591fe7a4abb5bfca4b689d11c66e5eca587b0",
+      "start": 992,
+      "end": 1081,
+      "quote": "Gieo xong phủ lên một lớp rơm, rạ \nhoặc trấu mỏng 1-2cm, sau đó dùng ô doa tưới đẫm nước.",
+      "quote_sha256": "4e157add3e5ac494c8860c0602a62aac1650f2b6ad4c86ccbda488bb1e9d28fc",
+      "display": "Sau gieo, phủ một lớp rơm rạ hoặc trấu mỏng rồi dùng ô doa tưới.",
+      "role": "PRIMARY_WORK",
+      "practice_type": "SOWING",
+      "production_system": "upland",
+      "material": null,
+      "conditions": [
+        "Áp dụng cho gieo hạt trên luống trồng cạn; không dùng cho cấy cây con hoặc rau muống nước."
+      ],
+      "restrictions": [
+        "Không suy độ ẩm đất, chẩn đoán sâu bệnh, số lần tưới hoặc liều từ dự báo."
+      ],
+      "review": "CODEX_AUTHOR_FULL_PAGE_AND_SCOPE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+      "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "source_locator": {
+        "page_physical": 211
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION",
+      "production_goal": "leaf"
+    },
+    {
+      "id": "core-sow-cai-cuc",
+      "work": "SOWING",
+      "crops": [
+        "cai_cuc"
+      ],
+      "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf#page=242",
+      "title": "Hưng Yên — hướng dẫn đúng công việc, trang 242",
+      "excerpt_path": "reports/development/20261210_core_work_evidence01/sources/hungyen_242.txt",
+      "excerpt_file_sha256": "2a3bf0b48f3b83222b188a31efe9c702dfd8a4edf45924b533b0e120b491c3e4",
+      "start": 2688,
+      "end": 2839,
+      "quote": "Gieo hạt xong cào nhẹ hoặc dùng tay \nxoa nhẹ, đều trên mặt luống và phủ một lớp rơm rạ hoặc trấu mỏng trên mặt luống, sau \nđó dùng ô doa tưới đẫm nước.",
+      "quote_sha256": "59fe521ba2a65067bb0465de271d4f87c0c765cbb8625a3c724537b19c5d1950",
+      "display": "Gieo xong cào nhẹ mặt luống, phủ rơm rạ hoặc trấu mỏng rồi tưới bằng ô doa.",
+      "role": "PRIMARY_WORK",
+      "practice_type": "SOWING",
+      "production_system": "upland",
+      "material": null,
+      "conditions": [
+        "Áp dụng cho gieo hạt trên luống trồng cạn; không dùng cho cấy cây con hoặc rau muống nước."
+      ],
+      "restrictions": [
+        "Không suy độ ẩm đất, chẩn đoán sâu bệnh, số lần tưới hoặc liều từ dự báo."
+      ],
+      "review": "CODEX_AUTHOR_FULL_PAGE_AND_SCOPE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+      "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "source_locator": {
+        "page_physical": 242
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION",
+      "production_goal": "leaf"
+    },
+    {
+      "id": "core-sow-xa-lach",
+      "work": "SOWING",
+      "crops": [
+        "xa_lach"
+      ],
+      "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf#page=260",
+      "title": "Hưng Yên — hướng dẫn đúng công việc, trang 260",
+      "excerpt_path": "reports/development/20261210_core_work_evidence01/sources/hungyen_260.txt",
+      "excerpt_file_sha256": "c2a884f2c8493ca585de9b2b3db47bd635bb6f2a5b044f86ee79def466b96445",
+      "start": 1148,
+      "end": 1380,
+      "quote": "Hạt xà lách cần ánh sáng để \nnảy mầm, do đó, không nên gieo hạt quá sâu hoặc phủ đất quá dầy. Nên trộn hạt giống \nvới đất bột, chia làm 2 phần, gieo đi gieo lại để hạt phân bố đều trên mặt luống, phủ \nmột lớp đất mỏng và tưới đủ ẩm.",
+      "quote_sha256": "119ee9afbd8faf7ea2f08645b37641870ff47e504797357aeeb5f4ce56ecb8f3",
+      "display": "Hạt xà lách cần ánh sáng để nảy mầm: gieo nông, phủ đất mỏng và tưới đủ ẩm.",
+      "role": "PRIMARY_WORK",
+      "practice_type": "SOWING",
+      "production_system": "upland",
+      "material": null,
+      "conditions": [
+        "Áp dụng cho gieo hạt trên luống trồng cạn; không dùng cho cấy cây con hoặc rau muống nước."
+      ],
+      "restrictions": [
+        "Không suy độ ẩm đất, chẩn đoán sâu bệnh, số lần tưới hoặc liều từ dự báo."
+      ],
+      "review": "CODEX_AUTHOR_FULL_PAGE_AND_SCOPE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+      "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "source_locator": {
+        "page_physical": 260
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION",
+      "production_goal": "leaf"
+    },
+    {
+      "id": "core-sow-rau-muong",
+      "work": "SOWING",
+      "crops": [
+        "rau_muong"
+      ],
+      "url": "https://congbao.tayninh.gov.vn/index.php/laws/detail/106-2026-QD-UBND-78875/?download=1&id=0#page=197",
+      "title": "Tây Ninh — quy trình rau muống hạt, trang 197",
+      "excerpt_path": "reports/development/20261210_core_work_evidence01/sources/tayninh_197.txt",
+      "excerpt_file_sha256": "52c39a8f18c96ae3dee506041040138d64359d7e8dff906dfb8699f73ca7c630",
+      "start": 666,
+      "end": 948,
+      "quote": "Hạt giống khi mua về được gieo trực tiếp rải đều lên bề mặt luống trồng, sử \ndụng đất có phân chuồng ủ hoai mục phủ lấp 1 lớp mỏng lên trên sau đó tiến hành \nđậy lưới che nắng cao 20 – 25 cm và tưới nước đều đặn mỗi ngày với tần suất 2 \nlần sáng và chiều nhằm duy trì độ ẩm phù hợp.",
+      "quote_sha256": "f2c5bc33162aa2db0e41e07caa4bee5d2edc834635739801815f8e12c54ad977",
+      "display": "Với rau muống hạt trồng cạn, gieo trên mặt luống, phủ mỏng bằng đất có phân chuồng đã ủ hoai và che lưới cho cây mới gieo.",
+      "role": "PRIMARY_WORK",
+      "practice_type": "SOWING",
+      "production_system": "upland",
+      "material": null,
+      "conditions": [
+        "Áp dụng cho gieo hạt trên luống trồng cạn; không dùng cho cấy cây con hoặc rau muống nước."
+      ],
+      "restrictions": [
+        "Không suy độ ẩm đất, chẩn đoán sâu bệnh, số lần tưới hoặc liều từ dự báo."
+      ],
+      "review": "CODEX_AUTHOR_FULL_PAGE_AND_SCOPE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "reports/development/20261209_crop_stage_sources01/sources/tayninh.pdf",
+      "document_sha256": "5b312080749b334b329101bb35f2527538f2801224dc8456c24279721ae2ce21",
+      "source_locator": {
+        "page_physical": 197
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION",
+      "production_goal": "leaf"
+    },
+    {
+      "id": "core-water-cai-xanh",
+      "work": "IRRIGATION",
+      "crops": [
+        "cai_xanh"
+      ],
+      "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf#page=212",
+      "title": "Hưng Yên — hướng dẫn đúng công việc, trang 212",
+      "excerpt_path": "reports/development/20261210_core_work_evidence01/sources/hungyen_212.txt",
+      "excerpt_file_sha256": "1f97b5afd06fb5be5c1c19c6196b44e61318c61dfc96e3058a318d3d6ebf5aa8",
+      "start": 77,
+      "end": 212,
+      "quote": "Đối với rau \năn lá phải dùng phương pháp tưới phun sương (dùng ô doa, lắp hệ thống tưới phun \nsương,…), không dùng biện pháp tưới tràn.",
+      "quote_sha256": "8dda95236c04b0e8984a579c61827626578ef1cd6694661f9ac5a4e16ea68729",
+      "display": "Với cải xanh, tưới nhẹ bằng ô doa hoặc phun sương; nguồn này không khuyến khích tưới tràn.",
+      "role": "WORK_CARE",
+      "practice_type": "WORK_CARE",
+      "production_system": "upland",
+      "material": null,
+      "conditions": [
+        "Áp dụng cho rau trồng cạn lấy lá; hướng dẫn thao tác không thay lịch hoặc liều của quy trình đang áp dụng."
+      ],
+      "restrictions": [
+        "Không suy độ ẩm đất, chẩn đoán sâu bệnh, số lần tưới hoặc liều từ dự báo."
+      ],
+      "review": "CODEX_AUTHOR_FULL_PAGE_AND_SCOPE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+      "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "source_locator": {
+        "page_physical": 212
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION",
+      "production_goal": "leaf"
+    },
+    {
+      "id": "core-water-cai-cuc",
+      "work": "IRRIGATION",
+      "crops": [
+        "cai_cuc"
+      ],
+      "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf#page=243",
+      "title": "Hưng Yên — hướng dẫn đúng công việc, trang 243",
+      "excerpt_path": "reports/development/20261210_core_work_evidence01/sources/hungyen_243.txt",
+      "excerpt_file_sha256": "66e59dc10f1e967731359fb61c7c38521ae9558e6fa761746d7fa3c1e681e29c",
+      "start": 1135,
+      "end": 1208,
+      "quote": "Khi cây đã nảy mầm thì giảm dần lượt tưới thùy \ntheo điều kiện thời tiết.",
+      "quote_sha256": "2c06e67a0dabd1c557cd4c06f6f1bd2521e3b368e11401f766d2fbdca0ff0f67",
+      "display": "Nếu cải cúc đã nảy mầm, giảm dần lượt tưới theo thời tiết; không giữ nguyên mức tưới như lúc mới gieo.",
+      "role": "WORK_CARE",
+      "practice_type": "WORK_CARE",
+      "production_system": "upland",
+      "material": null,
+      "conditions": [
+        "Áp dụng cho rau trồng cạn lấy lá; hướng dẫn thao tác không thay lịch hoặc liều của quy trình đang áp dụng."
+      ],
+      "restrictions": [
+        "Không suy độ ẩm đất, chẩn đoán sâu bệnh, số lần tưới hoặc liều từ dự báo."
+      ],
+      "review": "CODEX_AUTHOR_FULL_PAGE_AND_SCOPE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+      "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "source_locator": {
+        "page_physical": 243
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION",
+      "production_goal": "leaf"
+    },
+    {
+      "id": "core-water-xa-lach",
+      "work": "IRRIGATION",
+      "crops": [
+        "xa_lach"
+      ],
+      "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf#page=261",
+      "title": "Hưng Yên — hướng dẫn đúng công việc, trang 261",
+      "excerpt_path": "reports/development/20261210_core_work_evidence01/sources/hungyen_261.txt",
+      "excerpt_file_sha256": "2a501c15c915ffe8e83ff7fffbd6752c28fe6885b3c2b919b9234201eae0bb54",
+      "start": 358,
+      "end": 457,
+      "quote": "Dùng \nthùng ô doa để tưới nước nhẹ nhàng do lá rau diếp, xà lách mỏng nếu tưới mạnh dễ bị \ndập nát.",
+      "quote_sha256": "478d70245d044e83171046958a98af64425a5df837345450babff5cb5d0354eb",
+      "display": "Tưới xà lách nhẹ bằng ô doa; tưới mạnh dễ làm dập lá mỏng.",
+      "role": "WORK_CARE",
+      "practice_type": "WORK_CARE",
+      "production_system": "upland",
+      "material": null,
+      "conditions": [
+        "Áp dụng cho rau trồng cạn lấy lá; hướng dẫn thao tác không thay lịch hoặc liều của quy trình đang áp dụng."
+      ],
+      "restrictions": [
+        "Không suy độ ẩm đất, chẩn đoán sâu bệnh, số lần tưới hoặc liều từ dự báo."
+      ],
+      "review": "CODEX_AUTHOR_FULL_PAGE_AND_SCOPE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+      "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "source_locator": {
+        "page_physical": 261
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION",
+      "production_goal": "leaf"
+    },
+    {
+      "id": "core-water-rau-muong",
+      "work": "IRRIGATION",
+      "crops": [
+        "rau_muong"
+      ],
+      "url": "https://congbao.tayninh.gov.vn/index.php/laws/detail/106-2026-QD-UBND-78875/?download=1&id=0#page=197",
+      "title": "Tây Ninh — quy trình rau muống hạt, trang 197",
+      "excerpt_path": "reports/development/20261210_core_work_evidence01/sources/tayninh_197.txt",
+      "excerpt_file_sha256": "52c39a8f18c96ae3dee506041040138d64359d7e8dff906dfb8699f73ca7c630",
+      "start": 1837,
+      "end": 2010,
+      "quote": "Tưới đủ ẩm \nđể cây sinh trưởng tốt, thông thường tưới 02 lần/ngày (thời điểm tưới vào sáng sớm \nhoặc chiều mát, số lần tưới nhiều hay ít tùy mùa vụ, thời tiết, tuổi cây, …).",
+      "quote_sha256": "41cb354e28dec0b0d48ff71518b95d49838df660dadc29d94378058a2e9f39cd",
+      "display": "Tưới rau muống vào sáng sớm hoặc chiều mát; điều chỉnh số lần theo mùa vụ, thời tiết và tuổi cây.",
+      "role": "WORK_CARE",
+      "practice_type": "WORK_CARE",
+      "production_system": "upland",
+      "material": null,
+      "conditions": [
+        "Áp dụng cho rau trồng cạn lấy lá; hướng dẫn thao tác không thay lịch hoặc liều của quy trình đang áp dụng."
+      ],
+      "restrictions": [
+        "Không suy độ ẩm đất, chẩn đoán sâu bệnh, số lần tưới hoặc liều từ dự báo."
+      ],
+      "review": "CODEX_AUTHOR_FULL_PAGE_AND_SCOPE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "reports/development/20261209_crop_stage_sources01/sources/tayninh.pdf",
+      "document_sha256": "5b312080749b334b329101bb35f2527538f2801224dc8456c24279721ae2ce21",
+      "source_locator": {
+        "page_physical": 197
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION",
+      "production_goal": "leaf"
+    },
+    {
+      "id": "core-fertigate-cai-xanh",
+      "work": "FERTILIZATION",
+      "crops": [
+        "cai_xanh"
+      ],
+      "url": "https://congbao.tayninh.gov.vn/index.php/laws/detail/106-2026-QD-UBND-78875/?download=1&id=0#page=42",
+      "title": "Tây Ninh — chăm sóc sau bón cho cải xanh, trang 42",
+      "excerpt_path": "reports/development/20261210_core_work_evidence01/sources/tayninh_42.txt",
+      "excerpt_file_sha256": "59cf5f094f8224465e5a2c7e1c84e648076d1089a41ab2cc735ad21da709cdbe",
+      "start": 471,
+      "end": 544,
+      "quote": "sau khi bón phân cần tưới nhẹ \nđể rửa phân còn dính trên lá phòng cháy lá",
+      "quote_sha256": "51d125df5d7e45a5994d176cde5c80569d0794aaebd7b066ab9c35f0ce8090db",
+      "display": "Nếu hòa phân để tưới cho cải xanh, sau bón tưới nhẹ để rửa phân còn dính trên lá, hạn chế cháy lá.",
+      "role": "WORK_CARE",
+      "practice_type": "WORK_CARE",
+      "production_system": "upland",
+      "material": null,
+      "conditions": [
+        "Áp dụng cho rau trồng cạn lấy lá; hướng dẫn thao tác không thay lịch hoặc liều của quy trình đang áp dụng."
+      ],
+      "restrictions": [
+        "Không suy độ ẩm đất, chẩn đoán sâu bệnh, số lần tưới hoặc liều từ dự báo."
+      ],
+      "review": "CODEX_AUTHOR_FULL_PAGE_AND_SCOPE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "reports/development/20261209_crop_stage_sources01/sources/tayninh.pdf",
+      "document_sha256": "5b312080749b334b329101bb35f2527538f2801224dc8456c24279721ae2ce21",
+      "source_locator": {
+        "page_physical": 42
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION",
+      "production_goal": "leaf"
+    },
+    {
+      "id": "core-fertigate-cai-cuc",
+      "work": "FERTILIZATION",
+      "crops": [
+        "cai_cuc"
+      ],
+      "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf#page=243",
+      "title": "Hưng Yên — hướng dẫn đúng công việc, trang 243",
+      "excerpt_path": "reports/development/20261210_core_work_evidence01/sources/hungyen_243.txt",
+      "excerpt_file_sha256": "66e59dc10f1e967731359fb61c7c38521ae9558e6fa761746d7fa3c1e681e29c",
+      "start": 446,
+      "end": 676,
+      "quote": "- Bón thúc lần 1: Khi cây con mọc lên có 2-3 lá thật, hòa loãng 50% phân đạm và \n50% phân kali tưới đều vào gốc.  \n- Bón thúc lần 2: Cách thúc lần 1 8-10 ngày. Ngâm nốt lượng phân còn lại với \nnước, pha loãng rồi tưới đều vào gốc.",
+      "quote_sha256": "5ab7286d0fd47e7075a3f070d696fbae1e0f46cde9a50d51814e334152ca86ca",
+      "display": "Khi hòa phân để tưới cho cải cúc, pha theo hướng dẫn và tưới vào gốc; không lấy dự báo để tự tăng liều.",
+      "role": "WORK_CARE",
+      "practice_type": "WORK_CARE",
+      "production_system": "upland",
+      "material": null,
+      "conditions": [
+        "Áp dụng cho rau trồng cạn lấy lá; hướng dẫn thao tác không thay lịch hoặc liều của quy trình đang áp dụng."
+      ],
+      "restrictions": [
+        "Không suy độ ẩm đất, chẩn đoán sâu bệnh, số lần tưới hoặc liều từ dự báo."
+      ],
+      "review": "CODEX_AUTHOR_FULL_PAGE_AND_SCOPE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+      "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "source_locator": {
+        "page_physical": 243
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION",
+      "production_goal": "leaf"
+    },
+    {
+      "id": "core-fertigate-xa-lach",
+      "work": "FERTILIZATION",
+      "crops": [
+        "xa_lach"
+      ],
+      "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf#page=260",
+      "title": "Hưng Yên — hướng dẫn đúng công việc, trang 260",
+      "excerpt_path": "reports/development/20261210_core_work_evidence01/sources/hungyen_260.txt",
+      "excerpt_file_sha256": "c2a884f2c8493ca585de9b2b3db47bd635bb6f2a5b044f86ee79def466b96445",
+      "start": 2461,
+      "end": 2536,
+      "quote": "Pha loãng lượng phân đạm và phân kali với nước rồi tưới đều cho \nruộng rau.",
+      "quote_sha256": "1c26b0d017fe411865606671956f119478c06d9b1a3160344b68b44d90d225d3",
+      "display": "Với xà lách, cách tưới phân trong nguồn là pha loãng rồi tưới đều; dùng lượng theo đúng quy trình và sản phẩm.",
+      "role": "WORK_CARE",
+      "practice_type": "WORK_CARE",
+      "production_system": "upland",
+      "material": null,
+      "conditions": [
+        "Áp dụng cho rau trồng cạn lấy lá; hướng dẫn thao tác không thay lịch hoặc liều của quy trình đang áp dụng."
+      ],
+      "restrictions": [
+        "Không suy độ ẩm đất, chẩn đoán sâu bệnh, số lần tưới hoặc liều từ dự báo."
+      ],
+      "review": "CODEX_AUTHOR_FULL_PAGE_AND_SCOPE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+      "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "source_locator": {
+        "page_physical": 260
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION",
+      "production_goal": "leaf"
+    },
+    {
+      "id": "core-fertigate-rau-muong",
+      "work": "FERTILIZATION",
+      "crops": [
+        "rau_muong"
+      ],
+      "url": "https://congbao.tayninh.gov.vn/index.php/laws/detail/106-2026-QD-UBND-78875/?download=1&id=0#page=198",
+      "title": "Tây Ninh — quy trình rau muống hạt, trang 198",
+      "excerpt_path": "reports/development/20261210_core_work_evidence01/sources/tayninh_198.txt",
+      "excerpt_file_sha256": "3f12b66ee41c9877c48e79806152e86c7bc0051b318b236edcc06c53f7c497a6",
+      "start": 575,
+      "end": 686,
+      "quote": "Tránh tưới trực tiếp lên lá non khi \ntrời nắng gắt để tránh gây cháy lá; nên tưới rửa lại sau mỗi lần bón thúc.",
+      "quote_sha256": "1e271b1be9ed43f6553a615bed8ebc4eddf799c5a9a2674ad735a24c1b00729b",
+      "display": "Tránh tưới phân trực tiếp lên lá non khi nắng gắt; quy trình rau muống hạt nhắc tưới rửa sau mỗi lần bón thúc.",
+      "role": "WORK_CARE",
+      "practice_type": "WORK_CARE",
+      "production_system": "upland",
+      "material": null,
+      "conditions": [
+        "Áp dụng cho rau trồng cạn lấy lá; hướng dẫn thao tác không thay lịch hoặc liều của quy trình đang áp dụng."
+      ],
+      "restrictions": [
+        "Không suy độ ẩm đất, chẩn đoán sâu bệnh, số lần tưới hoặc liều từ dự báo."
+      ],
+      "review": "CODEX_AUTHOR_FULL_PAGE_AND_SCOPE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "reports/development/20261209_crop_stage_sources01/sources/tayninh.pdf",
+      "document_sha256": "5b312080749b334b329101bb35f2527538f2801224dc8456c24279721ae2ce21",
+      "source_locator": {
+        "page_physical": 198
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION",
+      "production_goal": "leaf"
+    },
+    {
+      "id": "core-pesticide-need-check",
+      "work": "SPRAY",
+      "crops": [
+        "cai_xanh",
+        "ngo",
+        "cai_cuc",
+        "rau_muong",
+        "xa_lach"
+      ],
+      "url": "https://khuyennongvn.gov.vn/data/documents/0/2026/04/09/hangweb/4-viet-shep-attp-out.pdf#page=57",
+      "title": "Khuyến nông Quốc gia — Viet-SHEP 2026, trang 57",
+      "excerpt_path": "reports/development/20261210_core_work_evidence01/sources/vietshep_57.txt",
+      "excerpt_file_sha256": "95a514dcba946cd33d57825957fc7742dc57bc03e195985844b74c0143e6676b",
+      "start": 164,
+      "end": 358,
+      "quote": "Chỉ sử dụng thuốc BVTV khi cần thiết\n\t•\nKiểm tra, thăm đồng thường xuyên, kết hợp với phân tích \nyếu tố thời tiết, cây trồng.\n\t•\nKhi sâu bệnh đến ngưỡng phòng trừ, thì mới tiến hành \nphun thuốc.",
+      "quote_sha256": "f807751b104680b1c555f4ecc3cf48a8ce43c9133584d21ab64dc5152450219f",
+      "display": "Trước khi phun thuốc, kiểm tra sâu bệnh thực tế và chỉ phun khi cần phòng trừ; thời tiết thuận lợi chưa phải lý do để phun.",
+      "role": "WORK_CARE",
+      "practice_type": "WORK_CARE",
+      "production_system": "upland",
+      "material": "pesticide",
+      "conditions": [
+        "Chỉ áp dụng cho thuốc bảo vệ thực vật; phải xác định đối tượng gây hại và nhu cầu phòng trừ thực tế."
+      ],
+      "restrictions": [
+        "Không tự đặt ngưỡng sâu bệnh, liều, thời gian cách ly hoặc số giờ tránh mưa cho một sản phẩm."
+      ],
+      "review": "CODEX_AUTHOR_FULL_PAGE_AND_SCOPE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "reports/development/20261210_core_work_evidence01/sources/vietshep2026.pdf",
+      "document_sha256": "3e3a386db73bab67c27b702a4d3a60a43eae8f8653a39cbc1c09b3a19e7e6e1a",
+      "source_locator": {
+        "page_physical": 57
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION",
+      "production_goal": "leaf"
+    },
+    {
+      "id": "core-foliar-role",
+      "work": "SPRAY",
+      "crops": [
+        "cai_xanh",
+        "ngo",
+        "cai_cuc",
+        "rau_muong",
+        "xa_lach"
+      ],
+      "url": "https://lienhiephoi.gialai.gov.vn/news/khoa-hoc-tu-nhien/hieu-biet-co-ban-ve-phan-bon-la-cach-su-dung-hieu-qua-545.html",
+      "title": "Gia Lai — vai trò và cách dùng phân bón lá",
+      "excerpt_path": "reports/development/20261210_core_work_evidence01/sources/gialai_foliar.txt",
+      "excerpt_file_sha256": "6427ccd26bdc56c04357fd860e108b1e5b40c41d9f792bbae013dc21007f1127",
+      "start": 3596,
+      "end": 3645,
+      "quote": "Phân bón lá không thể thay thế được phân bón gốc.",
+      "quote_sha256": "bb7244e8dbcaab596c617ed825525866378993882b480affd72bd4a48745fedf",
+      "display": "Phân bón lá chỉ bổ sung dinh dưỡng, không thay thế việc bón phân qua gốc.",
+      "role": "WORK_CARE",
+      "practice_type": "WORK_CARE",
+      "production_system": "upland",
+      "material": "foliar_fertilizer",
+      "conditions": [
+        "Chỉ áp dụng cho phun phân bón lá; chọn đúng loại cho cây và theo hướng dẫn sản phẩm."
+      ],
+      "restrictions": [
+        "Không nhập lịch phun cố định, cách pha chung hoặc liều từ hướng dẫn chung."
+      ],
+      "review": "CODEX_AUTHOR_FULL_PAGE_AND_SCOPE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "reports/development/20261210_core_work_evidence01/sources/gialai_foliar.html",
+      "document_sha256": "69cea7ff97650c5b35951b1234ac355b2aa58f385920bb5c33a291f04c2400c4",
+      "source_locator": {
+        "section": "Cách sử dụng phân bón lá hiệu quả"
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION",
+      "production_goal": "leaf"
+    },
+    {
+      "id": "core-drainage:cai_xanh",
+      "work": "DRAINAGE",
+      "crops": [
+        "cai_xanh"
+      ],
+      "url": "https://apictt.tuyenquang.gov.vn/uploads/attachments/cay-rau-an-la-final.pdf#page=67",
+      "title": "Cục Trồng trọt — Sổ tay canh tác rau ăn lá thích ứng biến đổi khí hậu",
+      "excerpt_path": "reports/development/20261210_work_gap_completion01/sources/leaf_manual_page_67.txt",
+      "excerpt_file_sha256": "9d538932310b78658816bc076265d5a2094c64a807dfb5d253dfd67dc809fdf3",
+      "start": 1435,
+      "end": 1515,
+      "quote": "Đất trồng rau ăn lá cần được tiêu thoát nước nhanh trong ngày khi bị \nmưa, ngập.",
+      "quote_sha256": "9c56db3663403e32b821497f42b52103c42fa4e388aca685c34d225179e0b9de",
+      "display": "Nếu mưa làm đọng nước trên luống, khơi thông đường thoát để nước rút sớm trong ngày.",
+      "role": "PRIMARY_WORK",
+      "practice_type": "DRAINAGE",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "material": null,
+      "conditions": [
+        "Chỉ tiêu nước khi quan sát có nước đọng hoặc ngập; chủ động chuẩn bị đường thoát trước mưa."
+      ],
+      "restrictions": [
+        "Không suy ruộng đã ngập từ dự báo hoặc độ ẩm không khí; không đặt lượng nước, ngưỡng mưa hay lịch tiêu nước cố định."
+      ],
+      "review": "CODEX_AUTHOR_PRIMARY_SOURCE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "reports/development/20261209_crop_stage_sources01/sources/leaf_manual.pdf",
+      "document_sha256": "c4641012f29aa471caeb6dca8c2816d1c7a11125efda13826163e96d6a85aa3a",
+      "source_locator": {
+        "page_physical": 67
+      },
+      "scope": "CONDITIONAL_DRAINAGE_GUIDANCE_NOT_FORECAST_OF_FLOODING"
+    },
+    {
+      "id": "core-drainage:ngo",
+      "work": "DRAINAGE",
+      "crops": [
+        "ngo"
+      ],
+      "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf#page=419",
+      "title": "Hưng Yên — Quy trình sản xuất cây rau mùi",
+      "excerpt_path": "reports/development/20261210_work_gap_completion01/sources/hungyen_page_419.txt",
+      "excerpt_file_sha256": "d49f7ebf30894c108744cfb97a509fbcfd8914fdd5ba8341d2632f37efea5431",
+      "start": 250,
+      "end": 362,
+      "quote": "Cây rau mùi là cây không ưa thời tiết ẩm ướt, mưa nhiều. Cần có biện pháp tiêu \nthoát nước kịp thời vào mùa mưa.",
+      "quote_sha256": "b092e8d720909911471c3d287a9acf9880cf73549e30adfd6f1600bab2d3d7b3",
+      "display": "Chủ động giữ đường thoát nước cho ngò rí khi có mưa; nếu thấy nước đọng, tiêu thoát kịp thời.",
+      "role": "PRIMARY_WORK",
+      "practice_type": "DRAINAGE",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "material": null,
+      "conditions": [
+        "Chỉ tiêu nước khi quan sát có nước đọng hoặc ngập; chủ động chuẩn bị đường thoát trước mưa."
+      ],
+      "restrictions": [
+        "Không suy ruộng đã ngập từ dự báo hoặc độ ẩm không khí; không đặt lượng nước, ngưỡng mưa hay lịch tiêu nước cố định."
+      ],
+      "review": "CODEX_AUTHOR_PRIMARY_SOURCE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+      "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "source_locator": {
+        "page_physical": 419
+      },
+      "scope": "CONDITIONAL_DRAINAGE_GUIDANCE_NOT_FORECAST_OF_FLOODING"
+    },
+    {
+      "id": "core-drainage:cai_cuc",
+      "work": "DRAINAGE",
+      "crops": [
+        "cai_cuc"
+      ],
+      "url": "https://apictt.tuyenquang.gov.vn/uploads/attachments/cay-rau-an-la-final.pdf#page=67",
+      "title": "Cục Trồng trọt — Sổ tay canh tác rau ăn lá thích ứng biến đổi khí hậu",
+      "excerpt_path": "reports/development/20261210_work_gap_completion01/sources/leaf_manual_page_67.txt",
+      "excerpt_file_sha256": "9d538932310b78658816bc076265d5a2094c64a807dfb5d253dfd67dc809fdf3",
+      "start": 1435,
+      "end": 1515,
+      "quote": "Đất trồng rau ăn lá cần được tiêu thoát nước nhanh trong ngày khi bị \nmưa, ngập.",
+      "quote_sha256": "9c56db3663403e32b821497f42b52103c42fa4e388aca685c34d225179e0b9de",
+      "display": "Nếu mưa làm đọng nước trên luống, khơi thông đường thoát để nước rút sớm trong ngày.",
+      "role": "PRIMARY_WORK",
+      "practice_type": "DRAINAGE",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "material": null,
+      "conditions": [
+        "Chỉ tiêu nước khi quan sát có nước đọng hoặc ngập; chủ động chuẩn bị đường thoát trước mưa."
+      ],
+      "restrictions": [
+        "Không suy ruộng đã ngập từ dự báo hoặc độ ẩm không khí; không đặt lượng nước, ngưỡng mưa hay lịch tiêu nước cố định."
+      ],
+      "review": "CODEX_AUTHOR_PRIMARY_SOURCE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "reports/development/20261209_crop_stage_sources01/sources/leaf_manual.pdf",
+      "document_sha256": "c4641012f29aa471caeb6dca8c2816d1c7a11125efda13826163e96d6a85aa3a",
+      "source_locator": {
+        "page_physical": 67
+      },
+      "scope": "CONDITIONAL_DRAINAGE_GUIDANCE_NOT_FORECAST_OF_FLOODING"
+    },
+    {
+      "id": "core-drainage:xa_lach",
+      "work": "DRAINAGE",
+      "crops": [
+        "xa_lach"
+      ],
+      "url": "https://apictt.tuyenquang.gov.vn/uploads/attachments/cay-rau-an-la-final.pdf#page=67",
+      "title": "Cục Trồng trọt — Sổ tay canh tác rau ăn lá thích ứng biến đổi khí hậu",
+      "excerpt_path": "reports/development/20261210_work_gap_completion01/sources/leaf_manual_page_67.txt",
+      "excerpt_file_sha256": "9d538932310b78658816bc076265d5a2094c64a807dfb5d253dfd67dc809fdf3",
+      "start": 1435,
+      "end": 1515,
+      "quote": "Đất trồng rau ăn lá cần được tiêu thoát nước nhanh trong ngày khi bị \nmưa, ngập.",
+      "quote_sha256": "9c56db3663403e32b821497f42b52103c42fa4e388aca685c34d225179e0b9de",
+      "display": "Nếu mưa làm đọng nước trên luống, khơi thông đường thoát để nước rút sớm trong ngày.",
+      "role": "PRIMARY_WORK",
+      "practice_type": "DRAINAGE",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "material": null,
+      "conditions": [
+        "Chỉ tiêu nước khi quan sát có nước đọng hoặc ngập; chủ động chuẩn bị đường thoát trước mưa."
+      ],
+      "restrictions": [
+        "Không suy ruộng đã ngập từ dự báo hoặc độ ẩm không khí; không đặt lượng nước, ngưỡng mưa hay lịch tiêu nước cố định."
+      ],
+      "review": "CODEX_AUTHOR_PRIMARY_SOURCE_REVIEW_NOT_INDEPENDENT_EXPERT",
+      "document_path": "reports/development/20261209_crop_stage_sources01/sources/leaf_manual.pdf",
+      "document_sha256": "c4641012f29aa471caeb6dca8c2816d1c7a11125efda13826163e96d6a85aa3a",
+      "source_locator": {
+        "page_physical": 67
+      },
+      "scope": "CONDITIONAL_DRAINAGE_GUIDANCE_NOT_FORECAST_OF_FLOODING"
+    },
+    {
+      "id": "core-sow-ngo-method",
+      "work": "SOWING",
+      "crops": [
+        "ngo"
+      ],
+      "url": "https://coa.ctu.edu.vn/khuyen-nong-khct/539-canh-tac-ngo-ri-phan-1-ky-thuat-trong.html",
+      "title": "Đại học Cần Thơ — Gieo hạt và phủ luống ngò rí",
+      "excerpt_path": "reports/development/20261210_work_gap_completion01/sources/ctu_coriander.txt",
+      "excerpt_file_sha256": "5c3873feb7e00843df601a003ef91b1fc4ea8ff5b762526d9d60ef5f8db18490",
+      "start": 4282,
+      "end": 4463,
+      "quote": "Sạ lan hạt giống lên luống đất đã được sửa soạn, sau đó tủ rơm rạ vừa kín đất để khi tưới nước không làm văng hạt đồng thời giữ ẩm cho đất. Không nên tủ rơm quá dầy làm cây khó lên.",
+      "quote_sha256": "b6cc5a764265a959c4ddd5ca1b3ddbb994c81477e101a0abe0a417af1e38febc",
+      "display": "Khi gieo ngò rí, rải hạt trên luống đã chuẩn bị rồi phủ rơm vừa kín để giữ ẩm và tránh văng hạt khi tưới; không phủ quá dày vì cây khó mọc.",
+      "role": "WORK_CARE",
+      "practice_type": "WORK_CARE",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "material": null,
+      "conditions": [
+        "Chỉ dùng thao tác gieo hạt cơ bản cho ngò trồng cạn; vật liệu phủ cần được kiểm tra vệ sinh vì nguồn cảnh báo rơm rạ có thể mang mầm bệnh."
+      ],
+      "restrictions": [
+        "Bài có cả ngò lấy lá và lấy hạt; không chuyển lịch bón, mốc 90 ngày hay liều thuốc, vôi trong bài thành khuyến cáo cho ngò ăn lá.",
+        "Cách gieo không xác nhận mọi khung thời tiết đều phù hợp; không suy đất đủ ẩm từ dự báo."
+      ],
+      "review": "CODEX_AUTHOR_FULL_SECTION_REVIEW_NOT_EXPERT",
+      "document_path": "reports/development/20261210_work_gap_completion01/sources/ctu_coriander.html",
+      "document_sha256": "71cc0723c252e3be04c0f408282dfae0f42e23489cf7d40b7b5693689f1193f5",
+      "source_locator": {
+        "section": "Kỹ thuật trồng ngò Rí — Gieo hạt, tủ rơm"
+      },
+      "scope": "WORK_METHOD_REFERENCE_NOT_NEW_CALENDAR_OR_ACTION_PERMISSION"
+    }
+  ],
+  "section_metadata_reviews": [
+    {
+      "id": "danang-2025-qtsx05-lettuce-section",
+      "crop": "xa_lach",
+      "source_version_id": "version-f4fb7bd45a9216efc0751fb5c7bd9676027a420fcfe8b6633232a0a1d06a2207",
+      "source_url": "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf",
+      "page_first": 30,
+      "next_section_page": 35,
+      "expected_original_title": "Quy trình sản xuất cây rau muống",
+      "display_title": "Quy trình sản xuất cây xà lách",
+      "heading_source": {
+        "excerpt_path": "reports/development/20261209_source_section_binding01/sources/page_30.txt",
+        "excerpt_sha256": "21e6a3e33ec3b38a0bfda479401e67c75526d107950095a51961d1424b8ba90d",
+        "start": 16,
+        "end": 46,
+        "quote": "QUY TRÌNH SẢN XUẤT CÂY XÀ LÁCH",
+        "quote_sha256": "d79667a51bf00b3f1a4bbe3e9be80f6a8eceddd2c368e6f04bcf47a379dd5e8b",
+        "url": "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf",
+        "page": 30,
+        "document_path": "reports/development/20261209_weather_work_relations01/sources/danang_2025.pdf",
+        "document_sha256": "f4fb7bd45a9216efc0751fb5c7bd9676027a420fcfe8b6633232a0a1d06a2207",
+        "version_hash_kind": "RAW_PDF_BYTES",
+        "acquisition_path": "reports/development/20261209_weather_work_relations01/acquisition.json"
+      },
+      "next_heading_source": {
+        "excerpt_path": "reports/development/20261209_source_section_binding01/sources/page_35.txt",
+        "excerpt_sha256": "5fc433124a48dd5b0d01e870a1ecbfdf5e25ecc3be24e0eecdc126c6e3fbea66",
+        "start": 16,
+        "end": 47,
+        "quote": "QUY TRÌNH SẢN XUẤT CÂY MỒNG TƠI",
+        "quote_sha256": "0e7b45f6ea9a4d65d0593353150dc3b50b14de81dae86d06aa11f50da1af1059",
+        "url": "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf",
+        "page": 35,
+        "document_path": "reports/development/20261209_weather_work_relations01/sources/danang_2025.pdf",
+        "document_sha256": "f4fb7bd45a9216efc0751fb5c7bd9676027a420fcfe8b6633232a0a1d06a2207",
+        "version_hash_kind": "RAW_PDF_BYTES",
+        "acquisition_path": "reports/development/20261209_weather_work_relations01/acquisition.json"
+      },
+      "review": "CODEX_AUTHOR_PDF_SECTION_REVIEW_NOT_AGRONOMIC_APPROVAL"
+    },
+    {
+      "id": "hungyen-qtsx39-lettuce-section",
+      "crop": "xa_lach",
+      "source_version_id": "version-5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "source_url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+      "page_first": 259,
+      "next_section_page": 262,
+      "expected_original_title": "Quy trình kỹ thuật sản xuất cây rau cải cúc trên địa bàn tỉnh Hưng Yên",
+      "display_title": "QUY TRÌNH SẢN XUẤT CÂY RAU DIẾP, XÀ LÁCH",
+      "review": "CODEX_AUTHOR_PDF_SECTION_REVIEW_NOT_AGRONOMIC_APPROVAL",
+      "heading_source": {
+        "excerpt_path": "reports/development/20261211_gate_acceptance01/sources/hungyen_259.txt",
+        "excerpt_sha256": "c896ebbeac7303dee61258b09bcc988b6a3744ca9afb737f00d263242cab0012",
+        "start": 1198,
+        "end": 1238,
+        "quote": "QUY TRÌNH SẢN XUẤT CÂY RAU DIẾP, XÀ LÁCH",
+        "quote_sha256": "f9ef47ac4205c3e6f8fbda159110ffa27639799cca4bb08e96547200432d5074",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "page": 259,
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "version_hash_kind": "RAW_PDF_BYTES",
+        "acquisition_path": "reports/development/20261211_gate_acceptance01/sources/reuse_receipt.json"
+      },
+      "next_heading_source": {
+        "excerpt_path": "reports/development/20261211_gate_acceptance01/sources/hungyen_262.txt",
+        "excerpt_sha256": "5751007c981d8950ef3d99e11d1705df1d60485308fc58f7ed1b0d86782feb0c",
+        "start": 1948,
+        "end": 1978,
+        "quote": "QUY TRÌNH SẢN XUẤT CÂY RAU DỀN",
+        "quote_sha256": "230ab5637054cbe38d106e8354148a9f0424576ef9ad35f2eee1b7b633f50a2c",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "page": 262,
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "version_hash_kind": "RAW_PDF_BYTES",
+        "acquisition_path": "reports/development/20261211_gate_acceptance01/sources/reuse_receipt.json"
+      },
+      "boundary_text_check": true
+    },
+    {
+      "id": "hungyen-qtsx24-water-spinach-section",
+      "crop": "rau_muong",
+      "source_version_id": "version-5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "source_url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+      "page_first": 207,
+      "next_section_page": 210,
+      "expected_original_title": "Quy trình kỹ thuật sản xuất cây rau cải cúc trên địa bàn tỉnh Hưng Yên",
+      "display_title": "QUY TRÌNH SẢN XUẤT CÂY RAU MUỐNG",
+      "boundary_text_check": true,
+      "heading_source": {
+        "excerpt_path": "reports/development/20261211_gate_acceptance01/sources/hungyen_207.txt",
+        "excerpt_sha256": "5d47166d12414f59ae795a925f7cc90ac29dc2a279cb6fa34a864299eb0ea392",
+        "start": 2173,
+        "end": 2205,
+        "quote": "QUY TRÌNH SẢN XUẤT CÂY RAU MUỐNG",
+        "quote_sha256": "c86d8d0762102ee9ffae5268db4bccaaf0218895810c796b6ea61add58e67cb5",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "page": 207,
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "version_hash_kind": "RAW_PDF_BYTES",
+        "acquisition_path": "reports/development/20261211_gate_acceptance01/sources/reuse_receipt.json"
+      },
+      "next_heading_source": {
+        "excerpt_path": "reports/development/20261211_gate_acceptance01/sources/hungyen_210.txt",
+        "excerpt_sha256": "3e5a4a4a0a74a800a96db828d7977583af0dff588597b7628327da202495a48c",
+        "start": 1149,
+        "end": 1180,
+        "quote": "QUY TRÌNH SẢN XUẤT CÂY CẢI CANH",
+        "quote_sha256": "7da9887d38f6081194e5a6789f358ec3f83c38910ea1a87fe033dffd0eea010b",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "page": 210,
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "version_hash_kind": "RAW_PDF_BYTES",
+        "acquisition_path": "reports/development/20261211_gate_acceptance01/sources/reuse_receipt.json"
+      },
+      "review": "CODEX_AUTHOR_PDF_BOUNDARY_REVIEW_NOT_AGRONOMIC_APPROVAL"
+    },
+    {
+      "id": "hungyen-qtsx25-mustard-section",
+      "crop": "cai_xanh",
+      "source_version_id": "version-5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "source_url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+      "page_first": 210,
+      "next_section_page": 213,
+      "expected_original_title": "Quy trình kỹ thuật sản xuất cây rau cải cúc trên địa bàn tỉnh Hưng Yên",
+      "display_title": "QUY TRÌNH SẢN XUẤT CÂY CẢI CANH",
+      "boundary_text_check": true,
+      "heading_source": {
+        "excerpt_path": "reports/development/20261211_gate_acceptance01/sources/hungyen_210.txt",
+        "excerpt_sha256": "3e5a4a4a0a74a800a96db828d7977583af0dff588597b7628327da202495a48c",
+        "start": 1149,
+        "end": 1180,
+        "quote": "QUY TRÌNH SẢN XUẤT CÂY CẢI CANH",
+        "quote_sha256": "7da9887d38f6081194e5a6789f358ec3f83c38910ea1a87fe033dffd0eea010b",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "page": 210,
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "version_hash_kind": "RAW_PDF_BYTES",
+        "acquisition_path": "reports/development/20261211_gate_acceptance01/sources/reuse_receipt.json"
+      },
+      "next_heading_source": {
+        "excerpt_path": "reports/development/20261211_gate_acceptance01/sources/hungyen_213.txt",
+        "excerpt_sha256": "2a19e372a53b980f974ed94e19635a7589ef95b62ea70128d7f52f4c6221dcd8",
+        "start": 1913,
+        "end": 1944,
+        "quote": "QUY TRÌNH SẢN XUẤT CÂY CẢI CHÍP",
+        "quote_sha256": "0115d7d4fd181df6f1e5f957f98b106a6b80b1e7164b116ba8f025062d055590",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "page": 213,
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "version_hash_kind": "RAW_PDF_BYTES",
+        "acquisition_path": "reports/development/20261211_gate_acceptance01/sources/reuse_receipt.json"
+      },
+      "review": "CODEX_AUTHOR_PDF_BOUNDARY_REVIEW_NOT_AGRONOMIC_APPROVAL"
+    },
+    {
+      "id": "hungyen-qtsx28-leaf-mustard-section",
+      "crop": "cai_xanh",
+      "source_version_id": "version-5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "source_url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+      "page_first": 220,
+      "next_section_page": 223,
+      "expected_original_title": "Quy trình kỹ thuật sản xuất cây rau cải cúc trên địa bàn tỉnh Hưng Yên",
+      "display_title": "QUY TRÌNH SẢN XUẤT CÂY CẢI BẸ",
+      "boundary_text_check": true,
+      "heading_source": {
+        "excerpt_path": "reports/development/20261211_gate_acceptance01/sources/hungyen_220.txt",
+        "excerpt_sha256": "d897862f4af04d780dc7b1ba0d874c302ab244733dd75cf5b7c3260b5470008e",
+        "start": 33,
+        "end": 62,
+        "quote": "QUY TRÌNH SẢN XUẤT CÂY CẢI BẸ",
+        "quote_sha256": "650834f1449ba672e1f1e804a43009bbc1076d3ccc8f37f9d19909288c157061",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "page": 220,
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "version_hash_kind": "RAW_PDF_BYTES",
+        "acquisition_path": "reports/development/20261211_gate_acceptance01/sources/reuse_receipt.json"
+      },
+      "next_heading_source": {
+        "excerpt_path": "reports/development/20261211_gate_acceptance01/sources/hungyen_223.txt",
+        "excerpt_sha256": "74e4842a35f7aef750ca2fde12f5f2e5cb5d2b2704297a088bfe8999667f249f",
+        "start": 577,
+        "end": 607,
+        "quote": "QUY TRÌNH SẢN XUẤT CÂY CẢI LÀN",
+        "quote_sha256": "74f47764c0b959988ee0e5d899936562c5fe7a04028ac505587bcdc92714d115",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "page": 223,
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "version_hash_kind": "RAW_PDF_BYTES",
+        "acquisition_path": "reports/development/20261211_gate_acceptance01/sources/reuse_receipt.json"
+      },
+      "review": "CODEX_AUTHOR_PDF_BOUNDARY_REVIEW_NOT_AGRONOMIC_APPROVAL"
+    },
+    {
+      "id": "hungyen-qtsx82-coriander-section",
+      "crop": "ngo",
+      "source_version_id": "version-5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "source_url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+      "page_first": 418,
+      "next_section_page": 421,
+      "expected_original_title": "Quy trình kỹ thuật sản xuất cây rau cải cúc trên địa bàn tỉnh Hưng Yên",
+      "display_title": "QUY TRÌNH SẢN XUẤT SẢN XUẤT RAU MÙI",
+      "boundary_text_check": true,
+      "heading_source": {
+        "excerpt_path": "reports/development/20261211_gate_acceptance01/sources/hungyen_418.txt",
+        "excerpt_sha256": "805c7bb1066d0f1d22ad97bcbd6d995092a8f371f1a0e7939364f2ee242eaf32",
+        "start": 2806,
+        "end": 2841,
+        "quote": "QUY TRÌNH SẢN XUẤT SẢN XUẤT RAU MÙI",
+        "quote_sha256": "05777dad31000d992b37297a95f61271f62bbfe418b2aabcf996e557560b5d88",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "page": 418,
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "version_hash_kind": "RAW_PDF_BYTES",
+        "acquisition_path": "reports/development/20261211_gate_acceptance01/sources/reuse_receipt.json"
+      },
+      "next_heading_source": {
+        "excerpt_path": "reports/development/20261211_gate_acceptance01/sources/hungyen_421.txt",
+        "excerpt_sha256": "d15218c6a2380b79b5e7fd0b56cefec9be70d7bf1242cee6a9ef87f834b225dc",
+        "start": 2556,
+        "end": 2597,
+        "quote": "QUY TRÌNH SẢN XUẤT CÂY MÙI TÀU (RĂNG CƯA)",
+        "quote_sha256": "c74f66c8ef02198b314bf4ff90c254e765c733c6b0700d6744833453d5508f66",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "page": 421,
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "version_hash_kind": "RAW_PDF_BYTES",
+        "acquisition_path": "reports/development/20261211_gate_acceptance01/sources/reuse_receipt.json"
+      },
+      "review": "CODEX_AUTHOR_PDF_BOUNDARY_REVIEW_NOT_AGRONOMIC_APPROVAL"
+    }
+  ],
+  "work_relations": [
+    {
+      "id": "surface_spray_then_wetting_irrigation",
+      "crops": [
+        "cai_xanh",
+        "ngo",
+        "cai_cuc",
+        "rau_muong",
+        "xa_lach"
+      ],
+      "requires_works": [
+        "SPRAY",
+        "IRRIGATION"
+      ],
+      "material": "pesticide",
+      "condition": "IRRIGATION_WETS_SPRAYED_SURFACE",
+      "display": "Nếu tưới làm ướt bề mặt cây vừa phun, nước có thể làm loãng hoặc rửa trôi thuốc. Không nên tưới kiểu này ngay sau phun; đối chiếu khoảng chờ trên nhãn của đúng thuốc trước khi ghép hai việc.",
+      "conditions": [
+        "Chỉ áp dụng khi nước tưới làm ướt bề mặt cây vừa được phun thuốc."
+      ],
+      "restrictions": [
+        "Không tự đặt số giờ chờ hoặc khuyến cáo phun lại.",
+        "Không cấm mọi cách tưới gốc hoặc áp dụng cho thuốc cần nước để hoạt hóa; phải theo nhãn sản phẩm.",
+        "Nguồn cơ chế tham khảo, không xác nhận sản phẩm được phép dùng tại Việt Nam."
+      ],
+      "source": {
+        "excerpt_path": "reports/development/20261209_integrated_acceptance01/sources/rainfastness_normalized.txt",
+        "excerpt_sha256": "914e7526366bdb72c29d4584b56a487dc7348e748d6e8e23c931621d9d8699fd",
+        "start": 782,
+        "end": 895,
+        "quote": "Rainfall or irrigation soon after application can dilute or remove the pesticide from the targeted plant surface.",
+        "quote_sha256": "41ff9390a9a0dd1782b753be88fff8967c4b62e3b6c889c0508a1c25f766db25",
+        "url": "https://ipm.missouri.edu/meg/2018/3/rainfastness_pesticides/",
+        "title": "University of Missouri — Rainfastness of Pesticides",
+        "document_path": "reports/development/20261209_integrated_acceptance01/sources/rainfastness_normalized.txt",
+        "document_sha256": "914e7526366bdb72c29d4584b56a487dc7348e748d6e8e23c931621d9d8699fd",
+        "version_hash_kind": "NORMALIZED_EXTRACT_TEXT",
+        "acquisition_path": "reports/development/20261209_integrated_acceptance01/sources/rainfastness_acquisition.json"
+      }
+    }
+  ]
+}

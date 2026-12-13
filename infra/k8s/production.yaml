@@ -1,0 +1,361 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: agro-weather
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: agro-weather-config
+  namespace: agro-weather
+data:
+  ENVIRONMENT: production
+  ADMIN_LOCAL_BYPASS: "false"
+  ADMIN_COOKIE_SECURE: "true"
+  REDIS_ENABLED: "true"
+  REDIS_REQUIRED: "true"
+  REDIS_KEY_PREFIX: agro-weather
+  # 10 HPA replicas cap the API at 100 possible connections. Point
+  # DATABASE_URL at a managed pooler/PgBouncer and reserve capacity for jobs.
+  DATABASE_POOL_SIZE: "5"
+  DATABASE_MAX_OVERFLOW: "5"
+  DATABASE_POOL_TIMEOUT_SECONDS: "5"
+  DATABASE_POOL_RECYCLE_SECONDS: "1800"
+  CHAT_RATE_LIMIT_PER_MINUTE: "12"
+  CHAT_MAX_INFLIGHT: "16"
+  CHAT_ADMISSION_LEASE_SECONDS: "90"
+  HOURLY_WEATHER_SNAPSHOT_SERVE_ENABLED: "true"
+  HOURLY_WEATHER_SNAPSHOT_MAX_AGE_SECONDS: "64800"
+  HOURLY_WEATHER_LIVE_FALLBACK_ENABLED: "false"
+  OTEL_ENABLED: "true"
+  OTEL_SERVICE_NAME: agro-weather-api
+  OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector.observability:4318/v1/traces
+  OTEL_TRACE_SAMPLE_RATIO: "0.1"
+  METRICS_ENABLED: "true"
+  WEATHER_SCHEDULER_EXPECTED: "true"
+  # Enable only after the additive MLOps migration and CDS_API_KEY secret are
+  # present. This worker never participates in the synchronous request path.
+  WEATHER_MLOPS_ENABLED: "false"
+  WEATHER_MLOPS_POLL_SECONDS: "21600"
+  WEATHER_MLOPS_MAX_LABEL_RUNS_PER_CYCLE: "1"
+  WEATHER_MLOPS_RETRY_HOURS: "24"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend
+  namespace: agro-weather
+spec:
+  replicas: 2
+  revisionHistoryLimit: 3
+  strategy:
+    type: RollingUpdate
+    rollingUpdate: {maxUnavailable: 0, maxSurge: 1}
+  selector:
+    matchLabels: {app: agro-weather-backend}
+  template:
+    metadata:
+      labels: {app: agro-weather-backend}
+    spec:
+      terminationGracePeriodSeconds: 45
+      securityContext:
+        runAsNonRoot: true
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: api
+          # CI must replace this immutable tag/digest before apply.
+          image: agro-weather-backend:replace-me
+          imagePullPolicy: IfNotPresent
+          ports: [{name: http, containerPort: 8000}]
+          envFrom:
+            - configMapRef: {name: agro-weather-config}
+            - secretRef: {name: agro-weather-runtime}
+          resources:
+            requests: {cpu: 500m, memory: 1Gi}
+            limits: {cpu: "2", memory: 3Gi}
+          startupProbe:
+            httpGet: {path: /health, port: http}
+            periodSeconds: 5
+            failureThreshold: 60
+          readinessProbe:
+            httpGet: {path: /ready, port: http}
+            periodSeconds: 5
+            timeoutSeconds: 2
+            failureThreshold: 3
+          livenessProbe:
+            httpGet: {path: /health, port: http}
+            periodSeconds: 15
+            timeoutSeconds: 2
+            failureThreshold: 3
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: ["ALL"]}
+          volumeMounts:
+            - {name: tmp, mountPath: /tmp}
+            - {name: runtime, mountPath: /app/.runtime}
+            - {name: model-cache, mountPath: /home/app/.cache/huggingface}
+      volumes:
+        - name: tmp
+          emptyDir: {}
+        - name: runtime
+          emptyDir: {}
+        - name: model-cache
+          emptyDir: {sizeLimit: 4Gi}
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector:
+            matchLabels: {app: agro-weather-backend}
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: backend-migration
+  namespace: agro-weather
+spec:
+  backoffLimit: 2
+  ttlSecondsAfterFinished: 86400
+  template:
+    metadata:
+      labels: {app: agro-weather-migration}
+    spec:
+      restartPolicy: Never
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: alembic
+          image: agro-weather-backend:replace-me
+          command: ["alembic", "-c", "/app/backend/alembic.ini", "upgrade", "head"]
+          envFrom:
+            - configMapRef: {name: agro-weather-config}
+            - secretRef: {name: agro-weather-runtime}
+          resources:
+            requests: {cpu: 100m, memory: 256Mi}
+            limits: {cpu: "1", memory: 1Gi}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: ["ALL"]}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: backend
+  namespace: agro-weather
+spec:
+  selector: {app: agro-weather-backend}
+  ports: [{name: http, port: 8000, targetPort: http}]
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: backend
+  namespace: agro-weather
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: backend}
+  minReplicas: 2
+  maxReplicas: 10
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 30
+      policies:
+        - {type: Percent, value: 100, periodSeconds: 60}
+        - {type: Pods, value: 2, periodSeconds: 60}
+    scaleDown:
+      stabilizationWindowSeconds: 300
+      policies:
+        - {type: Percent, value: 25, periodSeconds: 60}
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target: {type: Utilization, averageUtilization: 60}
+    - type: Resource
+      resource:
+        name: memory
+        target: {type: Utilization, averageUtilization: 75}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: weather-scheduler
+  namespace: agro-weather
+spec:
+  # The process also holds a PostgreSQL advisory lease. Recreate avoids an
+  # intentional overlap during a normal rollout; the lease covers crash races.
+  replicas: 1
+  strategy: {type: Recreate}
+  selector:
+    matchLabels: {app: agro-weather-scheduler}
+  template:
+    metadata:
+      labels: {app: agro-weather-scheduler}
+    spec:
+      terminationGracePeriodSeconds: 60
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: scheduler
+          image: agro-weather-pipeline:replace-me
+          command: ["python", "-m", "pipelines.weather.operational", "scheduler"]
+          envFrom:
+            - configMapRef: {name: agro-weather-config}
+            - secretRef: {name: agro-weather-runtime}
+          resources:
+            requests: {cpu: 500m, memory: 1Gi}
+            limits: {cpu: "2", memory: 4Gi}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: ["ALL"]}
+          volumeMounts:
+            - {name: tmp, mountPath: /tmp}
+            - {name: runtime, mountPath: /app/.runtime}
+            - {name: model-cache, mountPath: /home/app/.cache/huggingface}
+      volumes:
+        - name: tmp
+          emptyDir: {sizeLimit: 4Gi}
+        - name: runtime
+          emptyDir: {sizeLimit: 8Gi}
+        - name: model-cache
+          emptyDir: {sizeLimit: 4Gi}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: weather-mlops
+  namespace: agro-weather
+spec:
+  # ERA5T is delayed and may queue at CDS. Keep it isolated from forecast
+  # serving and use an independent PostgreSQL advisory lease for crash races.
+  replicas: 1
+  strategy: {type: Recreate}
+  selector:
+    matchLabels: {app: agro-weather-mlops}
+  template:
+    metadata:
+      labels: {app: agro-weather-mlops}
+    spec:
+      terminationGracePeriodSeconds: 60
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: mlops
+          image: agro-weather-pipeline:replace-me
+          command: ["python", "-m", "pipelines.weather.mlops", "scheduler"]
+          envFrom:
+            - configMapRef: {name: agro-weather-config}
+            - secretRef: {name: agro-weather-runtime}
+          resources:
+            requests: {cpu: 250m, memory: 1Gi}
+            limits: {cpu: "2", memory: 4Gi}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: ["ALL"]}
+          volumeMounts:
+            - {name: tmp, mountPath: /tmp}
+            - {name: runtime, mountPath: /app/.runtime}
+      volumes:
+        - name: tmp
+          emptyDir: {sizeLimit: 8Gi}
+        - name: runtime
+          emptyDir: {sizeLimit: 2Gi}
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: backend
+  namespace: agro-weather
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels: {app: agro-weather-backend}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend
+  namespace: agro-weather
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: agro-weather-frontend}
+  template:
+    metadata:
+      labels: {app: agro-weather-frontend}
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: nginx
+          image: agro-weather-frontend:replace-me
+          imagePullPolicy: IfNotPresent
+          ports: [{name: http, containerPort: 8080}]
+          resources:
+            requests: {cpu: 50m, memory: 64Mi}
+            limits: {cpu: 500m, memory: 256Mi}
+          readinessProbe:
+            httpGet: {path: /health, port: http}
+          livenessProbe:
+            httpGet: {path: /health, port: http}
+          securityContext:
+            runAsUser: 101
+            runAsGroup: 101
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: ["ALL"]}
+          volumeMounts:
+            - {name: nginx-cache, mountPath: /var/cache/nginx}
+            - {name: nginx-run, mountPath: /var/run}
+            - {name: tmp, mountPath: /tmp}
+      volumes:
+        - name: nginx-cache
+          emptyDir: {}
+        - name: nginx-run
+          emptyDir: {}
+        - name: tmp
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: frontend
+  namespace: agro-weather
+spec:
+  selector: {app: agro-weather-frontend}
+  ports: [{name: http, port: 80, targetPort: http}]
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: agro-weather
+  namespace: agro-weather
+  annotations:
+    nginx.ingress.kubernetes.io/proxy-body-size: 2m
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "40"
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts: [agro.example.vn]
+      secretName: agro-weather-tls
+  rules:
+    - host: agro.example.vn
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service: {name: frontend, port: {name: http}}

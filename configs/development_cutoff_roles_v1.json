@@ -1,0 +1,123 @@
+{
+  "schema": "cached_cutoff_source_roles_v1",
+  "date": "2026-12-05",
+  "objective": "Improve the combined Weather + RAG + Farm Context -> Decision -> answer system; preserve useful work and explain every experimental inclusion, exclusion and adoption.",
+  "scope": "Development measurements and implementation readiness; no automatic release, expensive retraining or provider calls",
+  "all_retrieval_cutoffs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "historical_retrieval_protocol": "configs/development_topk_audit_v1.json",
+  "current_packets": "reports/development/20261204_baseline02/judge_packets.jsonl",
+  "current_wording_baseline": "reports/development/20261205_task_groups_after04",
+  "wording_protocol": "configs/development_wording_round1.json",
+  "current_corpus": "data/agri_rag/canonical",
+  "current_views": "reports/agricultural_canonical/crop_knowledge",
+  "current_reader": "CanonicalReferenceRetriever without optional hybrid supplement; identical baseline packets required at K6",
+  "answer_comparison": {
+    "frozen": [
+      "questions",
+      "reference clock",
+      "knowledge snapshot",
+      "Weather snapshots",
+      "archived Decision output",
+      "wording code"
+    ],
+    "variable": "maximum reference claims requested, K1..10",
+    "cache_policy": "Reuse final K6 answers only after matching normalized reference packets; reuse other answers only for identical complete packets, input, Weather, clock and Engine. Exclude retrieval timing from semantic cache key.",
+    "metadata_scope": "Frozen-Engine canonical answer assembly, not live HTTP or independently validated agronomic advice",
+    "primary": "Paired question-level source-grounded task completion; pending actual AI content review, never inferred from retrieval scores",
+    "content_rubric": [
+      "question_relevance",
+      "evidence_sufficiency",
+      "numbers_time_units",
+      "citation_support",
+      "crop_stage_system_applicability",
+      "noise_and_redundancy",
+      "unresolved_contradictions",
+      "unsupported_actions",
+      "readability"
+    ],
+    "scale": "PASS/FAIL/NOT_VERIFIABLE/NOT_APPLICABLE with literal evidence and reason per applicable criterion",
+    "blind_packets": "Stable opaque answer IDs, no K label in public review packet; mappings and provenance separate",
+    "resources": "Actual local assembly elapsed time and character counts; optional LLM token, cost and latency are NOT_AVAILABLE without running that route",
+    "adoption": "No new severe fabricated numbers, unsupported dose/action, or applicability/source-condition error; compare per-question wins/ties/losses and unknown coverage. If benefit ties, prefer smaller actual sufficient context, not larger nominal K.",
+    "numeric_noninferiority_margin": null,
+    "no_margin_reason": "No established user cost/latency tolerance. Do not invent a statistical or resource tolerance after inspecting results.",
+    "selection": "No final K for serving from ungraded content packets; identical answer groups need one actual content review, not repeated judgments for every K."
+  },
+  "weather_lane": {
+    "priority": "Rain long-horizon failures and training/validation availability before selecting one candidate",
+    "historical_diagnostic": "reports/development/20261204_rain_diagnosis01",
+    "current_training_policy": "configs/weather_surface_training.json",
+    "readiness_only": true,
+    "no_test_tuning": true,
+    "primary_candidate_metric": "Predeclare target rain lead group and RMSE on validation once usable data are verified",
+    "guardrails": [
+      "MAE",
+      "absolute Bias",
+      "POD/CSI/FAR with existing interval and thresholds",
+      "short lead regressions",
+      "other variables",
+      "coverage",
+      "probabilistic scores only when actual distributions exist"
+    ]
+  },
+  "budget": {
+    "provider_calls": 0,
+    "new_embedding_inference": 0,
+    "new_reranker_inference": 0,
+    "training": 0,
+    "new_questions": 0
+  },
+  "preserve": [
+    "historical Weather skill",
+    "existing E5/BGE vectors and scores",
+    "all old judgments",
+    "old failed trials",
+    "held-out populations",
+    "old Word reports unchanged"
+  ],
+  "stop_rule": "Finish the finite cached K1..10 source-role audit on all frozen50 development cases; publish every exclusion and unknown; no new grid, model run or serving-K change.",
+  "saved_cutoff_study": "reports/development/20261205_current_cutoffs02",
+  "source_role_review": {
+    "population": "All baseline claim occurrences, keyed by question and view_row_id, not unique document count",
+    "reviewer": "CODEX_AGENT_SOURCE_REVIEW_NOT_INDEPENDENT",
+    "model_id": "NOT_AVAILABLE",
+    "roles": {
+      "ANSWER_BEARING": "Directly addresses at least one requested fact or decision criterion, with source scope retained; does not establish complete answer or local optimum.",
+      "CONDITIONAL_SUPPORT": "Useful care, limitation or alternative method only if additional source/field conditions hold; not a currently approved action.",
+      "BACKGROUND": "Related context, not needed to state the requested fact; count is not automatically a harmful-noise verdict.",
+      "TASK_MISMATCH": "Does not establish the requested variable, stage, system transfer, drug/dose or probability.",
+      "UNRESOLVED_MEASUREMENT": "A relevant quantity whose measurement basis or interval is insufficient for the requested numeric decision.",
+      "REDUNDANT": "Same factual contribution already retained from the same evidence in this question."
+    },
+    "required_evidence": [
+      "input digest",
+      "whole claim digest",
+      "literal source quote",
+      "case-specific reason"
+    ],
+    "metric_direction": {
+      "answer_bearing_retention": "higher keeps more answer-bearing references; not recall over the corpus or answer accuracy",
+      "conditional_support_retention": "descriptive; apply source conditions",
+      "background_mismatch_redundancy": "descriptive, review wording before calling harmful noise",
+      "body_chars": "lower is cheaper to read, only after checking content losses"
+    },
+    "adoption": "No automatic K change from source roles. Keep baseline until final-answer benefit and applicability have been established. Identical full packets and answers are ties, not repeated independent samples.",
+    "scope_exclusions": [
+      "No new expert labels",
+      "No nine-criterion final-answer accuracy inferred from source-role counts",
+      "No held-out or independent judge claim",
+      "No new LLM calls, embedding, reranker, retrieval or Weather training"
+    ]
+  }
+}

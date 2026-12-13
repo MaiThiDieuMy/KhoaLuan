@@ -1,0 +1,41 @@
+{
+  "schema": "project_evidence_driven_round2_v1",
+  "date": "2026-12-05",
+  "objective": "Improve the combined Weather + RAG + Farm Context -> Decision -> answer system; preserve useful work and explain every experimental inclusion, exclusion and adoption.",
+  "scope": "Development measurements and implementation readiness; no automatic release, expensive retraining or provider calls",
+  "all_retrieval_cutoffs": [1,2,3,4,5,6,7,8,9,10],
+  "historical_retrieval_protocol": "configs/development_topk_audit_v1.json",
+  "current_packets": "reports/development/20261204_baseline02/judge_packets.jsonl",
+  "current_wording_baseline": "reports/development/20261205_wording_after03",
+  "wording_protocol": "configs/development_wording_round1.json",
+  "current_corpus": "data/agri_rag/canonical",
+  "current_views": "reports/agricultural_canonical/crop_knowledge",
+  "current_reader": "CanonicalReferenceRetriever without optional hybrid supplement; identical baseline packets required at K6",
+  "answer_comparison": {
+    "frozen": ["questions", "reference clock", "knowledge snapshot", "Weather snapshots", "archived Decision output", "wording code"],
+    "variable": "maximum reference claims requested, K1..10",
+    "cache_policy": "Reuse final K6 answers only after matching normalized reference packets; reuse other answers only for identical complete packets, input, Weather, clock and Engine. Exclude retrieval timing from semantic cache key.",
+    "metadata_scope": "Frozen-Engine canonical answer assembly, not live HTTP or independently validated agronomic advice",
+    "primary": "Paired question-level source-grounded task completion; pending actual AI content review, never inferred from retrieval scores",
+    "content_rubric": ["question_relevance", "evidence_sufficiency", "numbers_time_units", "citation_support", "crop_stage_system_applicability", "noise_and_redundancy", "unresolved_contradictions", "unsupported_actions", "readability"],
+    "scale": "PASS/FAIL/NOT_VERIFIABLE/NOT_APPLICABLE with literal evidence and reason per applicable criterion",
+    "blind_packets": "Stable opaque answer IDs, no K label in public review packet; mappings and provenance separate",
+    "resources": "Actual local assembly elapsed time and character counts; optional LLM token, cost and latency are NOT_AVAILABLE without running that route",
+    "adoption": "No new severe fabricated numbers, unsupported dose/action, or applicability/source-condition error; compare per-question wins/ties/losses and unknown coverage. If benefit ties, prefer smaller actual sufficient context, not larger nominal K.",
+    "numeric_noninferiority_margin": null,
+    "no_margin_reason": "No established user cost/latency tolerance. Do not invent a statistical or resource tolerance after inspecting results.",
+    "selection": "No final K for serving from ungraded content packets; identical answer groups need one actual content review, not repeated judgments for every K."
+  },
+  "weather_lane": {
+    "priority": "Rain long-horizon failures and training/validation availability before selecting one candidate",
+    "historical_diagnostic": "reports/development/20261204_rain_diagnosis01",
+    "current_training_policy": "configs/weather_surface_training.json",
+    "readiness_only": true,
+    "no_test_tuning": true,
+    "primary_candidate_metric": "Predeclare target rain lead group and RMSE on validation once usable data are verified",
+    "guardrails": ["MAE", "absolute Bias", "POD/CSI/FAR with existing interval and thresholds", "short lead regressions", "other variables", "coverage", "probabilistic scores only when actual distributions exist"]
+  },
+  "budget": {"provider_calls": 0, "new_embedding_inference": 0, "new_reranker_inference": 0, "training": 0, "new_questions": 0},
+  "preserve": ["historical Weather skill", "existing E5/BGE vectors and scores", "all old judgments", "old failed trials", "held-out populations", "old Word reports unchanged"],
+  "stop_rule": "Finite K1..10 offline audit, frozen50 canonical answer assembly, evidence-based project roadmap and measured readiness. Missing content labels remain pending; no automatic quota retry loop or new grid."
+}

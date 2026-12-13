@@ -1,0 +1,3621 @@
+schema_version: agro-rag-v2-review-candidates/v1
+sources:
+- title: Quyết định 2699/QĐ-UBND — QTSX25 cải canh
+  canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+  source_org: UBND tỉnh Hưng Yên
+  asset_filename: document.pdf
+  crop_id: cai_xanh
+  scientific_name: Brassica juncea
+  production_system: upland
+  source_type: pdf
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Public official document; no inferred open license. Internal review
+    only until redistribution and embedding rights verified.
+  validation:
+    crop_identity_checked: true
+    geography: QTSX25 Brassica juncea cai canh, source lists VA.54/cai mo. Upland
+      leaf production in Hung Yen; local Hoai Nhon transfer unvalidated.
+    scope_warning: QTSX25 Brassica juncea cai canh, source lists VA.54/cai mo. Upland
+      leaf production in Hung Yen; local Hoai Nhon transfer unvalidated.
+    usage_restriction: Public official document; no inferred open license. Internal
+      review only until redistribution and embedding rights verified.
+  evidence_seeds:
+  - statement: Hầu hết rau cải đều sinh trưởng tốt ở nhiệt độ 18 - 220C.
+    evidence_kind: environment_reference
+    locator:
+      printed_page: 201
+      pdf_page_zero_based: 209
+      section: QTSX25 I.1
+      cultivar_group: cai_canh
+    fact_drafts:
+    - fact_type: environment_reference
+      fact_payload:
+        claim_type: environment_reference
+        applicability: QTSX25 Brassica juncea cai canh, source lists VA.54/cai mo.
+          Upland leaf production in Hung Yen; local Hoai Nhon transfer unvalidated.
+        limitations: Source observation only; cultivar and local transfer require
+          review; not a stage interval.
+        production_goal: leaf
+        variable: air_temperature
+        min: 18
+        max: 22
+        unit: degC
+        statistic: UNSPECIFIED general good-growth range
+        time_window: UNSPECIFIED
+        exposure_duration: UNSPECIFIED
+        source_scope: General rau cai sentence within cai canh chapter
+        not_hard_threshold: true
+  - statement: Hạt có thể nảy mầm ở 15 - 200C, ở nhiệt độ 20 - 250C, hạt nảy mầm thuận
+      lợi.
+    evidence_kind: environment_reference
+    locator:
+      printed_page: 201
+      pdf_page_zero_based: 209
+      section: QTSX25 I.1
+      cultivar_group: cai_canh
+    fact_drafts:
+    - fact_type: environment_reference
+      fact_payload:
+        claim_type: environment_reference
+        applicability: QTSX25 Brassica juncea cai canh, source lists VA.54/cai mo.
+          Upland leaf production in Hung Yen; local Hoai Nhon transfer unvalidated.
+        limitations: Source observation only; cultivar and local transfer require
+          review; not a stage interval.
+        production_goal: leaf
+        variable: germination_temperature
+        possible_range:
+          min: 15
+          max: 20
+          unit: degC
+        favourable_range:
+          min: 20
+          max: 25
+          unit: degC
+        statistic: UNSPECIFIED
+        time_window: germination, duration UNSPECIFIED
+        exposure_duration: UNSPECIFIED
+        air_or_medium_temperature: UNSPECIFIED
+        not_hard_threshold: true
+  - statement: Ánh sáng mạnh cùng với nhiệt độ không khí cao sẽ làm cho rau cằn cỗi
+      dẫn đến năng suất và chất lượng giảm.
+    evidence_kind: environment_reference
+    locator:
+      printed_page: 201
+      pdf_page_zero_based: 209
+      section: QTSX25 I.1
+      cultivar_group: cai_canh
+    fact_drafts:
+    - fact_type: environment_reference
+      fact_payload:
+        claim_type: environment_reference
+        applicability: QTSX25 Brassica juncea cai canh, source lists VA.54/cai mo.
+          Upland leaf production in Hung Yen; local Hoai Nhon transfer unvalidated.
+        limitations: Source observation only; cultivar and local transfer require
+          review; not a stage interval.
+        production_goal: leaf
+        variables:
+        - radiation
+        - air_temperature
+        response: qualitative reduced growth,yield,quality
+        unit: null
+        statistic: UNSPECIFIED
+        time_window: UNSPECIFIED
+        exposure_duration: UNSPECIFIED
+        not_hard_threshold: true
+  - statement: 'Bón lót: Toàn bộ phân hữu cơ vi sinh và lân trước khi trồng 1 - 2
+      ngày, bón rải trên mặt luống trước khi vun luống, bảo đảm phân được vùi sâu.'
+    evidence_kind: care_action
+    locator:
+      printed_page: 202
+      pdf_page_zero_based: 210
+      section: QTSX25 IV.1.2 bón lót
+      cultivar_group: cai_canh
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        fertilizer_phase: basal
+        previous_fertilization_required: true
+        event: before_planting
+        cultivar_group: cai_canh
+      recommended_action: Đối chiếu quy trình cải canh và nhật ký phân bón; kiểm tra
+        việc vùi phân bón lót trước trồng, chưa tính lượng bổ sung.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  - statement: 'Bón thúc lần 1: Khi cây hồi xanh (sau trồng 5 - 7 ngày): Ngâm với
+      nước để tưới.'
+    evidence_kind: care_action
+    locator:
+      printed_page: 202
+      pdf_page_zero_based: 210
+      section: QTSX25 IV.1.2 thúc1
+      cultivar_group: cai_canh
+    age_basis: DAT
+    age_min_days: 5
+    age_max_days: 7
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        fertilizer_phase: topdress_1
+        crop_recovered_after_transplant_observed: true
+        previous_fertilization_required: true
+        age_basis: DAT
+        age_min: 5
+        age_max: 7
+        cultivar_group: cai_canh
+      recommended_action: Kiểm tra cải canh đã hồi xanh, ngày sau cấy và nhật ký phân
+        trước khi xem xét thúc lần một của quy trình nguồn.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  - statement: 'Bón thúc lần 2: Sau trồng 12-15 ngày: Ngâm với nước để tưới.'
+    evidence_kind: care_action
+    locator:
+      printed_page: 202
+      pdf_page_zero_based: 210
+      section: QTSX25 IV.1.2 thúc2
+      cultivar_group: cai_canh
+    age_basis: DAT
+    age_min_days: 12
+    age_max_days: 15
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        fertilizer_phase: topdress_2
+        previous_fertilization_required: true
+        age_basis: DAT
+        age_min: 12
+        age_max: 15
+        cultivar_group: cai_canh
+      recommended_action: Đối chiếu ngày sau cấy cải canh, lần bón trước và lịch thu
+        hoạch để chuyên gia xem xét thúc lần hai theo nguồn.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  - statement: Sau khi trồng phải tưới nước 2 lần/ngày vào sáng sớm và chiều mát cho
+      đến khi cây hồi xanh, sau đó 3 - 5 ngày tưới 1 lần phụ thuộc vào độ ẩm đất.
+    evidence_kind: care_action
+    locator:
+      printed_pages:
+      - 202
+      - 203
+      pdf_pages_zero_based:
+      - 210
+      - 211
+      section: QTSX25 IV.2
+      cultivar_group: cai_canh
+    care_drafts:
+    - practice_type: WATERING_CHECK
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        planting_method: transplant
+        soil_moisture_observation_required: true
+        crop_recovery_observation_required: true
+        cultivar_group: cai_canh
+      recommended_action: Quan sát độ ẩm đất và tình trạng hồi xanh của cải canh sau
+        cấy; kiểm tra nhu cầu tưới theo ruộng, thời tiết và quy trình nguồn.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  - statement: Bọ nhảy thường gây hại nhiều khi cải còn nhỏ (sau gieo khoảng 7-10
+      ngày).
+    evidence_kind: pest_sensitive_age_observation
+    locator:
+      printed_page: 203
+      pdf_page_zero_based: 211
+      section: QTSX25 V.1.1 bọ nhảy
+      cultivar_group: cai_canh
+    age_basis: DAS
+    age_min_days: 7
+    age_max_days: 10
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        pest: flea_beetle
+        pest_observation_required: true
+        age_basis: DAS
+        age_min: 7
+        age_max: 10
+        cultivar_group: cai_canh
+      recommended_action: Ở cây cải canh nhỏ, quan sát bọ nhảy, lỗ ăn trên lá và ghi
+        nhận mật độ; xác minh định danh trước khi chọn biện pháp.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  - statement: Sâu chủ yếu ăn hết phần biểu bì lá cải, tạo thành những vết khuyết
+      trên lá hoặc có khi ăn đến trụi cả lá.
+    evidence_kind: care_action
+    locator:
+      printed_page: 203
+      pdf_page_zero_based: 211
+      section: QTSX25 V.1.1 sâu xanh bướm trắng,sâu khoang
+      cultivar_group: cai_canh
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        pest_group: leaf_feeding_caterpillars
+        symptoms_required: true
+        cultivar_group: cai_canh
+      recommended_action: Kiểm tra mặt lá cải canh, vết khuyết và sâu thực tế; ghi
+        ảnh để phân biệt sâu ăn lá trước xử lý.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  - statement: Khi mới xuất hiện, nếu quan sát kỹ có thể thấy những vết bệnh có màu
+      khác với vỏ cây, phần vỏ này bị rộp lên, sau đó lan dần bao quanh toàn bộ phần
+      cổ rễ hoặc gốc cây.
+    evidence_kind: care_action
+    locator:
+      printed_page: 203
+      pdf_page_zero_based: 211
+      section: QTSX25 V.1.2 bệnh lở cổ rễ
+      cultivar_group: cai_canh
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        suspected_disease: collar_rot_or_damping_off
+        symptoms_required: true
+        cultivar_group: cai_canh
+      recommended_action: Quan sát cổ rễ cải canh và ghi nhận vùng vỏ đổi màu, rộp,
+        teo hoặc cây đổ; nhờ xác nhận nguyên nhân khi thấy triệu chứng.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  - statement: Kết hợp các đợt bón thúc cần vơ tỉa lá già, loại bỏ những cây bị sâu,
+      bệnh tạo cho ruộng thông thoáng, hạn chế sâu bệnh.
+    evidence_kind: care_action
+    locator:
+      printed_page: 204
+      pdf_page_zero_based: 212
+      section: QTSX25 V.2.1 canh tác
+      cultivar_group: cai_canh
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        field_check: old_or_diseased_leaves
+        cultivar_group: cai_canh
+      recommended_action: Khi thăm ruộng cải canh, kiểm tra lá già và cây bị hại;
+        xem xét vệ sinh có chọn lọc để giữ thông thoáng.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  - statement: Ngắt ổ trứng, bắt giết sâu non khi mật độ sâu thấp (áp dụng với sâu
+      khoang).
+    evidence_kind: care_action
+    locator:
+      printed_page: 204
+      pdf_page_zero_based: 212
+      section: QTSX25 V.2.1 thủ công
+      cultivar_group: cai_canh
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        pest: Spodoptera_litura
+        eggs_or_larvae_observed: true
+        pest_density_observation_required: true
+        cultivar_group: cai_canh
+      recommended_action: Nếu đã xác nhận ổ trứng hoặc sâu khoang non và mật độ còn
+        thấp, cân nhắc thu gom thủ công theo quy trình nguồn.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  - statement: 'Thời gian sinh trưởng từ gieo đến thu hoạch: 20-35 ngày.'
+    evidence_kind: harvest_window_observation
+    locator:
+      printed_page: 204
+      pdf_page_zero_based: 212
+      section: QTSX25 VI thu hoạch
+      cultivar_group: cai_canh
+    age_basis: DAS
+    age_min_days: 20
+    age_max_days: 35
+    care_drafts:
+    - practice_type: HARVEST
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        event: harvest_readiness_check
+        field_readiness_required: true
+        age_basis: DAS
+        age_min: 20
+        age_max: 35
+        cultivar_group: cai_canh
+      recommended_action: Kiểm tra cải canh đã đạt yêu cầu thu hoạch, nhu cầu sử dụng
+        và nhật ký vật tư; giữ thời gian cách ly áp dụng trước khi thu.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Same QTSX25 sectionIII.1 says20–30DAS butVI says20–35DAS. Preserve conflict
+        and both locators; neither defines biological stage interval.
+  verified_sha256: 5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f
+- title: Quy trình kỹ thuật sản xuất cải xanh hữu cơ
+  canonical_url: https://khuyennonghanoi.gov.vn/vi/bai-viet/quy-trinh-ky-thuat-san-xuat-cai-xanh-huu-co-ban-hanh-kem-theo-quyet-dinh-so-2660-qd-snn-ngay-29-12-2017--
+  source_org: Trung tâm Khuyến nông Hà Nội / Sở NN&PTNT Hà Nội
+  asset_filename: source.html
+  crop_id: cai_xanh
+  scientific_name: Brassica juncea
+  production_system: upland
+  source_type: html
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Page states all rights reserved. Public access is not redistribution
+    or embedding approval.
+  validation:
+    crop_identity_checked: true
+    geography: Hanoi organic mustard leaf-production protocol; named local varieties
+      and cai be xanh cultivar groups require verification before outdoor Hoai Nhon
+      transfer.
+    scope_warning: Hanoi organic mustard leaf-production protocol; named local varieties
+      and cai be xanh cultivar groups require verification before outdoor Hoai Nhon
+      transfer.
+    usage_restriction: Page states all rights reserved. Public access is not redistribution
+      or embedding approval.
+  evidence_seeds:
+  - statement: Tưới nước đủ ẩm từ sau khi trồng đến khi thu hoạch.
+    evidence_kind: care_action
+    locator:
+      section: 6. Tưới nước và chăm sóc
+    care_drafts:
+    - practice_type: WATERING_CHECK
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        soil_moisture_observation_required: true
+      recommended_action: Kiểm tra độ ẩm ruộng cải xanh và nhu cầu giữ ẩm theo quy
+        trình hữu cơ; xác định nước sẵn có và điều kiện thoát nước trước khi tưới.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  - statement: Tiêu nước kịp thời khi ngập úng.
+    evidence_kind: care_action
+    locator:
+      section: 6. Tưới nước và chăm sóc
+    care_drafts:
+    - practice_type: DRAINAGE
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        waterlogging_observed: true
+        weather_hazard: observed_flood
+      recommended_action: Khi quan sát ruộng cải xanh bị úng, kiểm tra và khơi thông
+        thoát nước tại thời điểm an toàn; ghi nhận hư hại sau thoát.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  - statement: 'Phương pháp bón: bón lót 100% khi làm đất (lưu ý không bón trực tiếp
+      vào cây).'
+    evidence_kind: care_action
+    locator:
+      section: 5. Bón phân,phương pháp bón
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        fertilizer_phase: basal
+        production_protocol: Hanoi_organic
+        previous_fertilization_required: true
+      recommended_action: Đối chiếu phương án hữu cơ đã chọn và lượng bón vụ trước;
+        kiểm tra bón lót khi làm đất và tránh để phân tiếp xúc trực tiếp với cây.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  - statement: Sử dụng bẫy dính màu vàng để thu hút trưởng thành bọ nhảy.
+    evidence_kind: care_action
+    locator:
+      section: 7.a Phòng trừ sâu bệnh — bẫy dính
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        pest: flea_beetle
+        pest_observation_required: true
+      recommended_action: Sau khi xác nhận bọ nhảy, xem xét bẫy dính vàng để theo
+        dõi theo quy trình hữu cơ; đánh giá ảnh hưởng đến thiên địch.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  verified_sha256: 00e94e05b2da2254b57b637678ac49b037b2c63965b52dce5b65d56ccbdda202
+- title: Bản tin Khuyến nông Việt Nam số06/2023 — Kỹ thuật canh tác cây rau ăn lá
+    thích ứng với biến đổi khí hậu, tiếp theo và hết
+  canonical_url: https://khuyennongvn.gov.vn/data/documents/0/2023/11/24/hangweb/so-6.pdf
+  source_org: Trung tâm Khuyến nông Quốc gia
+  asset_filename: khuyennong_so6_2023.pdf
+  crop_id: cai_xanh
+  scientific_name: Brassica juncea
+  production_system: upland
+  source_type: pdf
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Public extension PDF without verified redistribution/embedding permission;
+    internal research review only.
+  validation:
+    crop_identity_checked: true
+    geography: Vietnam extension guidance. Section5a explicitly cai xanh/cai ngot;
+      section6 irrigation uses broader rau cai crop group. Cultivar unspecified.
+    scope_warning: Vietnam extension guidance. Section5a explicitly cai xanh/cai ngot;
+      section6 irrigation uses broader rau cai crop group. Cultivar unspecified.
+    usage_restriction: Public extension PDF without verified redistribution/embedding
+      permission; internal research review only.
+  evidence_seeds:
+  - statement: Khi cây được 5 - 6 lá thật thì tỉa định cây.
+    evidence_kind: phenological_management_observation
+    locator:
+      printed_page: 17
+      pdf_page_zero_based: 16
+      section: 5.a Cây cải xanh và cải ngọt — gieo liền chân
+    care_drafts:
+    - practice_type: THINNING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        planting_method: direct_sowing
+        true_leaf_count:
+        - 5
+        - 6
+        density_observation_required: true
+      recommended_action: Với cải xanh gieo liền chân thuộc quy trình nguồn, đếm lá
+        thật và kiểm tra mật độ trước khi cân nhắc tỉa định cây.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Different source thinning scheme from Hanoi/HungYen2–3 and4–5 true leaves;
+        no universal cultivar schedule or age mapping.
+  - statement: Giai đoạn gieo hạt đến 3 lá (từ 10 - 12 ngày)
+    evidence_kind: leaf_age_reference
+    locator:
+      printed_page: 17
+      pdf_page_zero_based: 16
+      section: 6.a Tưới nước — chế độ tưới rau cải
+    age_basis: DAS
+    age_min_days: 10
+    age_max_days: 12
+    fact_drafts:
+    - fact_type: leaf_age_reference
+      fact_payload:
+        claim_type: leaf_age_reference
+        applicability: Vietnam extension guidance. Section5a explicitly cai xanh/cai
+          ngot; section6 irrigation uses broader rau cai crop group. Cultivar unspecified.
+        limitations: Source says3 leaves, not3 true leaves, and uses broad rau cai.
+          Weak crop-group observation only; cannot confirm mustard12DAS stage or prescribe
+          volume.
+        production_goal: leaf
+        leaf_count: 3
+        leaf_count_kind: UNSPECIFIED
+        source_crop_scope: rau cai broad crop group
+        not_stage_interval: true
+  - statement: Giai đoạn 3 lá đến thu hoạch (từ 30 - 35 ngày)
+    evidence_kind: ambiguous_irrigation_period_reference
+    locator:
+      printed_page: 17
+      pdf_page_zero_based: 16
+      section: 6.a Tưới nước — second irrigation phase
+    fact_drafts:
+    - fact_type: ambiguous_irrigation_period_reference
+      fact_payload:
+        claim_type: ambiguous_irrigation_period_reference
+        applicability: Vietnam extension guidance. Section5a explicitly cai xanh/cai
+          ngot; section6 irrigation uses broader rau cai crop group. Cultivar unspecified.
+        limitations: Unclear whether30–35days is phase duration or crop age. Do not
+          assign DAS/DAT,stage boundary or irrigation amount.
+        production_goal: leaf
+        raw_timing: 30–35days
+        age_basis: UNRESOLVED
+        source_crop_scope: rau cai broad crop group
+        excluded_from_stage_and_age_resolution: true
+  verified_sha256: 6b3c3983da68effb9c2752fd09bbd4b496af60bf726dc1748f833635f4406f53
+- title: Hiệu quả của phân cá sản xuất theo phương pháp truyền thống đến sinh trưởng
+    và năng suất của cây cải bẹ xanh (Brassica juncea L.)
+  canonical_url: https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/6683/4892/24780
+  source_org: Tạp chí Khoa học Đại học Cần Thơ
+  asset_filename: ctu_mustard_2025_062.pdf
+  crop_id: cai_xanh
+  scientific_name: Brassica juncea
+  production_system: upland
+  source_type: pdf
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: 'Official article page explicitly licenses CC BY-NC4.0: https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/6683
+    . Attribute authors/DOI, review noncommercial scope.'
+  validation:
+    crop_identity_checked: true
+    geography: CTU College of Rural Development experimental outdoor soil beds;5 treatments,3
+      randomized blocks,3m2/treatment/replicate; cultivar NOT_REPORTED. Observation
+      only for leaf production.
+    scope_warning: CTU College of Rural Development experimental outdoor soil beds;5
+      treatments,3 randomized blocks,3m2/treatment/replicate; cultivar NOT_REPORTED.
+      Observation only for leaf production.
+    usage_restriction: 'Official article page explicitly licenses CC BY-NC4.0: https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/6683
+      . Attribute authors/DOI, review noncommercial scope.'
+  evidence_seeds:
+  - statement: Sau 10 – 14 ngày gieo, cây con được cấy xuống đất.
+    evidence_kind: transplant_management_observation
+    locator:
+      printed_page: 113
+      pdf_page_zero_based: 2
+      section: 2.3 Chuẩn bị gieo hạt
+      doi: 10.22144/ctujos.2025.062
+    age_basis: DAS
+    age_min_days: 10
+    age_max_days: 14
+    care_drafts:
+    - practice_type: TRANSPLANTING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        planting_method: transplant
+        seedling_quality_observation_required: true
+        research_protocol_only: true
+        age_basis: DAS
+        age_min: 10
+        age_max: 14
+      recommended_action: Đối chiếu cây con cải bẹ xanh khỏe, đồng đều và phương pháp
+        ươm trước khi chuyên gia xem xét mốc cấy trong thí nghiệm nguồn.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  - statement: Sau khi cây được trồng xuống đất 20 ngày (tương ứng với ngày 30 – 34
+      sau khi gieo hạt trong bầu ở vườn ươm) thì tiến hành thu hoạch.
+    evidence_kind: experimental_harvest_observation
+    locator:
+      printed_page: 114
+      pdf_page_zero_based: 3
+      section: 2.3 Thu hoạch
+      doi: 10.22144/ctujos.2025.062
+    age_basis: DAT
+    age_min_days: 20
+    age_max_days: 20
+    care_drafts:
+    - practice_type: HARVEST
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        research_protocol_only: true
+        field_readiness_required: true
+        age_basis: DAT
+        age_min: 20
+        age_max: 20
+      recommended_action: Dùng mốc20ngày sau cấy của thí nghiệm làm tham khảo nghiên
+        cứu; kiểm tra chất lượng, nhật ký và điều kiện ruộng trước thu.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  - statement: Trung bình 6,81 10,92 16,69 19,33 23,40
+    evidence_kind: growth_measurement_series
+    locator:
+      printed_page: 115
+      pdf_page_zero_based: 4
+      section: Bảng2 chiều cao,row Trung bình;columns4,8,12,16,20NSKT
+      doi: 10.22144/ctujos.2025.062
+    fact_drafts:
+    - fact_type: growth_measurement_series
+      fact_payload:
+        claim_type: growth_measurement_series
+        applicability: CTU College of Rural Development experimental outdoor soil
+          beds;5 treatments,3 randomized blocks,3m2/treatment/replicate; cultivar
+          NOT_REPORTED. Observation only for leaf production.
+        limitations: Source observation only; cultivar and local transfer require
+          review; not a stage interval.
+        production_goal: leaf
+        measurement: plant_height
+        unit: cm
+        statistic: means across5 treatments
+        method: base to tip of tallest leaf
+        age_basis: DAT
+        days:
+        - 4
+        - 8
+        - 12
+        - 16
+        - 20
+        means:
+        - 6.81
+        - 10.92
+        - 16.69
+        - 19.33
+        - 23.4
+        not_stage_interval: true
+  - statement: Trung bình 4,03 5,41 7,24 8,67 10,21
+    evidence_kind: growth_measurement_series
+    locator:
+      printed_page: 117
+      pdf_page_zero_based: 6
+      section: Bảng5 số lá,row Trung bình;columns4,8,12,16,20NSKT
+      doi: 10.22144/ctujos.2025.062
+    fact_drafts:
+    - fact_type: growth_measurement_series
+      fact_payload:
+        claim_type: growth_measurement_series
+        applicability: CTU College of Rural Development experimental outdoor soil
+          beds;5 treatments,3 randomized blocks,3m2/treatment/replicate; cultivar
+          NOT_REPORTED. Observation only for leaf production.
+        limitations: Source observation only; cultivar and local transfer require
+          review; not a stage interval.
+        production_goal: leaf
+        measurement: true_leaf_count
+        unit: leaves/plant
+        statistic: means across5 treatments
+        method: true leaves counted only when wider than1cm
+        age_basis: DAT
+        days:
+        - 4
+        - 8
+        - 12
+        - 16
+        - 20
+        means:
+        - 4.03
+        - 5.41
+        - 7.24
+        - 8.67
+        - 10.21
+        not_stage_interval: true
+  - statement: 'Số lá trên cây: Thực hiện bằng phương pháp đếm, đếm số lá thật và
+      chỉ đếm những lá rộng hơn 1 cm.'
+    evidence_kind: growth_measurement_definition
+    locator:
+      printed_page: 114
+      pdf_page_zero_based: 3
+      section: 2.4.1 Số lá trên cây
+      doi: 10.22144/ctujos.2025.062
+    fact_drafts:
+    - fact_type: growth_measurement_definition
+      fact_payload:
+        claim_type: growth_measurement_definition
+        applicability: CTU College of Rural Development experimental outdoor soil
+          beds;5 treatments,3 randomized blocks,3m2/treatment/replicate; cultivar
+          NOT_REPORTED. Observation only for leaf production.
+        limitations: Source observation only; cultivar and local transfer require
+          review; not a stage interval.
+        production_goal: leaf
+        measurement: true_leaf_count
+        qualifier: only true leaves wider than1cm were counted
+        not_morphological_stage_definition: true
+  - statement: Trong quá trình chăm sóc, thùng vòi hoa sen được dùng tưới nước cho
+      cây để tránh cây đổ ngã và tránh ảnh hưởng tới lá.
+    evidence_kind: care_action
+    locator:
+      printed_page: 113
+      pdf_page_zero_based: 2
+      section: 2.3 Chăm sóc
+      doi: 10.22144/ctujos.2025.062
+    care_drafts:
+    - practice_type: WATERING_CHECK
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        field_observation_required: true
+        seedling_condition_observation_required: true
+        soil_moisture_observation_required: true
+        research_protocol_only: true
+      recommended_action: Khi kiểm tra tưới cây cải bẹ xanh non, xem xét đầu tưới
+        nhẹ phù hợp để hạn chế cây đổ và tổn thương lá; xác nhận ẩm đất trước khi
+        tưới.
+      preconditions:
+      - Xác nhận đúng giống, hệ canh tác và điều kiện của quy trình nguồn tại ruộng.
+      contraindications:
+      - Source observation only; cultivar and local transfer require review; not a
+        stage interval.
+  verified_sha256: c861dfd3df91d43853c17341fec1154e2da6c28d888a49c735174fe80653d114
+- title: Quy trình sản xuất cây xà lách — Đà Nẵng
+  canonical_url: https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf
+  source_org: UBND thành phố Đà Nẵng
+  source_type: pdf
+  asset_filename: quy-trinh-trong-trot-da-nang-2025.pdf
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  production_goal: leaf
+  validation_status: VALIDATED_FOR_REVIEW
+  source_id: ed005e8e-db0e-4707-9ffa-dbf589d42a73
+  source_version_id: ec9ac3ae-b648-48c7-9be4-e6fbaf6e9297
+  verified_sha256: f4fb7bd45a9216efc0751fb5c7bd9676027a420fcfe8b6633232a0a1d06a2207
+  discovery:
+    query_intent: Remaining field lettuce care gaps in immutable official procedure
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Đà Nẵng; transfer to Hoài Nhơn requires review
+    scope_warning: Procedure explicitly includes cuốn and không cuốn forms. Identify
+      cultivar, soil, season and planting method before local use. DAT care events
+      are not stage intervals.
+    usage_restriction: Internal review only; quotation, snapshot, embedding and redistribution
+      rights require separate review.
+  license_notes: Official government decision; no reuse approval is inferred by this
+    research staging file.
+  evidence_seeds:
+  - evidence_kind: lettuce_type_scope
+    statement: Rau xà lách có nhiều giống khác nhau, loại xà lách cuốn và không cuốn
+    locator:
+      printed_page: 26
+      pdf_page_zero_based: 30
+      section: QTSX 05 — II.2.a Tiêu chuẩn giống
+    fact_drafts:
+    - fact_type: lettuce_type_scope_reference
+      fact_payload:
+        claim_type: source_crop_type_scope
+        fact_scope: CROP_GENERAL
+        applicability: Lactuca sativa; source covers both heading and nonheading lettuce,
+          without cultivar-specific age intervals
+        limitations: Do not transfer head formation or head maturity criteria to leaf
+          lettuce; identify type before using a care schedule.
+        production_goal: leaf_harvest
+        source_types:
+        - heading
+        - nonheading
+  - evidence_kind: germination_light_care
+    statement: Hạt xà lách cần ánh sáng để nảy mầm, do đó, không nên gieo hạt quá
+      sâu hoặc phủ đất quá dày.
+    locator:
+      printed_page: 26
+      pdf_page_zero_based: 30
+      section: QTSX 05 — II.2.d Ươm hạt giống
+    care_drafts:
+    - practice_type: TRANSPLANTING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        event: nursery_sowing
+        planting_method: transplant
+        field_observation_required: true
+      recommended_action: Khi chuẩn bị vườn ươm xà lách, kiểm tra lớp phủ hạt; tránh
+        gieo quá sâu hoặc phủ đất quá dày theo quy trình nguồn.
+      preconditions:
+      - Xác nhận gieo hạt xà lách trên đất để tạo cây con và kiểm tra điều kiện vườn
+        ươm.
+      contraindications:
+      - Đây là thao tác ươm hạt
+      - chưa phải yêu cầu đem cây ra cấy; không suy số ngày nảy mầm.
+  - evidence_kind: pre_transplant_root_protection
+    statement: Trước khi nhổ cây đi trồng 1 - 2 giờ cần tưới nước thật ẩm để đảm bảo
+      cây không bị đứt hoặc hỏng cây.
+    locator:
+      printed_page: 26
+      pdf_page_zero_based: 30
+      section: QTSX 05 — II.2.d Kỹ thuật trồng cây
+    care_drafts:
+    - practice_type: TRANSPLANTING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        event: lifting_seedlings_for_transplant
+        hours_before_lifting:
+        - 1
+        - 2
+        field_observation_required: true
+      recommended_action: Trước khi nhổ cây con đem trồng, kiểm tra độ ẩm bầu/vườn
+        ươm và làm ẩm theo quy trình để giảm đứt hỏng cây.
+      preconditions:
+      - Xác nhận dự kiến nhổ cây trong một đến hai giờ và quan sát độ ẩm thực tế.
+      contraindications:
+      - Khoảng một đến hai giờ là thời điểm thao tác trước nhổ cây; không phải tuổi
+        DAS hoặc DAT
+      - không suy lượng nước.
+  - evidence_kind: basal_fertilization_timing
+    statement: Bón trước khi trồng 1 - 2 ngày, rải phân đều trên mặt luống, đảo đều
+      đất và phân, vét đất ở rãnh phủ lên mặt luống bảo đảm phân được vùi sâu 3 -
+      5cm.
+    locator:
+      printed_page: 27
+      pdf_page_zero_based: 31
+      section: QTSX 05 — II.2.d Phương pháp bón
+      bón lót: null
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        event: before_planting
+        fertilizer_phase: basal
+        days_before_planting:
+        - 1
+        - 2
+        previous_fertilization_required: true
+        field_observation_required: true
+      recommended_action: Trước khi trồng, đối chiếu nhật ký và phương án bón lót;
+        kiểm tra cách vùi phân trong đất theo quy trình được chọn.
+      preconditions:
+      - Biết ngày trồng
+      - phân đã bón
+      - đặc điểm đất và quy trình của lứa rau.
+      contraindications:
+      - Không tính lượng phân hoặc tự lặp bón lót khi thiếu nhật ký; lịch nguồn cần
+        chuyên gia địa phương đối chiếu.
+  - evidence_kind: fertilization_milestone
+    statement: Lần 1 bón vào thời điểm 8 - 10 ngày sau trồng
+    age_basis: DAT
+    age_min_days: 8
+    age_max_days: 10
+    locator:
+      printed_page: 27
+      pdf_page_zero_based: 31
+      section: QTSX 05 — II.2.d Phương pháp bón
+      thúc lần 1: null
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        fertilizer_phase: topdress_1
+        age_basis: DAT
+        age_min_days: 8
+        age_max_days: 10
+        previous_fertilization_required: true
+        field_observation_required: true
+      recommended_action: Ở mốc tám đến mười ngày sau cấy, đối chiếu nhật ký bón và
+        sinh trưởng thực tế trước khi cân nhắc lần thúc đầu của quy trình Đà Nẵng.
+      preconditions:
+      - Xác nhận ngày cấy
+      - giống
+      - quy trình đang dùng
+      - đất và các lần bón trước.
+      contraindications:
+      - Không ghép lịch này với lịch Hưng Yên hoặc bản tin khác; không tự tính liều
+        phân và không coi mốc thúc là stage.
+  - evidence_kind: fertilization_milestone
+    statement: lần 2 bón vào 18 - 20 ngày sau trồng.
+    age_basis: DAT
+    age_min_days: 18
+    age_max_days: 20
+    locator:
+      printed_page: 27
+      pdf_page_zero_based: 31
+      section: QTSX 05 — II.2.d Phương pháp bón
+      thúc lần 2: null
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        fertilizer_phase: topdress_2
+        age_basis: DAT
+        age_min_days: 18
+        age_max_days: 20
+        previous_fertilization_required: true
+        field_observation_required: true
+      recommended_action: Ở mốc mười tám đến hai mươi ngày sau cấy, kiểm tra lần bón
+        trước và ngày thu hoạch dự kiến trước khi cân nhắc thúc lần hai theo quy trình
+        Đà Nẵng.
+      preconditions:
+      - Xác nhận tuổi DAT
+      - nhật ký bón và quy trình của lứa rau.
+      contraindications:
+      - Không đổi DAT thành DAS
+      - không ghép các lịch bón khác nhau
+      - không tự suy liều phân.
+  - evidence_kind: gentle_irrigation_leaf_protection
+    statement: Tưới nước nhẹ nhàng bằng ô doa hay phun sương do xà lách mỏng nếu tưới
+      mạnh dễ bị dập nát.
+    locator:
+      printed_page: 27
+      pdf_page_zero_based: 31
+      section: QTSX 05 — II.2.d Nước tưới và chăm sóc
+    care_drafts:
+    - practice_type: WATERING_CHECK
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        event: irrigation_method_check
+        field_observation_required: true
+      recommended_action: Khi ruộng thực sự cần tưới, kiểm tra phương pháp tưới và
+        lực nước để tránh làm dập lá xà lách.
+      preconditions:
+      - Kiểm tra nhu cầu nước thực tế
+      - phương tiện tưới và tình trạng lá.
+      contraindications:
+      - Không biến hướng dẫn tưới nhẹ thành liều nước hoặc lịch phun sương tự động;
+        cần cân nhắc tình trạng lá ướt và bệnh tại ruộng.
+  - evidence_kind: cutworm_observation
+    statement: 'Sâu xám: Gây hại ở tất cả các giai đoạn, gây hại mạnh ở thời kỳ cây
+      còn non, sâu cắn ngang cây non, lôi xuống đất để ăn. Sâu thường gây hại vào
+      ban đêm.'
+    locator:
+      printed_page: 28
+      pdf_page_zero_based: 32
+      section: QTSX 05 — II.2.đ Sâu hại
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        suspected_pest: cutworm
+        observed_condition: seedlings_cut_at_stem
+        symptoms_required: true
+        field_observation_required: true
+      recommended_action: Khi thấy cây non bị cắn ngang, kiểm tra dấu sâu xám và ghi
+        nhận sâu tại ruộng, kể cả vào thời điểm ban đêm phù hợp để xác nhận tác nhân.
+      preconditions:
+      - Có cây bị cắn hoặc quan sát được sâu; xác nhận đúng đối tượng trước xử lý.
+      contraindications:
+      - Không kết luận sâu xám từ tuổi cây hoặc thời tiết; không khuyến nghị thuốc
+        hay ngưỡng mật độ chưa có nguồn.
+  - evidence_kind: aphid_observation
+    statement: Cả rệp non và trưởng thành bám ở tất cả các bộ phận của cây, đều chích
+      hút trực tiếp nhựa cây làm cho lá phát triển không bình thường, quăn queo, úa
+      vàng dần, ngọn cây rụt lại không phát triển chiều cao nữa, làm năng suất, sản
+      lượng giảm rõ rệt.
+    locator:
+      printed_page: 28
+      pdf_page_zero_based: 32
+      section: QTSX 05 — II.2.đ Rầy mềm
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        suspected_pest: aphid
+        observed_condition: curled_yellowing_leaves
+        symptoms_required: true
+        field_observation_required: true
+      recommended_action: Khi lá quăn hoặc vàng và ngọn chậm phát triển, quan sát
+        các bộ phận cây để xác nhận có rệp; ghi ảnh và mức độ trước khi lựa chọn biện
+        pháp IPM.
+      preconditions:
+      - Quan sát cây và đối tượng tại ruộng
+      - phân biệt với thiếu nước hoặc nguyên nhân khác.
+      contraindications:
+      - Không chẩn đoán rệp chỉ từ triệu chứng hoặc dự báo; không tự chọn thuốc và
+        liều.
+  - evidence_kind: downy_mildew_observation
+    statement: 'Bệnh sương mai: Nấm bệnh xâm nhập và gây ra những vết bệnh là những
+      đốm có màu xanh trong, tạo các hình dạng khác nhau do giới hạn bởi gân lá, mặt
+      dưới lá tại vị trí vết bệnh xuất hiện lớp nấm có màu trắng sáng.'
+    locator:
+      printed_page: 28
+      pdf_page_zero_based: 32
+      section: QTSX 05 — II.2.đ Bệnh hại
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        suspected_disease: downy_mildew
+        observed_condition: vein_limited_spots_and_white_underside_growth
+        symptoms_required: true
+        field_observation_required: true
+      recommended_action: Kiểm tra cả hai mặt lá khi có đốm giới hạn bởi gân và lớp
+        trắng phía dưới; lưu ảnh và nhờ xác nhận sương mai trước khi xử lý.
+      preconditions:
+      - Có dấu hiệu tại ruộng; kiểm tra vị trí đốm và mặt dưới lá.
+      contraindications:
+      - Mưa hoặc ẩm chỉ gợi rủi ro; không chứng minh nhiễm bệnh và không tự động dẫn
+        đến phun thuốc.
+  - evidence_kind: manual_ipm_action
+    statement: Ngắt ổ trứng, bắt giết sâu non khi mật độ sâu thấp
+    locator:
+      printed_page: 29
+      pdf_page_zero_based: 33
+      section: QTSX 05 — II.2.đ Biện pháp thủ công
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        observed_condition: identifiable_egg_masses_or_larvae
+        pest_density_observed: low
+        field_observation_required: true
+      recommended_action: Khi đã nhận diện ổ trứng hoặc sâu non và mật độ còn thấp,
+        cân nhắc thu gom thủ công theo quy trình nguồn và ghi nhận kết quả.
+      preconditions:
+      - Xác nhận đúng sâu hại
+      - phân biệt thiên địch và quan sát mật độ thực tế.
+      contraindications:
+      - Tài liệu không cung cấp ngưỡng số lượng trong đoạn này; không tự tạo ngưỡng
+        hoặc suy mật độ từ thời tiết.
+  - evidence_kind: beneficial_organism_ipm
+    statement: Bảo vệ và tạo điều kiện thuận lợi cho các loài thiên địch phát sinh
+      phát triển trên đồng ruộng
+    locator:
+      printed_page: 29
+      pdf_page_zero_based: 33
+      section: QTSX 05 — II.2.đ Biện pháp sinh học
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        event: pest_management_planning
+        field_observation_required: true
+      recommended_action: Khi lập phương án IPM cho xà lách, nhận diện và bảo vệ các
+        loài thiên địch đang có tại ruộng.
+      preconditions:
+      - Khảo sát ruộng và xác nhận đúng sâu hại
+      - thiên địch trước khi can thiệp.
+      contraindications:
+      - Không suy rằng thiên địch chắc chắn đủ để khống chế dịch; không nhập hướng
+        dẫn thuốc hoặc chế phẩm chưa kiểm tra.
+  - evidence_kind: harvest_handling_action
+    statement: Nên thu hoạch xà lách vào buổi sáng để lá được tươi giòn nhất. Dùng
+      dao sắc cắt gốc sát mặt đất, loại bỏ các lá gốc, lá già, lá bị sâu bệnh, xếp
+      vào các thùng, sọt có kích thước phù hợp, tránh để dập nát hoặc tiếp xúc với
+      đất.
+    locator:
+      printed_page: 29
+      pdf_page_zero_based: 33
+      section: QTSX 05 — II.3.a Thu hoạch
+    care_drafts:
+    - practice_type: HARVEST
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        event: harvest_planning
+        production_goal: leaf
+        harvest_method: whole_plant
+        field_observation_required: true
+      recommended_action: Với lứa xà lách đã được xác nhận đạt yêu cầu thu nguyên
+        cây, bố trí thu buổi sáng, cắt và xếp nhẹ nhàng, loại lá không đạt và tránh
+        để rau dập hoặc tiếp xúc đất.
+      preconditions:
+      - Xác nhận giống
+      - mục tiêu thu nguyên cây
+      - độ đạt thu hoạch và yêu cầu an toàn của lứa rau.
+      contraindications:
+      - Cách cắt gốc sát đất không chứng minh khả năng tái sinh; không dùng như hướng
+        dẫn cắt nhiều lứa.
+  - evidence_kind: post_harvest_field_hygiene
+    statement: Sau khi thu hoạch cần vệ sinh đồng ruộng sạch sẽ, thu gom hết tàn dư
+      cây trồng để xử lý làm phân bón hữu cơ bón cho đất.
+    locator:
+      printed_page: 29
+      pdf_page_zero_based: 33
+      section: QTSX 05 — II.3.b Sau thu hoạch
+    care_drafts:
+    - practice_type: POST_HARVEST
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        event: crop_completed
+        field_observation_required: true
+      recommended_action: Sau khi kết thúc lứa xà lách, vệ sinh ruộng và thu gom tàn
+        dư; xác định cách xử lý phù hợp với tình trạng sâu bệnh của tàn dư.
+      preconditions:
+      - Xác nhận đã kết thúc lứa và kiểm tra tàn dư có dấu hiệu bệnh hay không.
+      contraindications:
+      - Không đưa tàn dư bệnh trở lại ruộng hoặc coi thu gom đồng nghĩa với đã xử
+        lý an toàn.
+  - evidence_kind: soil_environment_reference
+    statement: Cây xà lách sinh trưởng, phát triển tốt nhất trên đất giàu mùn, tơi
+      xốp, thoát nước tốt, độ pH thích hợp từ 5,8 - 6,6.
+    locator:
+      printed_page: 25
+      pdf_page_zero_based: 29
+      section: QTSX 05 — II.1.d Yêu cầu về đất đai
+    fact_drafts:
+    - fact_type: soil_environment_reference
+      fact_payload:
+        claim_type: source_soil_reference
+        fact_scope: CROP_GENERAL
+        applicability: Field Lactuca sativa in the Đà Nẵng procedure; cultivar and
+          Hoài Nhơn soil review required
+        limitations: Soil pH is a measured field property; no weather comparison,
+          fertilizer dose or lime requirement can be inferred.
+        metric: soil_pH
+        source_range:
+          min: 5.8
+          max: 6.6
+          unit: pH
+        statistic: not_specified
+        time_window: not_specified
+  - evidence_kind: moisture_flood_environment
+    statement: Cây xà lách là cây ưa ẩm, không chịu được hạn và cũng không chịu ngập
+      úng; độ ẩm đồng ruộng thích hợp nhất là 70 - 80%, độ ẩm không khí là 65 - 75%.
+      Thiếu nước lá sẽ héo và rũ xuống, cần chú ý cung cấp đầy đủ nước cho cây.
+    locator:
+      printed_page: 25
+      pdf_page_zero_based: 29
+      section: QTSX 05 — II.1.b Yêu cầu về mưa và độ ẩm
+    care_drafts:
+    - practice_type: DRAINAGE
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        observed_condition: standing_water_or_obstructed_drainage
+        field_observation_required: true
+      recommended_action: Khi thực tế có nước đọng hoặc đường thoát bị cản, kiểm tra
+        rãnh và khả năng thoát nước của ruộng xà lách trước khi xử lý phù hợp.
+      preconditions:
+      - Xác nhận ruộng ngoài trời và tình trạng đọng nước thực tế.
+      contraindications:
+      - Không suy ruộng ngập hoặc độ ẩm đất từ lượng mưa dự báo; khoảng phần trăm
+        độ ẩm trong nguồn chưa nêu phương pháp đo.
+- title: Quyết định 2699/QĐ-UBND — rau diếp/xà lách (QTSX 39)
+  canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+  source_org: UBND tỉnh Hưng Yên
+  source_type: pdf
+  asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  production_goal: leaf
+  validation_status: VALIDATED_FOR_REVIEW
+  source_id: c0e688a7-acc6-4ec0-b88d-f1b4501215c2
+  source_version_id: de028cfb-78ec-48a9-9cb3-20c83c4de8cf
+  verified_sha256: 5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f
+  discovery:
+    query_intent: Add care mapping to verified seedling observation without manufacturing
+      a stage interval
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Hưng Yên; transfer to Hoài Nhơn requires review
+    scope_warning: Rau diếp and xà lách appear together; source does not assign this
+      seedling count to a named leaf cultivar. Do not merge with the Đà Nẵng 2–3-leaf
+      procedure.
+    usage_restriction: Internal review only; reuse rights require review.
+  license_notes: Official government procedure; no reuse approval inferred.
+  evidence_seeds:
+  - evidence_kind: management_milestone
+    statement: Cây con sau gieo 20-25 ngày có 4-6 lá thật, cây phát triển cân đối,
+      không bị nhiễm sâu bệnh hại, bộ rễ phát triển mạnh là có thể đưa ra trồng ngoài
+      đồng ruộng.
+    age_basis: DAS
+    age_min_days: 20
+    age_max_days: 25
+    locator:
+      printed_page: 251
+      pdf_page_zero_based: 259
+      section: QTSX 39 — III.4 Kỹ thuật trồng cây
+    care_drafts:
+    - practice_type: TRANSPLANTING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        planting_method: transplant
+        age_basis: DAS
+        age_min_days: 20
+        age_max_days: 25
+        balanced_growth_required: true
+        healthy_roots_required: true
+        pests_absent_required: true
+        field_observation_required: true
+        true_leaf_count:
+        - 4
+        - 5
+        - 6
+      recommended_action: Ở mốc hai mươi đến hai mươi lăm ngày sau gieo, kiểm tra
+        số lá thật, bộ rễ và sức khỏe cây con trước khi cân nhắc đem cấy theo quy
+        trình Hưng Yên.
+      preconditions:
+      - Biết ngày gieo và quy trình ươm; kiểm tra lá
+      - rễ và sâu bệnh thực tế.
+      contraindications:
+      - Mốc đủ điều kiện cân nhắc cấy không xác định toàn bộ stage SEEDLING; không
+        thay thế quy trình khác bằng cách lấy trung bình số lá.
+- title: Quy trình trồng xà lách trên địa bàn Hưng Yên
+  canonical_url: https://sonnmt.hungyen.gov.vn/quy-trinh-trong-xa-lach-c294.html
+  source_org: Sở Nông nghiệp và Môi trường Hưng Yên
+  source_type: html
+  asset_filename: lettuce_hy.html
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  production_goal: leaf
+  validation_status: VALIDATED_FOR_REVIEW
+  source_id: 73c4bbd3-2dca-4f26-bd62-76ceb4b4c8f4
+  source_version_id: cc86b8a9-bef4-4f86-b522-3d99de7d139c
+  verified_sha256: 38482a032d3cf5d95a3ff2a829a0f5c69236bc9d4944f91ef299fede05033ac0
+  discovery:
+    query_intent: Leaf-wetness timing gap in existing Vietnamese field source
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Hưng Yên; article dated 2013, local transfer requires review
+    scope_warning: No irrigation volume, disease diagnosis or quantitative moisture
+      threshold is established by this excerpt. Historical pesticide names elsewhere
+      in article are excluded.
+    usage_restriction: Attribution requested on republication; quotation and embedding
+      rights remain unverified.
+  license_notes: Public article; retain Sở attribution and review reuse terms separately.
+  evidence_seeds:
+  - evidence_kind: irrigation_timing_when_diseased
+    statement: Lúc cây bị bệnh nên hạn chế tưới vào buổi chiều tối.
+    locator:
+      section: 4. Tưới nước
+      paragraph 1: null
+    care_drafts:
+    - practice_type: WATERING_CHECK
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        observed_condition: diseased_plants
+        symptoms_required: true
+        event: irrigation_timing_check
+        field_observation_required: true
+      recommended_action: Khi cây có dấu bệnh tại ruộng, kiểm tra cách và giờ tưới;
+        hạn chế tưới chiều tối theo tài liệu sau khi xác nhận nhu cầu nước thực tế.
+      preconditions:
+      - Có quan sát cây bệnh; kiểm tra độ ẩm đất và tình trạng lá trước khi điều chỉnh
+        tưới.
+      contraindications:
+      - Không suy cây bệnh từ dự báo ẩm hoặc mưa và không tự ngừng mọi tưới khi cây
+        đang thiếu nước.
+- title: Lactuca sativa | North Carolina Extension Gardener Plant Toolbox
+  canonical_url: https://plants.ces.ncsu.edu/plants/lactuca-sativa/
+  source_org: North Carolina State Extension
+  source_type: html
+  asset_filename: lactuca-sativa.html
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  production_goal: leaf
+  validation_status: VALIDATED_FOR_REVIEW
+  source_id: 77e8916d-0cdd-45f4-93b7-e9aeae85d0e3
+  source_version_id: 0459a43b-0be2-4864-9eab-d85b6b1b77db
+  verified_sha256: 0c997ce6eb2ec4ae1f784593325550c8a4b3cf169c3eccd61915905b9b07f70c
+  discovery:
+    query_intent: Source-bounded bolting action from existing evidence
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: United States extension; indirect for Vietnam
+    scope_warning: Source temperature range has no exposure duration or statistic;
+      it must not become an hourly heat trigger. This care candidate requires observed
+      bolting.
+    usage_restriction: Internal review only; attribution and reuse review required.
+  license_notes: Existing immutable snapshot; no publication approval inferred.
+  evidence_seeds:
+  - evidence_kind: heat_and_dry_soil_response
+    statement: Both high temperatures (70 to 80 degrees F) and dry soil can trigger
+      plants to bolt and flower, turning the leaves bitter and stopping leaf production.
+    locator:
+      section: Description
+      source_locator: heat and dry-soil bolting paragraph
+    care_drafts:
+    - practice_type: HARVEST
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        observed_condition: bolting_or_flowering
+        production_goal: leaf
+        field_observation_required: true
+      recommended_action: Khi đã quan sát xà lách trổ ngồng hoặc ra hoa, đánh giá
+        chất lượng lá và khả năng tiếp tục thu lá; ghi nhận giống và điều kiện đất
+        thực tế để điều chỉnh kế hoạch lứa sau.
+      preconditions:
+      - Xác nhận ngồng hoặc hoa tại ruộng và đúng mục tiêu thu lá.
+      contraindications:
+      - Không xác nhận trổ ngồng từ dự báo nóng; không chuyển 70–80°F thành ngưỡng
+        giờ
+      - số giờ phơi nhiễm hoặc ngưỡng gây hại tại Hoài Nhơn.
+- title: Growing Lettuce in a Home Garden
+  canonical_url: https://extension.umd.edu/resource/growing-lettuce-home-garden
+  source_org: University of Maryland Extension
+  source_type: html
+  asset_filename: umd_lettuce.html
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  production_goal: leaf
+  validation_status: VALIDATED_FOR_REVIEW
+  source_id: 7e53961d-57a9-4c64-8039-eb8427d6e5cb
+  source_version_id: fbc8e7b8-12fa-4d00-aa61-c06ba3a0e0e6
+  verified_sha256: 1034612771d8769d8c713d17c44c4d63aa9fddd7e4ab8c27190518b45e8adc39
+  discovery:
+    query_intent: Separate leaf harvest morphology from crisphead maturity
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Maryland home garden; leaf-cultivar and Hoài Nhơn review required
+    scope_warning: Height is an observed harvest cue without age. Crisphead comparison
+      is excluded from leaf-lettuce stage resolution. Mixed salad-green regrowth is
+      excluded.
+    usage_restriction: Internal review only; attribution and reuse review required.
+  license_notes: Copyrighted extension page; two short excerpts total 24 words, with
+    attribution; no embedding or redistribution permission inferred.
+  evidence_seeds:
+  - evidence_kind: leaf_lettuce_harvest_morphology
+    statement: Leaf lettuce can be used as soon as plants are 5 to 6 inches tall.
+    locator:
+      section: Harvesting lettuce
+      source_locator: Leaf lettuce bullet
+    fact_drafts:
+    - fact_type: harvest_morphology_reference
+      fact_payload:
+        claim_type: observed_harvest_cue
+        fact_scope: CROP_GENERAL
+        applicability: Leaf lettuce in a Maryland home garden; observed plant height
+          only
+        limitations: No DAS/DAT or complete stage interval is supported; cultivar,
+          intended harvest size and local quality requirements require review.
+        production_goal: leaf_harvest
+        lettuce_type: leaf
+        observed_height_reference:
+          min: 5
+          max: 6
+          unit: inch
+    care_drafts:
+    - practice_type: HARVEST
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        lettuce_type: leaf
+        event: harvest_readiness_check
+        observed_height_inches:
+        - 5
+        - 6
+        field_observation_required: true
+      recommended_action: Với xà lách lá, dùng chiều cao quan sát được như một dấu
+        hiệu để kiểm tra khả năng thu hái, đồng thời đối chiếu giống và yêu cầu chất
+        lượng của lứa rau.
+      preconditions:
+      - Xác nhận đúng xà lách lá và đo chiều cao cây thực tế.
+      contraindications:
+      - Không áp dấu hiệu này cho xà lách cuốn và không suy tuổi cây hay toàn bộ stage
+        từ chiều cao.
+  - evidence_kind: crisphead_maturity_comparison
+    statement: leaves overlap to form a compact and firm head.
+    locator:
+      section: Harvesting lettuce
+      source_locator: Crisphead bullet
+    fact_drafts:
+    - fact_type: lettuce_type_morphology_comparison
+      fact_payload:
+        claim_type: heading_type_comparator
+        fact_scope: CROP_GENERAL
+        applicability: Crisphead lettuce comparison only; excluded from leaf-harvest
+          recommendations
+        limitations: A firm compact head is a crisphead criterion, not a required
+          stage or harvest cue for nonheading leaf lettuce. No age is given.
+        production_goal: head_harvest_comparator_only
+        lettuce_type: crisphead
+        excluded_from_leaf_stage_resolution: true
+- title: Downy Mildew — Lettuce Pest Management Guidelines
+  canonical_url: https://ipm.ucanr.edu/agriculture/lettuce/downy-mildew/
+  source_org: University of California Agriculture and Natural Resources, Statewide
+    IPM Program
+  source_type: html
+  asset_filename: uc_ipm_lettuce_downy_mildew.html
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  production_goal: leaf
+  validation_status: VALIDATED_FOR_REVIEW
+  verified_sha256: 6f88693408e7b5f218baa774cbc1f411eb6c453c264013b73a7e8d93baeaaa31
+  discovery:
+    query_intent: Field lettuce leaf wetness and downy mildew risk
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: California commercial lettuce; biological reference pending local validation
+    scope_warning: Categorical disease context, with no numeric temperature, RH, leaf-wetness
+      duration or automatic disease diagnosis. Historical US treatment tables excluded.
+    usage_restriction: Internal review only; inspect UC use permissions before further
+      reuse.
+  license_notes: UC copyrighted extension guidance; 20-word factual excerpt with attribution;
+    no reuse approval inferred.
+  evidence_seeds:
+  - evidence_kind: leaf_wetness_disease_environment
+    statement: Damp, cool conditions and moisture on leaves are required for the pathogen
+      to infect lettuce and cause symptoms to develop.
+    locator:
+      section: Comments on the Disease
+      source_locator: first paragraph; text updated 04/17
+    fact_drafts:
+    - fact_type: leaf_wetness_disease_reference
+      fact_payload:
+        claim_type: qualitative_disease_environment_context
+        fact_scope: CROP_GENERAL
+        applicability: Lettuce downy mildew, Bremia lactucae; California extension
+          context, not a Vietnam diagnosis
+        limitations: Forecast rain/RH does not measure leaf wetness or confirm infection.
+          No quantitative temperature/RH/duration threshold or pesticide action is
+          supported by this excerpt.
+        disease: downy_mildew
+        weather_dimensions:
+        - temperature
+        - moisture_on_leaves
+        statistic: qualitative_not_specified
+        time_window: not_specified
+        field_leaf_wetness_observation_required: true
+- title: Quy trình sản xuất cây rau muống
+  canonical_url: https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf
+  source_org: Cổng thông tin điện tử thành phố Đà Nẵng
+  source_type: pdf
+  crop_id: rau_muong
+  production_system: upland
+  scientific_name: Ipomoea aquatica
+  source_id: 5511d26c-bd71-4e70-badf-ca5c5e15f092
+  source_version_id: a46bc4c7-8234-43ee-8bfd-e39b5ff3b9d9
+  asset_filename: quy-trinh-rau-muong-da-nang.pdf
+  verified_snapshot_sha256: f4fb7bd45a9216efc0751fb5c7bd9676027a420fcfe8b6633232a0a1d06a2207
+  validation_status: VALIDATED_FOR_REVIEW
+  production_goal: leaf_and_tender_shoot_production
+  review_status: REVIEW_REQUIRED
+  discovery:
+    query_intent: Upland morphology, harvest, regrowth and care completion
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    production_system_checked: Excerpt-level scope; exclude aquatic harvest intervals.
+    geography: Da Nang QTSX08 mixed upland/aquatic protocol; Hoai Nhon transfer pending.
+    usage_restriction: Internal review only; publication, embedding and redistribution
+      rights unverified.
+    scope_warning: No invented stage interval, automatic dose or pesticide advice.
+  license_notes: Public access is not a reuse license; expert and rights review required.
+  evidence_seeds:
+  - evidence_kind: water_quality_care
+    statement: Phải chủ động nguồn nước để tưới, tuyệt đối không được dùng nguồn nước
+      thải, nước ao tù chưa được xử lý để tưới.
+    locator:
+      section: QTSX08 II.2.d Chăm sóc
+      printed_page: 42
+      pdf_page_zero_based: 46
+    source_id: 5511d26c-bd71-4e70-badf-ca5c5e15f092
+    source_version_id: a46bc4c7-8234-43ee-8bfd-e39b5ff3b9d9
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    care_drafts:
+    - practice_type: WATERING_CHECK
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Da Nang QTSX08 mixed upland/aquatic protocol; Hoai Nhon transfer
+          pending.
+        field_observation_required: true
+        safety_check: water_source_quality
+      recommended_action: Kiểm tra nguồn nước tưới; không dùng nước thải hoặc nước
+        ao tù chưa được xử lý theo nguồn.
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - Do not infer field condition, disease or fertilizer/water amount from forecast.
+  - evidence_kind: qualitative_watering
+    statement: Tưới nước đủ ẩm cho cây vào sáng sớm, chiều mát.
+    locator:
+      section: QTSX08 II.2.d Chăm sóc
+      printed_page: 42
+      pdf_page_zero_based: 46
+    source_id: 5511d26c-bd71-4e70-badf-ca5c5e15f092
+    source_version_id: a46bc4c7-8234-43ee-8bfd-e39b5ff3b9d9
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    care_drafts:
+    - practice_type: WATERING_CHECK
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Da Nang QTSX08 mixed upland/aquatic protocol; Hoai Nhon transfer
+          pending.
+        field_observation_required: true
+      recommended_action: Kiểm tra ẩm đất, cây và thoát nước; nếu cần tưới thì đối
+        chiếu thời điểm sáng sớm hoặc chiều mát của nguồn.
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - Do not infer field condition, disease or fertilizer/water amount from forecast.
+  - evidence_kind: nonchemical_ipm
+    statement: Xới xáo, làm cỏ kết hợp ngắt ổ trứng sâu, ngắt bỏ lá già và lá sâu
+      bệnh.
+    locator:
+      section: QTSX08 II.2.d Chăm sóc
+      printed_page: 42
+      pdf_page_zero_based: 46
+    source_id: 5511d26c-bd71-4e70-badf-ca5c5e15f092
+    source_version_id: a46bc4c7-8234-43ee-8bfd-e39b5ff3b9d9
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Da Nang QTSX08 mixed upland/aquatic protocol; Hoai Nhon transfer
+          pending.
+        field_observation_required: true
+        field_check: weeds_egg_masses_old_or_affected_leaves
+      recommended_action: Khi kiểm tra ruộng, làm cỏ, ngắt ổ trứng đã nhận diện và
+        loại bỏ lá già, lá bị sâu bệnh.
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - Do not infer field condition, disease or fertilizer/water amount from forecast.
+  - evidence_kind: drainage_sanitation
+    statement: Thường xuyên vệ sinh đồng ruộng và tiêu hủy tàn dư thực vật; có hệ
+      thống mương rãnh cấp, thoát nước tốt; chủ động tưới tiêu.
+    locator:
+      section: QTSX08 II.2.đ Biện pháp canh tác
+      printed_page: 43
+      pdf_page_zero_based: 47
+    source_id: 5511d26c-bd71-4e70-badf-ca5c5e15f092
+    source_version_id: a46bc4c7-8234-43ee-8bfd-e39b5ff3b9d9
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    care_drafts:
+    - practice_type: DRAINAGE
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Da Nang QTSX08 mixed upland/aquatic protocol; Hoai Nhon transfer
+          pending.
+        field_observation_required: true
+        field_check: drainage_channels
+      recommended_action: Kiểm tra, giữ thông mương rãnh cấp và thoát nước; điều chỉnh
+        theo quan sát ruộng và khả năng thoát nước.
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - Mưa dự báo không xác nhận ruộng đã ngập; chỉ vào ruộng khi an toàn.
+  - evidence_kind: scouting_ipm
+    statement: 'Thăm đồng thường xuyên để phát hiện kịp thời các đối tượng sinh vật
+      gây hại, áp dụng các biện pháp quản lý dịch hại tổng hợp (IPM), quản lý sức
+      khỏe cây trồng tổng hợp (IPHM) trong phòng chống các đối tượng sinh vật gây
+      hại, cụ thể:'
+    locator:
+      section: QTSX08 II.2.đ Biện pháp quản lý
+      printed_page: 43
+      pdf_page_zero_based: 47
+    source_id: 5511d26c-bd71-4e70-badf-ca5c5e15f092
+    source_version_id: a46bc4c7-8234-43ee-8bfd-e39b5ff3b9d9
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Da Nang QTSX08 mixed upland/aquatic protocol; Hoai Nhon transfer
+          pending.
+        field_observation_required: true
+        field_check: pests_and_symptoms
+      recommended_action: Thăm ruộng, ghi đối tượng hại và mức độ triệu chứng; dùng
+        quan sát để chọn biện pháp IPM.
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - Không kết luận có sâu bệnh từ thời tiết; không tự chọn thuốc hoặc liều.
+  - evidence_kind: disease_symptom_observation
+    statement: Vết bệnh ban đầu là những đốm nhỏ màu trắng, sau đó lớn dần và nhô
+      cao ở mặt dưới lá, xung quanh viền vàng, chỗ bệnh sẽ nổi phồng rộp làm cho lá
+      rau muống bị co lại, các vết bệnh liên kết với nhau làm cho lá biến dạng, sần
+      sùi.
+    locator:
+      section: QTSX08 II.2.đ Bệnh gỉ trắng
+      printed_page: 43
+      pdf_page_zero_based: 47
+    source_id: 5511d26c-bd71-4e70-badf-ca5c5e15f092
+    source_version_id: a46bc4c7-8234-43ee-8bfd-e39b5ff3b9d9
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Da Nang QTSX08 mixed upland/aquatic protocol; Hoai Nhon transfer
+          pending.
+        field_observation_required: true
+        suspected_disease: white_rust
+        symptoms_required: true
+      recommended_action: Khi thấy đốm trắng nhô ở mặt dưới lá hoặc lá biến dạng,
+        ghi ảnh và nhờ xác nhận gỉ trắng trước xử lý.
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - Mô tả dấu hiệu không đủ chẩn đoán chắc chắn; không tự chọn thuốc.
+  - evidence_kind: disease_symptom_observation
+    statement: Vết bệnh là đốm màu nâu, giữa màu trắng, bệnh thường xuất hiện trên
+      lá già.
+    locator:
+      section: QTSX08 II.2.đ Bệnh đốm lá
+      printed_page: 43
+      pdf_page_zero_based: 47
+    source_id: 5511d26c-bd71-4e70-badf-ca5c5e15f092
+    source_version_id: a46bc4c7-8234-43ee-8bfd-e39b5ff3b9d9
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Da Nang QTSX08 mixed upland/aquatic protocol; Hoai Nhon transfer
+          pending.
+        field_observation_required: true
+        suspected_disease: leaf_spot
+        symptoms_required: true
+      recommended_action: Quan sát lá già có đốm nâu, giữa trắng; ghi ảnh và yêu cầu
+        xác nhận đối tượng bệnh trước can thiệp.
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - Do not infer field condition, disease or fertilizer/water amount from forecast.
+  - evidence_kind: harvest_milestone_ambiguous_age_basis
+    statement: Sau trồng 25 - 30 ngày bắt đầu cho thu hoạch.
+    locator:
+      section: QTSX08 II.3.a Thu hoạch
+      printed_page: 44
+      pdf_page_zero_based: 48
+    source_id: 5511d26c-bd71-4e70-badf-ca5c5e15f092
+    source_version_id: a46bc4c7-8234-43ee-8bfd-e39b5ff3b9d9
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    fact_drafts:
+    - fact_type: harvest_milestone_context
+      fact_payload:
+        fact_scope: CROP_GENERAL
+        applicability: Da Nang QTSX08 mixed upland/aquatic protocol; Hoai Nhon transfer
+          pending.
+        limitations: Source says after planting in mixed seed/cutting protocol. Neither
+          DAS nor confirmed DAT; not a stage interval.
+        review_status: REVIEW_REQUIRED
+        production_goal: leaf_and_tender_shoot_production
+        claim_type: source_harvest_milestone
+        measurements:
+        - variable: first_harvest_after_planting
+          min: 25
+          max: 30
+          unit: days
+          age_basis: UNSPECIFIED_AFTER_PLANTING
+        establishes_stage_interval: false
+  - evidence_kind: cutting_regrowth_care
+    statement: Nên cắt sát gốc chỉ để 2 - 3 đốt sẽ nảy chồi tốt hơn;
+    locator:
+      section: QTSX08 II.3.a Thu hoạch
+      printed_page: 44
+      pdf_page_zero_based: 48
+    source_id: 5511d26c-bd71-4e70-badf-ca5c5e15f092
+    source_version_id: a46bc4c7-8234-43ee-8bfd-e39b5ff3b9d9
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    care_drafts:
+    - practice_type: HARVEST
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Da Nang QTSX08 mixed upland/aquatic protocol; Hoai Nhon transfer
+          pending.
+        field_observation_required: true
+        event: harvest_cut
+        repeat_harvest_intended: true
+      recommended_action: Trước khi cắt lưu gốc, xác minh hệ canh tác và đối chiếu
+        hướng dẫn để lại 2–3 đốt của nguồn.
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - Đây là số đốt, không phải chiều cao cắt; cần xác minh hệ và giống tại ruộng.
+  - evidence_kind: after_harvest_fertilization
+    statement: Sau khi thu hoạch, tiếp tục bón phân chăm sóc để thu hoạch các lứa
+      tiếp theo.
+    locator:
+      section: QTSX08 II.3.b Thu hoạch
+      printed_page: 44
+      pdf_page_zero_based: 48
+    source_id: 5511d26c-bd71-4e70-badf-ca5c5e15f092
+    source_version_id: a46bc4c7-8234-43ee-8bfd-e39b5ff3b9d9
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Da Nang QTSX08 mixed upland/aquatic protocol; Hoai Nhon transfer
+          pending.
+        field_observation_required: true
+        event: after_cut_with_stump_retained
+        previous_fertilization_required: true
+        repeat_harvest_intended: true
+        viable_stump_observed: true
+      recommended_action: Sau cắt, kiểm tra gốc, sức sinh trưởng và nhật ký phân trước
+        khi lập phương án bón chăm sóc lứa sau.
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - Không tự tính liều khi thiếu nhật ký hoặc chỉ biết tuổi sau cắt.
+  verified_sha256: f4fb7bd45a9216efc0751fb5c7bd9676027a420fcfe8b6633232a0a1d06a2207
+- title: Quyết định 2699/QĐ-UBND — rau muống cạn (QTSX 24)
+  canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+  source_org: UBND tỉnh Hưng Yên
+  source_type: pdf
+  crop_id: rau_muong
+  production_system: upland
+  scientific_name: Ipomoea aquatica
+  source_id: fa3716cb-08ac-4df5-926d-9d846990f665
+  source_version_id: adbe3cec-aec0-4e17-9934-7c3b8511e2bc
+  asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+  verified_snapshot_sha256: 5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f
+  validation_status: VALIDATED_FOR_REVIEW
+  production_goal: leaf_and_tender_shoot_production
+  review_status: REVIEW_REQUIRED
+  discovery:
+    query_intent: Upland morphology, harvest, regrowth and care completion
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    production_system_checked: Excerpt-level scope; exclude aquatic harvest intervals.
+    geography: Hung Yen QTSX24 mixed rau muong protocol; excerpt-level upland transfer
+      review required.
+    usage_restriction: Internal review only; publication, embedding and redistribution
+      rights unverified.
+    scope_warning: No invented stage interval, automatic dose or pesticide advice.
+  license_notes: Public access is not a reuse license; expert and rights review required.
+  evidence_seeds:
+  - evidence_kind: fertilizer_nutrient_table_row
+    statement: Đạm nguyên chất (N) 35 30 40 30
+    locator:
+      section: QTSX24 IV.1.1; header printed199/pdf207 and row printed200/pdf208 visually
+        checked
+      printed_page: 200
+      pdf_page_zero_based: 208
+    source_id: fa3716cb-08ac-4df5-926d-9d846990f665
+    source_version_id: adbe3cec-aec0-4e17-9934-7c3b8511e2bc
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    fact_drafts:
+    - fact_type: fertilizer_nutrient_reference
+      fact_payload:
+        fact_scope: CROP_GENERAL
+        applicability: Hung Yen QTSX24 mixed rau muong protocol; excerpt-level upland
+          transfer review required.
+        limitations: Nutrient mass, not commercial fertilizer. Null means blank source
+          cell, not inferred zero. Mixed upland/aquatic procedure; no field dose approved.
+        review_status: REVIEW_REQUIRED
+        production_goal: leaf_and_tender_shoot_production
+        claim_type: source_fertilization_table
+        nutrient: N
+        total_rate_if_verified:
+          value: 35
+          unit: kg nutrient/ha
+        application_fraction_percent:
+          basal: null
+          topdress_1: 30
+          topdress_2: 40
+          topdress_3: 30
+        table_visually_verified: true
+        production_system_verified_for_table: false
+        previous_fertilization_required: true
+  - evidence_kind: fertilizer_nutrient_table_row
+    statement: Lân nguyên chất (P2O5) 56 100 - -
+    locator:
+      section: QTSX24 IV.1.1; header printed199/pdf207 and row printed200/pdf208 visually
+        checked
+      printed_page: 200
+      pdf_page_zero_based: 208
+    source_id: fa3716cb-08ac-4df5-926d-9d846990f665
+    source_version_id: adbe3cec-aec0-4e17-9934-7c3b8511e2bc
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    fact_drafts:
+    - fact_type: fertilizer_nutrient_reference
+      fact_payload:
+        fact_scope: CROP_GENERAL
+        applicability: Hung Yen QTSX24 mixed rau muong protocol; excerpt-level upland
+          transfer review required.
+        limitations: Nutrient mass, not commercial fertilizer. Null means blank source
+          cell, not inferred zero. Mixed upland/aquatic procedure; no field dose approved.
+        review_status: REVIEW_REQUIRED
+        production_goal: leaf_and_tender_shoot_production
+        claim_type: source_fertilization_table
+        nutrient: P2O5
+        total_rate_if_verified:
+          value: 56
+          unit: kg nutrient/ha
+        application_fraction_percent:
+          basal: 100
+          topdress_1: 0
+          topdress_2: 0
+          topdress_3: null
+        table_visually_verified: true
+        production_system_verified_for_table: false
+        previous_fertilization_required: true
+  - evidence_kind: fertilizer_nutrient_table_row
+    statement: Kali nguyên chất (K2O) 45 20 50 30
+    locator:
+      section: QTSX24 IV.1.1; header printed199/pdf207 and row printed200/pdf208 visually
+        checked
+      printed_page: 200
+      pdf_page_zero_based: 208
+    source_id: fa3716cb-08ac-4df5-926d-9d846990f665
+    source_version_id: adbe3cec-aec0-4e17-9934-7c3b8511e2bc
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    fact_drafts:
+    - fact_type: fertilizer_nutrient_reference
+      fact_payload:
+        fact_scope: CROP_GENERAL
+        applicability: Hung Yen QTSX24 mixed rau muong protocol; excerpt-level upland
+          transfer review required.
+        limitations: Nutrient mass, not commercial fertilizer. Null means blank source
+          cell, not inferred zero. Mixed upland/aquatic procedure; no field dose approved.
+        review_status: REVIEW_REQUIRED
+        production_goal: leaf_and_tender_shoot_production
+        claim_type: source_fertilization_table
+        nutrient: K2O
+        total_rate_if_verified:
+          value: 45
+          unit: kg nutrient/ha
+        application_fraction_percent:
+          basal: null
+          topdress_1: 20
+          topdress_2: 50
+          topdress_3: 30
+        table_visually_verified: true
+        production_system_verified_for_table: false
+        previous_fertilization_required: true
+  - evidence_kind: management_milestone
+    statement: Bón thúc lần 1 giai đoạn rau muống có khoảng 3-4 lá; bón thúc lần 2,
+      lần 3 sau cách lần trước đó từ 10-15 ngày.
+    locator:
+      section: QTSX24 IV.1.2 Phương pháp bón
+      printed_page: 200
+      pdf_page_zero_based: 208
+    source_id: fa3716cb-08ac-4df5-926d-9d846990f665
+    source_version_id: adbe3cec-aec0-4e17-9934-7c3b8511e2bc
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    existing_evidence_id: d2c867a8-9ea6-4c2c-b44b-29d15a79d336
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Hung Yen QTSX24 mixed rau muong protocol; excerpt-level upland
+          transfer review required.
+        field_observation_required: true
+        fertilizer_phase: topdress
+        observed_leaf_count:
+        - 3
+        - 4
+        leaf_type: unspecified_in_source
+        previous_fertilization_required: true
+      recommended_action: 'Đếm lá và đối chiếu nhật ký: nguồn nêu thúc lần một ở khoảng
+        3–4 lá, các lần sau cách lần trước 10–15 ngày; kiểm ngày thu trước khi lập
+        phương án.'
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - 3–4 lá không có nghĩa 3–4 lá thật; không gán DAS hoặc stage từ lịch bón.
+      - Không tính lượng bón khi thiếu phân đã dùng và ngày thu.
+  verified_sha256: 5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f
+- title: Kỹ thuật trồng cây rau muống
+  canonical_url: https://chicucttbvtvhcm.gov.vn/chuyen-de-ky-thuat/ky-thuat-trong-cay-rau-muong-338.html
+  source_org: Chi cục Trồng trọt và Bảo vệ thực vật Thành phố Hồ Chí Minh
+  source_type: html
+  crop_id: rau_muong
+  production_system: upland
+  scientific_name: Ipomoea aquatica
+  source_id: 15b30053-e5d5-4260-9d40-f8c06a822598
+  source_version_id: 73878532-1cdc-495b-9ab8-f6cbc93c998c
+  asset_filename: ky-thuat-rau-muong-hcm.html
+  verified_snapshot_sha256: d63d5f8c8fd2554b343ee87e0fd73f0e76173640c6ca47872b99decd1862b146
+  validation_status: VALIDATED_FOR_REVIEW
+  production_goal: leaf_and_tender_shoot_production
+  review_status: REVIEW_REQUIRED
+  discovery:
+    query_intent: Upland morphology, harvest, regrowth and care completion
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    production_system_checked: Excerpt-level scope; exclude aquatic harvest intervals.
+    geography: 'HCM2019: explicitly seeded upland rainy-season care where indicated.'
+    usage_restriction: Internal review only; publication, embedding and redistribution
+      rights unverified.
+    scope_warning: No invented stage interval, automatic dose or pesticide advice.
+  license_notes: Public access is not a reuse license; expert and rights review required.
+  evidence_seeds:
+  - evidence_kind: upland_rain_cover
+    statement: rau muống hạt trồng cạn có thể trồng trong nhà lưới hoặc che phủ bạt
+      nylon để tránh đất cát bám lên cây dễ nhiễm các loại sâu bệnh và bón phân cân
+      đối để hạn chế ngăn ngừa bệnh hại rau muống có hiệu quả
+    locator:
+      section: 6.b Trong mùa mưa
+    source_id: 15b30053-e5d5-4260-9d40-f8c06a822598
+    source_version_id: 73878532-1cdc-495b-9ab8-f6cbc93c998c
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    care_drafts:
+    - practice_type: RAIN_PROTECTION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: 'HCM2019: explicitly seeded upland rainy-season care where indicated.'
+        field_observation_required: true
+        weather_hazard: rainy_season_rain_risk
+        cover_type: NET_OR_NYLON
+      recommended_action: Trong điều kiện mùa mưa, kiểm tra khả năng dùng nhà lưới
+        hoặc mái nylon cho rau muống hạt trồng cạn để hạn chế đất cát bắn lên cây
+        theo nguồn.
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - Đánh giá thông thoáng, thoát nước và kết cấu tại ruộng; không tự xác nhận
+        khả năng chịu gió.
+  - evidence_kind: fertilizer_safety
+    statement: Phân chuồng cần phải được ủ hoai mục, kết hợp sử dụng các loại phân
+      hữu cơ vi sinh đã chế biến và tro trấu. Tuyệt đối không bón phân chuồng chưa
+      ủ hoai, không dùng phân tươi pha loãng để tưới rau, không bón phân rác.
+    locator:
+      section: 4. Phân bón
+    source_id: 15b30053-e5d5-4260-9d40-f8c06a822598
+    source_version_id: 73878532-1cdc-495b-9ab8-f6cbc93c998c
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: 'HCM2019: explicitly seeded upland rainy-season care where indicated.'
+        field_observation_required: true
+        safety_check: processed_organic_and_records
+      recommended_action: Kiểm tra phân hữu cơ đã xử lý; loại khỏi phương án phân
+        chuồng chưa ủ hoai, phân tươi pha loãng và phân rác theo nguồn.
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - Bài2019 không thay thế quy định hiện hành hoặc kiểm định chất lượng phân.
+  verified_sha256: 63ec965d4b037523b3eb6e9ba91daab0dd13882b197487595a67b5cbbea1cf77
+- title: Indigenous aquatic and minor vegetables — water spinach
+  canonical_url: https://epubs.icar.org.in/index.php/IndHort/article/download/105361/41243
+  source_org: Indian Council of Agricultural Research / Indian Horticulture
+  source_type: pdf
+  crop_id: rau_muong
+  production_system: upland
+  scientific_name: Ipomoea aquatica
+  source_id: 3be94722-6d09-4fb8-a105-17a3cd27edc2
+  source_version_id: 6b6d36c7-cc5a-4291-ae63-c5da18ec581f
+  asset_filename: icar-water-spinach.pdf
+  verified_snapshot_sha256: af74e1c0f9f3d9fb40bb5d889f017344c9f4633e145c9ff01845a459e85dba79
+  validation_status: VALIDATED_FOR_REVIEW
+  production_goal: leaf_and_tender_shoot_production
+  review_status: REVIEW_REQUIRED
+  discovery:
+    query_intent: Upland morphology, harvest, regrowth and care completion
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    production_system_checked: Excerpt-level scope; exclude aquatic harvest intervals.
+    geography: ICAR India moist-soil/upland culture; Vietnam cultivar transfer pending.
+    usage_restriction: Internal review only; publication, embedding and redistribution
+      rights unverified.
+    scope_warning: No invented stage interval, automatic dose or pesticide advice.
+  license_notes: Public access is not a reuse license; expert and rights review required.
+  evidence_seeds:
+  - evidence_kind: transplant_morphological_observation
+    statement: Transplanting should take place when plants are 10-15 cm high with
+      four true leaves.
+    locator:
+      section: Sowing and planting
+      printed_page: 32
+      pdf_page_zero_based: 2
+    source_id: 3be94722-6d09-4fb8-a105-17a3cd27edc2
+    source_version_id: 6b6d36c7-cc5a-4291-ae63-c5da18ec581f
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    care_drafts:
+    - practice_type: TRANSPLANTING
+      trigger_type: MANUAL
+      trigger_conditions:
+        source_scope: ICAR India moist-soil/upland culture; Vietnam cultivar transfer
+          pending.
+        field_observation_required: true
+        planting_method: transplant
+        true_leaf_count: 4
+        source_height_range_cm:
+        - 10
+        - 15
+        height_range_interpretation_requires_review: true
+      recommended_action: Nếu dùng cây con gieo hạt để trồng cạn, quan sát chiều cao
+        và lá thật; nguồn ICAR nêu cây10–15cm với bốn lá thật khi cấy.
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - Không gán tuổi DAS hoặc toàn bộ stage SEEDLING từ mốc cấy.
+    fact_drafts:
+    - fact_type: transplant_morphology_observation
+      fact_payload:
+        fact_scope: CROP_GENERAL
+        applicability: ICAR India moist-soil/upland culture; Vietnam cultivar transfer
+          pending.
+        limitations: No age provided. Transplant criterion only, not full seedling
+          stage boundaries.
+        review_status: REVIEW_REQUIRED
+        production_goal: leaf_and_tender_shoot_production
+        claim_type: morphological_management_observation
+        observed_true_leaves: 4
+        observed_height_cm:
+          min: 10
+          max: 15
+        establishes_stage_interval: false
+  - evidence_kind: upland_regrowth_cutting
+    statement: Many harvests can be taken if shoots are cut above ground level; allowing
+      secondary shoots to grow from nodes below the cut in upland field condition.
+    locator:
+      section: Harvesting, yield and post harvest management
+      printed_page: 32
+      pdf_page_zero_based: 2
+    source_id: 3be94722-6d09-4fb8-a105-17a3cd27edc2
+    source_version_id: 6b6d36c7-cc5a-4291-ae63-c5da18ec581f
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    care_drafts:
+    - practice_type: REGROWTH_CARE
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: ICAR India moist-soil/upland culture; Vietnam cultivar transfer
+          pending.
+        field_observation_required: true
+        event: harvest_cut
+        repeat_harvest_intended: true
+      recommended_action: Với rau muống cạn thu nhiều lứa, kiểm tra vị trí cắt trên
+        mặt đất, giữ đốt dưới vết cắt cho chồi thứ cấp theo nguồn.
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - Nguồn không nêu chiều cao cắt cạn cụ thể; không dùng mức5cm trên mặt nước
+        cho luống cạn.
+  - evidence_kind: harvest_before_flowering
+    statement: Water spinach should be harvested before it flowers.
+    locator:
+      section: Harvesting, yield and post harvest management
+      printed_page: 32
+      pdf_page_zero_based: 2
+    source_id: 3be94722-6d09-4fb8-a105-17a3cd27edc2
+    source_version_id: 6b6d36c7-cc5a-4291-ae63-c5da18ec581f
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    care_drafts:
+    - practice_type: HARVEST
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: ICAR India moist-soil/upland culture; Vietnam cultivar transfer
+          pending.
+        field_observation_required: true
+        field_check: flowering_status
+      recommended_action: Quan sát dấu hiệu ra hoa khi đánh giá thời điểm cắt ăn lá;
+        đối chiếu hướng dẫn thu trước khi ra hoa của nguồn.
+      preconditions:
+      - Confirm upland leaf/tender-shoot water spinach and actual field conditions.
+      contraindications:
+      - Không suy có hoa hoặc đến tuổi thu chỉ từ forecast hoặc tuổi.
+  verified_sha256: af74e1c0f9f3d9fb40bb5d889f017344c9f4633e145c9ff01845a459e85dba79
+- title: Kỹ thuật tái sinh các loại rau — rau muống cạn
+  canonical_url: https://nongthonmoi.hatinh.gov.vn/Quy-trinh-ky-thuat/Ky-thuat-tai-sinh-cac-loai-rau-69046.html
+  source_org: Văn phòng Điều phối Nông thôn mới Hà Tĩnh; bài của KS Hồ Thị Quyên
+  source_type: html
+  crop_id: rau_muong
+  production_system: upland
+  scientific_name: Ipomoea aquatica
+  source_id: 693320d1-c02d-4c7e-8800-779ef2ec6061
+  source_version_id: 8865e326-bee3-4299-b138-49a1fc04e0b4
+  asset_filename: rau-muong-tai-sinh-ha-tinh.html
+  verified_snapshot_sha256: 785ff925ca0f444b1698f8b3149b7f2f5d4c87337f777adfc8b0e089e119a9b9
+  validation_status: VALIDATED_FOR_REVIEW
+  production_goal: leaf_and_tender_shoot_production
+  review_status: REVIEW_REQUIRED
+  discovery:
+    query_intent: Upland morphology, harvest, regrowth and care completion
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    production_system_checked: Excerpt-level scope; exclude aquatic harvest intervals.
+    geography: 2017 republished author practice explicitly rau muong(can); no local
+      calibration.
+    usage_restriction: Internal review only; publication, embedding and redistribution
+      rights unverified.
+    scope_warning: No invented stage interval, automatic dose or pesticide advice.
+  license_notes: Public access is not a reuse license; expert and rights review required.
+  evidence_seeds:
+  - evidence_kind: regrowth_harvest_interval
+    statement: Thời gian từ lúc thu hoạch lần 1 tới thu hoạch tái sinh là 12 - 15
+      ngày.
+    locator:
+      section: Rau muống(cạn) — Kỹ thuật cắt tái sinh
+    source_id: 693320d1-c02d-4c7e-8800-779ef2ec6061
+    source_version_id: 8865e326-bee3-4299-b138-49a1fc04e0b4
+    production_goal: leaf_and_tender_shoot_production
+    review_status: REVIEW_REQUIRED
+    age_basis: DAC
+    age_min_days: 12
+    age_max_days: 15
+    existing_evidence_id: f916d45a-4142-4518-b76b-1e6ac1927750
+    fact_drafts:
+    - fact_type: regrowth_harvest_observation
+      fact_payload:
+        fact_scope: AGE_SPECIFIC
+        applicability: 2017 republished author practice explicitly rau muong(can);
+          no local calibration.
+        limitations: 12–15days after first harvest is an event window, not a complete
+          regrowth stage. No automatic harvest at13DAC.
+        review_status: REVIEW_REQUIRED
+        production_goal: leaf_and_tender_shoot_production
+        claim_type: regrowth_harvest_window
+        measurements:
+        - variable: regrowth_harvest_after_first_cut
+          min: 12
+          max: 15
+          unit: DAC
+        cut_cycle: after_first_harvest
+        establishes_stage_interval: false
+  verified_sha256: 785ff925ca0f444b1698f8b3149b7f2f5d4c87337f777adfc8b0e089e119a9b9
+- title: Seed pretreatment experiment in leaf water spinach at Thua Thien Hue - control
+    observations only (Hue University Journal of Science52,2009)
+  canonical_url: https://hueuni.edu.vn/portal/data/doc/tapchi/52_2.pdf
+  source_org: Hue University of Agriculture and Forestry; Hue University Journal of
+    Science52,2009,pp13-20
+  source_type: pdf
+  asset_filename: hue_rau_muong_seed_control_2009.pdf
+  crop_id: rau_muong
+  scientific_name: Ipomoea aquatica
+  production_system: upland
+  production_goal: leaf_and_tender_shoot_production
+  source_id: null
+  source_version_id: null
+  verified_download_sha256: 6c12ad10b751142c5500525c7e804a953ec1ec6e47072cff56da9bea1bc2df5e
+  validation_status: VALIDATED_FOR_REVIEW
+  review_status: REVIEW_REQUIRED
+  discovery:
+    query_intent: Vietnam primary seed-germination control observation
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    production_system_checked: Seeded field study; explicit upland confirmation required.
+    geography: Hue spring-summer2008 local seed landrace, RCBD3replicates, water-soaked8h
+      control at0ppm; seeded field study, upland confirmation pending.
+    scope_warning: One location/season/control. No germination statistic formula or
+      measurement age for Tables2/3. Never bind height/leaves to36DAS; no GA3 advice
+      or stage interval.
+    usage_restriction: Internal review only; no explicit open license in PDF. Publication/embedding
+      rights unverified.
+  license_notes: No open reuse license in inspected PDF; rights review required.
+  evidence_seeds:
+  - evidence_kind: experimental_control_observation
+    statement: 0 (đ/c) 85,00 b 4,19 a 24,0 cd 36
+    locator:
+      printed_page: 14
+      pdf_page_zero_based: 1
+      section: Table1,0ppm water-soaked control row; rendered original columns visually
+        checked
+    review_status: REVIEW_REQUIRED
+    production_goal: leaf_and_tender_shoot_production
+    fact_drafts:
+    - fact_type: experimental_growth_observation
+      fact_payload:
+        claim_type: source_control_observation
+        fact_scope: CROP_GENERAL
+        review_status: REVIEW_REQUIRED
+        production_goal: leaf_and_tender_shoot_production
+        applicability: Hue spring-summer2008 local seed landrace, RCBD3replicates,
+          water-soaked8h control at0ppm; seeded field study, upland confirmation pending.
+        limitations: One location/season/control. No germination statistic formula
+          or measurement age for Tables2/3. Never bind height/leaves to36DAS; no GA3
+          advice or stage interval.
+        measurements:
+        - variable: germination_percentage
+          value: 85
+          unit: '%'
+        - variable: reported_germination_time
+          value: 4.19
+          unit: days
+          statistic: source_reported_formula_unspecified
+        - variable: reported_crop_duration
+          value: 36
+          unit: days_from_sowing_to_harvest
+          statistic: one_control_treatment_observation
+        study_year: 2008
+        season: spring_summer
+        treatment: water_soaked_control_8h
+        production_system_confirmed: false
+        table_visually_verified: true
+        establishes_stage_interval: false
+  - evidence_kind: experimental_control_observation
+    statement: 0 (đ/c) 45,03 d 0,65 e 2,23 a 26,87 d
+    locator:
+      printed_page: 15
+      pdf_page_zero_based: 2
+      section: Table2,0ppm water-soaked control row; rendered original columns visually
+        checked
+    review_status: REVIEW_REQUIRED
+    production_goal: leaf_and_tender_shoot_production
+    fact_drafts:
+    - fact_type: experimental_growth_observation
+      fact_payload:
+        claim_type: source_control_observation
+        fact_scope: CROP_GENERAL
+        review_status: REVIEW_REQUIRED
+        production_goal: leaf_and_tender_shoot_production
+        applicability: Hue spring-summer2008 local seed landrace, RCBD3replicates,
+          water-soaked8h control at0ppm; seeded field study, upland confirmation pending.
+        limitations: One location/season/control. No germination statistic formula
+          or measurement age for Tables2/3. Never bind height/leaves to36DAS; no GA3
+          advice or stage interval.
+        measurements:
+        - variable: plant_height
+          value: 45.03
+          unit: cm
+          measurement_age_days: null
+        - variable: stem_diameter
+          value: 0.65
+          unit: cm
+          measurement_age_days: null
+        - variable: branches_per_plant
+          value: 2.23
+          unit: branches/plant
+          measurement_age_days: null
+        - variable: branch_length
+          value: 26.87
+          unit: cm
+          measurement_age_days: null
+        study_year: 2008
+        season: spring_summer
+        treatment: water_soaked_control_8h
+        production_system_confirmed: false
+        table_visually_verified: true
+        establishes_stage_interval: false
+  - evidence_kind: experimental_control_observation
+    statement: 0 (đ/c) 12,07 de 12,77 d 3,91 c 5,96 d 0,23 a 2,19 a
+    locator:
+      printed_page: 16
+      pdf_page_zero_based: 3
+      section: Table3,0ppm water-soaked control row; rendered original columns visually
+        checked
+    review_status: REVIEW_REQUIRED
+    production_goal: leaf_and_tender_shoot_production
+    fact_drafts:
+    - fact_type: experimental_growth_observation
+      fact_payload:
+        claim_type: source_control_observation
+        fact_scope: CROP_GENERAL
+        review_status: REVIEW_REQUIRED
+        production_goal: leaf_and_tender_shoot_production
+        applicability: Hue spring-summer2008 local seed landrace, RCBD3replicates,
+          water-soaked8h control at0ppm; seeded field study, upland confirmation pending.
+        limitations: One location/season/control. No germination statistic formula
+          or measurement age for Tables2/3. Never bind height/leaves to36DAS; no GA3
+          advice or stage interval.
+        measurements:
+        - variable: leaves_per_plant
+          value: 12.07
+          unit: leaves/plant
+          measurement_age_days: null
+          leaf_type: unspecified
+        - variable: leaf_length
+          value: 12.77
+          unit: cm
+          measurement_age_days: null
+        - variable: leaf_width
+          value: 3.91
+          unit: cm
+          measurement_age_days: null
+        study_year: 2008
+        season: spring_summer
+        treatment: water_soaked_control_8h
+        production_system_confirmed: false
+        table_visually_verified: true
+        establishes_stage_interval: false
+  verified_sha256: 6c12ad10b751142c5500525c7e804a953ec1ec6e47072cff56da9bea1bc2df5e
+- title: Quy trình sản xuất rau mùi trên địa bàn tỉnh Hưng Yên
+  canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+  source_id: 22400384-db33-403a-9a9b-736c2a0dd8c3
+  source_version_id: c4732c48-3078-40e2-b7e3-74486828f02f
+  source_org: UBND tỉnh Hưng Yên, Quyết định 2699/QĐ-UBND ngày 04/12/2024
+  source_type: pdf
+  asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+  crop_id: ngo
+  scientific_name: Coriandrum sativum
+  production_system: upland
+  production_goal: leaf
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Leaf coriander morphology, heat and crop-specific care gaps; no
+      discovery domain whitelist
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Hưng Yên; Hoài Nhơn outdoor leaf-crop transfer requires review
+    scope_warning: Crop-general statements are not age-specific stage boundaries.
+      Fertilizer intervals refer to applications, not developmental stages. No pesticide
+      or fertilizer dosage.
+    usage_restriction: Internal review of government decision appendix; verify reuse
+      before publication or embedding.
+  license_notes: Government technical procedure accompanying a decision; no publication
+    or embedding approval asserted.
+  evidence_seeds:
+  - evidence_kind: qualitative_heat_bolting_context
+    statement: Vào mùa hè, thời tiết nắng nóng, nhiệt độ cao cây rau mùi sẽ ra hoa
+      và lụi dần.
+    locator:
+      printed_page: 410
+      pdf_page_zero_based: 418
+      section: QTSX 82 — I.1 Nhiệt độ và ánh sáng
+    fact_drafts:
+    - fact_type: environmental_reference
+      fact_payload:
+        fact_scope: CROP_GENERAL
+        claim_type: qualitative_heat_bolting_context
+        applicability: Coriandrum sativum, upland leaf production, Hưng Yên source
+          context; local transfer pending
+        limitations: No numeric temperature, statistic, exposure period, cultivar
+          calibration or forecast-comparison threshold. Does not establish flowering
+          at 15 DAS.
+        environmental_factor: air_temperature
+        response: Heat-associated flowering and decline described by source
+        statistic: null
+        temporal_basis: null
+        exposure_duration_hours: null
+        numeric_threshold_supported: false
+  - evidence_kind: qualitative_light_context
+    statement: Cây rau mùi ưa ánh sáng, nên trồng ở nơi có nhiều ánh sáng.
+    locator:
+      printed_page: 410
+      pdf_page_zero_based: 418
+      section: QTSX 82 — I.1 Nhiệt độ và ánh sáng
+    fact_drafts:
+    - fact_type: environmental_reference
+      fact_payload:
+        fact_scope: CROP_GENERAL
+        claim_type: qualitative_light_context
+        applicability: Outdoor upland leaf coriander in Hưng Yên; Hoài Nhơn transfer
+          pending
+        limitations: No PAR, radiation dose, sunshine duration or shade percentage.
+          Does not support an automatic shading threshold.
+        environmental_factor: light
+        statistic: null
+        temporal_basis: null
+        numeric_threshold_supported: false
+  - evidence_kind: sowing_moisture_care
+    statement: tưới nhẹ đủ ẩm nhằm kích thích hạt nảy mầm.
+    locator:
+      printed_page: 410
+      pdf_page_zero_based: 418
+      section: QTSX 82 — III.4 Gieo trồng, final clause
+    care_drafts:
+    - practice_type: WATERING_CHECK
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        event: after_sowing
+        production_goal: leaf
+        field_observation_required: true
+        source_scope: Hưng Yên outdoor leaf coriander
+      recommended_action: Kiểm tra độ ẩm mặt luống sau gieo; nếu cần bổ sung nước,
+        tưới nhẹ theo tình trạng thực tế để hỗ trợ nảy mầm.
+      preconditions:
+      - Xác nhận đã gieo ngò rí và quan sát độ ẩm đất tại ruộng.
+      contraindications:
+      - Không suy thiếu ẩm từ dự báo khô; không tính lượng hoặc lịch tưới từ đoạn
+        nguồn này.
+  - evidence_kind: topdress_interval_not_crop_stage
+    statement: 'Thúc 2: Sau thúc 1: 10-15 ngày'
+    locator:
+      printed_page: 411
+      pdf_page_zero_based: 419
+      section: QTSX 82 — IV.1.2 Bón thúc
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        event: after_first_topdress
+        days_after_first_topdress_min: 10
+        days_after_first_topdress_max: 15
+        previous_fertilization_required: true
+        production_goal: leaf
+        field_observation_required: true
+      recommended_action: Đối chiếu ngày thúc lần một và nhật ký phân; tham khảo khoảng
+        10–15 ngày sau lần đó để xem xét thúc lần hai với người phụ trách kỹ thuật.
+      preconditions:
+      - Có ngày bón thúc lần một và ngày dự kiến thu hoạch đã được xác nhận.
+      - Xác nhận đúng giống và điều kiện ruộng trước khi lập phương án bón.
+      contraindications:
+      - Không coi khoảng này là DAS hoặc giai đoạn sinh trưởng.
+      - Không đưa liều khi thiếu nhật ký hoặc phương án bón địa phương.
+  - evidence_kind: dense_stand_thinning
+    statement: mật độ mọc dày cần tỉa bớt để các cây phát triển đều.
+    locator:
+      printed_page: 411
+      pdf_page_zero_based: 419
+      section: QTSX 82 — IV.2 Nước tưới và biện pháp chăm sóc khác
+    care_drafts:
+    - practice_type: THINNING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        dense_stand_observed: true
+        production_goal: leaf
+        field_observation_required: true
+      recommended_action: Quan sát chỗ ngò mọc quá dày và cân nhắc tỉa bớt để cây
+        phát triển đều theo quy trình nguồn.
+      preconditions:
+      - Xác nhận mật độ thực tế và mục tiêu thu ngò ăn lá.
+      contraindications:
+      - Nguồn không cho tuổi DAS hoặc khoảng cách sau tỉa; không tự thêm những giá
+        trị đó.
+  - evidence_kind: root_collar_rot_observation
+    statement: 'Bệnh thối gốc: Bệnh gây hại ở rễ và cổ rễ, thân giáp mặt đất.'
+    locator:
+      printed_page: 411
+      pdf_page_zero_based: 419
+      section: QTSX 82 — V.1.2 Bệnh hại
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        suspected_root_collar_damage: true
+        field_observation_required: true
+        production_goal: leaf
+      recommended_action: Khi nghi cây ngò bị thối gốc, kiểm tra rễ, cổ rễ và thân
+        sát mặt đất; ghi ảnh và nhờ cán bộ kỹ thuật xác định nguyên nhân.
+      preconditions:
+      - Có cây hoặc triệu chứng thực tế cần kiểm tra.
+      contraindications:
+      - Không chẩn đoán tác nhân từ dự báo mưa hoặc chỉ từ tên bệnh.
+      - Không suy ra chỉ định thuốc từ đoạn mô tả.
+  - evidence_kind: humidity_snail_damage_context
+    statement: 'Ốc sên: xuất hiện gây hại mạnh trong điều kiện ẩm độ cao, chúng cắn
+      phá lá non và đỉnh sinh trưởng của cây.'
+    locator:
+      printed_page: 411
+      pdf_page_zero_based: 419
+      section: QTSX 82 — V.1.1 Sâu hại
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        humid_field_conditions_observed: true
+        production_goal: leaf
+        field_observation_required: true
+      recommended_action: Khi ruộng ngò thực tế ẩm, kiểm tra ốc sên cùng vết hại ở
+        lá non và đỉnh sinh trưởng, ghi nhận mức độ trước khi chọn biện pháp.
+      preconditions:
+      - Quan sát ruộng và xác định có ốc hoặc dấu vết gây hại.
+      contraindications:
+      - Không coi RH dự báo là bằng chứng ruộng đã bị hại; nguồn không cho ngưỡng
+        RH.
+  - evidence_kind: crop_specific_scouting_ipm
+    statement: Thăm đồng thường xuyên để phát hiện kịp thời các đới tượng sinh vật
+      gây hại, áp dụng các biện pháp quản lý dịch hại tổng hợp trong phòng chống các
+      đối tượng sinh vật gây hại.
+    locator:
+      printed_page: 411
+      pdf_page_zero_based: 419
+      section: QTSX 82 — V.2 Biện pháp quản lý
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        event: routine_field_visit
+        production_goal: leaf
+        field_observation_required: true
+      recommended_action: Thăm ruộng ngò, kiểm tra sâu, ốc và triệu chứng bệnh rồi
+        ghi mức độ để lựa chọn biện pháp IPM phù hợp.
+      preconditions:
+      - Kiểm tra cây ngoài ruộng; xác định đối tượng trước khi can thiệp.
+      contraindications:
+      - Không dùng dự báo làm kết luận có bệnh hoặc làm lệnh phun thuốc.
+  - evidence_kind: manual_ipm_low_density
+    statement: 'Biện pháp thủ công: Ngắt ổ trứng, bắt giết sâu non, ốc sến (khi mật
+      độ thấp); tỉa bỏ lá bị sâu bệnh hại nặng đem tiêu hủy.'
+    locator:
+      printed_page: 412
+      pdf_page_zero_based: 420
+      section: QTSX 82 — V.2.1 Biện pháp thủ công
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        pest_identified: true
+        low_density_observed: true
+        production_goal: leaf
+        field_observation_required: true
+      recommended_action: Khi xác nhận sâu non, ổ trứng hoặc ốc ở mật độ thấp trên
+        ngò, cân nhắc thu bắt thủ công; xử lý lá bị hại nặng theo hướng dẫn kỹ thuật.
+      preconditions:
+      - Xác định đúng sinh vật và mật độ thực tế; phân biệt lá hại nặng với lá khỏe.
+      contraindications:
+      - Nguồn không định lượng mật độ thấp; không tự tạo ngưỡng hoặc đưa tên thuốc.
+  - evidence_kind: cultural_ipm_drainage_hygiene
+    statement: Thường xuyên vệ sinh đồng ruộng và tiêu hủy tàn dư thực vật, cỏ dại;
+      có hệ thống mương rãnh cấp, thoát nước tốt; chủ động tưới tiêu
+    locator:
+      printed_page: 412
+      pdf_page_zero_based: 420
+      section: QTSX 82 — V.2.1 Biện pháp canh tác
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        event: field_hygiene_check
+        production_goal: leaf
+        field_observation_required: true
+      recommended_action: Kiểm tra vệ sinh ruộng ngò, dọn tàn dư và cỏ dại phù hợp;
+        kiểm tra mương rãnh để chủ động cấp và thoát nước.
+      preconditions:
+      - Kiểm tra tàn dư và tình trạng mương rãnh thực tế.
+      contraindications:
+      - Không kết luận ruộng ngập hoặc đã nhiễm bệnh chỉ từ dự báo.
+  verified_sha256: 5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f
+- title: Kỹ thuật trồng ngò rí trong mùa mưa và biện pháp phòng trị bệnh thối nhũn
+  canonical_url: https://chicucttbvtvhcm.gov.vn/chuyen-de-ky-thuat/ky-thuat-trong-ngo-ri-trong-mua-mua-va-bien-phap-phong-tri-benh-thoi-nhun-339.html
+  source_id: 55755d3b-ed66-462f-b64d-cd4f3a06d404
+  source_version_id: f084ab9f-880c-4db6-bb98-d79cc5afeefa
+  source_org: Chi cục Trồng trọt và Bảo vệ thực vật TP.HCM
+  source_type: html
+  asset_filename: ngo-ri-mua-mua-hcm.html
+  crop_id: ngo
+  scientific_name: Coriandrum sativum
+  production_system: upland
+  production_goal: leaf
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Rainy-season leaf coriander care chronology without inventing stage
+      intervals
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: TP.HCM; Hoài Nhơn transfer requires review
+    scope_warning: 17–20 DAS is a second topdressing milestone only. All pesticide
+      product names and doses excluded.
+    usage_restriction: Public page retains copyright; internal excerpt review only,
+      no publication approval.
+  license_notes: Copyright retained by Chi cục; reuse and embedding unverified.
+  evidence_seeds:
+  - evidence_kind: topdress_das_milestone_not_stage
+    statement: 'Lần 2: Từ 17 – 20 ngày sau gieo.'
+    age_basis: DAS
+    age_min_days: 17
+    age_max_days: 20
+    locator:
+      section: 3/ Bón phân thúc — Lần 2
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        age_basis: DAS
+        age_min_days: 17
+        age_max_days: 20
+        fertilizer_phase: topdress_2
+        previous_fertilization_required: true
+        production_goal: leaf
+        field_observation_required: true
+      recommended_action: Đối chiếu tuổi ngò 17–20 DAS, lần bón trước và ngày thu
+        hoạch dự kiến để xem xét lịch thúc lần hai của nguồn với cán bộ kỹ thuật.
+      preconditions:
+      - Có nhật ký bón và ngày gieo được xác nhận; kiểm tra cây thực tế.
+      contraindications:
+      - Không suy 17–20 DAS là một giai đoạn sinh trưởng; không suy hình thái cây
+        20 DAS.
+      - Không dùng liều hoặc thuốc trong bài năm 2019 khi chưa được thẩm định.
+  - evidence_kind: preplant_residue_cleanup
+    statement: Dọn sạch dư thừa thục vật.
+    locator:
+      section: 2/ Làm đất — first sentence, source spelling preserved
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        event: before_sowing
+        crop_condition: rainy_season_leaf_coriander
+        field_observation_required: true
+      recommended_action: Trước gieo ngò mùa mưa, kiểm tra và dọn tàn dư thực vật
+        trên khu đất chuẩn bị trồng.
+      preconditions:
+      - Xác nhận đang chuẩn bị đất trước gieo.
+      contraindications:
+      - Không áp dụng đồng nghĩa với nhổ bỏ toàn bộ cây đang sinh trưởng.
+  verified_sha256: eb3980dd8d7020fca847931b0e814f054f98d842eec2958683b8f9664672cc47
+- title: Cilantro/Coriander in the Garden
+  canonical_url: https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden
+  source_id: 4ed55519-dd86-4356-9d67-9815434c9381
+  source_version_id: d62fce43-9866-424b-bebf-fd64f82e103a
+  source_org: Utah State University Extension
+  source_type: html
+  asset_filename: utah-cilantro-coriander.html
+  crop_id: ngo
+  scientific_name: Coriandrum sativum
+  production_system: upland
+  production_goal: leaf
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: International gap filling for emergence and shallow cultivation
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Utah garden conditions; no direct Hoài Nhơn calibration
+    scope_warning: Emergence in about21 days is a locale-dependent observation; never
+      a new seedling boundary or upper deadline. Shallow cultivation does not support
+      deep hoeing.
+    usage_restriction: Internal review; reuse and embedding rights unresolved.
+  license_notes: University extension copyrighted content; limited exact excerpts
+    for review, publication requires reuse check.
+  evidence_seeds:
+  - evidence_kind: emergence_observation_international
+    statement: Seeds germinate in about 21 days
+    locator:
+      section: How to Grow — Plants
+    fact_drafts:
+    - fact_type: growth_observation
+      fact_payload:
+        fact_scope: CROP_GENERAL
+        claim_type: approximate_emergence_observation
+        applicability: Utah outdoor coriander guide; no Vietnam calibration, use only
+          as an international comparison
+        limitations: About21 days is approximate and source-context dependent; no
+          true-leaf count, height, cultivar or exposure statistics are paired with
+          it. Not a stage interval.
+        approximate_days_after_sowing: 21
+        age_precision: approximate
+        observed_event: germination
+        production_goal: leaf
+        approximate_age_days: 21
+        age_reference_basis: DAS
+  - evidence_kind: shallow_cultivation_root_protection
+    statement: Till shallowly to minimize root damage.
+    locator:
+      section: Problems — Weeds
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        weed_management_required: true
+        field_observation_required: true
+        production_goal: leaf
+        international_transfer_review_required: true
+      recommended_action: Nếu cần làm cỏ quanh ngò, cân nhắc xới nông để hạn chế làm
+        tổn thương rễ theo hướng dẫn nguồn; kiểm tra điều kiện ruộng trước thao tác.
+      preconditions:
+      - Có cỏ thực tế cần xử lý; đánh giá rễ và độ ẩm ruộng.
+      contraindications:
+      - Nguồn không quy định độ sâu; không tự thêm độ sâu hoặc lịch xới.
+  verified_sha256: 244a16c41c36266d38f94a661b3f8b3a484bc2433180bce2695c62f4d98d44f8
+- title: Influence of Growing Environment on Growth and Yield Parameters of Coriander
+    under Shade Net and Open Field Condition
+  canonical_url: https://masujournal.org/store_file/archive/105-7-9-332-335.pdf
+  source_id: null
+  source_version_id: null
+  proposed_source_key: ngo_madras_agricultural_journal_2018
+  source_org: T. Gowtham and M. Mohanalakshmi, Tamil Nadu Agricultural University;
+    Madras Agricultural Journal
+  source_type: pdf
+  asset_filename: ngo-madras-agricultural-journal-2018.pdf
+  verified_raw_sha256: 45f0e90676bb6acd5e40a06355491b66f8e529b1f950ade2f5d8862c43a5512d
+  crop_id: ngo
+  scientific_name: Coriandrum sativum
+  production_system: upland
+  production_goal: leaf
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Primary leaf-coriander outdoor emergence observations; international
+      gap filling
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Coimbatore India 2017–2018 field experiment; cultivar CO(CR)4; three
+      replications
+    scope_warning: Table columns visually checked. Only Open(G1) germination days
+      belong to outdoor production; Shade(G2) is a comparator. Values are fractional
+      experimental observations, not integer age windows. Plant-height measurement
+      timing is not resolved from this row. No stage intervals or environmental thresholds
+      inferred.
+    usage_restriction: Original public publisher PDF downloaded for internal review.
+      No redistribution, embedding or publication license established.
+  license_notes: Public primary paper does not establish reuse permission; requires
+    source-quality and local-transfer review.
+  evidence_seeds:
+  - evidence_kind: experimental_emergence_table_row
+    statement: October 11.33 7.67 26.59 29.88 5.50 4.50
+    locator: &id001
+      printed_page: 333
+      pdf_page_zero_based: 1
+      section: Table 1 — October row
+      columns: Time of sowing; germination days Open(G1); germination days Shade(G2);
+        plant height cm Open; plant height cm Shade; primary branches Open; primary
+        branches Shade
+      selected_observation: Open(G1) germination 11.33 days after sowing
+      observation_scope: cultivar CO(CR)4 in October sowing at Coimbatore; not a stage
+        interval
+    fact_drafts:
+    - fact_type: source_observation_reference
+      fact_payload:
+        claim_type: experimental_emergence_table_row
+        fact_scope: CROP_GENERAL
+        applicability: Table columns visually checked. Only Open(G1) germination days
+          belong to outdoor production; Shade(G2) is a comparator. Values are fractional
+          experimental observations, not integer age windows. Plant-height measurement
+          timing is not resolved from this row. No stage intervals or environmental
+          thresholds inferred.
+        limitations: Observation only; not a stage interval or automatic numeric threshold.
+          Reuse and applicability review required.
+        production_goal: leaf
+        source_observation: *id001
+  - evidence_kind: experimental_emergence_table_row
+    statement: November 11.67 8.00 24.31 27.90 4.50 4.00
+    locator: &id002
+      printed_page: 333
+      pdf_page_zero_based: 1
+      section: Table 1 — November row
+      columns: Time of sowing; germination days Open(G1); germination days Shade(G2);
+        plant height cm Open; plant height cm Shade; primary branches Open; primary
+        branches Shade
+      selected_observation: Open(G1) germination 11.67 days after sowing
+      observation_scope: cultivar CO(CR)4 in November sowing at Coimbatore; not a
+        stage interval
+    fact_drafts:
+    - fact_type: source_observation_reference
+      fact_payload:
+        claim_type: experimental_emergence_table_row
+        fact_scope: CROP_GENERAL
+        applicability: Table columns visually checked. Only Open(G1) germination days
+          belong to outdoor production; Shade(G2) is a comparator. Values are fractional
+          experimental observations, not integer age windows. Plant-height measurement
+          timing is not resolved from this row. No stage intervals or environmental
+          thresholds inferred.
+        limitations: Observation only; not a stage interval or automatic numeric threshold.
+          Reuse and applicability review required.
+        production_goal: leaf
+        source_observation: *id002
+  verified_sha256: 45f0e90676bb6acd5e40a06355491b66f8e529b1f950ade2f5d8862c43a5512d
+- title: Quy trình kỹ thuật sản xuất cây rau cải cúc trên địa bàn tỉnh Hưng Yên
+  canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+  source_org: UBND tỉnh Hưng Yên, Quyết định 2699/QĐ-UBND (04/12/2024)
+  source_type: pdf
+  asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+  crop_id: cai_cuc
+  scientific_name: Glebionis coronaria / Chrysanthemum coronarium
+  production_system: upland
+  production_goal: leaf
+  review_status: REVIEW_REQUIRED
+  applicability: Rau cải cúc ăn lá trồng đất; cần xác nhận giống, mùa vụ và chuyển
+    vùng sang Hoài Nhơn.
+  limitations: Dữ liệu nghiên cứu chưa được chuyên gia duyệt; không dùng làm tư vấn
+    chính thức.
+  source_id: ee8fb0d2-3e38-4628-8691-0efc41e43991
+  source_version_id: 459151d5-410c-4531-bb0c-2bbd004079cf
+  verified_sha256: 5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Remaining cai_cuc morphology, moisture, rainfall, fertilization,
+      IPM and harvest gaps in verified original
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Hưng Yên; local transfer to Hoài Nhơn not validated
+    scope_warning: Direct-sown outdoor edible crown daisy, QTSX 34 only. No full age
+      stages inferred from leaf count, care timing or harvest windows.
+    usage_restriction: Internal review only; publication, embedding and redistribution
+      rights not approved.
+  license_notes: Official technical annex under Decision 2699/QĐ-UBND, 04/12/2024.
+    Public access alone does not close reuse review. No publication approval inferred.
+  evidence_seeds:
+  - candidate_ref: hy_light
+    evidence_kind: crop_general_light
+    statement: Cải cúc thích ánh sáng, nhưng cũng rất chịu được trời râm.
+    locator:
+      printed_page: 233
+      pdf_page_zero_based: 241
+      section: QTSX 34 — I.1 Nhiệt độ, ánh sáng
+    fact_drafts:
+    - fact_type: cai_cuc_light_reference
+      fact_payload:
+        claim_type: qualitative_light_reference
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: Không có PPFD, bức xạ tích lũy hoặc tỷ lệ lưới; không suy ngưỡng
+          ánh sáng theo giờ.
+        production_goal: leaf_harvest
+        weather_dimensions:
+        - radiation
+        environmental_reference:
+          variable: light
+          numeric_value: null
+          statistic: null
+          time_window: null
+          exposure_duration: null
+          source_description: Thích ánh sáng; chịu trời râm
+          forecast_comparison_eligible: false
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_hot_short_day
+    evidence_kind: crop_general_bolting_context
+    statement: Trong điều kiện ngày ngắn nhưng nóng, cây dễ lên ngồng nở hoa.
+    locator:
+      printed_page: 233
+      pdf_page_zero_based: 241
+      section: QTSX 34 — I.1 Nhiệt độ, ánh sáng
+    fact_drafts:
+    - fact_type: cai_cuc_bolting_context
+      fact_payload:
+        claim_type: qualitative_bolting_reference
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: Nguồn không định nghĩa nóng hoặc độ dài ngày; PROSEA mô tả phản
+          ứng quang chu kỳ khác nên phải giữ xung đột, không tạo ngưỡng runtime.
+        production_goal: leaf_harvest
+        weather_dimensions:
+        - temperature
+        - daylength
+        environmental_reference:
+          variable: hot_short_day_context
+          numeric_value: null
+          statistic: null
+          time_window: null
+          exposure_duration: null
+          forecast_comparison_eligible: false
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_water_moisture
+    evidence_kind: crop_general_moisture_context
+    statement: Cải cúc là cây ưa ẩm, độ ẩm thích hợp cho cây sinh trưởng, phát triển
+      khoảng 70- 80%.
+    locator:
+      printed_page: 233
+      pdf_page_zero_based: 241
+      section: QTSX 34 — I.2 Nước và độ ẩm
+    fact_drafts:
+    - fact_type: cai_cuc_moisture_reference
+      fact_payload:
+        claim_type: ambiguous_moisture_reference
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: Độ ẩm không định nghĩa là RH không khí, độ ẩm đất, % đồng ruộng
+          hay đại lượng khác; không nhập thành RH/weather threshold.
+        production_goal: leaf_harvest
+        weather_dimensions: []
+        environmental_reference:
+          variable: moisture_unspecified
+          minimum: 70
+          maximum: 80
+          unit: percent_unspecified
+          measurement_basis: null
+          statistic: null
+          time_window: null
+          exposure_duration: null
+          forecast_comparison_eligible: false
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_dry_leaf_quality
+    evidence_kind: crop_general_water_stress_context
+    statement: Nếu khô hạn lá nhỏ nhiều xơ, ảnh hưởng tới chất lượng và năng suất.
+    locator:
+      printed_page: 233
+      pdf_page_zero_based: 241
+      section: QTSX 34 — I.2 Nước và độ ẩm
+    fact_drafts:
+    - fact_type: cai_cuc_dry_quality_reference
+      fact_payload:
+        claim_type: qualitative_water_stress_reference
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: Không có lượng nước, ETc hoặc ngưỡng đất; dự báo khô không chứng
+          minh cây thiếu nước.
+        production_goal: leaf_harvest
+        weather_dimensions:
+        - water_availability
+        environmental_reference:
+          variable: actual_drought
+          numeric_value: null
+          statistic: null
+          time_window: null
+          exposure_duration: null
+          forecast_comparison_eligible: false
+    care_drafts:
+    - practice_type: WATERING_CHECK
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        production_goal: leaf
+        field_observation_required: true
+        field_check: soil_and_crop_water_status
+        weather_hazard: dry_forecast
+      recommended_action: Kiểm tra ẩm đất và biểu hiện lá cải cúc khi dự báo khô;
+        chỉ lập phương án tưới sau khi quan sát điều kiện thực tế.
+      preconditions:
+      - Quan sát đất, kiểm tra hệ thống tưới và xác nhận nhu cầu cây.
+      contraindications:
+      - Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp
+        dụng.
+      - Không suy đất thiếu ẩm hoặc lượng tưới từ dự báo; không dùng lá nhỏ như chẩn
+        đoán duy nhất.
+      dosage_if_verified: null
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_rain_drainage
+    evidence_kind: rain_drainage_care
+    statement: bằng phẳng, có rãnh thoát nước, tránh ngập úng khi mưa nhiều.
+    locator:
+      printed_page: 233
+      pdf_page_zero_based: 241
+      section: QTSX 34 — III.2 Làm đất
+    care_drafts:
+    - practice_type: DRAINAGE
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        production_goal: leaf
+        field_observation_required: true
+        event: bed_preparation_or_drainage_check
+        weather_hazard: heavy_rain_forecast
+      recommended_action: Kiểm tra mặt luống và khơi thông rãnh thoát nước cho cải
+        cúc trước đợt mưa sau khi kiểm tra thực địa.
+      preconditions:
+      - Xác nhận hướng thoát, tình trạng rãnh và an toàn thao tác.
+      contraindications:
+      - Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp
+        dụng.
+      - Mưa dự báo không đồng nghĩa ruộng đã ngập; không suy ngưỡng mưa mm hoặc thời
+        gian chịu ngập.
+      dosage_if_verified: null
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_seed_soak
+    evidence_kind: pre_sowing_seed_treatment
+    statement: Ngâm hạt giống trong nước ấm từ 30-40°C, ngâm hạt từ 3-6 tiếng, sau
+      đó vớt hạt ra và rửa lại bằng nước sạch, để ráo nước rồi mới đem gieo.
+    locator:
+      printed_page: 233
+      pdf_page_zero_based: 241
+      section: QTSX 34 — III.4 Gieo trồng
+    fact_drafts:
+    - fact_type: cai_cuc_seed_treatment_reference
+      fact_payload:
+        claim_type: source_seed_pre_treatment
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: Đây là nước ngâm hạt trước gieo theo quy trình Hưng Yên; không
+          phải nhiệt độ không khí tối ưu hay khoảng tuổi nảy mầm. Kiểm nhãn lô giống
+          và quy trình trước áp dụng.
+        production_goal: leaf_harvest
+        seed_treatment_reference:
+          medium: water
+          temperature_min_c: 30
+          temperature_max_c: 40
+          duration_min_hours: 3
+          duration_max_hours: 6
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_seed_cover
+    evidence_kind: sowing_cover_care
+    statement: phủ một lớp rơm rạ hoặc trấu mỏng trên mặt luống, sau đó dùng ô doa
+      tưới đẫm nước.
+    locator:
+      printed_page: 233
+      pdf_page_zero_based: 241
+      section: QTSX 34 — III.4 Gieo trồng
+    care_drafts:
+    - practice_type: WATERING_CHECK
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        production_goal: leaf
+        field_observation_required: true
+        event: after_direct_sowing
+      recommended_action: Kiểm tra lớp rơm hoặc trấu phủ mỏng và độ ẩm mặt luống sau
+        gieo; dùng dụng cụ tưới nhẹ phù hợp với hạt nhỏ theo quy trình.
+      preconditions:
+      - Xác nhận gieo trực tiếp và tình trạng mặt luống, nguồn nước.
+      contraindications:
+      - Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp
+        dụng.
+      - Không suy độ dày phủ hoặc lượng nước từ câu “tưới đẫm”; tránh làm xói hạt.
+      dosage_if_verified: null
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_nutrients
+    evidence_kind: fertilizer_nutrient_table
+    statement: '1.1. Lượng phân bón: Khuyến cáo cho 01ha STT Loại phân bón Đơn vị
+      tính Lượng bón 1 Phân hữu cơ (vi sinh/sinh học) Kg 1.500 2 Đạm nguyên chất (N)
+      Kg 35 3 Lân nguyên chất (P2O5) Kg 25 4 Kali nguyên chất (K2O) Kg 45'
+    locator:
+      printed_page: 234
+      pdf_page_zero_based: 242
+      section: QTSX 34 — IV.1.1 bảng khuyến cáo cho 01ha
+    fact_drafts:
+    - fact_type: cai_cuc_nutrient_table_reference
+      fact_payload:
+        claim_type: source_fertilizer_nutrient_table
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: Giá trị N/P2O5/K2O là khối lượng chất dinh dưỡng, không phải
+          kg urê/lân thương mại/KCl hay NPK; không tự chuyển đổi sản phẩm hoặc tính
+          liều tại Hoài Nhơn.
+        production_goal: leaf_harvest
+        nutrient_reference:
+          area_basis: 1 ha
+          organic_fertilizer_kg_per_ha: 1500
+          N_kg_per_ha: 35
+          P2O5_kg_per_ha: 25
+          K2O_kg_per_ha: 45
+          table_columns_visually_verified: true
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_basal
+    evidence_kind: basal_fertilization_care
+    statement: Bón 100% phân hữu cơ, phân lân trước khi trồng1-2 ngày.
+    locator:
+      printed_page: 234
+      pdf_page_zero_based: 242
+      section: QTSX 34 — IV.1.2 Phương pháp bón
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        production_goal: leaf
+        field_observation_required: true
+        event: before_planting
+        fertilizer_phase: basal
+        days_before_planting:
+        - 1
+        - 2
+        previous_fertilization_required: true
+      recommended_action: Trước gieo trồng cải cúc, đối chiếu kế hoạch bón lót và
+        nhật ký; xác nhận tổng lượng của quy trình đang dùng với người phụ trách kỹ
+        thuật.
+      preconditions:
+      - Có ngày gieo trồng, kế hoạch dinh dưỡng, loại phân, đất và nhật ký đã bón.
+      contraindications:
+      - Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp
+        dụng.
+      - 100% là tỷ lệ trong tổng lượng của quy trình nguồn; không tự lặp bón hoặc
+        quy đổi phân thương mại.
+      dosage_if_verified: null
+      timing: Trước gieo/trồng 1–2 ngày theo nguồn; cần xác nhận cách dùng “trồng”.
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_topdress_2
+    evidence_kind: relative_fertilization_care
+    statement: 'Bón thúc lần 2: Cách thúc lần 1 8-10 ngày. Ngâm nốt lượng phân còn
+      lại với nước, pha loãng rồi tưới đều vào gốc.'
+    locator:
+      printed_page: 234
+      pdf_page_zero_based: 242
+      section: QTSX 34 — IV.1.2 Phương pháp bón
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        production_goal: leaf
+        field_observation_required: true
+        fertilizer_phase: topdress_2
+        days_since_first_topdress_min: 8
+        days_since_first_topdress_max: 10
+        previous_fertilization_required: true
+      recommended_action: Đối chiếu ngày và lượng của lần thúc đầu trước khi cân nhắc
+        lần thúc thứ hai theo quy trình Hưng Yên.
+      preconditions:
+      - Có nhật ký lần thúc đầu, tổng kế hoạch phân, tình trạng sinh trưởng và xác
+        nhận quy trình.
+      contraindications:
+      - Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp
+        dụng.
+      - Khoảng 8–10 ngày tính từ lần thúc thứ nhất, không phải DAS/DAT; không bón
+        khi thiếu nhật ký, không suy nồng độ pha.
+      dosage_if_verified: null
+      timing: 8–10 ngày sau lần thúc thứ nhất, không phải sau gieo.
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_weeding
+    evidence_kind: weed_and_hygiene_care
+    statement: Thường xuyên làm cỏ để loại bỏ cỏ dại cạnh tranh dinh dưỡng với cây
+      trồng. Kết hợp làm cỏ, tỉa bỏ cây bệnh, lá bệnh cho ruộng rau thông thoáng,
+      nhằm hạn chế sâu bệnh hại.
+    locator:
+      printed_page: 234
+      pdf_page_zero_based: 242
+      section: QTSX 34 — IV.2 Làm cỏ
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        production_goal: leaf
+        field_observation_required: true
+        field_check: weeds_and_damaged_plants
+      recommended_action: Kiểm tra cỏ dại, làm cỏ và loại bỏ cây hoặc lá bệnh đã xác
+        nhận để giữ ruộng cải cúc thông thoáng.
+      preconditions:
+      - Quan sát cỏ, cây nghi bệnh và xác nhận cách xử lý tàn dư.
+      contraindications:
+      - Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp
+        dụng.
+      - Không suy cây đã bệnh từ độ ẩm hoặc mưa dự báo.
+      dosage_if_verified: null
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_monitoring
+    evidence_kind: pest_monitoring_care
+    statement: Thăm đồng thường xuyên để phát hiện kịp thời các đối tượng sinh vật
+      gây hại
+    locator:
+      printed_page: 235
+      pdf_page_zero_based: 243
+      section: QTSX 34 — V.2 Biện pháp quản lý
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        production_goal: leaf
+        field_observation_required: true
+        field_check: aphids_leaf_feeding_soft_rot
+      recommended_action: Thăm ruộng cải cúc, ghi nhận rệp, dấu ăn lá và triệu chứng
+        thối nhũn; xác minh nguyên nhân trước xử lý.
+      preconditions:
+      - Định danh đúng cải cúc và quan sát cây trực tiếp.
+      contraindications:
+      - Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp
+        dụng.
+      - Không tự chẩn đoán từ thời tiết và không suy ngưỡng hoặc thuốc BVTV từ lịch
+        thăm ruộng.
+      dosage_if_verified: null
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_manual_ipm
+    evidence_kind: manual_ipm_care
+    statement: ngắt ổ trứng, bắt giết sâu non khi mật độ sâu thấp (áp dụng với sâu
+      khoang, ...); phát hiện và nhổ bỏ những cây bị bệnh đem tiêu huỷ.
+    locator:
+      printed_page: 235
+      pdf_page_zero_based: 243
+      section: QTSX 34 — V.2.1 Biện pháp thủ công
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        production_goal: leaf
+        field_observation_required: true
+        pest_observed: true
+        pest: sâu khoang
+        observed_density: low_source_qualitative
+      recommended_action: Khi đã nhận diện ổ trứng hoặc sâu non và đánh giá mật độ
+        thấp, cân nhắc ngắt ổ trứng và bắt sâu bằng biện pháp thủ công theo quy trình.
+      preconditions:
+      - Xác nhận đúng đối tượng, mật độ thực tế và khả năng thao tác an toàn.
+      contraindications:
+      - Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp
+        dụng.
+      - Nguồn không cho ngưỡng mật độ số; không biến “thấp” thành ngưỡng định lượng
+        hoặc lệnh phun.
+      dosage_if_verified: null
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_beneficial
+    evidence_kind: beneficial_organism_ipm_care
+    statement: Bảo vệ và tạo điều kiện thuận lợi cho các loài thiên địch phát sinh
+      phát triển trên đồng ruộng
+    locator:
+      printed_page: 235
+      pdf_page_zero_based: 243
+      section: QTSX 34 — V.2.1 Biện pháp sinh học
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        production_goal: leaf
+        field_observation_required: true
+        field_check: beneficial_organisms
+      recommended_action: Ghi nhận và bảo vệ thiên địch trong ruộng cải cúc khi lựa
+        chọn biện pháp quản lý dịch hại.
+      preconditions:
+      - Định danh sinh vật quan sát được và kiểm tra kế hoạch canh tác.
+      contraindications:
+      - Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp
+        dụng.
+      - Không xem tên chế phẩm trong nguồn là đăng ký thuốc hoặc liều được phép hiện
+        hành.
+      dosage_if_verified: null
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_old_quality
+    evidence_kind: growth_quality_observation
+    statement: Sau 45 ngày, rau cải cúc sẽ bị già. Lúc này, rau ăn sẽ bị dai và cứng
+    locator:
+      printed_page: 235
+      pdf_page_zero_based: 243
+      section: QTSX 34 — VI. Thu hoạch
+    fact_drafts:
+    - fact_type: cai_cuc_post_45_quality_observation
+      fact_payload:
+        claim_type: growth_observation
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: 45 ngày có ngữ cảnh từ gieo ở câu trước; không phải ranh giới
+          giai đoạn phổ quát, không tạo HARVEST_READY 30–45 hay stage sau 45 ngày.
+        production_goal: leaf_harvest
+        growth_observation:
+          age_basis: DAS
+          age_basis_confidence: contextual_from_previous_sowing_sentence
+          age_lower_boundary_exclusive_days: 45
+          age_max_days: null
+          leaf_count: null
+          height_cm: null
+          morphology: Già, dai và cứng theo quy trình nguồn
+          observation_only: true
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_gentle_harvest
+    evidence_kind: harvest_morphology_care
+    statement: Cải cúc có thân mềm, lá mỏng và rất dễ dập nát nên thu hái nhẹ nhàng,
+      loại bỏ các lá già, lá bị sâu bệnh, xếp vào các thùng, sọt có kích thước phù
+      hợp.
+    locator:
+      printed_page: 235
+      pdf_page_zero_based: 243
+      section: QTSX 34 — VI. Thu hoạch
+    fact_drafts:
+    - fact_type: cai_cuc_leaf_stem_harvest_morphology
+      fact_payload:
+        claim_type: growth_observation
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: Đặc điểm xử lý thu hoạch, không xác nhận cây đạt thu hoạch hay
+          đủ tuổi.
+        production_goal: leaf_harvest
+        growth_observation:
+          age_basis: null
+          leaf_count: null
+          height_cm: null
+          morphology: Thân mềm, lá mỏng, dễ dập nát
+          observation_only: true
+    care_drafts:
+    - practice_type: HARVEST
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        production_goal: leaf
+        field_observation_required: true
+        event: planned_leaf_harvest
+        harvest_readiness_field_confirmed: true
+      recommended_action: Thu hái cải cúc nhẹ tay, loại bỏ lá già hoặc lá bị sâu bệnh
+        và xếp vào dụng cụ phù hợp để giảm dập nát.
+      preconditions:
+      - Đã xác nhận độ thu hoạch, yêu cầu an toàn và ngày cách ly nếu có dùng đầu
+        vào.
+      contraindications:
+      - Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp
+        dụng.
+      - Câu này không cung cấp tuổi thu hoạch hoặc thời gian cách ly; không dùng dự
+        báo để tự xác nhận sẵn sàng thu.
+      dosage_if_verified: null
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: hy_post_harvest
+    evidence_kind: post_harvest_hygiene_care
+    statement: Sau khi thu hoạch cần vệ sinh đồng ruộng sạch sẽ, thu gom hết tàn dư
+      cây trồng để xử lý làm phân bón hữu cơ bón cho đất.
+    locator:
+      printed_page: 235
+      pdf_page_zero_based: 243
+      section: QTSX 34 — VI. Thu hoạch
+    care_drafts:
+    - practice_type: POST_HARVEST
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        production_goal: leaf
+        field_observation_required: true
+        event: after_final_harvest
+      recommended_action: Sau thu hoạch cuối lứa cải cúc, thu gom tàn dư và vệ sinh
+        ruộng; xử lý tàn dư phù hợp trước khi đưa trở lại đất.
+      preconditions:
+      - Xác nhận lứa đã kết thúc và tình trạng sâu bệnh của tàn dư.
+      contraindications:
+      - Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp
+        dụng.
+      - Không coi đây là chăm sóc tái sinh hoặc hướng dẫn bón trực tiếp tàn dư tươi.
+      dosage_if_verified: null
+    review_status: REVIEW_REQUIRED
+- title: 'Chrysanthemum coronarium L. — PROSEA 8: Vegetables, record 2158'
+  canonical_url: https://prosea.prota4u.org/view.aspx?id=2158
+  source_org: PROSEA Foundation; U.A. Dasuki & M.H. van den Bergh (1993)
+  source_type: web
+  asset_filename: prosea-chrysanthemum-coronarium-2158.html
+  crop_id: cai_cuc
+  scientific_name: Glebionis coronaria / Chrysanthemum coronarium
+  production_system: upland
+  production_goal: leaf
+  review_status: REVIEW_REQUIRED
+  applicability: Rau cải cúc ăn lá trồng đất; cần xác nhận giống, mùa vụ và chuyển
+    vùng sang Hoài Nhơn.
+  limitations: Dữ liệu nghiên cứu chưa được chuyên gia duyệt; không dùng làm tư vấn
+    chính thức.
+  source_id: null
+  source_version_id: null
+  provenance_status: NEW_SOURCE_UUIDS_ASSIGNED_ONLY_BY_IMPORTER
+  verified_sha256: b47319ed62e77d42015815978d596627d4b0b0fb8e579244b6c7b993439433c7
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: International gap filling for edible crown daisy germination, morphology,
+      harvest methods and rainfall context after Vietnamese discovery
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: South-East Asian reference, not a Hoài Nhơn field experiment
+    scope_warning: Use edible vegetable paragraphs only; the species also has ornamental
+      and wild forms. Keep cultivar, harvesting goal and planting method separate.
+      Handbook not a local trial.
+    usage_restriction: Text CC BY-NC-SA 3.0 Netherlands; attribution, noncommercial
+      and share-alike conditions must be checked for intended redistribution/embedding.
+      Images excluded.
+  license_notes: 'Footer explicitly states all texts licensed CC BY-NC-SA 3.0 NL;
+    excludes illustrations. Correct citation: Dasuki, U.A. & Van den Bergh, M.H. (1993),
+    Chrysanthemum coronarium L., PROSEA 8: Vegetables. License https://creativecommons.org/licenses/by-nc-sa/3.0/nl/
+    . No claim of approval for commercial reuse.'
+  evidence_seeds:
+  - candidate_ref: prosea_germination
+    evidence_kind: germination_observation
+    statement: The seed normally germinates within 10 days of sowing.
+    locator:
+      record_number: 2158
+      section: Growth and Development
+    fact_drafts:
+    - fact_type: cai_cuc_seed_germination_observation
+      fact_payload:
+        claim_type: growth_observation
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: PROSEA 1993, tham khảo Đông Nam Á; “within 10 days” chỉ cận trên
+          thường gặp, không chứng minh khoảng stage 0–10 hoặc sự mọc khỏi đất. Không
+          có giống, nền nhiệt hay độ ẩm thí nghiệm.
+        production_goal: leaf_harvest
+        growth_observation:
+          age_basis: DAS
+          age_min_days: null
+          age_max_days: 10
+          source_expression: within 10 days of sowing
+          leaf_count: null
+          height_cm: null
+          event: seed_germination
+          observation_only: true
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: prosea_vegetative_stature
+    evidence_kind: vegetative_morphology_observation
+    statement: An erect, densely leafy, branched, annual herb, 20—60 cm tall in the
+      vegetative stage
+    locator:
+      record_number: 2158
+      section: Description
+    fact_drafts:
+    - fact_type: cai_cuc_vegetative_stature_reference
+      fact_payload:
+        claim_type: growth_observation
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: Mô tả hình thái thực vật học rộng, không phải ngưỡng sẵn sàng
+          thu hoạch hoặc chiều cao dự kiến ở 15 DAS; không dùng để xác nhận stage
+          ở Hoài Nhơn.
+        production_goal: leaf_harvest
+        growth_observation:
+          age_basis: null
+          leaf_count: null
+          height_min_cm: 20
+          height_max_cm: 60
+          morphology: Thân đứng, phân nhánh, nhiều lá
+          observation_only: true
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: prosea_nursery_height
+    evidence_kind: transplant_height_observation
+    statement: sown in a seed-bed or tray and transplanted when 3—4 cm high.
+    locator:
+      record_number: 2158
+      section: Agronomy
+    fact_drafts:
+    - fact_type: cai_cuc_transplant_height_observation
+      fact_payload:
+        claim_type: growth_observation
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: Áp dụng lựa chọn ươm/cấy được PROSEA mô tả, không phải gieo trực
+          tiếp của Hưng Yên; không có tuổi DAS hoặc số lá thật.
+        production_goal: leaf_harvest
+        growth_observation:
+          age_basis: null
+          leaf_count: null
+          height_min_cm: 3
+          height_max_cm: 4
+          event: transplant_eligibility_reference
+          observation_only: true
+    care_drafts:
+    - practice_type: TRANSPLANTING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        production_goal: leaf
+        field_observation_required: true
+        planting_method: transplant
+        observed_height_min_cm: 3
+        observed_height_max_cm: 4
+      recommended_action: Nếu lứa cải cúc sử dụng phương pháp ươm rồi cấy, kiểm tra
+        cây con và đối chiếu mốc cao 3–4 cm của PROSEA trước khi quyết định đem trồng.
+      preconditions:
+      - Xác nhận phương pháp ươm/cấy, giống, chiều cao và chất lượng cây giống.
+      contraindications:
+      - Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp
+        dụng.
+      - Tham khảo quốc tế chưa xác nhận tại Hoài Nhơn; không dùng cho mốc gieo thẳng
+        hoặc suy tuổi từ chiều cao.
+      dosage_if_verified: null
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: prosea_seedling_harvest
+    evidence_kind: seedling_harvest_observation
+    statement: Seedlings can be harvested 4—5 weeks from sowing when they are 5—10
+      cm tall.
+    locator:
+      record_number: 2158
+      section: Agronomy
+    fact_drafts:
+    - fact_type: cai_cuc_seedling_harvest_observation
+      fact_payload:
+        claim_type: growth_observation
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: Cửa sổ thu rau non cùng chiều cao theo PROSEA, không phải toàn
+          khoảng SEEDLING hoặc lịch địa phương. Giữ nguồn đơn vị tuần; không ghép
+          với quy trình Hưng Yên thành stage.
+        production_goal: leaf_harvest
+        growth_observation:
+          age_basis: DAS
+          source_age_min_weeks: 4
+          source_age_max_weeks: 5
+          normalized_age_min_days: 28
+          normalized_age_max_days: 35
+          normalization: weeks multiplied by 7; observation bounds only
+          height_min_cm: 5
+          height_max_cm: 10
+          leaf_count: null
+          production_goal_detail: young_seedling_harvest
+          observation_only: true
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: prosea_mature_harvest
+    evidence_kind: vegetatively_mature_harvest_observation
+    statement: plants are harvested when they are vegetatively mature (15—25 cm high
+      at 6—8 weeks from sowing)
+    locator:
+      record_number: 2158
+      section: Agronomy
+    fact_drafts:
+    - fact_type: cai_cuc_mature_harvest_observation
+      fact_payload:
+        claim_type: growth_observation
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: Cách thu cây trưởng thành sinh dưỡng được PROSEA mô tả; khác
+          mốc Hưng Yên 30–40 DAS và già sau 45 ngày. Không hòa trộn cửa sổ, cần xác
+          nhận giống và thị trường.
+        production_goal: leaf_harvest
+        growth_observation:
+          age_basis: DAS
+          source_age_min_weeks: 6
+          source_age_max_weeks: 8
+          normalized_age_min_days: 42
+          normalized_age_max_days: 56
+          normalization: weeks multiplied by 7; observation bounds only
+          height_min_cm: 15
+          height_max_cm: 25
+          leaf_count: null
+          production_goal_detail: vegetatively_mature_leaf_harvest
+          observation_only: true
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: prosea_rain_shelter
+    evidence_kind: rain_shelter_care
+    statement: Tangho is sometimes cultivated in plastic tunnels or under shelters
+      during the rainy season.
+    locator:
+      record_number: 2158
+      section: Agronomy
+    care_drafts:
+    - practice_type: RAIN_PROTECTION
+      trigger_type: MANUAL
+      trigger_conditions:
+        production_goal: leaf
+        field_observation_required: true
+        weather_hazard: rainy_season_context_only
+        cover_type: source_tunnel_or_shelter
+        source_scope_note: Shelter cultivation described in rainy season; no validated
+          forecast-risk trigger.
+      recommended_action: Khi dự kiến mưa kéo dài, kiểm tra khả năng che mưa phù hợp
+        cho cải cúc và bảo đảm thông gió, thoát nước trước khi lắp hoặc điều chỉnh
+        che.
+      preconditions:
+      - Có cấu trúc che phù hợp, kiểm tra an toàn gió và điều kiện thực địa.
+      contraindications:
+      - Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp
+        dụng.
+      - Nguồn không nêu tỷ lệ che, vật liệu kỹ thuật hay ngưỡng mưa; không tự thiết
+        kế công trình hoặc suy mức chịu gió.
+      dosage_if_verified: null
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: prosea_heat
+    evidence_kind: crop_general_temperature_context
+    statement: Temperatures should not exceed 25°C, as the crop will produce few leaves
+      and will flower early.
+    locator:
+      record_number: 2158
+      section: Ecology
+    fact_drafts:
+    - fact_type: cai_cuc_prosea_heat_context
+      fact_payload:
+        claim_type: crop_general_temperature_reference
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: PROSEA không định nghĩa nhiệt trung bình/cực đại hoặc phơi nhiễm;
+          đây không phải ngưỡng stress giờ và không thay thế 15–20°C của Hưng Yên.
+          Chưa có kiểm chứng giống Hoài Nhơn.
+        production_goal: leaf_harvest
+        weather_dimensions:
+        - temperature
+        environmental_reference:
+          variable: temperature
+          value_c: 25
+          relation: source_says_should_not_exceed
+          outcome: few_leaves_early_flowering
+          statistic: null
+          time_window: null
+          exposure_duration: null
+          measurement_location: null
+          forecast_comparison_eligible: false
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: prosea_wet_rain
+    evidence_kind: crop_general_rain_context
+    statement: It suffers from very wet conditions or heavy rainfall.
+    locator:
+      record_number: 2158
+      section: Ecology
+    fact_drafts:
+    - fact_type: cai_cuc_prosea_wet_rain_reference
+      fact_payload:
+        claim_type: qualitative_rain_reference
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: Không có mm/h, mm/ngày, độ sâu/thời gian ngập hoặc đại lượng
+          ẩm; không suy thương tổn đã xảy ra từ dự báo.
+        production_goal: leaf_harvest
+        weather_dimensions:
+        - rain
+        - water_availability
+        environmental_reference:
+          variable: very_wet_or_heavy_rain
+          numeric_value: null
+          statistic: null
+          time_window: null
+          exposure_duration: null
+          forecast_comparison_eligible: false
+    review_status: REVIEW_REQUIRED
+  - candidate_ref: prosea_repeat_cut
+    evidence_kind: harvest_method_reference
+    statement: They can be pulled, or cut several times over a period of about one
+      month.
+    locator:
+      record_number: 2158
+      section: Agronomy
+    fact_drafts:
+    - fact_type: cai_cuc_repeated_cut_reference
+      fact_payload:
+        claim_type: harvest_regrowth_reference
+        fact_scope: CROP_GENERAL
+        applicability: Cải cúc Glebionis coronaria/Chrysanthemum coronarium; rau ăn
+          lá trồng đất; phạm vi quy trình nguồn.
+        limitations: Nguồn cho lựa chọn nhổ hoặc cắt nhiều lần; không cung cấp ngày
+          DAC, chiều cao chừa gốc, lượng nước hay phân sau cắt. Không áp dụng tái
+          sinh nếu đã nhổ cả cây.
+        production_goal: leaf_harvest
+        harvest_reference:
+          applies_to: seedling harvest described in preceding sentence
+          methods:
+          - pulling
+          - repeated_cutting
+          repeat_harvest_period_approx_months: 1
+          cut_height_cm: null
+          days_between_cuts: null
+          fertilization_after_cut: null
+    care_drafts:
+    - practice_type: HARVEST
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        production_goal: leaf
+        field_observation_required: true
+        event: selecting_harvest_method
+        production_goal_detail: young_seedling_harvest
+      recommended_action: Trước thu rau non, xác nhận mục tiêu nhổ cả cây hoặc giữ
+        cây để cắt nhiều lần theo lựa chọn mà PROSEA mô tả.
+      preconditions:
+      - Đúng cây, đúng phương thức thu, thị trường chấp nhận và người phụ trách kỹ
+        thuật đã xác nhận.
+      contraindications:
+      - Cần kiểm tra giống, điều kiện đất và quy trình tại Hoài Nhơn trước khi áp
+        dụng.
+      - Không suy lịch 5/13 DAC, vị trí cắt hoặc chế độ phân/tưới tái sinh; chưa có
+        lịch địa phương.
+      dosage_if_verified: null
+    review_status: REVIEW_REQUIRED

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-05",
+  "scope": "50 frozen development answers; reference retrieval and Weather/Decision snapshots unchanged",
+  "packets": "reports/development/20261204_baseline02/judge_packets.jsonl",
+  "source_run": "reports/system_evaluation/daily_20261204T013001414666Z",
+  "baseline_labels": "reports/development/20261204_codex_review01/judgments.jsonl",
+  "candidate": "Reviewed literal Vietnamese translations, exact duplicate consolidation, grouped missing context and task-specific wording",
+  "primary": "Same-agent source review readability PASS count on the same50 questions",
+  "secondary": ["answer body characters", "repeated action occurrences", "remaining untranslated passages"],
+  "guardrails": ["No new agronomic threshold/dose", "Source identities and knowledge IDs unchanged", "Keep source conditions/restrictions", "Keep refusal and missing Weather status", "Report all regressions/unknowns, do not relabel old judgments"],
+  "acceptance": "More readability PASS than baseline, no newly observed source-meaning or applicability regression; individual unresolved cases remain reported",
+  "replay": "Current ChatService assembler with archived reference packet, Weather and archived Engine output; no DB, provider, embedding or reranker calls",
+  "review_origin": "CODEX_AGENT_SOURCE_REVIEW_NOT_EXPERT_OR_INDEPENDENT_GOLD",
+  "candidate_count": 1,
+  "retrieval_k_changed": false,
+  "model_training": false
+}

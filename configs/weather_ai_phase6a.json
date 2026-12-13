@@ -1,0 +1,39 @@
+{
+  "version": "phase6a_protocol_v1_20261123",
+  "report_date": "2026-11-23",
+  "dataset": "era5_surface_6h_v1_20261121",
+  "audit_seed": null,
+  "audit_seed_reason": "Deterministic hashes, identities, QC and label counts; no fitted model or stochastic experiment",
+  "future_seed": 20261123,
+  "outer_years": [2020, 2021, 2022, 2023],
+  "history_candidates": [4, 28],
+  "common_history_support": 28,
+  "horizon_steps": 60,
+  "timestep_hours": 6,
+  "thresholds_mm_6h": [0.1, 1, 5, 10],
+  "quantiles": [0.1, 0.5, 0.9],
+  "positive_occurrence": "Y>0; distinct from Y>=0.1",
+  "head_count_per_candidate": 9,
+  "future_lightgbm": {
+    "learning_rate": 0.05, "num_leaves": 15, "max_depth": 6,
+    "lambda_l2": 5, "min_data_in_leaf": 200, "max_bin": 127,
+    "feature_fraction": 1.0, "num_threads": 4, "deterministic": true,
+    "force_col_wise": true, "max_rounds": 240, "early_stopping_rounds": 20
+  },
+  "sample_fit_cases": 180000,
+  "sample_tune_cases": 40000,
+  "sampling": "Without replacement, uniform natural prevalence; independent deterministic fold/head seed. Positive-amount sampling restricted to Y>0. No oversampling/class weights.",
+  "calibration_support": {
+    "platt": {"positive_cases": 100, "negative_cases": 100, "positive_origin_days": 30, "negative_origin_days": 30, "positive_valid_days": 20, "negative_valid_days": 20},
+    "isotonic": {"positive_cases": 500, "negative_cases": 500, "positive_origin_days": 60, "negative_origin_days": 60, "positive_valid_days": 40, "negative_valid_days": 40, "unique_probabilities": 20}
+  },
+  "base_support": {"positive_cases": 100, "negative_cases": 100, "positive_origin_days": 30, "negative_origin_days": 30},
+  "p0_min_unique_states": 20,
+  "calibration": "Global per event; positive-slope Platt on clipped logit eps=1e-7; isotonic fallback Platt then identity. No per-grid/lead calibrator fits.",
+  "probability_cutoffs": [0.01, 0.02, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+  "policy_cost_ratios": [1, 5, 10, 20],
+  "bootstrap": {"calendar_days": [30, 60], "replicates": 2000, "confidence": 0.95, "seed": 20261123, "multiplicity": "Nominal unadjusted intervals; no confirmatory significance claim"},
+  "future_resources": {"ram_gib": 8, "threads": 4, "session_hours": 6, "safety_bytes": 4294967296},
+  "full_cdf": "Zero-inflated exponential: pi=P(Y>0), mu=E[Y|Y>0], mu>0; positive exponential shape fixed to one. Shared P3 heads, no dispersion fit.",
+  "scope": "Readiness only; Phase6B execution requires separate verified executable handoff. No training, acquisition, full scientific evaluation or CDS resume."
+}

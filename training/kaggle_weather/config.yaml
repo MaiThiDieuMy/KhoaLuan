@@ -1,0 +1,700 @@
+schema_version: 3
+candidate_version: v18
+version_change:
+  base_version: v14
+  objective: >-
+    Isolate the unresolved precipitation-event failure: freeze the six V14
+    continuous champions and V14 positive-rain amount model, then compare the
+    existing binary/conditional heads with a single five-bin precipitation
+    distribution using local native-grid context. Selection uses validation
+    Brier skill; CSI/ETS remain protected-test diagnostics, never tuning labels.
+  release_claim: NOT_EVALUATED_AWAITING_KAGGLE_PILOT_FULL_AND_OPEN_DATA_SHADOW
+  changes:
+    - component: ordered_precipitation_distribution_with_local_context
+      before: >-
+        V14 uses four separately selected binary heads and V15--V17 add a
+        conditional hurdle. On the matched Open Data cohort these variants
+        still miss every observed 5/10-mm event, and some versions add false
+        alarms. Domain-wide context cannot locate a displaced rain cell.
+      after: >-
+        V18 adds one five-class distribution for dry, 0.1--1, 1--5, 5--10 and
+        >=10 mm/6h. Exceedance probabilities are sums of mutually exclusive
+        class probabilities and are nested by construction. A native-grid
+        local neighbourhood adds precipitation, cloud, column-water and q850
+        context. Uniform and effective-number weighting are validation
+        challengers; neither is assumed better in advance.
+      scientific_basis:
+        - citation: 'Scheuerer and Hamill (2015), Statistical Postprocessing of Ensemble Precipitation Forecasts by Fitting Censored, Shifted Gamma Distributions'
+          doi: '10.1175/MWR-D-14-00169.1'
+          url: 'https://doi.org/10.1175/MWR-D-14-00169.1'
+          supported_claim: 'Precipitation needs a mixed discrete-continuous predictive treatment and proper probabilistic verification; V18 does not claim to be CSG-EMOS because the Gold contract has no ensemble spread.'
+        - citation: 'Vigaud et al. (2021), Probabilistic Precipitation Forecasts Using Deep Neural Networks'
+          doi: '10.1175/MWR-D-20-0096.1'
+          url: 'https://doi.org/10.1175/MWR-D-20-0096.1'
+          supported_claim: 'Partitioning precipitation into ordered categories and predicting a probability vector supports a shared categorical distribution; their architecture and scores are not transferred to this project.'
+        - citation: 'Li et al. (2022), CNN-based statistical post-processing of ensemble precipitation forecasts'
+          doi: '10.1016/j.jhydrol.2021.127301'
+          url: 'https://doi.org/10.1016/j.jhydrol.2021.127301'
+          supported_claim: 'Neighbouring-grid predictors can represent spatial displacement and structure. V18 uses bounded tabular local statistics, not a CNN claim.'
+        - citation: 'Cui et al. (2019), Class-Balanced Loss Based on Effective Number of Samples'
+          doi: '10.1109/CVPR.2019.00949'
+          url: 'https://doi.org/10.1109/CVPR.2019.00949'
+          supported_claim: 'Effective-number weighting is a bounded imbalance challenger. Proper-score validation may reject it when calibration worsens.'
+        - citation: 'Gneiting and Ranjan (2011), Comparing Density Forecasts Using Threshold- and Quantile-Weighted Scoring Rules'
+          doi: '10.1198/jbes.2010.08110'
+          url: 'https://doi.org/10.1198/jbes.2010.08110'
+          supported_claim: 'Fixed threshold-weighted proper scores support emphasizing predeclared rain ranges without selecting on protected-test CSI.'
+      expected_metrics:
+        - 'Pilot selects the occurrence family by fixed-weight validation Brier skill across 0.1/1/5/10 mm; AP is reported but is not the primary selector.'
+        - 'Frozen test reports Brier, AP, POD, FAR, CSI, ETS and frequency bias at all four thresholds plus continuous amount RMSE/MAE/Bias.'
+        - 'Prospective Open Data--ERA5 shadow must improve 5/10-mm discrimination without increasing light-rain false alarms before promotion.'
+      protected_metrics:
+        - 'V14 HGB choices for 10u, 10v, 2d, 2t, ssr and str are frozen; V14 hgb_amount_quantile_70 is frozen.'
+        - 'Same 2018--2023 train, disjoint 2024 selection/calibration/decision blocks, 2025--2026 test and 360-hour embargo.'
+        - 'No tuning on the five Open Data issues and no automatic irrigation decision from a candidate event head.'
+      actual_status: CODE_READY_NOT_TRAINED
+    - component: lightgbm_distributional_challenger
+      before: >-
+        V14--V16 use sklearn HistGradientBoosting for every deterministic branch
+        and occurrence head. This gives a strong controlled baseline but does
+        not test the leaf-wise boosting family used successfully in several
+        operational and research weather-postprocessing studies.
+      after: >-
+        V17 adds bounded LightGBM challengers for every continuous correction
+        target, binary rain occurrence, and positive-rain Gamma/Tweedie amount.
+        Pilot compares model families on the same 2024 blocks; full fits only
+        the selected family. HGB remains eligible, so LightGBM is rejected per
+        target whenever it does not improve the predeclared validation metric.
+      scientific_basis:
+        - citation: 'Zhang and Ye (2021), Machine Learning for Precipitation Forecasts Postprocessing: Multimodel Comparison and Experimental Investigation'
+          doi: '10.1175/JHM-D-21-0096.1'
+          url: 'https://doi.org/10.1175/JHM-D-21-0096.1'
+          supported_claim: 'Their multimodel comparison supports evaluating LightGBM/XGBoost as strong nonlinear precipitation postprocessors; their skill values are not transferred to this project.'
+        - citation: 'Hieta and Partio (2025), Operational Machine Learning Post-Processing of Short-Range Temperature, Humidity, Wind Speed and Gust Forecasts'
+          doi: '10.1002/met.70074'
+          url: 'https://doi.org/10.1002/met.70074'
+          supported_claim: 'Operational XGBoost bias correction supports testing a second tree-boosting family for continuous near-surface variables, not assuming the reported 24--29 percent RMSE reduction here.'
+        - citation: 'Iwase and Takenawa (2026), Improvements to the post-processing of weather forecasts using machine learning and feature selection'
+          doi: UNVERIFIED_PREPRINT
+          url: 'https://arxiv.org/abs/2604.19340'
+          supported_claim: 'The preprint motivates surrounding-grid covariates plus LightGBM and weighted Tweedie experiments, while explicitly reporting site-dependent rain gains; V17 treats it as a hypothesis, not release evidence.'
+        - citation: 'Wang, Tian and Carroll (2023), Customized deep learning for precipitation bias correction and downscaling'
+          doi: '10.5194/gmd-16-535-2023'
+          url: 'https://doi.org/10.5194/gmd-16-535-2023'
+          supported_claim: 'Weighted precipitation loss and physically relevant atmospheric covariates improved their setting, while extra multitask complexity sometimes degraded extremes; V17 therefore tests weighted losses without an unvalidated large neural architecture.'
+      expected_metrics:
+        - 'Per-target validation RMSE selects HGB or LightGBM independently for 10u, 10v, 2d, 2t, ssr and str.'
+        - 'Rain amount compares HGB log/Poisson with LightGBM Gamma/Tweedie using RMSE, MAE and CSI at 1/5/10 mm.'
+        - 'Occurrence compares Brier skill and average precision; full evaluation reports POD/FAR/CSI/ETS and reliability at 0.1/1/5/10 mm.'
+      protected_metrics:
+        - 'Same 2018--2023 train, 2024 validation blocks, 2025--2026 frozen development test and 360-hour embargo.'
+        - 'No LightGBM result may bypass coupled wind/RH/net-radiation gates or physical constraints.'
+        - 'No promotion without prospective same-reference Open Data--ERA5/ERA5T shadow evidence.'
+      actual_status: CODE_READY_NOT_TRAINED
+    - component: focal_inspired_occurrence_reweighting
+      before: >-
+        V14 separate HGB heads and V15 conditional hurdle use fixed class/sample
+        weights. V15 improved parts of the historical benchmark but still missed
+        every matched Open Data event at 5 mm/6h, while increasing false alarms.
+      after: >-
+        V16 adds bounded two-pass HGB candidates. A training-only first pass
+        estimates p_t; a second HGB fit receives normalized
+        alpha*(1-p_t)^gamma hard-example weights, optionally multiplied by the
+        predeclared threshold class weight. Pilot validation may reject these
+        candidates and retain a V14/V15 family. No test or ERA5-at-inference
+        value enters the weights.
+      scientific_basis:
+        - citation: 'Lin et al. (2017), Focal Loss for Dense Object Detection'
+          doi: '10.1109/ICCV.2017.324'
+          url: 'https://arxiv.org/abs/1708.02002'
+          supported_claim: 'Down-weighting easy examples can prevent abundant negatives from dominating rare-event learning. V16 is a two-pass sample-weight approximation, not the exact differentiable focal loss.'
+        - citation: 'Wang, Tian and Carroll (2023), Customized deep learning for precipitation bias correction and downscaling'
+          doi: '10.5194/gmd-16-535-2023'
+          url: 'https://doi.org/10.5194/gmd-16-535-2023'
+          supported_claim: 'Weighted losses and atmospheric covariates can help represent imbalanced precipitation and extremes; results from that different dataset/model are not project results.'
+        - citation: 'Saito and Rehmsmeier (2015), The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets'
+          doi: '10.1371/journal.pone.0118432'
+          url: 'https://doi.org/10.1371/journal.pone.0118432'
+          supported_claim: 'Average precision is retained beside Brier skill because rare-event ranking must not be hidden by majority-class accuracy.'
+      expected_metrics:
+        - 'Validation Brier skill and average precision improve for 5/10 mm without regressing 0.1/1 mm.'
+        - 'Frozen development benchmark and prospective Open Data shadow report POD/FAR/CSI/ETS, event counts, reliability and issue-block bootstrap at all four thresholds.'
+      protected_metrics:
+        - 'Gold 2018-01--2026-06, issue-time split and 360-hour embargo remain unchanged; pilot cannot read test.'
+        - 'All seven deterministic targets and three coupled fields must meet the existing champion/no-regression gates.'
+        - 'No automatic irrigation deferral or release promotion follows from Kaggle metrics alone.'
+      actual_status: CODE_READY_NOT_TRAINED
+    - component: conditional_heavy_rain_hurdle
+      before: >-
+        V14 fits four unconditional exceedance heads against every dry and wet
+        row.  On the five-issue Open Data shadow cohort its 5-mm head assigns a
+        lower mean probability to observed events than non-events and misses
+        all 55 observed events at its frozen decision threshold.
+      after: >-
+        V15 adds a validation-competing hierarchical candidate that estimates
+        P(Y>=0.1), P(Y>=1|Y>=0.1), P(Y>=5|Y>=1), and P(Y>=10|Y>=5).
+        Products of these conditional probabilities are unconditional and
+        nested.  Heavy-rain heads therefore learn among rainy cases rather than
+        being dominated by dry intervals.  Test data remain untouched during
+        candidate choice and V14 remains active until V15 passes every gate.
+      scientific_basis:
+        - citation: 'Scheuerer and Hamill (2015), Statistical Postprocessing of Ensemble Precipitation Forecasts by Fitting Censored, Shifted Gamma Distributions'
+          doi: '10.1175/MWR-D-14-00169.1'
+          url: 'https://doi.org/10.1175/MWR-D-14-00169.1'
+          supported_claim: 'Precipitation requires a mixed discrete-continuous treatment that represents occurrence and positive amount; this motivates a hurdle decomposition but does not prove V15 skill.'
+        - citation: 'Baran and Nemoda (2016), Censored and shifted gamma distribution based EMOS model for probabilistic quantitative precipitation forecasting'
+          doi: '10.1002/env.2391'
+          url: 'https://doi.org/10.1002/env.2391'
+          supported_claim: 'A censored precipitation distribution can jointly represent zero occurrence and positive skew; V15 uses the same structural principle with learned exceedance heads.'
+        - citation: 'Lin et al. (2017), Focal Loss for Dense Object Detection'
+          doi: '10.1109/ICCV.2017.324'
+          url: 'https://arxiv.org/abs/1708.02002'
+          supported_claim: 'Extreme class imbalance can overwhelm useful rare-event gradients. V15 addresses that failure by conditional sampling, not by claiming to reproduce focal loss.'
+        - citation: 'Finn (2023), Self-Supervised Pre-Training for Precipitation Post-Processor'
+          doi: UNVERIFIED_PREPRINT
+          url: 'https://arxiv.org/abs/2310.20187'
+          supported_claim: 'Precipitation post-processing benefits from atmospheric context and explicit treatment of imbalanced rain labels; the paper does not validate this project or this exact hurdle design.'
+      expected_metrics:
+        - 'Validation Brier skill and average precision improve at 5/10 mm/6h without degrading 0.1/1 mm heads.'
+        - 'Frozen-test and prospective Open Data CSI/ETS improve for heavy rain; paired issue bootstrap must be reported.'
+      protected_metrics:
+        - 'No test-selected threshold, no ERA5 feature at inference, no production promotion from training metrics alone.'
+        - 'Six non-rain branches and the V14 amount branch remain unchanged for a controlled ablation.'
+      actual_status: HISTORICAL_PARTIAL_PASS_OPEN_DATA_5MM_FAIL_RELEASE_BLOCKED
+    - component: spatial_temporal_rain_context
+      before: >-
+        V13 chỉ nhìn predictors tại một grid cell và một khoảng 6 giờ; head
+        10 mm có CSI/ETS 0,1621/0,1513, kém RAW 0,1838/0,1702 trên test.
+      after: >-
+        V14 thêm thống kê domain cùng issue/lead và context mưa 6 giờ trước/sau
+        từ các forecast intervals đã biết tại issue time. ERA5 và future issue
+        không tham gia feature; context được tạo trước pilot sampling.
+      scientific_basis:
+        - citation: 'Li et al. (2022), CNN-based statistical post-processing of ensemble precipitation forecasts'
+          doi: '10.1016/j.jhydrol.2021.127301'
+          url: 'https://doi.org/10.1016/j.jhydrol.2021.127301'
+          supported_claim: 'Spatial information and auxiliary atmospheric predictors can improve precipitation post-processing, especially heavy-rain skill; this motivates context features but does not prove V14.'
+        - citation: 'Hewson and Pillosu (2021), A low-cost post-processing technique improves weather forecasts around the world'
+          doi: '10.1038/s43247-021-00185-9'
+          url: 'https://doi.org/10.1038/s43247-021-00185-9'
+          supported_claim: 'Precipitation post-processing must account for weather-dependent bias and sub-grid variability.'
+      expected_metrics:
+        - 'Validation Brier skill/AP and test CSI/ETS improve at 5/10 mm/6h.'
+        - 'Heavy-event lead/month diagnostics and issue-cluster bootstrap are emitted.'
+      protected_metrics:
+        - 'No ERA5-derived feature and no cross-issue or split leakage.'
+        - '0.1/1 mm event skill and all continuous metrics must not regress.'
+      actual_status: RETAINED_FROM_V14
+    - component: heavy_event_hgb_capacity
+      before: >-
+        V13 pilot rejected shared logistic and selected conservative pointwise
+        HGB at 5/10 mm; the 10-mm ranking itself was below RAW on validation.
+      after: >-
+        V14 compares regularized context HGB candidates with larger leaf
+        capacity and threshold-specific positive weighting; pilot still selects
+        only by validation Brier skill/AP before test is opened.
+      scientific_basis:
+        - citation: 'Zhang and Ye (2021), Machine Learning for Precipitation Forecasts Postprocessing'
+          doi: '10.1175/JHM-D-21-0096.1'
+          url: 'https://doi.org/10.1175/JHM-D-21-0096.1'
+          supported_claim: 'Boosting and auxiliary predictors are relevant candidates, while extreme precipitation remains difficult and must be evaluated explicitly.'
+      expected_metrics:
+        - 'Higher AP/Brier skill for 5/10-mm heads on validation.'
+        - 'CSI and ETS no-regression versus RAW and V13 on the same test cohort.'
+      protected_metrics:
+        - 'Candidate selection cannot use test metrics.'
+        - 'Probability monotonicity and nested decisions remain exact.'
+      actual_status: RETAINED_FROM_V14
+    - component: fail_closed_event_release
+      before: >-
+        V13 giữ candidate BLOCKED khi learned head không vượt no-regression gate.
+      after: >-
+        V14 tiếp tục chỉ xuất learned calibrated head. Nếu CSI/ETS không vượt cổng ở đủ
+        bốn ngưỡng, candidate giữ trạng thái BLOCKED thay vì che lỗi bằng RAW.
+      scientific_basis:
+        - citation: 'Hamill (1999), Hypothesis tests for evaluating numerical precipitation forecasts'
+          doi: '10.1175/1520-0434(1999)014<0155:HTFENP>2.0.CO;2'
+          url: 'https://doi.org/10.1175/1520-0434(1999)014%3C0155:HTFENP%3E2.0.CO;2'
+          supported_claim: 'Dự báo mưa phải so sánh trên cùng cases và xét cấu trúc phụ thuộc của mẫu.'
+      expected_metrics:
+        - 'POD, FAR, CSI, ETS, frequency bias, Brier và AP được báo cáo tại bốn ngưỡng.'
+        - 'Promotion chỉ PASS khi learned route vượt release gates.'
+      protected_metrics:
+        - 'Không tự động hoãn tưới khi event gate chưa PASS.'
+      actual_status: PASS_FAIL_CLOSED_V15_NOT_PROMOTED
+    - component: continuous_targets
+      before: 'V13 khớp V12 cho 10u, 10v, 2d, 2t, ssr và str.'
+      after: 'V14 giữ nguyên model columns, candidates và physical constraints của sáu nhánh; context chỉ đi vào occurrence heads.'
+      scientific_basis:
+        - citation: 'Nguyên tắc ablation và kiểm soát thay đổi của thí nghiệm V11/V12'
+          doi: UNVERIFIED_INTERNAL_EXPERIMENT
+          url: ''
+          supported_claim: >-
+            Giữ nguyên các nhánh đã vượt gate giúp quy kết thay đổi kết quả cho
+            thiết kế mưa, thay vì thay đồng thời toàn bộ hệ thống.
+      expected_metrics:
+        - 'Metric của sáu target liên tục phải khớp V13 trong tolerance số học.'
+      protected_metrics:
+        - 'RMSE, MAE, Bias và derived-field gates của sáu target không được suy giảm.'
+      actual_status: UNCHANGED_BY_DESIGN
+seed: 20261105
+dataset:
+  required_start: '2018-01-01T00:00:00Z'
+  required_end_exclusive: '2026-07-01T00:00:00Z'
+  targets: [10u, 10v, 2d, 2t, ssr, str, tp]
+  precipitation_target: tp
+  precipitation_unit: kg m**-2
+  reference_unit: kg m**-2
+  occurrence_threshold_mm_6h: 0.1
+  required_columns:
+    - run_time_utc
+    - valid_time_utc
+    - lead_time_hours
+    - latitude
+    - longitude
+    - run_year
+    - run_month
+    - run_day
+    - target
+    - field_kind
+    - tigge_value
+    - era5_value
+    - target_error
+  feature_columns:
+    - feature_10u
+    - feature_10v
+    - feature_2d
+    - feature_2t
+    - feature_gh_500hpa
+    - feature_q_850hpa
+    - feature_sp
+    - feature_ssr
+    - feature_str
+    - feature_t_850hpa
+    - feature_tcc
+    - feature_tcw
+    - feature_tp
+    - feature_u_850hpa
+    - feature_v_850hpa
+split:
+  # Split on issue time. Fifteen-day embargo prevents overlapping valid times
+  # across train/validation and validation/test at the 360-hour horizon.
+  train_end_exclusive: '2024-01-01T00:00:00Z'
+  validation_start_inclusive: '2024-01-16T00:00:00Z'
+  validation_end_exclusive: '2025-01-01T00:00:00Z'
+  test_start_inclusive: '2025-01-16T00:00:00Z'
+  test_end_exclusive: '2026-07-01T00:00:00Z'
+  purge_hours: 360
+  # Rain tuning starts from four chronological validation blocks. Candidate
+  # choice, probability calibration, the original threshold block and amount
+  # tuning are disjoint. V12 deliberately reuses all non-calibration validation
+  # months for the final event/lead no-regression guards to cover seasons; this
+  # makes the historical test a development benchmark and requires a future
+  # prospective cohort for an independent release claim.
+  rain_selection_end_exclusive: '2024-07-01T00:00:00Z'
+  rain_calibration_end_exclusive: '2024-10-01T00:00:00Z'
+  rain_threshold_end_exclusive: '2024-11-16T00:00:00Z'
+  # Continuous model selection and post-fit correction calibration use
+  # three disjoint chronological validation blocks.  A calibration is fitted
+  # on Sep--Oct and accepted only if it improves both RMSE and MAE on Nov--Dec.
+  continuous_selection_end_exclusive: '2024-09-01T00:00:00Z'
+  continuous_calibration_fit_end_exclusive: '2024-11-01T00:00:00Z'
+rain:
+  thresholds_mm_6h: [0.1, 1.0, 5.0, 10.0]
+  # Separate calibrated exceedance heads avoid forcing one deterministic rain
+  # amount to serve both drizzle occurrence and heavy-event detection. Their
+  # probabilities are projected to P(tp>=0.1) >= ... >= P(tp>=10).
+  occurrence_selection_weights:
+    brier_skill: 0.8
+    average_precision: 0.2
+  # Proper probabilistic skill is the primary family selector. CSI/ETS are
+  # downstream decision diagnostics after calibration/threshold freezing.
+  occurrence_strategy_selection_metric: brier_skill
+  # Candidate-family selection is deliberately tail-aware.  These weights are
+  # fixed before opening the protected test and do not alter the reported
+  # per-threshold scores.
+  occurrence_strategy_threshold_weights:
+    '0.1': 0.15
+    '1': 0.20
+    '5': 0.30
+    '10': 0.35
+  positive_class_weight_by_threshold:
+    '0.1': 1.0
+    '1': 1.0
+    '5': 2.0
+    '10': 4.0
+  validation_probability_thresholds: [0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95]
+  # V13 evaluates the learned head directly. Failure stays visible and blocks
+  # promotion; it is not hidden by selecting RAW as the event answer.
+  event_decision_routes: [calibrated_head]
+  # Predeclared occurrence objective. CSI and ETS reward discrimination while
+  # the log frequency-bias penalty prevents selecting an almost-always-wet
+  # threshold merely because POD is high.
+  threshold_selection_weights:
+    csi: 0.4
+    ets: 0.4
+    frequency_bias_penalty: 0.2
+  amount_calibration_blends: [0.0, 0.25, 0.5, 0.75, 1.0]
+  # Candidate weight 0 is RAW; 1 is the selected MOS amount route. V12 chooses
+  # one weight per lead only from multi-season validation and requires both
+  # RMSE and MAE to be no worse than RAW in that lead bin.
+  amount_lead_candidate_weights: [0.0, 0.25, 0.5, 0.75, 1.0]
+  prediction_routes:
+    - {name: hard_gate, mode: hard_gate, raw_blend: 0.0}
+    - {name: hurdle_mean, mode: probability_mean, raw_blend: 0.0}
+    - {name: hard_gate_raw25, mode: hard_gate, raw_blend: 0.25}
+    - {name: hurdle_mean_raw25, mode: probability_mean, raw_blend: 0.25}
+  # Fixed before the next holdout run. This is a meteorological validation
+  # objective, not an agronomic threshold or a post-test choice.
+  amount_selection_weights:
+    rmse_ratio: 0.25
+    mae_ratio: 0.25
+    csi_1mm: 0.15
+    csi_5mm: 0.2
+    csi_10mm: 0.15
+  tail_sample_weights:
+    - {minimum_mm_6h: 10.0, weight: 6.0}
+    - {minimum_mm_6h: 5.0, weight: 4.0}
+    - {minimum_mm_6h: 1.0, weight: 2.0}
+    - {minimum_mm_6h: 0.1, weight: 1.0}
+continuous_calibration:
+  # Evaluate every continuous target.  The validation-check gate below keeps
+  # identity for a target when linear calibration is not an improvement.
+  targets: [10u, 10v, 2d, 2t, ssr, str]
+  slope_min: 0.0
+  slope_max: 1.5
+models:
+  # Rain-only ablation: build the artifact with the exact V14 continuous
+  # champion choices but do not spend pilot compute re-selecting them.
+  frozen_continuous_selection:
+    10u: hgb_low_lr
+    10v: hgb_low_lr
+    2d: hgb_low_lr
+    2t: hgb_low_lr
+    ssr: hgb_low_lr
+    str: hgb_balanced
+  frozen_amount_selection: hgb_amount_quantile_70
+  # Pilot compares these bounded candidates. Full training consumes the
+  # pilot selection and fits only one candidate per target.
+  continuous_candidates:
+    hgb_low_lr:
+      learning_rate: 0.03
+      max_iter: 650
+      max_leaf_nodes: 31
+      min_samples_leaf: 250
+      l2_regularization: 20.0
+      early_stopping: false
+    hgb_balanced:
+      learning_rate: 0.05
+      max_iter: 450
+      max_leaf_nodes: 31
+      min_samples_leaf: 300
+      l2_regularization: 25.0
+      early_stopping: false
+    hgb_shallow_regularized:
+      learning_rate: 0.08
+      max_iter: 300
+      max_leaf_nodes: 15
+      min_samples_leaf: 400
+      l2_regularization: 30.0
+      early_stopping: false
+    lgbm_l2_regularized:
+      family: light_gradient_boosting
+      objective: regression_l2
+      learning_rate: 0.03
+      n_estimators: 800
+      num_leaves: 31
+      min_child_samples: 250
+      subsample: 0.8
+      subsample_freq: 1
+      colsample_bytree: 0.85
+      reg_alpha: 1.0
+      reg_lambda: 25.0
+      max_bin: 255
+    lgbm_huber_regularized:
+      family: light_gradient_boosting
+      objective: huber
+      learning_rate: 0.03
+      n_estimators: 800
+      num_leaves: 31
+      min_child_samples: 250
+      subsample: 0.8
+      subsample_freq: 1
+      colsample_bytree: 0.85
+      reg_alpha: 1.0
+      reg_lambda: 25.0
+      max_bin: 255
+  occurrence_candidates:
+    hgb_occurrence_balanced:
+      learning_rate: 0.05
+      max_iter: 450
+      max_leaf_nodes: 31
+      min_samples_leaf: 250
+      l2_regularization: 10.0
+      early_stopping: false
+      sample_weight_scheme: uniform
+    hgb_occurrence_conservative:
+      learning_rate: 0.08
+      max_iter: 300
+      max_leaf_nodes: 15
+      min_samples_leaf: 400
+      l2_regularization: 20.0
+      early_stopping: false
+      sample_weight_scheme: uniform
+    hgb_occurrence_dry_weighted:
+      learning_rate: 0.05
+      max_iter: 450
+      max_leaf_nodes: 31
+      min_samples_leaf: 300
+      l2_regularization: 20.0
+      early_stopping: false
+      sample_weight_scheme: dry_1_5
+    hgb_occurrence_threshold_weighted:
+      learning_rate: 0.05
+      max_iter: 450
+      max_leaf_nodes: 31
+      min_samples_leaf: 250
+      l2_regularization: 15.0
+      early_stopping: false
+      sample_weight_scheme: positive_threshold_weighted
+    hgb_occurrence_context_capacity:
+      learning_rate: 0.03
+      max_iter: 700
+      max_leaf_nodes: 63
+      min_samples_leaf: 120
+      l2_regularization: 25.0
+      early_stopping: false
+      sample_weight_scheme: uniform
+    hgb_occurrence_context_heavy_weighted:
+      learning_rate: 0.03
+      max_iter: 700
+      max_leaf_nodes: 63
+      min_samples_leaf: 120
+      l2_regularization: 30.0
+      early_stopping: false
+      sample_weight_scheme: positive_threshold_weighted
+    hgb_occurrence_focal_gamma1_5:
+      learning_rate: 0.03
+      max_iter: 650
+      max_leaf_nodes: 31
+      min_samples_leaf: 160
+      l2_regularization: 25.0
+      early_stopping: false
+      sample_weight_scheme: focal_two_pass
+      focal_gamma: 1.5
+      focal_positive_alpha: 0.75
+      focal_min_weight: 0.02
+      focal_base_scheme: positive_threshold_weighted
+    hgb_occurrence_focal_gamma2:
+      learning_rate: 0.03
+      max_iter: 700
+      max_leaf_nodes: 63
+      min_samples_leaf: 120
+      l2_regularization: 30.0
+      early_stopping: false
+      sample_weight_scheme: focal_two_pass
+      focal_gamma: 2.0
+      focal_positive_alpha: 0.75
+      focal_min_weight: 0.02
+      focal_base_scheme: positive_threshold_weighted
+    lgbm_occurrence_regularized:
+      family: light_gradient_boosting
+      objective: binary
+      learning_rate: 0.03
+      n_estimators: 700
+      num_leaves: 31
+      min_child_samples: 180
+      subsample: 0.8
+      subsample_freq: 1
+      colsample_bytree: 0.85
+      reg_alpha: 1.0
+      reg_lambda: 25.0
+      max_bin: 255
+      sample_weight_scheme: positive_threshold_weighted
+    lgbm_occurrence_focal_gamma2:
+      family: light_gradient_boosting
+      objective: binary
+      learning_rate: 0.03
+      n_estimators: 700
+      num_leaves: 31
+      min_child_samples: 180
+      subsample: 0.8
+      subsample_freq: 1
+      colsample_bytree: 0.85
+      reg_alpha: 1.0
+      reg_lambda: 25.0
+      max_bin: 255
+      sample_weight_scheme: focal_two_pass
+      focal_gamma: 2.0
+      focal_positive_alpha: 0.75
+      focal_min_weight: 0.02
+      focal_base_scheme: positive_threshold_weighted
+  shared_occurrence_candidates: {}
+  ordered_category_occurrence_candidates:
+    ordered_hgb_uniform:
+      family: ordered_category_hist_gradient_boosting
+      learning_rate: 0.03
+      max_iter: 700
+      max_leaf_nodes: 63
+      min_samples_leaf: 120
+      l2_regularization: 30.0
+      early_stopping: false
+      sample_weight_scheme: uniform
+    ordered_lgbm_uniform:
+      family: ordered_category_light_gradient_boosting
+      learning_rate: 0.03
+      n_estimators: 800
+      num_leaves: 31
+      min_child_samples: 180
+      subsample: 0.8
+      subsample_freq: 1
+      colsample_bytree: 0.85
+      reg_alpha: 1.0
+      reg_lambda: 25.0
+      max_bin: 255
+      sample_weight_scheme: uniform
+    ordered_lgbm_effective_number:
+      family: ordered_category_light_gradient_boosting
+      learning_rate: 0.03
+      n_estimators: 800
+      num_leaves: 31
+      min_child_samples: 180
+      subsample: 0.8
+      subsample_freq: 1
+      colsample_bytree: 0.85
+      reg_alpha: 1.0
+      reg_lambda: 25.0
+      max_bin: 255
+      sample_weight_scheme: effective_number
+      effective_number_beta: 0.9999
+  conditional_occurrence_candidates:
+    conditional_hgb_regularized:
+      family: conditional_exceedance_hgb
+      learning_rate: 0.05
+      max_iter: 500
+      max_leaf_nodes: 31
+      min_samples_leaf: 160
+      l2_regularization: 20.0
+      early_stopping: false
+      sample_weight_scheme: uniform
+    conditional_hgb_context_capacity:
+      family: conditional_exceedance_hgb
+      learning_rate: 0.03
+      max_iter: 700
+      max_leaf_nodes: 63
+      min_samples_leaf: 100
+      l2_regularization: 30.0
+      early_stopping: false
+      sample_weight_scheme: uniform
+    conditional_hgb_tail_weighted:
+      family: conditional_exceedance_hgb
+      learning_rate: 0.03
+      max_iter: 650
+      max_leaf_nodes: 31
+      min_samples_leaf: 120
+      l2_regularization: 30.0
+      early_stopping: false
+      sample_weight_scheme: positive_threshold_weighted
+  amount_candidates:
+    hgb_amount_balanced:
+      family: hist_gradient_boosting
+      learning_rate: 0.05
+      max_iter: 450
+      max_leaf_nodes: 31
+      min_samples_leaf: 200
+      l2_regularization: 10.0
+      early_stopping: false
+      sample_weight_scheme: uniform
+      target_transform: log1p
+    hgb_amount_conservative:
+      family: hist_gradient_boosting
+      learning_rate: 0.08
+      max_iter: 300
+      max_leaf_nodes: 15
+      min_samples_leaf: 300
+      l2_regularization: 20.0
+      early_stopping: false
+      sample_weight_scheme: uniform
+      target_transform: log1p
+    hgb_amount_tail_weighted:
+      family: hist_gradient_boosting
+      learning_rate: 0.03
+      max_iter: 650
+      max_leaf_nodes: 31
+      min_samples_leaf: 180
+      l2_regularization: 15.0
+      early_stopping: false
+      sample_weight_scheme: fixed_threshold_tail
+      target_transform: log1p
+    hgb_amount_quantile_70:
+      family: hist_gradient_boosting
+      loss: quantile
+      quantile: 0.7
+      learning_rate: 0.04
+      max_iter: 550
+      max_leaf_nodes: 31
+      min_samples_leaf: 220
+      l2_regularization: 20.0
+      early_stopping: false
+      sample_weight_scheme: uniform
+      target_transform: log1p
+    hgb_amount_poisson:
+      family: hist_gradient_boosting
+      loss: poisson
+      learning_rate: 0.04
+      max_iter: 550
+      max_leaf_nodes: 31
+      min_samples_leaf: 220
+      l2_regularization: 20.0
+      early_stopping: false
+      sample_weight_scheme: uniform
+      target_transform: identity
+    hgb_amount_poisson_tail_weighted:
+      family: hist_gradient_boosting
+      loss: poisson
+      learning_rate: 0.03
+      max_iter: 650
+      max_leaf_nodes: 31
+      min_samples_leaf: 180
+      l2_regularization: 20.0
+      early_stopping: false
+      sample_weight_scheme: fixed_threshold_tail
+      target_transform: identity
+    lgbm_amount_gamma_tail_weighted:
+      family: light_gradient_boosting
+      objective: gamma
+      learning_rate: 0.03
+      n_estimators: 800
+      num_leaves: 31
+      min_child_samples: 180
+      subsample: 0.8
+      subsample_freq: 1
+      colsample_bytree: 0.85
+      reg_alpha: 1.0
+      reg_lambda: 25.0
+      max_bin: 255
+      sample_weight_scheme: fixed_threshold_tail
+      target_transform: identity
+    lgbm_amount_tweedie_tail_weighted:
+      family: light_gradient_boosting
+      objective: tweedie
+      tweedie_variance_power: 1.5
+      learning_rate: 0.03
+      n_estimators: 800
+      num_leaves: 31
+      min_child_samples: 180
+      subsample: 0.8
+      subsample_freq: 1
+      colsample_bytree: 0.85
+      reg_alpha: 1.0
+      reg_lambda: 25.0
+      max_bin: 255
+      sample_weight_scheme: fixed_threshold_tail
+      target_transform: identity
+training_profiles:
+  smoke:
+    max_rows_per_target_split: 10000
+  pilot:
+    max_rows_per_target_split: 250000
+  full:
+    max_rows_per_target_split: 0

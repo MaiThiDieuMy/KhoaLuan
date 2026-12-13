@@ -1,0 +1,7 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "default",
+  "tsx": true,
+  "tailwind": { "config": "tailwind.config.ts", "css": "src/styles.css", "baseColor": "slate", "cssVariables": false },
+  "aliases": { "components": "@/components", "utils": "@/lib/utils" }
+}

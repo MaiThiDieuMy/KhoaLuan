@@ -11,6 +11,8 @@ venv/
 env/
 
 .pytest_cache/
+# Generated development evidence and AI review packets stay local.
+reports/development/
 .mypy_cache/
 .ruff_cache/
 .coverage
@@ -53,10 +55,15 @@ Thumbs.db
 # They are NOT stored in Git.
 # ============================================================
 
+# Append-only ERA5 learning archive: raw messages, job receipts and tensors.
+data/weather/learning/
+
 *.grib
 *.grib2
 *.grb
 *.grb2
+*.grib.part
+*.grib2.part
 
 *.nc
 *.nc4
@@ -85,7 +92,17 @@ data/weather/cache/
 data/weather/tmp/
 data/weather/registry/
 data/weather/reports/
+data/weather/candidate_artifacts/
+data/weather/open_data_validation/
 data/audit/tigge_inventory.csv
+data/audit/era5_inventory.csv
+data/audit/tigge_era5_alignment_report.csv
+data/canonical/probe/
+data/canonical/historical/
+data/audit/historical/
+data/audit/historical_manifest.json
+data/audit/historical_manifest.json.lock
+data/training/
 
 
 # ============================================================
@@ -96,6 +113,10 @@ data/audit/tigge_inventory.csv
 # ============================================================
 
 data/agri_rag/
+
+# Local agricultural expansion snapshots, quotations and temporary research exports.
+reports/agricultural_corpus_expansion/
+reports/agricultural_canonical/
 
 
 # ============================================================
@@ -109,9 +130,106 @@ faiss_index/
 models/
 checkpoints/
 
+# Runtime application data and model experiment outputs are local artifacts.
+.runtime/
+reports/weather_ai/initial_state_delivery/
+reports/weather_ai/source_comparison/
+frontend/node_modules/
+frontend/dist/
+frontend/.npm-cache/
+frontend/.taste-skill/
+artifacts/weather/*.joblib
+artifacts/weather/research/
+artifacts/weather/metrics/
+artifacts/weather/__pycache__/
+
 
 # ============================================================
 # NOTEBOOK OUTPUTS
 # ============================================================
 
 .ipynb_checkpoints/
+
+# Reproducible Weather baseline outputs; retain only the handoff guide.
+reports/weather_baseline_benchmark/*
+!reports/weather_baseline_benchmark/README.md
+# Versioned generated ERA5 research tensors and lineage (rebuild from raw).
+data/weather/research/era5_state/
+
+# Large Phase 2 research artifacts stay local; reports/metrics/code remain reviewable.
+reports/weather_ai/phase2/*/predictions/
+reports/weather_ai/phase2/*/artifacts/
+reports/weather_ai/phase2/*/trials/*/model.txt
+reports/weather_ai/phase2/*/trials/*/validation_predictions.npy
+reports/weather_ai/phase2/*/trials/*/*.npy
+reports/weather_ai/phase2/*/models/
+reports/weather_ai/phase2/*/source_snapshot/**/__pycache__/
+
+# Phase 2B numerical arrays and research weights remain local, never production.
+reports/weather_ai/phase2b/*/predictions/
+reports/weather_ai/phase2b/*/frozen_baseline/
+reports/weather_ai/phase2b/*/models/
+reports/weather_ai/phase2b/*/trials/*/model.txt
+reports/weather_ai/phase2b/*/trials/*/*.npy
+reports/weather_ai/phase2b/*/sources/**/__pycache__/
+
+# Phase 2C frozen arrays, probabilities, decisions and weights stay local.
+reports/weather_ai/phase2c/*/probabilities/
+reports/weather_ai/phase2c/*/decisions/
+reports/weather_ai/phase2c/*/frozen_baseline/
+reports/weather_ai/phase2c/*/frozen_amount/
+reports/weather_ai/phase2c/*/models/
+reports/weather_ai/phase2c/*/sources/**/__pycache__/
+
+# Phase 3 generated raw predictions, optimizer checkpoints and research tensors.
+reports/weather_ai/phase3/*/predictions/
+reports/weather_ai/phase3/*/models/
+reports/weather_ai/phase3/*/trials/
+reports/weather_ai/phase3/*/phase3_frozen/
+reports/weather_ai/phase3/*/data/weather/research/era5_state/
+reports/weather_ai/phase3/*/sources/**/__pycache__/
+
+# Local benchmark outputs contain real forecast snapshots and generated answers.
+reports/answer_quality/
+
+# Generated review workbooks, previews and Artifact Tool inspection sidecars.
+outputs/research_completion_*/
+
+# Frozen retrieval transport includes generated vectors and source excerpts.
+outputs/retrieval_experiment_*/
+
+# Frozen answer packets, actual forecast snapshots, generated answers and workbooks.
+outputs/answer_confirmation_*/
+outputs/view_retrieval_*/
+
+# Local Weather transport copies include generated tensors, weights and predictions.
+outputs/rain_sensitivity_*/
+outputs/rain_sensitivity_*.zip
+
+# GitHub source distribution: keep local generated evidence and transfer copies out.
+/reports/
+/outputs/
+/archive/
+/agro_rag_complete_research/
+/agronomy_eval_package/
+/thesis_evidence_bundle/
+/design-references/
+/.taste-skill/
+/.tmp/
+/tmp/
+/*.zip
+/THESIS_EVIDENCE_SUMMARY.md
+/docs/agro_rag/local_audit_*/
+/data/audit/
+/data/weather/research/
+frontend/dist-surface/
+*.tsbuildinfo
+# Generated arrays, learned weights and serialized models are rebuilt locally.
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.joblib
+*.pkl

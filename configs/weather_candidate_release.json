@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "candidate_release_id": "weather-mos-v14-c9269f2b7d46",
+  "candidate_version": "v14",
+  "artifact_path": "data/weather/candidate_artifacts/runtime_releases/weather-mos-v14-c9269f2b7d46",
+  "release_manifest": "data/weather/candidate_artifacts/runtime_releases/weather-mos-v14-c9269f2b7d46/release_manifest.json",
+  "status": "LIMITED_OPERATIONAL_ACTIVE_FULL_RAIN_DECISION_BLOCKED",
+  "activation_allowed": true,
+  "active_release": "weather-mos-v14-c9269f2b7d46",
+  "previous_release": "weather-mos-v12-72cfbbc2488f",
+  "activation_scope": {
+    "continuous_correction_targets": ["10u", "10v", "2d", "2t", "ssr", "str", "tp"],
+    "rain_event_decision_route": "calibrated_head",
+    "automatic_irrigation_deferral": false,
+    "rain_probabilities_are_advisory_only": true
+  },
+  "runtime_activation_evidence": {
+    "activated_on": "2026-11-11",
+    "container_smoke_rows": 2000,
+    "container_smoke_targets": 7,
+    "read_only_shadow_rows": 37800,
+    "matched_era5_target_pairs": 17010,
+    "container_runtime_status": "PASS_VERIFIED_2000_ROWS_7_TARGETS",
+    "persisted_forecast_status": "NO_V14_FORECAST_WRITTEN_DURING_RELEASE_PREPARATION",
+    "api_status": "healthy",
+    "api_model_version": "weather-mos-v14-c9269f2b7d46",
+    "regression_tests": "219 passed, 1 skipped"
+  },
+  "verified_contract": {
+    "targets": ["10u", "10v", "2d", "2t", "ssr", "str", "tp"],
+    "lead_time_hours": [6, 360],
+    "sklearn_version": "1.6.1",
+    "event_decision_route": "calibrated_head",
+    "runtime_smoke_rows": 2000,
+    "pipeline_contract_status": "PASS",
+    "adapter_metric_parity_status": "PASS_NUMERICAL_TOLERANCE",
+    "rain_context_feature_count": 59,
+    "complete_grid_cells_required": 18
+  },
+  "open_data_era5_evidence": {
+    "issue_runs": 5,
+    "matched_pairs_per_target": 2430,
+    "matched_target_pairs": 17010,
+    "matched_lead_hours": [6, 186],
+    "unverified_lead_hours": [192, 360],
+    "seasonal_scope": "late_October_2026_only",
+    "report": "docs/weather/mos_validation/OPEN_DATA_MOS_VS_ERA5.md",
+    "metrics": "data/weather/candidate_artifacts/full_20261111_v14/open_data_shadow_vs_v12/era5_evaluation",
+    "v14_tp_rmse": 1.312885235592711,
+    "v12_tp_rmse": 1.32792940798438,
+    "raw_tp_rmse": 1.8447366568646983,
+    "v14_tp_skill_vs_raw": 0.2883075041051758,
+    "v14_tp_skill_vs_v12": 0.0113290452799762,
+    "event_csi": {
+      "0.1_mm": 0.7798,
+      "1_mm": 0.4707,
+      "5_mm": 0.0,
+      "10_mm": null
+    }
+  },
+  "remaining_evidence_limitations": [
+    "Full rain-event acceptance remains blocked: V14 missed all 55 matched ERA5 events at or above 5 mm/6h.",
+    "Open Data evidence contains only five correlated late-October issue runs.",
+    "Lead times 192-360 hours have no matched ERA5 reference in the current cohort.",
+    "Heavy-rain discrimination is not validated: only 55 ERA5 events at 5 mm/6h and zero at 10 mm/6h."
+  ],
+  "requirements_for_full_unrestricted_release": [
+    "Prospective Open Data-ERA5/ERA5T verification across additional months and seasons.",
+    "Reference coverage for lead times 192-360 hours.",
+    "A predeclared rain-event policy that passes the chosen no-regression gates without post-hoc threshold selection."
+  ]
+}

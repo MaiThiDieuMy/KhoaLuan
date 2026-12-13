@@ -1,0 +1,595 @@
+record_type,grouping,group_value,method,threshold_kg_m2_per_6h,n,hits,misses,false_alarms,correct_negatives,pod,far,csi,ets,statistic,value,status,reason
+event_metric,overall,ALL,raw_open_data,0.1,2430,1344.0,267.0,216.0,603.0,0.8342644320297952,0.13846153846153847,0.735632183908046,0.39074982480728804,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,overall,ALL,mos,0.1,2430,1611.0,0.0,817.0,2.0,1.0,0.3364909390444811,0.663509060955519,0.0016202907471441635,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,overall,ALL,mos_constrained,0.1,2430,1611.0,0.0,817.0,2.0,1.0,0.3364909390444811,0.663509060955519,0.0016202907471441635,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,6,raw_open_data,0.1,90,0.0,1.0,15.0,74.0,0.0,1.0,0.0,-0.010526315789473684,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,6,mos,0.1,90,1.0,0.0,89.0,0.0,1.0,0.9888888888888889,0.011111111111111112,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,6,mos_constrained,0.1,90,1.0,0.0,89.0,0.0,1.0,0.9888888888888889,0.011111111111111112,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,12,raw_open_data,0.1,90,0.0,0.0,19.0,71.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,12,mos,0.1,90,0.0,0.0,90.0,0.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,12,mos_constrained,0.1,90,0.0,0.0,90.0,0.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,18,raw_open_data,0.1,90,0.0,0.0,21.0,69.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,18,mos,0.1,90,0.0,0.0,88.0,2.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,18,mos_constrained,0.1,90,0.0,0.0,88.0,2.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,24,raw_open_data,0.1,90,2.0,0.0,21.0,67.0,1.0,0.9130434782608695,0.08695652173913043,0.06620553359683795,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,24,mos,0.1,90,2.0,0.0,88.0,0.0,1.0,0.9777777777777777,0.022222222222222223,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,24,mos_constrained,0.1,90,2.0,0.0,88.0,0.0,1.0,0.9777777777777777,0.022222222222222223,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,30,raw_open_data,0.1,90,18.0,0.0,22.0,50.0,1.0,0.55,0.45,0.3125,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,30,mos,0.1,90,18.0,0.0,72.0,0.0,1.0,0.8,0.2,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,30,mos_constrained,0.1,90,18.0,0.0,72.0,0.0,1.0,0.8,0.2,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,36,raw_open_data,0.1,90,16.0,4.0,22.0,48.0,0.8,0.5789473684210527,0.38095238095238093,0.22516556291390727,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,36,mos,0.1,90,20.0,0.0,70.0,0.0,1.0,0.7777777777777778,0.2222222222222222,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,36,mos_constrained,0.1,90,20.0,0.0,70.0,0.0,1.0,0.7777777777777778,0.2222222222222222,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,42,raw_open_data,0.1,90,30.0,3.0,18.0,39.0,0.9090909090909091,0.375,0.5882352941176471,0.3712574850299401,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,42,mos,0.1,90,33.0,0.0,57.0,0.0,1.0,0.6333333333333333,0.36666666666666664,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,42,mos_constrained,0.1,90,33.0,0.0,57.0,0.0,1.0,0.6333333333333333,0.36666666666666664,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,48,raw_open_data,0.1,90,26.0,9.0,10.0,45.0,0.7428571428571429,0.2777777777777778,0.5777777777777777,0.3870967741935484,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,48,mos,0.1,90,35.0,0.0,55.0,0.0,1.0,0.6111111111111112,0.3888888888888889,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,48,mos_constrained,0.1,90,35.0,0.0,55.0,0.0,1.0,0.6111111111111112,0.3888888888888889,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,54,raw_open_data,0.1,90,46.0,5.0,9.0,30.0,0.9019607843137255,0.16363636363636364,0.7666666666666667,0.5144508670520231,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,54,mos,0.1,90,51.0,0.0,39.0,0.0,1.0,0.43333333333333335,0.5666666666666667,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,54,mos_constrained,0.1,90,51.0,0.0,39.0,0.0,1.0,0.43333333333333335,0.5666666666666667,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,60,raw_open_data,0.1,90,47.0,6.0,9.0,28.0,0.8867924528301887,0.16071428571428573,0.7580645161290323,0.48315467075038293,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,60,mos,0.1,90,53.0,0.0,37.0,0.0,1.0,0.4111111111111111,0.5888888888888889,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,60,mos_constrained,0.1,90,53.0,0.0,37.0,0.0,1.0,0.4111111111111111,0.5888888888888889,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,66,raw_open_data,0.1,90,58.0,8.0,9.0,15.0,0.8787878787878788,0.13432835820895522,0.7733333333333333,0.3427835051546392,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,66,mos,0.1,90,66.0,0.0,24.0,0.0,1.0,0.26666666666666666,0.7333333333333333,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,66,mos_constrained,0.1,90,66.0,0.0,24.0,0.0,1.0,0.26666666666666666,0.7333333333333333,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,72,raw_open_data,0.1,90,48.0,18.0,4.0,20.0,0.7272727272727273,0.07692307692307693,0.6857142857142857,0.3096234309623431,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,72,mos,0.1,90,66.0,0.0,24.0,0.0,1.0,0.26666666666666666,0.7333333333333333,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,72,mos_constrained,0.1,90,66.0,0.0,24.0,0.0,1.0,0.26666666666666666,0.7333333333333333,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,78,raw_open_data,0.1,90,72.0,12.0,2.0,4.0,0.8571428571428571,0.02702702702702703,0.8372093023255814,0.1732283464566931,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,78,mos,0.1,90,84.0,0.0,6.0,0.0,1.0,0.06666666666666667,0.9333333333333333,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,78,mos_constrained,0.1,90,84.0,0.0,6.0,0.0,1.0,0.06666666666666667,0.9333333333333333,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,84,raw_open_data,0.1,90,58.0,24.0,2.0,6.0,0.7073170731707317,0.03333333333333333,0.6904761904761905,0.1136363636363637,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,84,mos,0.1,90,82.0,0.0,8.0,0.0,1.0,0.08888888888888889,0.9111111111111111,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,84,mos_constrained,0.1,90,82.0,0.0,8.0,0.0,1.0,0.08888888888888889,0.9111111111111111,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,90,raw_open_data,0.1,90,57.0,26.0,3.0,4.0,0.6867469879518072,0.05,0.6627906976744186,0.05434782608695645,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,90,mos,0.1,90,83.0,0.0,7.0,0.0,1.0,0.07777777777777778,0.9222222222222223,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,90,mos_constrained,0.1,90,83.0,0.0,7.0,0.0,1.0,0.07777777777777778,0.9222222222222223,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,96,raw_open_data,0.1,90,50.0,29.0,5.0,6.0,0.6329113924050633,0.09090909090909091,0.5952380952380952,0.04821150855365472,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,96,mos,0.1,90,79.0,0.0,11.0,0.0,1.0,0.12222222222222222,0.8777777777777778,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,96,mos_constrained,0.1,90,79.0,0.0,11.0,0.0,1.0,0.12222222222222222,0.8777777777777778,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,102,raw_open_data,0.1,90,68.0,18.0,2.0,2.0,0.7906976744186046,0.02857142857142857,0.7727272727272727,0.052631578947368564,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,102,mos,0.1,90,86.0,0.0,4.0,0.0,1.0,0.044444444444444446,0.9555555555555556,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,102,mos_constrained,0.1,90,86.0,0.0,4.0,0.0,1.0,0.044444444444444446,0.9555555555555556,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,108,raw_open_data,0.1,90,60.0,22.0,3.0,5.0,0.7317073170731707,0.047619047619047616,0.7058823529411765,0.09420289855072468,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,108,mos,0.1,90,82.0,0.0,8.0,0.0,1.0,0.08888888888888889,0.9111111111111111,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,108,mos_constrained,0.1,90,82.0,0.0,8.0,0.0,1.0,0.08888888888888889,0.9111111111111111,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,114,raw_open_data,0.1,90,76.0,10.0,1.0,3.0,0.8837209302325582,0.012987012987012988,0.8735632183908046,0.1804635761589401,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,114,mos,0.1,90,86.0,0.0,4.0,0.0,1.0,0.044444444444444446,0.9555555555555556,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,114,mos_constrained,0.1,90,86.0,0.0,4.0,0.0,1.0,0.044444444444444446,0.9555555555555556,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,120,raw_open_data,0.1,90,69.0,11.0,6.0,4.0,0.8625,0.08,0.8023255813953488,0.12068965517241358,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,120,mos,0.1,90,80.0,0.0,10.0,0.0,1.0,0.1111111111111111,0.8888888888888888,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,120,mos_constrained,0.1,90,80.0,0.0,10.0,0.0,1.0,0.1111111111111111,0.8888888888888888,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,126,raw_open_data,0.1,90,86.0,3.0,0.0,1.0,0.9662921348314607,0.0,0.9662921348314607,0.24157303370786384,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,126,mos,0.1,90,89.0,0.0,1.0,0.0,1.0,0.011111111111111112,0.9888888888888889,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,126,mos_constrained,0.1,90,89.0,0.0,1.0,0.0,1.0,0.011111111111111112,0.9888888888888889,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,132,raw_open_data,0.1,90,67.0,18.0,1.0,4.0,0.788235294117647,0.014705882352941176,0.7790697674418605,0.12755102040816302,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,132,mos,0.1,90,85.0,0.0,5.0,0.0,1.0,0.05555555555555555,0.9444444444444444,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,132,mos_constrained,0.1,90,85.0,0.0,5.0,0.0,1.0,0.05555555555555555,0.9444444444444444,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,138,raw_open_data,0.1,90,74.0,13.0,1.0,2.0,0.8505747126436781,0.013333333333333334,0.8409090909090909,0.0967741935483871,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,138,mos,0.1,90,87.0,0.0,3.0,0.0,1.0,0.03333333333333333,0.9666666666666667,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,138,mos_constrained,0.1,90,87.0,0.0,3.0,0.0,1.0,0.03333333333333333,0.9666666666666667,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,144,raw_open_data,0.1,72,60.0,7.0,3.0,2.0,0.8955223880597015,0.047619047619047616,0.8571428571428571,0.12087912087912088,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,144,mos,0.1,72,67.0,0.0,5.0,0.0,1.0,0.06944444444444445,0.9305555555555556,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,144,mos_constrained,0.1,72,67.0,0.0,5.0,0.0,1.0,0.06944444444444445,0.9305555555555556,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,150,raw_open_data,0.1,72,68.0,2.0,2.0,0.0,0.9714285714285714,0.02857142857142857,0.9444444444444444,-0.014084507042253927,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,150,mos,0.1,72,70.0,0.0,2.0,0.0,1.0,0.027777777777777776,0.9722222222222222,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,150,mos_constrained,0.1,72,70.0,0.0,2.0,0.0,1.0,0.027777777777777776,0.9722222222222222,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,156,raw_open_data,0.1,54,44.0,8.0,2.0,0.0,0.8461538461538461,0.043478260869565216,0.8148148148148148,-0.03053435114503831,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,156,mos,0.1,54,52.0,0.0,2.0,0.0,1.0,0.037037037037037035,0.9629629629629629,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,156,mos_constrained,0.1,54,52.0,0.0,2.0,0.0,1.0,0.037037037037037035,0.9629629629629629,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,162,raw_open_data,0.1,54,51.0,1.0,2.0,0.0,0.9807692307692307,0.03773584905660377,0.9444444444444444,-0.01250000000000036,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,162,mos,0.1,54,52.0,0.0,2.0,0.0,1.0,0.037037037037037035,0.9629629629629629,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,162,mos_constrained,0.1,54,52.0,0.0,2.0,0.0,1.0,0.037037037037037035,0.9629629629629629,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,168,raw_open_data,0.1,36,26.0,8.0,0.0,2.0,0.7647058823529411,0.0,0.7647058823529411,0.15294117647058808,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,168,mos,0.1,36,34.0,0.0,2.0,0.0,1.0,0.05555555555555555,0.9444444444444444,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,168,mos_constrained,0.1,36,34.0,0.0,2.0,0.0,1.0,0.05555555555555555,0.9444444444444444,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,174,raw_open_data,0.1,36,33.0,1.0,1.0,1.0,0.9705882352941176,0.029411764705882353,0.9428571428571428,0.30769230769230693,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,174,mos,0.1,36,34.0,0.0,2.0,0.0,1.0,0.05555555555555555,0.9444444444444444,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,174,mos_constrained,0.1,36,34.0,0.0,2.0,0.0,1.0,0.05555555555555555,0.9444444444444444,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,180,raw_open_data,0.1,18,18.0,0.0,0.0,0.0,1.0,0.0,1.0,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,180,mos,0.1,18,18.0,0.0,0.0,0.0,1.0,0.0,1.0,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,180,mos_constrained,0.1,18,18.0,0.0,0.0,0.0,1.0,0.0,1.0,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,186,raw_open_data,0.1,18,16.0,0.0,1.0,1.0,1.0,0.058823529411764705,0.9411764705882353,0.47058823529411775,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,186,mos,0.1,18,16.0,0.0,2.0,0.0,1.0,0.1111111111111111,0.8888888888888888,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,186,mos_constrained,0.1,18,16.0,0.0,2.0,0.0,1.0,0.1111111111111111,0.8888888888888888,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,overall,ALL,raw_open_data,1.0,2430,493.0,382.0,235.0,1320.0,0.5634285714285714,0.3228021978021978,0.44414414414414416,0.2722855894772606,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,overall,ALL,mos,1.0,2430,776.0,99.0,565.0,990.0,0.8868571428571429,0.42132736763609246,0.5388888888888889,0.3062590693624843,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,overall,ALL,mos_constrained,1.0,2430,776.0,99.0,565.0,990.0,0.8868571428571429,0.42132736763609246,0.5388888888888889,0.3062590693624843,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,6,raw_open_data,1.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,6,mos,1.0,90,0.0,0.0,2.0,88.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,6,mos_constrained,1.0,90,0.0,0.0,2.0,88.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,12,raw_open_data,1.0,90,0.0,0.0,1.0,89.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,12,mos,1.0,90,0.0,0.0,9.0,81.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,12,mos_constrained,1.0,90,0.0,0.0,9.0,81.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,18,raw_open_data,1.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,18,mos,1.0,90,0.0,0.0,1.0,89.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,18,mos_constrained,1.0,90,0.0,0.0,1.0,89.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,24,raw_open_data,1.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,24,mos,1.0,90,0.0,0.0,6.0,84.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,24,mos_constrained,1.0,90,0.0,0.0,6.0,84.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,30,raw_open_data,1.0,90,0.0,4.0,0.0,86.0,0.0,,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,30,mos,1.0,90,3.0,1.0,10.0,76.0,0.75,0.7692307692307693,0.21428571428571427,0.1804635761589404,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,30,mos_constrained,1.0,90,3.0,1.0,10.0,76.0,0.75,0.7692307692307693,0.21428571428571427,0.1804635761589404,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,36,raw_open_data,1.0,90,1.0,8.0,0.0,81.0,0.1111111111111111,0.0,0.1111111111111111,0.10112359550561797,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,36,mos,1.0,90,6.0,3.0,12.0,69.0,0.6666666666666666,0.6666666666666666,0.2857142857142857,0.21875000000000003,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,36,mos_constrained,1.0,90,6.0,3.0,12.0,69.0,0.6666666666666666,0.6666666666666666,0.2857142857142857,0.21875000000000003,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,42,raw_open_data,1.0,90,5.0,6.0,4.0,75.0,0.45454545454545453,0.4444444444444444,0.3333333333333333,0.2805755395683453,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,42,mos,1.0,90,7.0,4.0,15.0,64.0,0.6363636363636364,0.6818181818181818,0.2692307692307692,0.18493803622497618,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,42,mos_constrained,1.0,90,7.0,4.0,15.0,64.0,0.6363636363636364,0.6818181818181818,0.2692307692307692,0.18493803622497618,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,48,raw_open_data,1.0,90,6.0,9.0,3.0,72.0,0.4,0.3333333333333333,0.3333333333333333,0.2727272727272727,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,48,mos,1.0,90,12.0,3.0,17.0,58.0,0.8,0.5862068965517241,0.375,0.26380368098159507,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,48,mos_constrained,1.0,90,12.0,3.0,17.0,58.0,0.8,0.5862068965517241,0.375,0.26380368098159507,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,54,raw_open_data,1.0,90,9.0,8.0,10.0,63.0,0.5294117647058824,0.5263157894736842,0.3333333333333333,0.2311343141907926,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,54,mos,1.0,90,15.0,2.0,24.0,49.0,0.8823529411764706,0.6153846153846154,0.36585365853658536,0.2269573835480674,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,54,mos_constrained,1.0,90,15.0,2.0,24.0,49.0,0.8823529411764706,0.6153846153846154,0.36585365853658536,0.2269573835480674,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,60,raw_open_data,1.0,90,8.0,7.0,10.0,65.0,0.5333333333333333,0.5555555555555556,0.32,0.22727272727272727,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,60,mos,1.0,90,12.0,3.0,33.0,42.0,0.8,0.7333333333333333,0.25,0.1111111111111111,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,60,mos_constrained,1.0,90,12.0,3.0,33.0,42.0,0.8,0.7333333333333333,0.25,0.1111111111111111,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,66,raw_open_data,1.0,90,17.0,5.0,20.0,48.0,0.7727272727272727,0.5405405405405406,0.40476190476190477,0.2414025623735671,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,66,mos,1.0,90,19.0,3.0,30.0,38.0,0.8636363636363636,0.6122448979591837,0.36538461538461536,0.17545807884508605,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,66,mos_constrained,1.0,90,19.0,3.0,30.0,38.0,0.8636363636363636,0.6122448979591837,0.36538461538461536,0.17545807884508605,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,72,raw_open_data,1.0,90,4.0,15.0,10.0,61.0,0.21052631578947367,0.7142857142857143,0.13793103448275862,0.040102389078498286,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,72,mos,1.0,90,14.0,5.0,33.0,38.0,0.7368421052631579,0.7021276595744681,0.2692307692307692,0.09691048323210985,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,72,mos_constrained,1.0,90,14.0,5.0,33.0,38.0,0.7368421052631579,0.7021276595744681,0.2692307692307692,0.09691048323210985,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,78,raw_open_data,1.0,90,18.0,20.0,12.0,40.0,0.47368421052631576,0.4,0.36,0.14285714285714288,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,78,mos,1.0,90,36.0,2.0,34.0,18.0,0.9473684210526315,0.4857142857142857,0.5,0.15183246073298426,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,78,mos_constrained,1.0,90,36.0,2.0,34.0,18.0,0.9473684210526315,0.4857142857142857,0.5,0.15183246073298426,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,84,raw_open_data,1.0,90,8.0,29.0,7.0,46.0,0.21621621621621623,0.4666666666666667,0.18181818181818182,0.04845814977973567,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,84,mos,1.0,90,25.0,12.0,33.0,20.0,0.6756756756756757,0.5689655172413793,0.35714285714285715,0.025036109773712074,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,84,mos_constrained,1.0,90,25.0,12.0,33.0,20.0,0.6756756756756757,0.5689655172413793,0.35714285714285715,0.025036109773712074,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,90,raw_open_data,1.0,90,17.0,28.0,14.0,31.0,0.37777777777777777,0.45161290322580644,0.288135593220339,0.034482758620689655,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,90,mos,1.0,90,36.0,9.0,25.0,20.0,0.8,0.4098360655737705,0.5142857142857142,0.13924050632911392,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,90,mos_constrained,1.0,90,36.0,9.0,25.0,20.0,0.8,0.4098360655737705,0.5142857142857142,0.13924050632911392,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,96,raw_open_data,1.0,90,9.0,23.0,12.0,46.0,0.28125,0.5714285714285714,0.20454545454545456,0.041970802919708027,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,96,mos,1.0,90,25.0,7.0,24.0,34.0,0.78125,0.4897959183673469,0.44642857142857145,0.19642857142857145,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,96,mos_constrained,1.0,90,25.0,7.0,24.0,34.0,0.78125,0.4897959183673469,0.44642857142857145,0.19642857142857145,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,102,raw_open_data,1.0,90,18.0,28.0,27.0,17.0,0.391304347826087,0.6,0.2465753424657534,-0.1,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,102,mos,1.0,90,31.0,15.0,36.0,8.0,0.6739130434782609,0.5373134328358209,0.3780487804878049,-0.06793857608189861,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,102,mos_constrained,1.0,90,31.0,15.0,36.0,8.0,0.6739130434782609,0.5373134328358209,0.3780487804878049,-0.06793857608189861,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,108,raw_open_data,1.0,90,22.0,22.0,13.0,33.0,0.5,0.37142857142857144,0.38596491228070173,0.12256267409470754,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,108,mos,1.0,90,32.0,12.0,26.0,20.0,0.7272727272727273,0.4482758620689655,0.45714285714285713,0.0875133404482391,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,108,mos_constrained,1.0,90,32.0,12.0,26.0,20.0,0.7272727272727273,0.4482758620689655,0.45714285714285713,0.0875133404482391,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,114,raw_open_data,1.0,90,25.0,28.0,13.0,24.0,0.4716981132075472,0.34210526315789475,0.3787878787878788,0.060112073357106506,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,114,mos,1.0,90,50.0,3.0,27.0,10.0,0.9433962264150944,0.35064935064935066,0.625,0.1343379288233409,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,114,mos_constrained,1.0,90,50.0,3.0,27.0,10.0,0.9433962264150944,0.35064935064935066,0.625,0.1343379288233409,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,120,raw_open_data,1.0,90,32.0,20.0,5.0,33.0,0.6153846153846154,0.13513513513513514,0.5614035087719298,0.298190892077355,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,120,mos,1.0,90,47.0,5.0,23.0,15.0,0.9038461538461539,0.32857142857142857,0.6266666666666667,0.18971061093247593,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,120,mos_constrained,1.0,90,47.0,5.0,23.0,15.0,0.9038461538461539,0.32857142857142857,0.6266666666666667,0.18971061093247593,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,126,raw_open_data,1.0,90,43.0,21.0,15.0,11.0,0.671875,0.25862068965517243,0.5443037974683544,0.04649793996468504,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,126,mos,1.0,90,64.0,0.0,20.0,6.0,1.0,0.23809523809523808,0.7619047619047619,0.17582417582417578,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,126,mos_constrained,1.0,90,64.0,0.0,20.0,6.0,1.0,0.23809523809523808,0.7619047619047619,0.17582417582417578,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,132,raw_open_data,1.0,90,36.0,27.0,3.0,24.0,0.5714285714285714,0.07692307692307693,0.5454545454545454,0.22480620155038755,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,132,mos,1.0,90,59.0,4.0,9.0,18.0,0.9365079365079365,0.1323529411764706,0.8194444444444444,0.4672131147540983,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,132,mos_constrained,1.0,90,59.0,4.0,9.0,18.0,0.9365079365079365,0.1323529411764706,0.8194444444444444,0.4672131147540983,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,138,raw_open_data,1.0,90,32.0,23.0,11.0,24.0,0.5818181818181818,0.2558139534883721,0.48484848484848486,0.14405594405594405,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,138,mos,1.0,90,51.0,4.0,24.0,11.0,0.9272727272727272,0.32,0.6455696202531646,0.15577889447236176,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,138,mos_constrained,1.0,90,51.0,4.0,24.0,11.0,0.9272727272727272,0.32,0.6455696202531646,0.15577889447236176,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,144,raw_open_data,1.0,72,41.0,4.0,10.0,17.0,0.9111111111111111,0.19607843137254902,0.7454545454545455,0.3945945945945946,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,144,mos,1.0,72,45.0,0.0,18.0,9.0,1.0,0.2857142857142857,0.7142857142857143,0.23809523809523808,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,144,mos_constrained,1.0,72,45.0,0.0,18.0,9.0,1.0,0.2857142857142857,0.7142857142857143,0.23809523809523808,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,150,raw_open_data,1.0,72,33.0,11.0,12.0,16.0,0.75,0.26666666666666666,0.5892857142857143,0.19298245614035087,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,150,mos,1.0,72,44.0,0.0,25.0,3.0,1.0,0.36231884057971014,0.6376811594202898,0.06832298136645971,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,150,mos_constrained,1.0,72,44.0,0.0,25.0,3.0,1.0,0.36231884057971014,0.6376811594202898,0.06832298136645971,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,156,raw_open_data,1.0,54,36.0,5.0,4.0,9.0,0.8780487804878049,0.1,0.8,0.3848101265822785,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,156,mos,1.0,54,40.0,1.0,7.0,6.0,0.975609756097561,0.14893617021276595,0.8333333333333334,0.3503759398496242,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,156,mos_constrained,1.0,54,40.0,1.0,7.0,6.0,0.975609756097561,0.14893617021276595,0.8333333333333334,0.3503759398496242,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,162,raw_open_data,1.0,54,28.0,8.0,4.0,14.0,0.7777777777777778,0.125,0.7,0.3571428571428572,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,162,mos,1.0,54,36.0,0.0,14.0,4.0,1.0,0.28,0.72,0.1599999999999999,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,162,mos_constrained,1.0,54,36.0,0.0,14.0,4.0,1.0,0.28,0.72,0.1599999999999999,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,168,raw_open_data,1.0,36,11.0,12.0,2.0,11.0,0.4782608695652174,0.15384615384615385,0.44,0.16139767054908488,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,168,mos,1.0,36,22.0,1.0,5.0,8.0,0.9565217391304348,0.18518518518518517,0.7857142857142857,0.4418604651162791,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,168,mos_constrained,1.0,36,22.0,1.0,5.0,8.0,0.9565217391304348,0.18518518518518517,0.7857142857142857,0.4418604651162791,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,174,raw_open_data,1.0,36,14.0,9.0,5.0,8.0,0.6086956521739131,0.2631578947368421,0.5,0.11733800350262695,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,174,mos,1.0,36,23.0,0.0,11.0,2.0,1.0,0.3235294117647059,0.6764705882352942,0.10407239819004531,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,174,mos_constrained,1.0,36,23.0,0.0,11.0,2.0,1.0,0.3235294117647059,0.6764705882352942,0.10407239819004531,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,180,raw_open_data,1.0,18,13.0,2.0,3.0,0.0,0.8666666666666667,0.1875,0.7222222222222222,-0.07142857142857156,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,180,mos,1.0,18,15.0,0.0,3.0,0.0,1.0,0.16666666666666666,0.8333333333333334,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,180,mos_constrained,1.0,18,15.0,0.0,3.0,0.0,1.0,0.16666666666666666,0.8333333333333334,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,186,raw_open_data,1.0,18,7.0,0.0,5.0,6.0,1.0,0.4166666666666667,0.5833333333333334,0.3181818181818182,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,186,mos,1.0,18,7.0,0.0,9.0,2.0,1.0,0.5625,0.4375,0.07954545454545453,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,186,mos_constrained,1.0,18,7.0,0.0,9.0,2.0,1.0,0.5625,0.4375,0.07954545454545453,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,overall,ALL,raw_open_data,5.0,2430,0.0,55.0,102.0,2273.0,0.0,1.0,0.0,-0.014924181963288107,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,overall,ALL,mos,5.0,2430,0.0,55.0,46.0,2329.0,0.0,1.0,0.0,-0.010415808974886785,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,overall,ALL,mos_constrained,5.0,2430,0.0,55.0,46.0,2329.0,0.0,1.0,0.0,-0.010415808974886785,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,6,raw_open_data,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,6,mos,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,6,mos_constrained,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,12,raw_open_data,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,12,mos,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,12,mos_constrained,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,18,raw_open_data,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,18,mos,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,18,mos_constrained,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,24,raw_open_data,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,24,mos,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,24,mos_constrained,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,30,raw_open_data,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,30,mos,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,30,mos_constrained,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,36,raw_open_data,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,36,mos,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,36,mos_constrained,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,42,raw_open_data,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,42,mos,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,42,mos_constrained,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,48,raw_open_data,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,48,mos,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,48,mos_constrained,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,54,raw_open_data,5.0,90,0.0,0.0,2.0,88.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,54,mos,5.0,90,0.0,0.0,1.0,89.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,54,mos_constrained,5.0,90,0.0,0.0,1.0,89.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,60,raw_open_data,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,60,mos,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,60,mos_constrained,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,66,raw_open_data,5.0,90,0.0,0.0,2.0,88.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,66,mos,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,66,mos_constrained,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,72,raw_open_data,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,72,mos,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,72,mos_constrained,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,78,raw_open_data,5.0,90,0.0,0.0,3.0,87.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,78,mos,5.0,90,0.0,0.0,2.0,88.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,78,mos_constrained,5.0,90,0.0,0.0,2.0,88.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,84,raw_open_data,5.0,90,0.0,10.0,1.0,79.0,0.0,1.0,0.0,-0.01020408163265306,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,84,mos,5.0,90,0.0,10.0,1.0,79.0,0.0,1.0,0.0,-0.01020408163265306,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,84,mos_constrained,5.0,90,0.0,10.0,1.0,79.0,0.0,1.0,0.0,-0.01020408163265306,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,90,raw_open_data,5.0,90,0.0,0.0,5.0,85.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,90,mos,5.0,90,0.0,0.0,4.0,86.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,90,mos_constrained,5.0,90,0.0,0.0,4.0,86.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,96,raw_open_data,5.0,90,0.0,10.0,3.0,77.0,0.0,1.0,0.0,-0.02631578947368421,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,96,mos,5.0,90,0.0,10.0,2.0,78.0,0.0,1.0,0.0,-0.018867924528301886,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,96,mos_constrained,5.0,90,0.0,10.0,2.0,78.0,0.0,1.0,0.0,-0.018867924528301886,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,102,raw_open_data,5.0,90,0.0,0.0,5.0,85.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,102,mos,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,102,mos_constrained,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,108,raw_open_data,5.0,90,0.0,10.0,3.0,77.0,0.0,1.0,0.0,-0.02631578947368421,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,108,mos,5.0,90,0.0,10.0,1.0,79.0,0.0,1.0,0.0,-0.01020408163265306,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,108,mos_constrained,5.0,90,0.0,10.0,1.0,79.0,0.0,1.0,0.0,-0.01020408163265306,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,114,raw_open_data,5.0,90,0.0,0.0,6.0,84.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,114,mos,5.0,90,0.0,0.0,1.0,89.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,114,mos_constrained,5.0,90,0.0,0.0,1.0,89.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,120,raw_open_data,5.0,90,0.0,11.0,4.0,75.0,0.0,1.0,0.0,-0.033690658499234305,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,120,mos,5.0,90,0.0,11.0,1.0,78.0,0.0,1.0,0.0,-0.010289990645463048,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,120,mos_constrained,5.0,90,0.0,11.0,1.0,78.0,0.0,1.0,0.0,-0.010289990645463048,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,126,raw_open_data,5.0,90,0.0,0.0,9.0,81.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,126,mos,5.0,90,0.0,0.0,5.0,85.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,126,mos_constrained,5.0,90,0.0,0.0,5.0,85.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,132,raw_open_data,5.0,90,0.0,11.0,13.0,66.0,0.0,1.0,0.0,-0.07089737233515121,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,132,mos,5.0,90,0.0,11.0,6.0,73.0,0.0,1.0,0.0,-0.045081967213114756,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,132,mos_constrained,5.0,90,0.0,11.0,6.0,73.0,0.0,1.0,0.0,-0.045081967213114756,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,138,raw_open_data,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,138,mos,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,138,mos_constrained,5.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,144,raw_open_data,5.0,72,0.0,1.0,16.0,55.0,0.0,1.0,0.0,-0.01324503311258278,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,144,mos,5.0,72,0.0,1.0,4.0,67.0,0.0,1.0,0.0,-0.011235955056179775,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,144,mos_constrained,5.0,72,0.0,1.0,4.0,67.0,0.0,1.0,0.0,-0.011235955056179775,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,150,raw_open_data,5.0,72,0.0,0.0,9.0,63.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,150,mos,5.0,72,0.0,0.0,4.0,68.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,150,mos_constrained,5.0,72,0.0,0.0,4.0,68.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,156,raw_open_data,5.0,54,0.0,1.0,17.0,36.0,0.0,1.0,0.0,-0.017801047120418845,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,156,mos,5.0,54,0.0,1.0,13.0,40.0,0.0,1.0,0.0,-0.017496635262449527,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,156,mos_constrained,5.0,54,0.0,1.0,13.0,40.0,0.0,1.0,0.0,-0.017496635262449527,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,162,raw_open_data,5.0,54,0.0,0.0,1.0,53.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,162,mos,5.0,54,0.0,0.0,0.0,54.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,162,mos_constrained,5.0,54,0.0,0.0,0.0,54.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,168,raw_open_data,5.0,36,0.0,1.0,0.0,35.0,0.0,,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,168,mos,5.0,36,0.0,1.0,0.0,35.0,0.0,,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,168,mos_constrained,5.0,36,0.0,1.0,0.0,35.0,0.0,,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,174,raw_open_data,5.0,36,0.0,0.0,0.0,36.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,174,mos,5.0,36,0.0,0.0,0.0,36.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,174,mos_constrained,5.0,36,0.0,0.0,0.0,36.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,180,raw_open_data,5.0,18,0.0,0.0,0.0,18.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,180,mos,5.0,18,0.0,0.0,0.0,18.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,180,mos_constrained,5.0,18,0.0,0.0,0.0,18.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,186,raw_open_data,5.0,18,0.0,0.0,3.0,15.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,186,mos,5.0,18,0.0,0.0,1.0,17.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,186,mos_constrained,5.0,18,0.0,0.0,1.0,17.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,overall,ALL,raw_open_data,10.0,2430,0.0,0.0,13.0,2417.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,overall,ALL,mos,10.0,2430,0.0,0.0,1.0,2429.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,overall,ALL,mos_constrained,10.0,2430,0.0,0.0,1.0,2429.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,6,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,6,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,6,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,12,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,12,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,12,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,18,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,18,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,18,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,24,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,24,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,24,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,30,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,30,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,30,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,36,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,36,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,36,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,42,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,42,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,42,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,48,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,48,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,48,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,54,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,54,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,54,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,60,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,60,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,60,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,66,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,66,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,66,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,72,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,72,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,72,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,78,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,78,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,78,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,84,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,84,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,84,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,90,raw_open_data,10.0,90,0.0,0.0,1.0,89.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,90,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,90,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,96,raw_open_data,10.0,90,0.0,0.0,2.0,88.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,96,mos,10.0,90,0.0,0.0,1.0,89.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,96,mos_constrained,10.0,90,0.0,0.0,1.0,89.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,102,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,102,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,102,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,108,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,108,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,108,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,114,raw_open_data,10.0,90,0.0,0.0,1.0,89.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,114,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,114,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,120,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,120,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,120,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,126,raw_open_data,10.0,90,0.0,0.0,2.0,88.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,126,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,126,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,132,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,132,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,132,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,138,raw_open_data,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,138,mos,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,138,mos_constrained,10.0,90,0.0,0.0,0.0,90.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,144,raw_open_data,10.0,72,0.0,0.0,0.0,72.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,144,mos,10.0,72,0.0,0.0,0.0,72.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,144,mos_constrained,10.0,72,0.0,0.0,0.0,72.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,150,raw_open_data,10.0,72,0.0,0.0,3.0,69.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,150,mos,10.0,72,0.0,0.0,0.0,72.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,150,mos_constrained,10.0,72,0.0,0.0,0.0,72.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,156,raw_open_data,10.0,54,0.0,0.0,4.0,50.0,,1.0,0.0,0.0,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,156,mos,10.0,54,0.0,0.0,0.0,54.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,156,mos_constrained,10.0,54,0.0,0.0,0.0,54.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,162,raw_open_data,10.0,54,0.0,0.0,0.0,54.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,162,mos,10.0,54,0.0,0.0,0.0,54.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,162,mos_constrained,10.0,54,0.0,0.0,0.0,54.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,168,raw_open_data,10.0,36,0.0,0.0,0.0,36.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,168,mos,10.0,36,0.0,0.0,0.0,36.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,168,mos_constrained,10.0,36,0.0,0.0,0.0,36.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,174,raw_open_data,10.0,36,0.0,0.0,0.0,36.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,174,mos,10.0,36,0.0,0.0,0.0,36.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,174,mos_constrained,10.0,36,0.0,0.0,0.0,36.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,180,raw_open_data,10.0,18,0.0,0.0,0.0,18.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,180,mos,10.0,18,0.0,0.0,0.0,18.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,180,mos_constrained,10.0,18,0.0,0.0,0.0,18.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,186,raw_open_data,10.0,18,0.0,0.0,0.0,18.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,186,mos,10.0,18,0.0,0.0,0.0,18.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+event_metric,lead_time_hours,186,mos_constrained,10.0,18,0.0,0.0,0.0,18.0,,,,,,,EVALUATED,"Meteorological event threshold; not a crop, irrigation, or harm threshold."
+distribution,distribution,all_pairs,era5_reference,0.1,2430,,,,,,,,,mean,1.0139369179682476,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,era5_reference,0.1,2430,,,,,,,,,std,1.2951320744485004,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,era5_reference,0.1,2430,,,,,,,,,min,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,era5_reference,0.1,2430,,,,,,,,,p01,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,era5_reference,0.1,2430,,,,,,,,,p05,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,era5_reference,0.1,2430,,,,,,,,,p25,0.0128746032714843,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,era5_reference,0.1,2430,,,,,,,,,p50,0.6103515624999998,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,era5_reference,0.1,2430,,,,,,,,,p75,1.438140869140625,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,era5_reference,0.1,2430,,,,,,,,,p90,2.937793731689453,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,era5_reference,0.1,2430,,,,,,,,,p95,3.5457611083984375,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,era5_reference,0.1,2430,,,,,,,,,p99,6.103591918945314,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,era5_reference,0.1,2430,,,,,,,,,max,7.096767425537109,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,era5_reference,0.1,2430,,,,,,,,,below_0.1_count,819.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,era5_reference,0.1,2430,,,,,,,,,below_0.1_rate,0.337037037037037,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,raw_open_data,0.1,2430,,,,,,,,,mean,1.1532881622942386,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,raw_open_data,0.1,2430,,,,,,,,,std,1.8278969956508502,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,raw_open_data,0.1,2430,,,,,,,,,min,-0.244140625,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,raw_open_data,0.1,2430,,,,,,,,,p01,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,raw_open_data,0.1,2430,,,,,,,,,p05,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,raw_open_data,0.1,2430,,,,,,,,,p25,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,raw_open_data,0.1,2430,,,,,,,,,p50,0.48828125,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,raw_open_data,0.1,2430,,,,,,,,,p75,1.46484375,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,raw_open_data,0.1,2430,,,,,,,,,p90,3.41796875,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,raw_open_data,0.1,2430,,,,,,,,,p95,4.8828125,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,raw_open_data,0.1,2430,,,,,,,,,p99,8.647460937500018,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,raw_open_data,0.1,2430,,,,,,,,,max,19.04296875,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,raw_open_data,0.1,2430,,,,,,,,,below_0.1_count,870.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,raw_open_data,0.1,2430,,,,,,,,,below_0.1_rate,0.35802469135802467,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos,0.1,2430,,,,,,,,,mean,1.5725203962803378,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos,0.1,2430,,,,,,,,,std,1.2401306191111536,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos,0.1,2430,,,,,,,,,min,0.0345916390644101,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos,0.1,2430,,,,,,,,,p01,0.23638454846388815,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos,0.1,2430,,,,,,,,,p05,0.40714008792177436,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos,0.1,2430,,,,,,,,,p25,0.6207853489816753,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos,0.1,2430,,,,,,,,,p50,1.1526612951652873,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos,0.1,2430,,,,,,,,,p75,2.1538959694134943,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos,0.1,2430,,,,,,,,,p90,3.370379842706199,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos,0.1,2430,,,,,,,,,p95,3.885572125368263,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos,0.1,2430,,,,,,,,,p99,5.985402486005992,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos,0.1,2430,,,,,,,,,max,12.033325891514991,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos,0.1,2430,,,,,,,,,below_0.1_count,2.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos,0.1,2430,,,,,,,,,below_0.1_rate,0.0008230452674897119,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_constrained,0.1,2430,,,,,,,,,mean,1.5725203962803378,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_constrained,0.1,2430,,,,,,,,,std,1.2401306191111536,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_constrained,0.1,2430,,,,,,,,,min,0.0345916390644101,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_constrained,0.1,2430,,,,,,,,,p01,0.23638454846388815,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_constrained,0.1,2430,,,,,,,,,p05,0.40714008792177436,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_constrained,0.1,2430,,,,,,,,,p25,0.6207853489816753,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_constrained,0.1,2430,,,,,,,,,p50,1.1526612951652873,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_constrained,0.1,2430,,,,,,,,,p75,2.1538959694134943,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_constrained,0.1,2430,,,,,,,,,p90,3.370379842706199,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_constrained,0.1,2430,,,,,,,,,p95,3.885572125368263,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_constrained,0.1,2430,,,,,,,,,p99,5.985402486005992,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_constrained,0.1,2430,,,,,,,,,max,12.033325891514991,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_constrained,0.1,2430,,,,,,,,,below_0.1_count,2.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_constrained,0.1,2430,,,,,,,,,below_0.1_rate,0.0008230452674897119,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_minus_raw_correction,0.1,2430,,,,,,,,,mean,0.4192322339860989,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_minus_raw_correction,0.1,2430,,,,,,,,,std,0.7230756445978864,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_minus_raw_correction,0.1,2430,,,,,,,,,min,-7.009642858485009,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_minus_raw_correction,0.1,2430,,,,,,,,,p01,-2.7555813555316773,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_minus_raw_correction,0.1,2430,,,,,,,,,p05,-1.0276458377283935,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_minus_raw_correction,0.1,2430,,,,,,,,,p25,0.3818021332091317,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_minus_raw_correction,0.1,2430,,,,,,,,,p50,0.5726073978853089,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_minus_raw_correction,0.1,2430,,,,,,,,,p75,0.7355884351308566,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_minus_raw_correction,0.1,2430,,,,,,,,,p90,0.9365948771169321,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_minus_raw_correction,0.1,2430,,,,,,,,,p95,1.0804691988298967,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_minus_raw_correction,0.1,2430,,,,,,,,,p99,1.3171562566313773,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_minus_raw_correction,0.1,2430,,,,,,,,,max,1.67195698321244,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_minus_raw_correction,0.1,2430,,,,,,,,,below_0.1_count,339.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,all_pairs,mos_minus_raw_correction,0.1,2430,,,,,,,,,below_0.1_rate,0.13950617283950617,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,era5_reference,0.1,819,,,,,,,,,mean,0.014170039995540415,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,era5_reference,0.1,819,,,,,,,,,std,0.024470575342126533,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,era5_reference,0.1,819,,,,,,,,,min,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,era5_reference,0.1,819,,,,,,,,,p01,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,era5_reference,0.1,819,,,,,,,,,p05,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,era5_reference,0.1,819,,,,,,,,,p25,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,era5_reference,0.1,819,,,,,,,,,p50,0.0009536743164062,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,era5_reference,0.1,819,,,,,,,,,p75,0.014066696166992151,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,era5_reference,0.1,819,,,,,,,,,p90,0.05340576171874979,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,era5_reference,0.1,819,,,,,,,,,p95,0.0720024108886718,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,era5_reference,0.1,819,,,,,,,,,p99,0.09441375732421839,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,era5_reference,0.1,819,,,,,,,,,max,0.09918212890624978,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,era5_reference,0.1,819,,,,,,,,,below_0.1_count,819.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,era5_reference,0.1,819,,,,,,,,,below_0.1_rate,1.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,raw_open_data,0.1,819,,,,,,,,,mean,0.08495736034798534,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,raw_open_data,0.1,819,,,,,,,,,std,0.193330195489927,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,raw_open_data,0.1,819,,,,,,,,,min,-0.1220703125,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,raw_open_data,0.1,819,,,,,,,,,p01,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,raw_open_data,0.1,819,,,,,,,,,p05,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,raw_open_data,0.1,819,,,,,,,,,p25,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,raw_open_data,0.1,819,,,,,,,,,p50,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,raw_open_data,0.1,819,,,,,,,,,p75,0.1220703125,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,raw_open_data,0.1,819,,,,,,,,,p90,0.30517578125,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,raw_open_data,0.1,819,,,,,,,,,p95,0.48828125,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,raw_open_data,0.1,819,,,,,,,,,p99,0.9765625,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,raw_open_data,0.1,819,,,,,,,,,max,1.953125,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,raw_open_data,0.1,819,,,,,,,,,below_0.1_count,603.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,raw_open_data,0.1,819,,,,,,,,,below_0.1_rate,0.7362637362637363,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos,0.1,819,,,,,,,,,mean,0.6284477300954948,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos,0.1,819,,,,,,,,,std,0.2548968395529635,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos,0.1,819,,,,,,,,,min,0.0345916390644101,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos,0.1,819,,,,,,,,,p01,0.1442797962253021,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos,0.1,819,,,,,,,,,p05,0.27497267686759935,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos,0.1,819,,,,,,,,,p25,0.4788343888872962,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos,0.1,819,,,,,,,,,p50,0.5808017136882802,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos,0.1,819,,,,,,,,,p75,0.7442153682274611,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos,0.1,819,,,,,,,,,p90,0.9654755310557459,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos,0.1,819,,,,,,,,,p95,1.098613824380163,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos,0.1,819,,,,,,,,,p99,1.4314145416423147,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos,0.1,819,,,,,,,,,max,2.3606161649385395,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos,0.1,819,,,,,,,,,below_0.1_count,2.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos,0.1,819,,,,,,,,,below_0.1_rate,0.002442002442002442,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_constrained,0.1,819,,,,,,,,,mean,0.6284477300954948,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_constrained,0.1,819,,,,,,,,,std,0.2548968395529635,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_constrained,0.1,819,,,,,,,,,min,0.0345916390644101,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_constrained,0.1,819,,,,,,,,,p01,0.1442797962253021,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_constrained,0.1,819,,,,,,,,,p05,0.27497267686759935,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_constrained,0.1,819,,,,,,,,,p25,0.4788343888872962,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_constrained,0.1,819,,,,,,,,,p50,0.5808017136882802,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_constrained,0.1,819,,,,,,,,,p75,0.7442153682274611,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_constrained,0.1,819,,,,,,,,,p90,0.9654755310557459,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_constrained,0.1,819,,,,,,,,,p95,1.098613824380163,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_constrained,0.1,819,,,,,,,,,p99,1.4314145416423147,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_constrained,0.1,819,,,,,,,,,max,2.3606161649385395,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_constrained,0.1,819,,,,,,,,,below_0.1_count,2.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_constrained,0.1,819,,,,,,,,,below_0.1_rate,0.002442002442002442,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_minus_raw_correction,0.1,819,,,,,,,,,mean,0.5434903697475094,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_minus_raw_correction,0.1,819,,,,,,,,,std,0.14575176385362,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_minus_raw_correction,0.1,819,,,,,,,,,min,0.0345916390644101,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_minus_raw_correction,0.1,819,,,,,,,,,p01,0.1442797962253021,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_minus_raw_correction,0.1,819,,,,,,,,,p05,0.2714328675451202,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_minus_raw_correction,0.1,819,,,,,,,,,p25,0.4635351642090864,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_minus_raw_correction,0.1,819,,,,,,,,,p50,0.55667873057678,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_minus_raw_correction,0.1,819,,,,,,,,,p75,0.6274845712442929,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_minus_raw_correction,0.1,819,,,,,,,,,p90,0.7341392338413611,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_minus_raw_correction,0.1,819,,,,,,,,,p95,0.7719975092694099,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_minus_raw_correction,0.1,819,,,,,,,,,p99,0.84870979792145,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_minus_raw_correction,0.1,819,,,,,,,,,max,0.9559077916539256,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_minus_raw_correction,0.1,819,,,,,,,,,below_0.1_count,2.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_dry_below_0.1_mm_per_6h,mos_minus_raw_correction,0.1,819,,,,,,,,,below_0.1_rate,0.002442002442002442,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,era5_reference,0.1,1611,,,,,,,,,mean,1.522198291686216,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,era5_reference,0.1,1611,,,,,,,,,std,1.3279043078879695,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,era5_reference,0.1,1611,,,,,,,,,min,0.10347366333007801,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,era5_reference,0.1,1611,,,,,,,,,p01,0.1182556152343747,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,era5_reference,0.1,1611,,,,,,,,,p05,0.16212463378906228,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,era5_reference,0.1,1611,,,,,,,,,p25,0.6198883056640623,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,era5_reference,0.1,1611,,,,,,,,,p50,1.0871887207031248,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,era5_reference,0.1,1611,,,,,,,,,p75,2.0766258239746094,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,era5_reference,0.1,1611,,,,,,,,,p90,3.2625198364257812,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,era5_reference,0.1,1611,,,,,,,,,p95,3.8862228393554688,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,era5_reference,0.1,1611,,,,,,,,,p99,6.214141845703125,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,era5_reference,0.1,1611,,,,,,,,,max,7.096767425537109,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,era5_reference,0.1,1611,,,,,,,,,below_0.1_count,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,era5_reference,0.1,1611,,,,,,,,,below_0.1_rate,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,raw_open_data,0.1,1611,,,,,,,,,mean,1.696406056021105,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,raw_open_data,0.1,1611,,,,,,,,,std,2.036075138559339,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,raw_open_data,0.1,1611,,,,,,,,,min,-0.244140625,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,raw_open_data,0.1,1611,,,,,,,,,p01,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,raw_open_data,0.1,1611,,,,,,,,,p05,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,raw_open_data,0.1,1611,,,,,,,,,p25,0.48828125,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,raw_open_data,0.1,1611,,,,,,,,,p50,0.9765625,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,raw_open_data,0.1,1611,,,,,,,,,p75,2.44140625,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,raw_open_data,0.1,1611,,,,,,,,,p90,4.39453125,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,raw_open_data,0.1,1611,,,,,,,,,p95,5.4931640625,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,raw_open_data,0.1,1611,,,,,,,,,p99,9.27734375,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,raw_open_data,0.1,1611,,,,,,,,,max,19.04296875,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,raw_open_data,0.1,1611,,,,,,,,,below_0.1_count,267.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,raw_open_data,0.1,1611,,,,,,,,,below_0.1_rate,0.16573556797020483,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos,0.1,1611,,,,,,,,,mean,2.052467952832408,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos,0.1,1611,,,,,,,,,std,1.2662100427413663,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos,0.1,1611,,,,,,,,,min,0.23871998122272,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos,0.1,1611,,,,,,,,,p01,0.4549298049804483,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos,0.1,1611,,,,,,,,,p05,0.5890151981612957,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos,0.1,1611,,,,,,,,,p25,1.1102156615274796,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos,0.1,1611,,,,,,,,,p50,1.8009029692768903,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos,0.1,1611,,,,,,,,,p75,2.6230685870177926,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos,0.1,1611,,,,,,,,,p90,3.690422265538094,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos,0.1,1611,,,,,,,,,p95,4.240503855261983,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos,0.1,1611,,,,,,,,,p99,6.29806625736963,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos,0.1,1611,,,,,,,,,max,12.033325891514991,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos,0.1,1611,,,,,,,,,below_0.1_count,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos,0.1,1611,,,,,,,,,below_0.1_rate,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_constrained,0.1,1611,,,,,,,,,mean,2.052467952832408,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_constrained,0.1,1611,,,,,,,,,std,1.2662100427413663,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_constrained,0.1,1611,,,,,,,,,min,0.23871998122272,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_constrained,0.1,1611,,,,,,,,,p01,0.4549298049804483,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_constrained,0.1,1611,,,,,,,,,p05,0.5890151981612957,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_constrained,0.1,1611,,,,,,,,,p25,1.1102156615274796,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_constrained,0.1,1611,,,,,,,,,p50,1.8009029692768903,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_constrained,0.1,1611,,,,,,,,,p75,2.6230685870177926,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_constrained,0.1,1611,,,,,,,,,p90,3.690422265538094,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_constrained,0.1,1611,,,,,,,,,p95,4.240503855261983,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_constrained,0.1,1611,,,,,,,,,p99,6.29806625736963,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_constrained,0.1,1611,,,,,,,,,max,12.033325891514991,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_constrained,0.1,1611,,,,,,,,,below_0.1_count,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_constrained,0.1,1611,,,,,,,,,below_0.1_rate,0.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_minus_raw_correction,0.1,1611,,,,,,,,,mean,0.35606189681130357,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_minus_raw_correction,0.1,1611,,,,,,,,,std,0.8752137921813681,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_minus_raw_correction,0.1,1611,,,,,,,,,min,-7.009642858485009,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_minus_raw_correction,0.1,1611,,,,,,,,,p01,-3.006730148554362,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_minus_raw_correction,0.1,1611,,,,,,,,,p05,-1.5046267854498314,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_minus_raw_correction,0.1,1611,,,,,,,,,p25,0.21257271000863687,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_minus_raw_correction,0.1,1611,,,,,,,,,p50,0.5917549895444107,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_minus_raw_correction,0.1,1611,,,,,,,,,p75,0.8160778338017991,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_minus_raw_correction,0.1,1611,,,,,,,,,p90,1.0130419862216284,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_minus_raw_correction,0.1,1611,,,,,,,,,p95,1.152367392573887,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_minus_raw_correction,0.1,1611,,,,,,,,,p99,1.4098331782909064,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_minus_raw_correction,0.1,1611,,,,,,,,,max,1.67195698321244,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_minus_raw_correction,0.1,1611,,,,,,,,,below_0.1_count,337.0,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.
+distribution,distribution,era5_rain_at_or_above_0.1_mm_per_6h,mos_minus_raw_correction,0.1,1611,,,,,,,,,below_0.1_rate,0.20918684047175667,EVALUATED,Distribution diagnostic on aligned six-hour values; correction is unguarded MOS minus RAW.

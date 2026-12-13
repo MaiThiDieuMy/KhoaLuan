@@ -1,0 +1,36 @@
+{
+  "schema": "retrieval_cutoff_research_decision_v1",
+  "date": "2026-12-05",
+  "evidence": "reports/development/20261204_topk_audit01/manifest.json",
+  "cohort": "60 exposed pre-routing-fix development questions; 544 existing AI passage labels",
+  "evaluated_k": [1, 3, 6, 7, 8, 10],
+  "selected_retrieval_cutoff": 10,
+  "selection_scope": "Frozen A-E research retrieval only; includes hybrid D and D+BGE method E",
+  "selection_basis": "Highest observed pooled nDCG among evaluated K within each A-E method; recall also improves versus K6. Primary nDCG was declared in the Dec4 audit. No measured saturation at K6 or hard token budget justifies selecting 6 over 10 here.",
+  "selection_timing": "Analysis decision after inspecting the existing audit, not preregistered held-out selection",
+  "resource_tradeoff": "D evidence characters increase 2.04x; this is not a measured token, latency or monetary cost ratio",
+  "k_is_maximum_not_required_count": true,
+  "final_generation_context_k": null,
+  "current_F_saved_maximum": 6,
+  "F_k_above_6_status": "NOT_MEASURED",
+  "serving_changed": false,
+  "global_optimum_claim": false,
+  "final_answer_improvement_claim": false,
+  "expert_accuracy_claim": false,
+  "proposed_context_assembly_checks": [
+    "Respect crop, age origin, production system and source conditions",
+    "Do not fill a maximum with irrelevant or duplicate evidence",
+    "Keep relevant conditions with each action; expose unresolved source conflicts",
+    "Measure actual token count for optional LLM routes instead of estimating from character ratios",
+    "Distinguish retrieved candidates from the context finally sent to a generator"
+  ],
+  "papers": [
+    "https://arxiv.org/abs/2307.03172v3",
+    "https://arxiv.org/html/2407.02485v1",
+    "https://arxiv.org/html/2411.06037v3",
+    "https://arxiv.org/html/2310.11511v1"
+  ],
+  "new_provider_calls": 0,
+  "new_model_inference": 0,
+  "new_question_set": false
+}

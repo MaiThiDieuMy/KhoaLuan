@@ -1,0 +1,145 @@
+{
+  "targets": [
+    "10u",
+    "10v",
+    "2d",
+    "2t",
+    "ssr",
+    "str",
+    "tp"
+  ],
+  "feature_columns": [
+    "feature_10u",
+    "feature_10v",
+    "feature_2d",
+    "feature_2t",
+    "feature_gh_500hpa",
+    "feature_q_850hpa",
+    "feature_sp",
+    "feature_ssr",
+    "feature_str",
+    "feature_t_850hpa",
+    "feature_tcc",
+    "feature_tcw",
+    "feature_tp",
+    "feature_u_850hpa",
+    "feature_v_850hpa"
+  ],
+  "base_columns": [
+    "lead_time_hours",
+    "latitude",
+    "longitude",
+    "run_month",
+    "run_day"
+  ],
+  "input_columns": [
+    "lead_time_hours",
+    "latitude",
+    "longitude",
+    "run_month",
+    "run_day",
+    "feature_10u",
+    "feature_10v",
+    "feature_2d",
+    "feature_2t",
+    "feature_gh_500hpa",
+    "feature_q_850hpa",
+    "feature_sp",
+    "feature_ssr",
+    "feature_str",
+    "feature_t_850hpa",
+    "feature_tcc",
+    "feature_tcw",
+    "feature_tp",
+    "feature_u_850hpa",
+    "feature_v_850hpa",
+    "target",
+    "tigge_value"
+  ],
+  "min_lead_hours": 6,
+  "max_lead_hours": 360,
+  "target_bounds": {},
+  "target_scales": {
+    "10u": 1.5593262111426978,
+    "10v": 1.7565895334882913,
+    "2d": 1.3254739653224963,
+    "2t": 1.4762202437148308,
+    "ssr": 1395266.1185840184,
+    "str": 319740.5188712622,
+    "tp": 4.512489401114394
+  },
+  "sklearn_version": "1.6.1",
+  "model_columns": [
+    "lead_time_hours",
+    "latitude",
+    "longitude",
+    "run_month",
+    "run_day",
+    "feature_10u",
+    "feature_10v",
+    "feature_2d",
+    "feature_2t",
+    "feature_gh_500hpa",
+    "feature_q_850hpa",
+    "feature_sp",
+    "feature_ssr",
+    "feature_str",
+    "feature_t_850hpa",
+    "feature_tcc",
+    "feature_tcw",
+    "feature_tp",
+    "feature_u_850hpa",
+    "feature_v_850hpa",
+    "raw_tigge",
+    "month_sin",
+    "month_cos",
+    "target_0",
+    "target_1",
+    "target_2",
+    "target_3",
+    "target_4",
+    "target_5",
+    "target_6"
+  ],
+  "enabled_targets": {
+    "10u": true,
+    "10v": true,
+    "2d": true,
+    "2t": true,
+    "ssr": true,
+    "str": true,
+    "tp": true
+  },
+  "selected_params": {
+    "learning_rate": 0.05,
+    "max_iter": 500,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 250,
+    "l2_regularization": 20.0
+  },
+  "selection_score": "macro per-target RMSE / train residual std",
+  "dataset_signature": "115e2b983c3ef334c9807f5927ee4cafe4a4b5afa144b8efa5ebad7115c2649d",
+  "training_signature": "69a279088f8cca85b6b2bddcbc3a6f24fdcfc2711d1d54d9e106e6136e9b094e",
+  "sample_rows": {
+    "train": 10024560,
+    "valid": 2411640,
+    "test": 2759400
+  },
+  "training_uses_all_eligible_rows": true,
+  "split": {
+    "train": [
+      "2018-01-01 00:00:00",
+      "2022-01-01 00:00:00"
+    ],
+    "validation": [
+      "2022-01-01 00:00:00",
+      "2023-01-01 00:00:00"
+    ],
+    "test": [
+      "2023-01-01 00:00:00",
+      "2024-01-01 00:00:00"
+    ],
+    "purge_hours": 360
+  },
+  "final_fit": "Selected train-only model; not refit on validation or test"
+}

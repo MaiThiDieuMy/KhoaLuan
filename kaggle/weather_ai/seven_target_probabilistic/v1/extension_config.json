@@ -1,0 +1,100 @@
+{
+  "version": "seven_target_quantile_extension_v1",
+  "report_date": "2026-11-24",
+  "future_seed": 20261124,
+  "outer_years": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "history": 28,
+  "alphas": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "targets": [
+    "2t",
+    "2d",
+    "10u",
+    "10v",
+    "ssr",
+    "str"
+  ],
+  "scientific_fits": 72,
+  "max_rounds_total": 17280,
+  "sample_fit_cases": 180000,
+  "sample_tune_cases": 40000,
+  "calibration_cases": 40000,
+  "minimum_cases": 100,
+  "minimum_origin_days": 30,
+  "batch_origins": 8,
+  "max_rounds": 240,
+  "early_stopping_rounds": 20,
+  "threads": 4,
+  "lightgbm": {
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "max_depth": 6,
+    "lambda_l2": 5,
+    "min_data_in_leaf": 200,
+    "max_bin": 127,
+    "feature_fraction": 1.0,
+    "deterministic": true,
+    "force_col_wise": true,
+    "num_threads": 4,
+    "verbosity": -1,
+    "objective": "quantile",
+    "metric": "None"
+  },
+  "calibration": "global empirical residual offsets per target/alpha on calibration_fit; sorted and SSR-clamped arms; no coverage guarantee",
+  "selection": "mean three-alpha pinball on calibration_selection, per target; tie1e-12 prefers raw_sorted",
+  "outer_status": "historical exposed2020-2023; locked retrospective, not blind",
+  "rain": "frozen Phase6B adjusted quantiles, primary four-event bank, separate pi and joint5 diagnostic; no refit/reselection",
+  "train_role": "base_fit",
+  "tune_role": "base_tune",
+  "available_at": "NOT_AVAILABLE: final ERA5 retrospective",
+  "execution_ready": true,
+  "reason": "Software gates tested; actual Kaggle post-install preflight still required",
+  "resources": {
+    "ram_gib": 8,
+    "threads": 4,
+    "session_seconds": 21600,
+    "actual_runtime": null,
+    "actual_peak": null
+  },
+  "CRPS": "NOT_AVAILABLE for finite P10/P50/P90; no invented full CDF",
+  "operational_approval": false,
+  "phase": "SURFACE_SEVEN_TARGET_QUANTILE",
+  "handoff_version": 1,
+  "experiment_id": "seven_target_quantile_v1_20261124",
+  "evaluator_version": "seven_target_quantile_evaluator_v1",
+  "worker_version": "seven_target_quantile_worker_v1",
+  "planned_output_bytes": 5503144064,
+  "bootstrap": {
+    "block_days": [
+      30,
+      60
+    ],
+    "replicates": 2000,
+    "confidence": 0.95,
+    "seed": 20261124,
+    "policy": "gap-separated non-overlapping UTC calendar-origin blocks; keep all leads/grid/alphas together",
+    "primary": "Q_selected minus P0_prefix mean3-alpha pinball; 4folds x7targets x4groups; rain frozen-control rows",
+    "secondary": [
+      "Q_selected minus Q_sorted",
+      "Q_offset minus Q_sorted",
+      "Q_sorted minus Q_raw"
+    ],
+    "multiplicity": "nominal unadjusted; no p-values/confirmatory significance; exposed historical outer and cross-fold dependence"
+  },
+  "preflight_tests": [
+    "tests/test_surface_quantile_extension.py",
+    "tests/test_surface_quantile_evaluation.py",
+    "tests/test_surface_quantile_worker.py",
+    "tests/test_surface_quantile_artifacts.py"
+  ],
+  "actual_training": "NOT_AVAILABLE",
+  "full_goal_complete": false
+}

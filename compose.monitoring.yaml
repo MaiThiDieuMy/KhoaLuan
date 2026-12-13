@@ -1,0 +1,25 @@
+# Operational telemetry/UI overlay, after compose.admin-ui.yaml.
+# Keeps serving flags, mounted data and model weights selected by prior overlays.
+services:
+  backend:
+    image: agro-weather-backend:observability-full-20261213
+  frontend:
+    image: agro-weather-frontend:observability-full-20261213
+  admin-worker:
+    volumes:
+      - ./pipelines:/app/pipelines:ro
+      - ./.runtime/monitoring/workers:/app/.runtime/monitoring/workers
+  weather-scheduler:
+    volumes:
+      - ./pipelines:/app/pipelines:ro
+      - ./.runtime/monitoring/workers:/app/.runtime/monitoring/workers
+  weather-mlops:
+    volumes:
+      - ./pipelines:/app/pipelines:ro
+      - ./.runtime/monitoring/workers:/app/.runtime/monitoring/workers
+  loki:
+    restart: unless-stopped
+  promtail:
+    restart: unless-stopped
+  grafana:
+    restart: unless-stopped

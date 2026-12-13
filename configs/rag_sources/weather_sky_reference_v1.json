@@ -1,0 +1,64 @@
+{
+  "schema": "hourly_sky_reference_v1",
+  "sky_codebook": {
+    "source": {
+      "url": "https://open-meteo.com/en/docs#weathervariables",
+      "title": "Open-Meteo — trạng thái trời và bức xạ giờ",
+      "quote": "0 Clear sky\n1 Mainly clear\n2 Partly cloudy\n3 Overcast\nSolar radiation is averaged over the past hour.",
+      "quote_sha256": "a361f93a6dffc7f36bae56ebedce3b28158f30d230ae467985fd95fc78928b62",
+      "reviewed_at": "2026-12-10",
+      "locator": "WMO Weather interpretation codes (WW), codes 0–3; Solar Radiation Variables",
+      "snapshot_kind": "REVIEWED_DOCUMENTATION_EXCERPT_NOT_RAW_DOCUMENT"
+    },
+    "codes": [
+      {
+        "code": 0,
+        "source_label": "Clear sky",
+        "label_vi": "trời quang"
+      },
+      {
+        "code": 1,
+        "source_label": "Mainly clear",
+        "label_vi": "trời ít mây"
+      },
+      {
+        "code": 2,
+        "source_label": "Partly cloudy",
+        "label_vi": "trời có mây rải rác"
+      },
+      {
+        "code": 3,
+        "source_label": "Overcast",
+        "label_vi": "trời nhiều mây"
+      }
+    ],
+    "measurement": "INSTANT_PROVIDER_CODE_NOT_SOLAR_INTENSITY",
+    "radiation_statistic": "PRECEDING_HOUR_MEAN_GLOBAL_INCOMING_SHORTWAVE",
+    "solar_severity_threshold": null,
+    "no_night_sun_from_clear_sky": true
+  },
+  "radiation_effect": {
+    "measurement": "PRECEDING_HOUR_MEAN_GLOBAL_INCOMING_SHORTWAVE",
+    "relation": "SOLAR_ENERGY_AFFECTS_LEAF_TEMPERATURE",
+    "text_vi": "Bức xạ Mặt Trời có thể làm nóng lá, nên không thể đánh giá mức nắng chỉ từ nhiệt độ không khí.",
+    "solar_severity_threshold": null,
+    "leaf_temperature_calculated": false,
+    "action_authorized": false,
+    "source": {
+      "url": "https://www.fao.org/4/ac662e/ac662e0d.htm",
+      "title": "FAO — bức xạ Mặt Trời và nhiệt độ lá",
+      "quote": "Incoming solar radiation is the fundamental driver of\n\nhydrological processes and leaf and soil temperature.",
+      "quote_sha256": "adc8e9b77b542a90914da4123f7e88d16a199c3853597232b99bebecb3d70b3a",
+      "reviewed_at": "2026-12-10",
+      "locator": "RADIATION - INCOMING SHORT-WAVE / Rationale",
+      "snapshot_kind": "EXACT_EXCERPT_FROM_ARCHIVED_RAW_HTML",
+      "document_path": "reports/development/20261210_solar_meaning01/sources/fao_annex.html",
+      "document_sha256": "52dc565b131afc94acf295d609c34ed5f0cdd38b023982071e291e24e6fbf2ae",
+      "excerpt_path": "reports/development/20261210_solar_meaning01/sources/fao_annex.txt",
+      "excerpt_sha256": "b6f6b9643f81a0fcbb689f45cc014e38609b68707525b6db8b6f4115490e328e",
+      "start": 97511,
+      "end": 97619,
+      "acquisition_path": "reports/development/20261210_solar_meaning01/sources/acquisition.json"
+    }
+  }
+}

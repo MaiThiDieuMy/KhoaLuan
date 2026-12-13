@@ -1,0 +1,9 @@
+# Python 3.10-3.12; pinned numerical environment for pilot/full on Kaggle.
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==17.0.0
+scipy==1.14.1
+scikit-learn==1.6.1
+joblib==1.4.2
+matplotlib==3.9.2
+threadpoolctl==3.5.0

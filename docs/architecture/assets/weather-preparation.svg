@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1080" viewBox="0 0 1500 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Luồng chuẩn bị forecast Weather</title>
+  <desc id="desc">Sơ đồ thể hiện scheduler chọn run ECMWF, tải GRIB, lưu object MinIO, kiểm tra contract, chạy WeatherCorrector và ghi forecast ready vào PostgreSQL.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#0f766e"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#315fbe"/></marker>
+    <style>
+      .t{font:700 32px 'Segoe UI',Arial,sans-serif;fill:#10233f}.s{font:400 18px 'Segoe UI',Arial,sans-serif;fill:#42526b}.h{font:700 18px 'Segoe UI',Arial,sans-serif;fill:#11243d}.p{font:400 15px 'Segoe UI',Arial,sans-serif;fill:#2e4564}.l{font:600 14px 'Segoe UI',Arial,sans-serif;fill:#0d615b}.db{font:700 18px 'Segoe UI',Arial,sans-serif;fill:#18356b}
+    </style>
+  </defs>
+  <rect width="1500" height="1080" fill="#f4f7fb"/>
+  <text x="65" y="64" class="t">Weather: từ forecast ECMWF đến dữ liệu mà chat có thể đọc</text>
+  <text x="65" y="95" class="s">Run chỉ được dùng trong chat khi ForecastRun đã là ready sau khi các row forecast được commit.</text>
+  <rect x="55" y="135" width="1390" height="115" rx="16" fill="#fff1dc" stroke="#cc7a00" stroke-width="2"/>
+  <text x="85" y="175" class="h">1. Chọn run và tải dữ liệu</text>
+  <text x="85" y="205" class="p">weather-scheduler hoặc lệnh vận hành chọn run IFS control 00Z/12Z đã qua thời gian chờ; kiểm tra duplicate trước khi tải.</text>
+  <rect x="85" y="275" width="240" height="105" rx="12" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+  <text x="108" y="310" class="h">Scheduler / operator</text><text x="108" y="338" class="p">run, backfill, reprocess</text><text x="108" y="361" class="p">retry có giới hạn</text>
+  <path d="M325 328H405" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/><text x="334" y="313" class="l">run hợp lệ</text>
+  <rect x="420" y="275" width="275" height="105" rx="12" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+  <text x="445" y="310" class="h">ECMWF Open Data</text><text x="445" y="338" class="p">surface, 850 hPa, 500 hPa</text><text x="445" y="361" class="p">GRIB component files</text>
+  <path d="M695 328H775" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/><text x="705" y="313" class="l">raw bytes</text>
+  <rect x="790" y="260" width="325" height="135" rx="14" fill="#eaf1ff" stroke="#315fbe" stroke-width="2"/>
+  <text x="818" y="298" class="db">MinIO</text><text x="818" y="326" class="p">raw/*.grib2 theo run + SHA-256</text><text x="818" y="350" class="p">model-input.grib2 ghép từ component</text><text x="818" y="374" class="p">raw còn lại khi lỗi để reprocess</text>
+  <path d="M1115 328H1195" stroke="#315fbe" stroke-width="3" marker-end="url(#b)"/><text x="1128" y="313" class="l">object path</text>
+  <rect x="1210" y="275" width="235" height="105" rx="12" fill="#eaf1ff" stroke="#315fbe" stroke-width="2"/>
+  <text x="1232" y="310" class="db">PostgreSQL</text><text x="1232" y="338" class="p">ForecastImportJob</text><text x="1232" y="361" class="p">queued/running/failed</text>
+
+  <rect x="55" y="435" width="1390" height="305" rx="16" fill="#eefaf7" stroke="#8bcbbf" stroke-width="2"/>
+  <text x="85" y="475" class="h">2. Đọc GRIB, kiểm tra đúng contract rồi hiệu chỉnh</text>
+  <path d="M950 395V520H285" stroke="#315fbe" stroke-width="3" marker-end="url(#b)"/><text x="620" y="505" class="l">đọc model-input từ object_path</text>
+  <rect x="85" y="535" width="275" height="145" rx="12" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+  <text x="110" y="570" class="h">GRIB adapter</text><text x="110" y="598" class="p">đọc message GRIB thành row</text><text x="110" y="622" class="p">run, lead, lat/lon, target</text><text x="110" y="646" class="p">valid_time, interval</text>
+  <path d="M360 607H435" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="450" y="535" width="310" height="145" rx="12" fill="#fff8df" stroke="#d5a72b" stroke-width="2"/>
+  <text x="475" y="570" class="h">Weather contract</text><text x="475" y="598" class="p">feature, target, unit, pressure level</text><text x="475" y="622" class="p">lead range, accumulated interval</text><text x="475" y="646" class="p">sai hoặc thiếu → job failed</text>
+  <path d="M760 607H835" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/><text x="773" y="592" class="l">row hợp lệ</text>
+  <rect x="850" y="535" width="310" height="145" rx="12" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+  <text x="875" y="570" class="h">WeatherCorrector</text><text x="875" y="598" class="p">nạp artifact local một lần</text><text x="875" y="622" class="p">validate checksum/schema/smoke</text><text x="875" y="646" class="p">predict một batch</text>
+  <path d="M1160 607H1235" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="1250" y="535" width="165" height="145" rx="12" fill="#f4eaff" stroke="#8057b0" stroke-width="2"/>
+  <text x="1270" y="570" class="h">Output</text><text x="1270" y="598" class="p">raw value</text><text x="1270" y="622" class="p">corrected value</text><text x="1270" y="646" class="p">quality flag</text>
+
+  <rect x="55" y="785" width="1390" height="218" rx="16" fill="#eaf1ff" stroke="#89a8dc" stroke-width="2"/>
+  <text x="85" y="825" class="h">3. Lưu từng bản ghi rồi mới công bố run</text>
+  <path d="M1330 680V840H1090" stroke="#315fbe" stroke-width="3" marker-end="url(#b)"/><text x="1135" y="823" class="l">upsert dữ liệu</text>
+  <rect x="160" y="855" width="300" height="110" rx="12" fill="#fff" stroke="#315fbe" stroke-width="2"/>
+  <text x="185" y="890" class="db">WeatherGrid</text><text x="185" y="918" class="p">mỗi latitude/longitude duy nhất</text><text x="185" y="942" class="p">để chat tìm ô gần nhất</text>
+  <path d="M460 910H535" stroke="#315fbe" stroke-width="3" marker-end="url(#b)"/>
+  <rect x="550" y="835" width="400" height="150" rx="12" fill="#fff" stroke="#315fbe" stroke-width="2"/>
+  <text x="575" y="870" class="db">ForecastValue</text><text x="575" y="898" class="p">run + grid + target + valid_time</text><text x="575" y="922" class="p">interval_start/end, unit, raw/corrected, flag</text><text x="575" y="946" class="p">source_import_job_id</text>
+  <path d="M950 910H1025" stroke="#315fbe" stroke-width="3" marker-end="url(#b)"/>
+  <rect x="1040" y="855" width="300" height="110" rx="12" fill="#d9f2ed" stroke="#0f766e" stroke-width="2"/>
+  <text x="1065" y="890" class="h">ForecastRun = ready</text><text x="1065" y="918" class="p">chỉ sau DB commit thành công</text><text x="1065" y="942" class="p">đây là dữ liệu chat đọc</text>
+  <text x="65" y="1045" class="s">Chat không chạy các bước này: nó chỉ SELECT run ready, grid gần nhất và ForecastValue phù hợp cửa sổ thời gian.</text>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "revision": "phase5a2_importer_schema_v1",
+  "historical_input_manifest_sha256": "ecaef1fe1142a5f03df2c6b317264962917ec8bf8a88fd38ab6de3bd5c538f11",
+  "historical_source_sha256": {
+    "kaggle/weather_ai/phase5a1/pipeline.py": "d1f7393814d7eebdb3927fba024e6c4ef934d758687f45298af3feb560fc83f3",
+    "training/weather_ai_oof/experiment.py": "ee384b810748197e2e233494ebeee1744e4d45d3f799fdefcc5da76daeaeab42"
+  },
+  "current_validator_sha256": {
+    "kaggle/weather_ai/phase5a1/pipeline.py": "ef5af4fb77a7b973b315ab53ec48f477125400a086465792bca4ba6658673235",
+    "training/weather_ai_oof/experiment.py": "d8d7776efc0f4e1beb19112e1730df1edc42a81cc13e9693536a88dddc339db8",
+    "pipelines/weather/oof_acceptance.py": "7a30c6d4de6af559fb9a63d8c753cc73ed65590c2d7b5c007ec7c83aed63c3a9",
+    "tests/test_weather_ai_oof_acceptance.py": "e7b7d542e46273b337ad60fccd3066ea77a4624235a0e24402b645944493f29e"
+  },
+  "allowed_function_changes": {
+    "kaggle/weather_ai/phase5a1/pipeline.py": [
+      "trusted_handoff",
+      "import_result"
+    ],
+    "training/weather_ai_oof/experiment.py": [
+      "prediction_frame",
+      "verify_materialized"
+    ]
+  },
+  "scope": "Only schema identity comparison, object-broadcast memory allocation, reader lifetime and post-cleanup import commit; no fitting/features/checkpoint/tolerance changes"
+}

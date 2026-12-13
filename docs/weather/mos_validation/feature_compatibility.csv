@@ -1,0 +1,16 @@
+position,feature,grib_short_name,level_hpa,source_grib_unit,canonical_feature_unit,runtime_non_null,lead_profile,grid_profile,metadata_compatibility,runtime_input_compatibility,distribution_compatibility,overall_status,evidence
+1,feature_10u,10u,,m s**-1,m s**-1,True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.
+2,feature_10v,10v,,m s**-1,m s**-1,True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.
+3,feature_2d,2d,,K,K,True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.
+4,feature_2t,2t,,K,K,True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.
+5,feature_gh_500hpa,gh,500,gpm,gpm,True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.
+6,feature_q_850hpa,q,850,kg kg**-1,kg kg**-1,True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.
+7,feature_sp,sp,,Pa,Pa,True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.
+8,feature_ssr,ssr,,J m**-2,J m**-2,True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.
+9,feature_str,str,,J m**-2,J m**-2,True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.
+10,feature_t_850hpa,t,850,K,K,True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.
+11,feature_tcc,tcc,,(0 - 1),(0 - 1),True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.
+12,feature_tcw,tcw,,kg m**-2,kg m**-2,True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.
+13,feature_tp,tp,,m,kg m**-2,True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.
+14,feature_u_850hpa,u,850,m s**-1,m s**-1,True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.
+15,feature_v_850hpa,v,850,m s**-1,m s**-1,True,PASS,PASS,PASS,PASS,UNKNOWN,UNKNOWN,Stored Open Data GRIB re-parsed by the release adapter; historical TIGGE paired distribution is not retained locally.

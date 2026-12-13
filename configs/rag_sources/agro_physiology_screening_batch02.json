@@ -1,0 +1,294 @@
+{
+  "schema_version": "2.0-screening",
+  "purpose": "Targeted physiological and phenological research; not approved evidence",
+  "checked_against": {
+    "annotation_unique_title_url_pairs": 36,
+    "annotation_unique_urls": 29,
+    "prior_batch_count": 20
+  },
+  "limitations": [
+    "Not full live 47-source inventory; novelty provisional",
+    "Abstract-only and failed PDF fetch entries are HOLD for fulltext verification",
+    "All controlled trials research-only unless independently justified; no direct runtime thresholds",
+    "No soil inputs, no Weather/MOS modifications, no promotion"
+  ],
+  "batch01_crosswalk": [
+    {
+      "batch01_id": "S01",
+      "decision": "EXISTING_SOURCE_OR_SAME_LINEAGE_VERIFY",
+      "action": "match existing source/version; add missing evidence only"
+    },
+    {
+      "batch01_id": "S04",
+      "decision": "EXISTING_SOURCE_OR_SAME_LINEAGE_VERIFY",
+      "action": "match existing source/version; add missing evidence only"
+    },
+    {
+      "batch01_id": "S06",
+      "decision": "EXISTING_SOURCE_OR_SAME_LINEAGE_VERIFY",
+      "action": "match existing source/version; add missing evidence only"
+    },
+    {
+      "batch01_id": "S07",
+      "decision": "EXISTING_SOURCE_OR_SAME_LINEAGE_VERIFY",
+      "action": "match existing source/version; add missing evidence only"
+    },
+    {
+      "batch01_id": "S09",
+      "decision": "EXISTING_SOURCE_OR_SAME_LINEAGE_VERIFY",
+      "action": "match existing source/version; add missing evidence only"
+    },
+    {
+      "batch01_id": "S12",
+      "decision": "EXISTING_SOURCE_OR_SAME_LINEAGE_VERIFY",
+      "action": "match existing source/version; add missing evidence only"
+    },
+    {
+      "batch01_id": "S15",
+      "decision": "EXISTING_SOURCE_OR_SAME_LINEAGE_VERIFY",
+      "action": "match existing source/version; add missing evidence only"
+    },
+    {
+      "batch01_id": "S20",
+      "decision": "EXISTING_SOURCE_OR_SAME_LINEAGE_VERIFY",
+      "action": "match existing source/version; add missing evidence only"
+    }
+  ],
+  "sources": [
+    {
+      "candidate_id": "P01",
+      "crop_id": "cai_xanh",
+      "title": "Effects of Elevated Temperature and Ozone in Brassica juncea L.: Growth, Physiology, and ROS Accumulation",
+      "url": "https://www.mdpi.com/1999-4907/11/1/68",
+      "doi": "10.3390/f11010068",
+      "inspection_level": "METHODS_RESULTS_CHECKED",
+      "sections": [
+        "2.1 Plant material",
+        "2.2 Experimental Treatments",
+        "3.1 Plant Injury Indices",
+        "3.2 Growth Characteristics; Table 1"
+      ],
+      "stage_scope": "21 days after germination; 7/14 days exposure",
+      "screened_findings": "Control 22/20 vs 27/25 degC day/night at ambient O3; 14-day treatment; total fresh weight -29.3%, dry weight -20.7% in T vs C; pre-growth RH 60±5% (not tested optimum).",
+      "applicability_and_exclusions": "Controlled chamber, pots, watered daily; ozone separate; do not convert to 3h threshold or field irrigation.",
+      "existing_corpus_match": "NOT_FOUND_IN_AVAILABLE_URL_TITLE_CHECK; FULL_DB_DEDUP_REQUIRED",
+      "review_status": "REVIEW_REQUIRED",
+      "publish": false
+    },
+    {
+      "candidate_id": "P02",
+      "crop_id": "cai_xanh",
+      "title": "Evaluating Heat Tolerance in Leaf Mustard (Brassica juncea) Using Cell Membrane Thermostability Across Multiple Environments with AMMI and GGE Biplot Analyses",
+      "url": "https://www.mdpi.com/2673-7140/6/4/75",
+      "doi": "10.3390/stresses6040075",
+      "inspection_level": "RESULTS_TABLES_CHECKED",
+      "sections": [
+        "Materials and Methods",
+        "Figure 4",
+        "Tables 1, 2, 6, 7"
+      ],
+      "stage_scope": "multiple accessions; transplant to bolting",
+      "screened_findings": "Table 6 air Tmax/Tmin, RH, VPD, days above 30 C; Figure 4 height, leaf count, bolting DAT.",
+      "applicability_and_exclusions": "Observational environment and tissue heat assay not air temperature lethal threshold; do not take 58% introduction claim without original paper.",
+      "existing_corpus_match": "NOT_FOUND_IN_AVAILABLE_URL_TITLE_CHECK; FULL_DB_DEDUP_REQUIRED",
+      "review_status": "REVIEW_REQUIRED",
+      "publish": false
+    },
+    {
+      "candidate_id": "P03",
+      "crop_id": "cai_xanh",
+      "title": "Nghiên cứu khả năng sinh trưởng và năng suất của một số giống rau cải trồng trong hệ thống thủy canh hồi lưu vụ thu đông 2019",
+      "url": "https://jst.tnu.edu.vn/jst/article/download/3401/pdf",
+      "doi": null,
+      "inspection_level": "PDF_TEXT_TABLES_CHECKED_SCREENSHOT_FAILED",
+      "sections": [
+        "3.1 Table 1",
+        "3.2 Table 2",
+        "3.3 Table 3; printed pp 423–424, verify physical pages"
+      ],
+      "stage_scope": "DAS 3,13,19,39; leaf observations 15/20/25/30/35 DAS",
+      "screened_findings": "Cải xanh: emergence 3 DAS, 3 leaves 13 DAS, 5 leaves 19 DAS, harvest 39 DAS; leaf count 3.65/5.35/7.50/9.70/12.15.",
+      "applicability_and_exclusions": "Hydroponic trial; research-only; no universal stage ranges; screenshot timeout, verify tables locally.",
+      "existing_corpus_match": "NOT_FOUND_IN_AVAILABLE_URL_TITLE_CHECK; FULL_DB_DEDUP_REQUIRED",
+      "review_status": "REVIEW_REQUIRED",
+      "publish": false
+    },
+    {
+      "candidate_id": "P04",
+      "crop_id": "rau_muong",
+      "title": "Effect of Heat Stress on Root Architecture, Photosynthesis, and Antioxidant Profile of Water Spinach (Ipomoea aquatica Forsk) Seedlings",
+      "url": "https://www.mdpi.com/2311-7524/9/8/923",
+      "doi": "10.3390/horticulturae9080923",
+      "inspection_level": "METHODS_RESULTS_CHECKED",
+      "sections": [
+        "2.1 Plant material and heat treatment",
+        "3.1 Table 1",
+        "3.2 Figure 3"
+      ],
+      "stage_scope": "2–3 leaves; nodal cutting; 1 week acclimation",
+      "screened_findings": "25/30/35/40/45 C for 96 h, 85% RH; fresh shoot weight -13.76/-33.11/-50.38% at 35/40/45 vs 25 C.",
+      "applicability_and_exclusions": "Chamber and vegetative propagation; no DAS; no optimal RH; no direct 3-hour field inference.",
+      "existing_corpus_match": "NOT_FOUND_IN_AVAILABLE_URL_TITLE_CHECK; FULL_DB_DEDUP_REQUIRED",
+      "review_status": "REVIEW_REQUIRED",
+      "publish": false
+    },
+    {
+      "candidate_id": "P05",
+      "crop_id": "rau_muong",
+      "title": "Genetic variability and selection strategies for yield improvement in water spinach (Ipomoea aquatica) under upland field conditions",
+      "url": "https://isvsvegsci.in/index.php/vegetable/article/view/1240?articlesBySameAuthorPage=4",
+      "doi": "10.61180/vegsci.2025.v52.i2.06",
+      "inspection_level": "ABSTRACT_CHECKED_FULLTEXT_PENDING",
+      "sections": [
+        "Abstract; download full paper pp 267–275 and check methods/tables"
+      ],
+      "stage_scope": "50% germination; 30 DAS",
+      "screened_findings": "25 genotypes, 3 replicates, 2023–24; 50% germination 2.39–4.56 d; height at 30 DAS 43.50–69.90 cm.",
+      "applicability_and_exclusions": "Upland field but genotype/site specific; full text and license check before extraction.",
+      "existing_corpus_match": "NOT_FOUND_IN_AVAILABLE_URL_TITLE_CHECK; FULL_DB_DEDUP_REQUIRED",
+      "review_status": "REVIEW_REQUIRED",
+      "publish": false
+    },
+    {
+      "candidate_id": "P06",
+      "crop_id": "rau_muong",
+      "title": "Effect of Shading on the Germination and Yield of Upland Water Spinach (Ipomoea reptans Poir.)",
+      "url": "https://ejournal.unsrat.ac.id/v3/index.php/eugenia/article/view/69153",
+      "doi": "10.35791/tmg2j937",
+      "inspection_level": "ABSTRACT_CHECKED_FULLTEXT_PENDING",
+      "sections": [
+        "Abstract; PDF link; verify results tables and taxonomic synonym"
+      ],
+      "stage_scope": "germination and harvest",
+      "screened_findings": "Field trial 0/30/60/90% shading; greatest seed vigor at 30%, no shade highest yield.",
+      "applicability_and_exclusions": "Verify species synonym and actual cultivar; not a universal weather-based shade rule.",
+      "existing_corpus_match": "NOT_FOUND_IN_AVAILABLE_URL_TITLE_CHECK; FULL_DB_DEDUP_REQUIRED",
+      "review_status": "REVIEW_REQUIRED",
+      "publish": false
+    },
+    {
+      "candidate_id": "P07",
+      "crop_id": "xa_lach",
+      "title": "Leaf anatomical traits shape lettuce physiological response to vapor pressure deficit and light intensity",
+      "url": "https://link.springer.com/article/10.1007/s00425-025-04774-2",
+      "doi": "10.1007/s00425-025-04774-2",
+      "inspection_level": "METHODS_RESULTS_CHECKED",
+      "sections": [
+        "Materials and methods",
+        "Growth dynamics Figure 2",
+        "Tables 1–4",
+        "Supplementary S1–S4"
+      ],
+      "stage_scope": "up to 23 DAT",
+      "screened_findings": "Salanova var. capitata, VPD 0.78 vs 1.4 kPa, DLI 8.6/12.9/15.5 mol m-2 d-1; high VPD with medium/high light reduced plant area 34–40% at DAT23 relative to low VPD.",
+      "applicability_and_exclusions": "Vertical farming, cultivar not generic leaf lettuce; research-only; correction is same study not new source.",
+      "existing_corpus_match": "NOT_FOUND_IN_AVAILABLE_URL_TITLE_CHECK; FULL_DB_DEDUP_REQUIRED",
+      "review_status": "REVIEW_REQUIRED",
+      "publish": false
+    },
+    {
+      "candidate_id": "P08",
+      "crop_id": "xa_lach",
+      "title": "Real-time chlorophyll fluorescence monitoring reveals dynamic acclimation of lettuce to temperature and light stress in controlled environments",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12929122/",
+      "doi": null,
+      "inspection_level": "METHODS_RESULTS_CHECKED",
+      "sections": [
+        "Methods temperature/light treatments",
+        "Figure 2 and results"
+      ],
+      "stage_scope": "7 day treatment, Green Towers",
+      "screened_findings": "18/25/32 C × PPFD 150/500; RH 52.7/61.6/74.5% respectively to balance VPD.",
+      "applicability_and_exclusions": "Controlled chamber; RH not independent treatment; not generic leaf lettuce; research-only.",
+      "existing_corpus_match": "NOT_FOUND_IN_AVAILABLE_URL_TITLE_CHECK; FULL_DB_DEDUP_REQUIRED",
+      "review_status": "REVIEW_REQUIRED",
+      "publish": false
+    },
+    {
+      "candidate_id": "P09",
+      "crop_id": "ngo",
+      "title": "Physiological response of coriander (Coriandrum sativum L.) to water soil availability",
+      "url": "https://revistas.unal.edu.co/index.php/acta_agronomica/article/view/39826",
+      "doi": null,
+      "inspection_level": "ABSTRACT_CHECKED_FULLTEXT_PENDING",
+      "sections": [
+        "Abstract; full methods and tables to verify stage intervals"
+      ],
+      "stage_scope": "germination, linear growth, flower stem formation/harvest",
+      "screened_findings": "Foliage evaluated 35 DAS; Kc 0.83/1.12/1.40 by reported stages.",
+      "applicability_and_exclusions": "Kc not irrigation amount; final stage includes flower stems; no soil input to runtime; verify leaf purpose and conditions.",
+      "existing_corpus_match": "NOT_FOUND_IN_AVAILABLE_URL_TITLE_CHECK; FULL_DB_DEDUP_REQUIRED",
+      "review_status": "REVIEW_REQUIRED",
+      "publish": false
+    },
+    {
+      "candidate_id": "P10",
+      "crop_id": "ngo",
+      "title": "Estimation of crop evapotranspiration and crop coefficient for coriander using Portable Automatic Closed Canopy Chamber",
+      "url": "https://journal.agrimetassociation.org/index.php/jam/article/view/2315",
+      "doi": "10.54386/jam.v25i4.2315",
+      "inspection_level": "ABSTRACT_CHECKED_PDF_FETCH_FAILED",
+      "sections": [
+        "Abstract; pp 547–552 PDF; methods and stage-wise tables pending"
+      ],
+      "stage_scope": "Kc stages unspecified in verified abstract",
+      "screened_findings": "Kc range 0.66–1.26 microlysimeter and 0.67–1.28 field water balance.",
+      "applicability_and_exclusions": "Purpose leaf vs seed unverified; HOLD quantitative stage mapping.",
+      "existing_corpus_match": "NOT_FOUND_IN_AVAILABLE_URL_TITLE_CHECK; FULL_DB_DEDUP_REQUIRED",
+      "review_status": "REVIEW_REQUIRED",
+      "publish": false
+    },
+    {
+      "candidate_id": "P11",
+      "crop_id": "ngo",
+      "title": "Effects of Light Intensity and Photoperiod on Morphological Development and Photosynthetic Characteristics of Coriander",
+      "url": "https://www.mdpi.com/2311-7524/10/3/215",
+      "doi": "10.3390/horticulturae10030215",
+      "inspection_level": "RESULTS_CHECKED",
+      "sections": [
+        "Methods",
+        "Results Tables 2; Figures 3–4"
+      ],
+      "stage_scope": "vegetative trial; verify precise age",
+      "screened_findings": "PPFD 133/200/400 × 8/16/24 h; net photosynthesis highest at 200 and 16h among tested treatments.",
+      "applicability_and_exclusions": "Plant factory LED; research-only, no outdoor irradiance conversion or automatic shade rule.",
+      "existing_corpus_match": "NOT_FOUND_IN_AVAILABLE_URL_TITLE_CHECK; FULL_DB_DEDUP_REQUIRED",
+      "review_status": "REVIEW_REQUIRED",
+      "publish": false
+    },
+    {
+      "candidate_id": "P12",
+      "crop_id": "cai_cuc",
+      "title": "Lighting Spectrum, Intensity, and Photoperiod Induce Distinct Photoresponses in Chrysanthemum coronarium Greens, Cultivated in CEA",
+      "url": "https://www.mdpi.com/2223-7747/15/9/1394",
+      "doi": "10.3390/plants15091394",
+      "inspection_level": "METHODS_CHECKED_RESULTS_PARTIAL",
+      "sections": [
+        "Materials and Methods; lighting treatments; measurements; verify Results tables"
+      ],
+      "stage_scope": "10 days after germination transplant; 35 DAS measure",
+      "screened_findings": "21/17±2 C day/night, RH 60–65% fixed; PPFD 150/200/250/300, 16h; shoot FW/DW/leaf area at 35 DAS.",
+      "applicability_and_exclusions": "Hydroponic DWC; fixed T/RH not optimum; research-only.",
+      "existing_corpus_match": "NOT_FOUND_IN_AVAILABLE_URL_TITLE_CHECK; FULL_DB_DEDUP_REQUIRED",
+      "review_status": "REVIEW_REQUIRED",
+      "publish": false
+    },
+    {
+      "candidate_id": "P13",
+      "crop_id": "cai_cuc",
+      "title": "Effects of Daylength and Temperature on Capitulum Initiation and Development of Garland Chrysanthemum",
+      "url": "https://www.jstage.jst.go.jp/article/ecb1963/34/1/34_1_21/_article",
+      "doi": null,
+      "inspection_level": "ABSTRACT_CHECKED_FULLTEXT_PENDING",
+      "sections": [
+        "Abstract; verify methods and cultivar tables"
+      ],
+      "stage_scope": "reproductive transition; days after treatment",
+      "screened_findings": "15/20/25/30 C under long days; cultivar-dependent floral development at 60 days after treatment.",
+      "applicability_and_exclusions": "Reproductive transition not leaf-growth optimum; no DAS mapping; research-only.",
+      "existing_corpus_match": "NOT_FOUND_IN_AVAILABLE_URL_TITLE_CHECK; FULL_DB_DEDUP_REQUIRED",
+      "review_status": "REVIEW_REQUIRED",
+      "publish": false
+    }
+  ]
+}

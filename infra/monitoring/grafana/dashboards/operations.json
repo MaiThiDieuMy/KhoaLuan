@@ -1,0 +1,410 @@
+{
+  "uid": "agro-operations",
+  "title": "Agro Weather - Operations",
+  "schemaVersion": 39,
+  "refresh": "15s",
+  "time": {
+    "from": "now-6h",
+    "to": "now"
+  },
+  "panels": [
+    {
+      "type": "timeseries",
+      "title": "API p50 / p95 latency",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 0,
+        "y": 0
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.5, sum(rate(agro_http_request_duration_seconds_bucket{route=~\"/api/.*\",route!~\"/api/admin(/.*)?\"}[5m])) by (le))",
+          "legendFormat": "p50"
+        },
+        {
+          "expr": "histogram_quantile(0.95, sum(rate(agro_http_request_duration_seconds_bucket{route=~\"/api/.*\",route!~\"/api/admin(/.*)?\"}[5m])) by (le))",
+          "legendFormat": "p95"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Weather / retrieval / LLM duration",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 12,
+        "y": 0
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "targets": [
+        {
+          "expr": "sum(rate(agro_chat_stage_duration_seconds_sum{stage=~\"weather|retrieval|llm\"}[5m])) by (stage) / sum(rate(agro_chat_stage_duration_seconds_count{stage=~\"weather|retrieval|llm\"}[5m])) by (stage)",
+          "legendFormat": "{{stage}}"
+        }
+      ]
+    },
+    {
+      "type": "logs",
+      "title": "Container logs (no prompts or secrets)",
+      "gridPos": {
+        "h": 12,
+        "w": 24,
+        "x": 0,
+        "y": 8
+      },
+      "datasource": {
+        "uid": "agro-loki"
+      },
+      "targets": [
+        {
+          "expr": "{compose_project=\"agro-weather\"}",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Windows CPU",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 0,
+        "y": 20
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent"
+        }
+      },
+      "targets": [
+        {
+          "expr": "(agro_host_cpu_percent) and on() (time() - agro_host_agent_heartbeat_timestamp_seconds < 90) and on() (up{job=\"host-agent\"} == 1)",
+          "legendFormat": "{{service}}{{worker}}{{interface}}{{volume}}{{outcome}}{{kind}}{{error_category}}"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Windows RAM used",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 12,
+        "y": 20
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent"
+        }
+      },
+      "targets": [
+        {
+          "expr": "(agro_host_memory_used_percent) and on() (time() - agro_host_agent_heartbeat_timestamp_seconds < 90) and on() (up{job=\"host-agent\"} == 1)",
+          "legendFormat": "{{service}}{{worker}}{{interface}}{{volume}}{{outcome}}{{kind}}{{error_category}}"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Volume free bytes",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 0,
+        "y": 28
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "bytes"
+        }
+      },
+      "targets": [
+        {
+          "expr": "(agro_host_volume_free_bytes) and on() (time() - agro_host_agent_heartbeat_timestamp_seconds < 90) and on() (up{job=\"host-agent\"} == 1)",
+          "legendFormat": "{{service}}{{worker}}{{interface}}{{volume}}{{outcome}}{{kind}}{{error_category}}"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Container CPU Docker percent",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 12,
+        "y": 28
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent"
+        }
+      },
+      "targets": [
+        {
+          "expr": "(agro_container_cpu_percent) and on() (time() - agro_host_agent_heartbeat_timestamp_seconds < 90) and on() (up{job=\"host-agent\"} == 1)",
+          "legendFormat": "{{service}}{{worker}}{{interface}}{{volume}}{{outcome}}{{kind}}{{error_category}}"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Container memory CLI",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 0,
+        "y": 36
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "bytes"
+        }
+      },
+      "targets": [
+        {
+          "expr": "(agro_container_memory_bytes) and on() (time() - agro_host_agent_heartbeat_timestamp_seconds < 90) and on() (up{job=\"host-agent\"} == 1)",
+          "legendFormat": "{{service}}{{worker}}{{interface}}{{volume}}{{outcome}}{{kind}}{{error_category}}"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Host network receive B/s",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 12,
+        "y": 36
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "Bps"
+        }
+      },
+      "targets": [
+        {
+          "expr": "(rate(agro_host_network_rx_bytes_total[5m])) and on() (time() - agro_host_agent_heartbeat_timestamp_seconds < 90) and on() (up{job=\"host-agent\"} == 1)",
+          "legendFormat": "{{service}}{{worker}}{{interface}}{{volume}}{{outcome}}{{kind}}{{error_category}}"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Host network transmit B/s",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 0,
+        "y": 44
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "Bps"
+        }
+      },
+      "targets": [
+        {
+          "expr": "(rate(agro_host_network_tx_bytes_total[5m])) and on() (time() - agro_host_agent_heartbeat_timestamp_seconds < 90) and on() (up{job=\"host-agent\"} == 1)",
+          "legendFormat": "{{service}}{{worker}}{{interface}}{{volume}}{{outcome}}{{kind}}{{error_category}}"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Host disk read B/s",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 12,
+        "y": 44
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "Bps"
+        }
+      },
+      "targets": [
+        {
+          "expr": "(rate(agro_host_disk_read_bytes_total[5m])) and on() (time() - agro_host_agent_heartbeat_timestamp_seconds < 90) and on() (up{job=\"host-agent\"} == 1)",
+          "legendFormat": "{{service}}{{worker}}{{interface}}{{volume}}{{outcome}}{{kind}}{{error_category}}"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Host disk write B/s",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 0,
+        "y": 52
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "Bps"
+        }
+      },
+      "targets": [
+        {
+          "expr": "(rate(agro_host_disk_write_bytes_total[5m])) and on() (time() - agro_host_agent_heartbeat_timestamp_seconds < 90) and on() (up{job=\"host-agent\"} == 1)",
+          "legendFormat": "{{service}}{{worker}}{{interface}}{{volume}}{{outcome}}{{kind}}{{error_category}}"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Worker heartbeat age",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 12,
+        "y": 52
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "s"
+        }
+      },
+      "targets": [
+        {
+          "expr": "(agro_worker_heartbeat_age_seconds) and on() (time() - agro_host_agent_heartbeat_timestamp_seconds < 90) and on() (up{job=\"host-agent\"} == 1)",
+          "legendFormat": "{{service}}{{worker}}{{interface}}{{volume}}{{outcome}}{{kind}}{{error_category}}"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Admin queue",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 0,
+        "y": 60
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        }
+      },
+      "targets": [
+        {
+          "expr": "agro_admin_operations_by_status{status=~\"queued|running\"} and on() (agro_admin_queue_collection_ok == 1)",
+          "legendFormat": "{{service}}{{worker}}{{interface}}{{volume}}{{outcome}}{{kind}}{{error_category}}"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Gemini attempts",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 12,
+        "y": 60
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        }
+      },
+      "targets": [
+        {
+          "expr": "sum(increase(agro_provider_attempts_total[1h])) by (outcome)",
+          "legendFormat": "{{service}}{{worker}}{{interface}}{{volume}}{{outcome}}{{kind}}{{error_category}}"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Provider errors",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 0,
+        "y": 68
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        }
+      },
+      "targets": [
+        {
+          "expr": "sum(increase(agro_provider_errors_total[1h])) by (error_category)",
+          "legendFormat": "{{service}}{{worker}}{{interface}}{{volume}}{{outcome}}{{kind}}{{error_category}}"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "RAG candidates vs selected",
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 12,
+        "y": 68
+      },
+      "datasource": {
+        "uid": "agro-prometheus"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        }
+      },
+      "targets": [
+        {
+          "expr": "sum(rate(agro_rag_candidate_count_sum[5m])) by (kind) / sum(rate(agro_rag_candidate_count_count[5m])) by (kind)",
+          "legendFormat": "{{service}}{{worker}}{{interface}}{{volume}}{{outcome}}{{kind}}{{error_category}}"
+        }
+      ]
+    }
+  ],
+  "version": 2
+}

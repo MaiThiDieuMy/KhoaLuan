@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-05",
+  "scope": "50 frozen development answers; reference retrieval and Weather/Decision snapshots unchanged",
+  "packets": "reports/development/20261204_baseline02/judge_packets.jsonl",
+  "source_run": "reports/system_evaluation/daily_20261204T013001414666Z",
+  "baseline_labels": "reports/development/20261204_codex_review01/judgments.jsonl",
+  "candidate": "One presentation-only candidate: order complete fertilizer reference blocks by explicit first/second/withholding cues, factor exact repeated generic review conditions with explicit citation binding, and split the reviewed two-mode Glebionis harvest passage. Preserve source conditions, numbers and Decision.",
+  "primary": "Same50 readability PASS and preserved scope/conditions; no claim of independent agronomic accuracy",
+  "secondary": [
+    "answer body characters",
+    "repeated action occurrences",
+    "remaining untranslated passages"
+  ],
+  "guardrails": [
+    "No new agronomic threshold/dose",
+    "Source identities and knowledge IDs unchanged",
+    "Keep source conditions/restrictions",
+    "Keep refusal and missing Weather status",
+    "Report all regressions/unknowns, do not relabel old judgments"
+  ],
+  "acceptance": "All frozen source/Weather/Engine identities preserved; explicit source measurement limits adjacent to affected values; transfer answer stays on task. Review readability separately, no invented agronomic accuracy.",
+  "replay": "Current ChatService assembler with archived reference packet, Weather and archived Engine output; no DB, provider, embedding or reranker calls",
+  "review_origin": "CODEX_AGENT_SOURCE_REVIEW_NOT_EXPERT_OR_INDEPENDENT_GOLD",
+  "candidate_count": 1,
+  "retrieval_k_changed": false,
+  "model_training": false,
+  "baseline_replay": "reports/development/20261205_harvest_fertilizer_after02",
+  "targeted_cases": [
+    "ngo-06",
+    "cai_cuc-06",
+    "cai_cuc-08",
+    "xa_lach-06"
+  ],
+  "new_expert_labels": false,
+  "weather_parallel": "Audit the supplied completed loss-ablation ZIP only, no training or bulk rescoring local"
+}

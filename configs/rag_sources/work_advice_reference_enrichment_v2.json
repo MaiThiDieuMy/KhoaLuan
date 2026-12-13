@@ -1,0 +1,484 @@
+{
+  "schema": "work_advice_reference_enrichment_v1",
+  "serving_enabled": false,
+  "component_reviews": [
+    {
+      "profile_id": "11e76faa800077db83412890",
+      "source_record_sha256": "b88ddb41433a704b44fdf8822a4195573668f5f683ce7a4beed19955bbf36bfd",
+      "reviewer": "CODEX_AUTHOR_DEVELOPMENT_SOURCE_REVIEW_NOT_EXPERT_GOLD",
+      "components": [
+        {
+          "key": "day",
+          "quote": "day temperatures of 15–25°C",
+          "lower": 15,
+          "upper": 25,
+          "lower_span": [
+            20,
+            22
+          ],
+          "upper_span": [
+            23,
+            25
+          ],
+          "unit_lexeme": "°C",
+          "temporal_basis": "DAY",
+          "semantics": "SOURCE_SUITABLE_RANGE"
+        },
+        {
+          "key": "night",
+          "quote": "nights of 10–15°C",
+          "lower": 10,
+          "upper": 15,
+          "lower_span": [
+            10,
+            12
+          ],
+          "upper_span": [
+            13,
+            15
+          ],
+          "unit_lexeme": "°C",
+          "temporal_basis": "NIGHT",
+          "semantics": "SOURCE_SUITABLE_RANGE"
+        }
+      ]
+    },
+    {
+      "profile_id": "020355996dc83744ebe9784c",
+      "source_record_sha256": "e1c24c09eae3937eba524bb1d12452ee7d3e1678182b901687d257becbd3a848",
+      "reviewer": "CODEX_AUTHOR_DEVELOPMENT_SOURCE_REVIEW_NOT_EXPERT_GOLD",
+      "components": [
+        {
+          "key": "growth_range",
+          "quote": "nhiệt độ 8-250C",
+          "lower": 8,
+          "upper": 25,
+          "lower_span": [
+            9,
+            10
+          ],
+          "upper_span": [
+            11,
+            13
+          ],
+          "unit_lexeme": "0C",
+          "temporal_basis": "UNSPECIFIED",
+          "semantics": "SOURCE_SUITABLE_RANGE"
+        },
+        {
+          "key": "preferred_range",
+          "quote": "nhiệt độ thích hợp nhất là 13-160C",
+          "lower": 13,
+          "upper": 16,
+          "lower_span": [
+            27,
+            29
+          ],
+          "upper_span": [
+            30,
+            32
+          ],
+          "unit_lexeme": "0C",
+          "temporal_basis": "UNSPECIFIED",
+          "semantics": "SOURCE_PREFERRED_RANGE"
+        }
+      ],
+      "visual_review_path": "reports\\development\\20261207_growth_source_binding01\\page_259.png"
+    },
+    {
+      "profile_id": "850638a2b5321c1a70a77e85",
+      "source_record_sha256": "ee7b3e06a8198ee23be5668d7f990f05176e9f75d1cc90af02b5cd21f5e303b7",
+      "reviewer": "CODEX_AUTHOR_DEVELOPMENT_SOURCE_REVIEW_NOT_EXPERT_GOLD",
+      "components": [
+        {
+          "key": "suitable_range",
+          "quote": "nhiệt độ thích hợp cho cây sống là 15°C-20°C",
+          "lower": 15,
+          "upper": 20,
+          "lower_span": [
+            35,
+            37
+          ],
+          "upper_span": [
+            40,
+            42
+          ],
+          "unit_lexeme": "°C",
+          "temporal_basis": "UNSPECIFIED",
+          "semantics": "SOURCE_SUITABLE_RANGE"
+        }
+      ],
+      "visual_review_path": "reports\\development\\20261207_growth_source_binding01\\page_242.png"
+    }
+  ],
+  "numeric_profiles": [
+    {
+      "row": {
+        "view_row_id": "uc7236-cilantro-general-temperature",
+        "crop_id": "ngo",
+        "growth_stage": "GENERAL",
+        "condition_group": "temperature",
+        "variable": "air_temperature",
+        "reported_value_json": "{\"min\": 10, \"max\": 30, \"unit\": \"degC\"}",
+        "source_id": "UC_ANR_7236",
+        "source_version_id": "WEB_PDF_FULLTEXT_REVIEW_20261209",
+        "evidence_id": "UC7236-CLIMATE-P1",
+        "source_title": "UC ANR Publication7236: Cilantro Production in California",
+        "source_url": "https://my.ucanr.edu/repository/fileaccess.cfm?article=54044&p=+FNKNIP",
+        "source_locator_json": "{\"page_physical\": 1, \"section\": \"CLIMATIC REQUIREMENTS\"}",
+        "source_statement": "Temperatures between 50˚ and 85˚F (10˚ and 30˚C) provide optimum growing conditions.",
+        "production_system": "upland",
+        "age_basis": null,
+        "age_min_days": null,
+        "age_max_days": null,
+        "interpretation": "SOURCE_REFERENCE_NOT_LOCAL_THRESHOLD",
+        "context_json": "{\"source_region\": \"California\", \"production_goal\": \"leaf\", \"measurement_height_m\": null, \"temporal_basis\": \"UNSPECIFIED\", \"statistic\": \"UNSPECIFIED\", \"limitation\": \"Source general range, not Vietnamese stage-specific advice. Source reports rounded Celsius alongside Fahrenheit.\"}",
+        "review_status": "AUTHOR_PRIMARY_FULLTEXT_REVIEW_NOT_EXPERT",
+        "runtime_eligible": false
+      },
+      "review": {
+        "profile_id": "uc7236-cilantro-general-temperature",
+        "source_record_sha256": "400e818fe775b6465be7887ec8662c1a91488f7c3da7496fa7ab169ef7855de5",
+        "source_quote": "Temperatures between 50˚ and 85˚F (10˚ and 30˚C) provide optimum growing conditions.",
+        "reference_semantics": "SOURCE_SUITABLE_RANGE",
+        "reviewer": "CODEX_AUTHOR_PRIMARY_PDF_FULLTEXT_NOT_EXPERT"
+      },
+      "source_document_sha256": null,
+      "acquisition": "PRIMARY_WEB_PDF_FULLTEXT_REVIEW_BYTE_FETCH_FAILED",
+      "excerpt_path": "reports/development/20261208_work_answer_completion01/sources/uc_cilantro_excerpt.txt",
+      "excerpt_sha256": "55b393752da4d1470a1be17cadbce51a85db0b8b1aef3a0738ab69b9f4eb3eb2"
+    }
+  ],
+  "rain_public_source": {
+    "url": "https://congbao.cdnchinhphu.vn/CongBaoCP/VanBan/2024/12/44116/54768-1-2025321-32246-2024-tt-btnmt.pdf#page=24",
+    "document_path": "reports/development/20261208_work_answer_completion01/sources/rain_signed.pdf",
+    "document_sha256": "83971d8c49c36f49a1896d32b17e88a50c9ce4a30512541169dbf0ac544c2b96",
+    "review": "PRIMARY_SIGNED_GAZETTE_TABLE_VISUALLY_CHECKED_SAME_BOUNDS_AS_FROZEN_CATALOG"
+  },
+  "work_sources": [
+    {
+      "id": "lettuce_aftercare",
+      "work": "TRANSPLANTING",
+      "crop": "xa_lach",
+      "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf#page=260",
+      "excerpt_path": "reports/development/20261208_work_answer_completion01/sources/hungyen_260.txt",
+      "excerpt_file_sha256": "c2a884f2c8493ca585de9b2b3db47bd635bb6f2a5b044f86ee79def466b96445",
+      "start": 1571,
+      "end": 1867,
+      "quote": "Trước khi nhổ cây đi trồng 1-2 giờ cần tưới nước thật ẩm để đảm bảo cây không bị đứt \nhoặc hỏng cây. \n+ Đào hố theo khoảng cách trồng, đặt cây con vào hố, lấp đất và nén nhẹ. Tránh \ntrồng cây quá sâu hoặc quá cạn. Trồng xong cần tưới nước đủ ẩm hàng ngày. Trồng \ndặm kịp thời những cây bị chết. \n",
+      "quote_sha256": "2d85d3bf2de897f98b950da1fda9e28e39935bd8cb0fffd43aaeb15e15d3c4f8",
+      "display": "Tưới ẩm bầu cây trước khi bứng 1–2 giờ để hạn chế đứt hoặc hỏng rễ; trồng xong tưới đủ ẩm và trồng dặm cây chết.",
+      "review": "CODEX_AUTHOR_EXACT_SOURCE_CONTEXT_NOT_EXPERT",
+      "scope": "SOURCE_REFERENCE_NOT_LOCAL_APPROVAL"
+    },
+    {
+      "id": "cilantro_water_method",
+      "work": "IRRIGATION",
+      "crop": "ngo",
+      "url": "https://uccalfresh.ucdavis.edu/sites/g/files/dgvnsk2286/files/inline-files/Cilantro_Fact%20Sheet.pdf#page=1",
+      "excerpt_path": "reports/development/20261208_work_answer_completion01/sources/uc_water_1.txt",
+      "excerpt_file_sha256": "da0da2d19be515a64220568978fa0caf8e33d85c3866529c89f7ee4c34890954",
+      "start": 62,
+      "end": 169,
+      "quote": "Overwatering can lead to leaf diseases\n•\nDrip irrigation or furrows are preferrable to overhead watering\n•\n",
+      "quote_sha256": "0a583ae6636a60a054248950693d0d73e36bb7f54a375644aa1de610249dabcb",
+      "display": "Khi cần tưới bổ sung, có thể ưu tiên tưới rãnh hoặc nhỏ giọt thay cho phun nước lên lá; tránh tưới quá nhiều vì có thể tăng bệnh lá.",
+      "review": "CODEX_AUTHOR_EXACT_SOURCE_CONTEXT_NOT_EXPERT",
+      "scope": "SOURCE_REFERENCE_NOT_LOCAL_APPROVAL"
+    },
+    {
+      "id": "ngo_after_fert_watering_danang_2025",
+      "crop": "ngo",
+      "work": "FERTILIZATION",
+      "title": "Quy trình sản xuất cây ngò rí, Đà Nẵng 2025",
+      "url": "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf#page=67",
+      "excerpt_path": "reports/development/20261209_weather_work_relations01/sources/danang_67_normalized.txt",
+      "excerpt_file_sha256": "0247cb682d795f3b596a6017a7dbb2a179a7a15f376621c9c25eb5feccd2ec81",
+      "start": 267,
+      "end": 319,
+      "quote": "sau khi tưới phân thì nên tưới lại nước sạch để rửa.",
+      "quote_sha256": "76d8d0c399356f5ca77262fe5df28657391ff545a6c905227bdc7dcebb15dc15",
+      "review": "CODEX_AUTHOR_EXACT_SOURCE_CONTEXT_NOT_EXPERT",
+      "document_path": "reports/development/20261209_weather_work_relations01/sources/danang_2025.pdf",
+      "document_sha256": "f4fb7bd45a9216efc0751fb5c7bd9676027a420fcfe8b6633232a0a1d06a2207",
+      "visual_review_path": "reports/development/20261209_weather_work_relations01/sources/danang_67.png",
+      "visual_review_sha256": "032ced28fd1d78ccbdaf6edf7397f7d75a12c654d8d147a2c6d23ba716b320d6",
+      "scope": "INDEPENDENT_PROTOCOL_AFTERCARE_INFORMATION_NOT_SELECTED_ACTION_CALENDAR",
+      "display": "Quy trình ngò rí của Đà Nẵng lưu ý: sau khi tưới phân, tưới lại nước sạch để rửa."
+    }
+  ],
+  "quantity_reviews": [
+    {
+      "profile_id": "020355996dc83744ebe9784c",
+      "source_record_sha256": "e1c24c09eae3937eba524bb1d12452ee7d3e1678182b901687d257becbd3a848",
+      "quantity": "AIR_TEMPERATURE",
+      "status": "AUTHOR_AMBIENT_CONTEXT_REVIEW_NOT_EXPLICIT_MEASUREMENT",
+      "visual_review_path": "reports/development/20261207_growth_source_binding01/page_259.png",
+      "visual_review_sha256": "f21bb773f7748572e85a27d0ea607d7459ccbfac78a87677978b5d86931fe5f3",
+      "rationale": "Section ecological temperature/light requirements is ambient-growth guidance; not soil/seed water treatment. No sensor height/statistic/exposure specified. Descriptive crop-general comparison only."
+    },
+    {
+      "profile_id": "850638a2b5321c1a70a77e85",
+      "source_record_sha256": "ee7b3e06a8198ee23be5668d7f990f05176e9f75d1cc90af02b5cd21f5e303b7",
+      "quantity": "AIR_TEMPERATURE",
+      "status": "AUTHOR_AMBIENT_CONTEXT_REVIEW_NOT_EXPLICIT_MEASUREMENT",
+      "visual_review_path": "reports/development/20261207_growth_source_binding01/page_242.png",
+      "visual_review_sha256": "a39d457041eaa185e9757aa50ccbdde1464e99e9dd550f10a2d7d86730e51652",
+      "rationale": "Section ecological temperature/light requirements is ambient-growth guidance; not soil/seed water treatment. No sensor height/statistic/exposure specified. Descriptive crop-general comparison only."
+    }
+  ],
+  "display_focus": [
+    {
+      "work": "SHADING",
+      "before": "Nếu trồng ngò rí để thu lá, trong mùa ấm nên chọn nơi mát hoặc có bóng che một phần. Có thể trồng từ hạt hoặc cây giống; rễ cọc dài khiến việc chuyển cây đi trồng khó hơn.",
+      "after": "Nếu trồng ngò rí để thu lá, trong mùa ấm nên chọn nơi mát hoặc có bóng che một phần.",
+      "source_statement_sha256": "e5f2db245cbb98faed7d3ec85ea8f98e752d2ee9a7224701f82f06b2c1ebd30c",
+      "rationale": "Keep the complete leafy-harvest/warm-season shade condition; archive unrelated planting/transplant-root sentence in original source card."
+    }
+  ],
+  "environment_relations": {
+    "version": "weather-work-relations-v1",
+    "sources": [
+      {
+        "id": "fao56",
+        "url": "https://www.fao.org/4/x0490e/x0490e04.htm",
+        "final_url": "https://www.fao.org/4/x0490e/x0490e04.htm",
+        "at": "2026-12-08T17:35:37.506172+00:00",
+        "http_status": 200,
+        "document_sha256": "5fbf685d9ce49fde886fac68f554c7e62cec8ad1625d2ea71803ea0e06ba1e34",
+        "snapshot_path": "reports/development/20261209_weather_work_relations01/sources/fao56.txt",
+        "snapshot_sha256": "3d17520e55f4cb3a693668ac3a9dc36372eed2336b745eed6ac47078cee13a60",
+        "status": "CODEX_AUTHOR_FULLTEXT_SOURCE_REVIEW_NOT_EXPERT_GOLD",
+        "anchors": [
+          {
+            "quote": "Hence, solar radiation, air temperature, air humidity and wind speed are climatological parameters to consider when assessing the evaporation process.",
+            "start": 1800,
+            "end": 1950
+          }
+        ]
+      },
+      {
+        "id": "spray_drift",
+        "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/pesticides-pest-management/growers-commercial-users/drift-mitigation/management-pesticide-spray-drift.html",
+        "final_url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/pesticides-pest-management/growers-commercial-users/drift-mitigation/management-pesticide-spray-drift.html",
+        "at": "2026-12-08T17:35:38.026517+00:00",
+        "http_status": 200,
+        "document_sha256": "8e5dac30df45c3820906194dbe1d76a666b8cc1d405927cde5ed110ee9048822",
+        "snapshot_path": "reports/development/20261209_weather_work_relations01/sources/spray_drift.txt",
+        "snapshot_sha256": "c5a3878d97e1c82bdf4a580bb310e9f93ad1640fdc592ce604b777e22bf220bc",
+        "status": "CODEX_AUTHOR_FULLTEXT_SOURCE_REVIEW_NOT_EXPERT_GOLD",
+        "anchors": [
+          {
+            "quote": "For example, hot and dry conditions may increase spray drift due to rapid evaporation to smaller spray droplets. In general, avoid spraying when relative humidity is less than 40 per cent and air temperature is above 25°C.",
+            "start": 7924,
+            "end": 8146
+          }
+        ]
+      },
+      {
+        "id": "wind_scale",
+        "url": "https://www.nodc.noaa.gov/gtspp/document/codetbls/gtsppcodes/gtspp_sc_wfbs.html",
+        "final_url": "https://www.nodc.noaa.gov/gtspp/document/codetbls/gtsppcodes/gtspp_sc_wfbs.html",
+        "at": "2026-12-08T17:35:37.462275+00:00",
+        "http_status": 200,
+        "document_sha256": "636012d80673fa38c99549365f1c00fe84173165c29c15bc14ec57e8bc35c3a7",
+        "snapshot_path": "reports/development/20261209_weather_work_relations01/sources/wind_scale.txt",
+        "snapshot_sha256": "cc7a0420126987e06316b38ae399645093e8a1f33ddfe2d4616160ed8e613d1b",
+        "status": "CODEX_AUTHOR_FULLTEXT_SOURCE_REVIEW_NOT_EXPERT_GOLD",
+        "anchors": [
+          {
+            "quote": "0 CALM MEAN VELOCITY IN KNOTS <1 IN METERS/SEC 0-0.2 IN KM/H <1 IN M.P.H. <1 /WAVE HT < .25 FT 1 LIGHT AIR MEAN VELOCITY IN KNOTS 1-3 METERS/SEC 0.3-1.5 KM/H 1-5 M.P.H. 1-3 /WAVE HT= .25 FT 2 LIGHT BREEZE MEAN VELOCITY IN KNOTS 4-6 METERS/SEC 1.6-3.3 KM/H 6-11 M.P.H. 4-7 /WAVE HT =.5 FT 3 GENTLE BREEZE MEAN VELOCITY IN KNOTS 7-10 METERS/SEC 3.4-5.4 KM/H 12-19 M.P.H. 8-12 /WAVE HT = 2 FT ",
+            "start": 3189,
+            "end": 3579
+          }
+        ]
+      },
+      {
+        "id": "seedling_care",
+        "url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/2210/huong-dan-ky-thuat-trong-cac-loai-rau-an-la-theo-huong-huu-co",
+        "final_url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/2210/huong-dan-ky-thuat-trong-cac-loai-rau-an-la-theo-huong-huu-co",
+        "at": "2026-12-08T17:35:37.200045+00:00",
+        "http_status": 200,
+        "document_sha256": "ed5fdb276e8fffb7a45b78fe84e03b2af0aca4d203143734b147207a9199a8e9",
+        "snapshot_path": "reports/development/20261209_weather_work_relations01/sources/seedling_care.txt",
+        "snapshot_sha256": "a30bebf3494ab8b5ff717ec1918c775ed48f7ed83fb5c3e3afcd3d1a59296428",
+        "status": "CODEX_AUTHOR_FULLTEXT_SOURCE_REVIEW_NOT_EXPERT_GOLD",
+        "anchors": [
+          {
+            "quote": "dùng lưới để che nắng cho cây mới trồng",
+            "start": 4455,
+            "end": 4494
+          }
+        ]
+      },
+      {
+        "id": "vegetable_water_care",
+        "title": "University of Minnesota Extension — Tưới nước cho rau",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-the-vegetable-garden",
+        "final_url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-the-vegetable-garden",
+        "at": "2026-12-09T15:56:42.295190+00:00",
+        "http_status": null,
+        "document_sha256": null,
+        "snapshot_path": "reports/development/20261209_joint_weather_advice01/sources/umn_water_excerpt.txt",
+        "snapshot_sha256": "e2c619b1e441b26e77c2b30e9f80dbee3b2ec5f3ef7bfae32da733267791eb77",
+        "acquisition_method": "WEB_TOOL_FULL_PAGE_REVIEW_EXCERPT_CAPTURE",
+        "raw_html_available": false,
+        "status": "CODEX_AUTHOR_FULLTEXT_REVIEW_EXCERPT_SNAPSHOT_NOT_EXPERT_GOLD",
+        "anchors": [
+          {
+            "quote": "Although watering early in the day is a better practice, do not wait to water when plants are wilting and under drought stress.",
+            "start": 100,
+            "end": 227
+          }
+        ]
+      },
+      {
+        "id": "cilantro_bolting",
+        "title": "Oregon State University Extension — Ngò rí và lên ngồng khi nóng",
+        "url": "https://extension.oregonstate.edu/imported-publication/cilantro",
+        "final_url": "https://extension.oregonstate.edu/imported-publication/cilantro",
+        "at": "2026-12-10T09:51:48.241860+00:00",
+        "http_status": 200,
+        "document_sha256": "caf035f62b3f68a852443357e731f1c52fb200a7836b0934fb44b3a1e5592eae",
+        "snapshot_path": "reports/development/20261210_answer_finish02/sources/cilantro_bolting.txt",
+        "snapshot_sha256": "793bbc32490c542d0221b2c420698eba5ea512fd225922de841351f5747047ba",
+        "status": "CODEX_AUTHOR_PRIMARY_SOURCE_SPAN_REVIEW_NOT_EXPERT_OR_LOCAL_TRIAL",
+        "anchors": [
+          {
+            "quote": "Cilantro bolts quickly when temperatures are above 80 degrees F. Plant in a cooler area to slow bolting.",
+            "start": 2826,
+            "end": 2930
+          }
+        ],
+        "document_path": "reports/development/20261210_answer_finish02/sources/cilantro_bolting.html"
+      },
+      {
+        "id": "cilantro_partial_shade",
+        "title": "Oregon State University Extension — Ngò lấy lá và bóng râm một phần",
+        "url": "https://extension.oregonstate.edu/news/how-grow-cilantro-leaves-or-coriander-seeds",
+        "final_url": "https://extension.oregonstate.edu/news/how-grow-cilantro-leaves-or-coriander-seeds",
+        "at": "2026-12-10T09:51:49.310376+00:00",
+        "http_status": 200,
+        "document_sha256": "cd6011578bf04d23439ebb9c8db99c924cd7bc10d3bf10706d4211f9e842557c",
+        "snapshot_path": "reports/development/20261210_answer_finish02/sources/cilantro_partial_shade.txt",
+        "snapshot_sha256": "a9056e6201c53accbfe078a03f042e7e723b21d6189a912f71a80af8540fff50",
+        "status": "CODEX_AUTHOR_PRIMARY_SOURCE_SPAN_REVIEW_NOT_EXPERT_OR_LOCAL_TRIAL",
+        "anchors": [
+          {
+            "quote": "If leafy harvest is the goal, grow cilantro in a cool or semi-shaded location during the warm season.",
+            "start": 3769,
+            "end": 3870
+          }
+        ],
+        "document_path": "reports/development/20261210_answer_finish02/sources/cilantro_partial_shade.html"
+      }
+    ],
+    "spray_evaporation": {
+      "source_id": "spray_drift",
+      "temperature_above_c": 25,
+      "rh_below_percent": 40,
+      "logic": "AND_SAME_INSTANT",
+      "scope": "GENERAL_SPRAY_DRIFT_MECHANISM_NOT_VIETNAM_PRODUCT_PERMISSION",
+      "works": [
+        "SPRAY"
+      ]
+    },
+    "wind_analogy": {
+      "source_id": "wind_scale",
+      "scope": "NUMERICAL_MAGNITUDE_ONLY_NOT_SUSTAINED_BEAUFORT_CLASS",
+      "bands": [
+        {
+          "lower": 0,
+          "upper": 0.2,
+          "code": 0,
+          "label": "lặng gió"
+        },
+        {
+          "lower": 0.3,
+          "upper": 1.5,
+          "code": 1,
+          "label": "gió rất nhẹ"
+        },
+        {
+          "lower": 1.6,
+          "upper": 3.3,
+          "code": 2,
+          "label": "gió nhẹ"
+        },
+        {
+          "lower": 3.4,
+          "upper": 5.4,
+          "code": 3,
+          "label": "gió nhẹ, lá và cành nhỏ lay động"
+        }
+      ],
+      "rounding": "ROUND_HALF_UP_0.1_MS",
+      "works": [
+        "SPRAY"
+      ]
+    },
+    "water_balance": {
+      "source_id": "fao56",
+      "works": [
+        "IRRIGATION",
+        "FERTILIZATION",
+        "SHADING",
+        "TRANSPLANTING",
+        "SOWING"
+      ],
+      "rule": "WEATHER_ALONE_NEVER_ESTABLISHES_IRRIGATION_DOSE"
+    },
+    "new_transplant_heat_care": {
+      "source_id": "seedling_care",
+      "crops": [
+        "xa_lach",
+        "cai_xanh"
+      ],
+      "works": [
+        "TRANSPLANTING"
+      ],
+      "condition": "NEWLY_TRANSPLANTED_AND_HOT_WEATHER",
+      "numeric_heat_threshold": null,
+      "display": "Nếu gặp nắng nóng sau khi trồng, có thể dùng lưới che cho cây mới trồng để hạn chế héo; đây là hướng dẫn chăm cây mới trồng, không phải kết luận cây hiện tại đã bị nóng."
+    },
+    "conditional_water_care": {
+      "source_id": "vegetable_water_care",
+      "works": [
+        "IRRIGATION"
+      ],
+      "rule": "ABOVE_SUPPORTED_CROP_TEMPERATURE_REFERENCE_THEN_CONDITIONAL_WATER_CARE_NOT_AUTOMATIC_DOSE",
+      "display": "Khi cây thiếu nước, nên tưới bổ sung; ưu tiên buổi sáng, nhưng nếu cây đang héo do thiếu nước thì tưới kịp thời, không đợi đến sáng hôm sau.",
+      "conditions": [
+        "Áp dụng khi cây thực sự thiếu nước hoặc héo do thiếu nước; không tự coi mọi trường hợp héo là thiếu nước."
+      ],
+      "restrictions": [
+        "Không suy lượng tưới từ số độ vượt khoảng nhiệt; không dùng hướng dẫn chung để đặt lịch tưới cố định cho từng cây."
+      ]
+    },
+    "cilantro_leaf_heat_shade": {
+      "crops": [
+        "ngo"
+      ],
+      "work": "SHADING",
+      "production_goal": "leaf",
+      "production_system": "upland",
+      "temperature_source_id": "cilantro_bolting",
+      "shade_source_id": "cilantro_partial_shade",
+      "source_temperature": {
+        "value": 80,
+        "unit": "degF",
+        "operator": "ABOVE",
+        "meaning": "QUALITATIVE_BOLTING_ASSOCIATION_REFERENCE_NOT_DAMAGE_OR_SUN_SEVERITY"
+      },
+      "display": "Có thể che nắng một phần cho ngò lấy lá trong các giờ nóng để hạn chế lên ngồng sớm.",
+      "conditions": [
+        "Hướng dẫn cho ngò lấy lá; đối chiếu giống và điều kiện địa phương khi áp dụng nguồn Hoa Kỳ."
+      ],
+      "restrictions": [
+        "Mốc 80°F nói về xu hướng lên ngồng khi nóng, không phải ngưỡng gây hại, mức nắng gắt hoặc tỷ lệ lưới che.",
+        "Dự báo tại từng giờ không xác nhận cây đã lên ngồng; không suy giai đoạn sinh trưởng hay độ ẩm đất."
+      ]
+    }
+  },
+  "knowledge_intervention": "Add reviewed wind magnitude, same-instant temperature/RH spray relation, rainfall water equivalent, radiation water-demand mechanism; no forecast disaggregation"
+}

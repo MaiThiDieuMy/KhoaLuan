@@ -1,0 +1,12 @@
+{
+  "uid": "agro-weather",
+  "title": "Agro Weather - Forecast",
+  "schemaVersion": 39,
+  "refresh": "30s",
+  "time": {"from": "now-7d", "to": "now"},
+  "panels": [
+    {"type": "stat", "title": "Latest forecast age (hours)", "gridPos": {"h": 6, "w": 8, "x": 0, "y": 0}, "fieldConfig": {"defaults": {"noValue": "chưa có dữ liệu"}, "overrides": []}, "targets": [{"expr": "agro_weather_freshness_hours"}]},
+    {"type": "timeseries", "title": "Weather context outcomes", "gridPos": {"h": 8, "w": 16, "x": 8, "y": 0}, "targets": [{"expr": "sum(rate(agro_weather_context_total[15m])) by (status, coverage)", "legendFormat": "{{status}} / {{coverage}}"}]},
+    {"type": "timeseries", "title": "Import jobs by status", "gridPos": {"h": 8, "w": 24, "x": 0, "y": 8}, "targets": [{"expr": "agro_weather_job_status", "legendFormat": "{{status}}"}]}
+  ]
+}

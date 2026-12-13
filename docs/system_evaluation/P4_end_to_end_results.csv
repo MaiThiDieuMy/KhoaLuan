@@ -1,0 +1,11 @@
+scenario_id,run_or_trace,evidence_observed,result,status
+P4-01,477d6fa5-50c0-4bca-89c8-fb0f1543141a,"V2 retrieved b27ece63 but evidence_selection.topic_relevant=false; NO_TOPIC_RELEVANT_EVIDENCE; actions=0","HTTP 200; unavailable/KNOWLEDGE_UNAVAILABLE; V1 was not used",PASS
+P4-02,958d30bc-caa9-44e8-9987-8775cfafd976,"Retrieved published xa_lach CROP_GENERAL 85b479d7; GENERAL_REFERENCE_ONLY; actions before/after validation=0/0","HTTP 200; answered/ANSWERED; one cited source; weather=partial; hourly=available",PARTIAL
+P4-03,f372c719-0651-4180-9bc0-827db66ef5f1,"Retrieved published rau_muong CROP_GENERAL 403e341d; GENERAL_REFERENCE_ONLY; actions=0/0","HTTP 200; answered/ANSWERED; no unsupported action or citation was emitted; weather=partial; hourly=available",PARTIAL
+P4-04,005caf28-8d99-40b2-85dd-91624ff9c639,"V2 scope rejects hydroponic rau_muong; trace retains original mismatch reason","HTTP 200; unavailable/KNOWLEDGE_UNAVAILABLE; sources=0; actions=0",PASS
+P4-05,tests/test_p4_evidence_sufficiency.py,"Rain-cover fact retrieved but fertilizer topic relevance=false and advice_allowed=false","Regression test pass",PASS
+P4-06,tests/test_p4_evidence_sufficiency.py,"Temperature fact retrieved but irrigation-amount topic relevance=false and advice_allowed=false","Regression test pass",PASS
+P4-07,tests/test_p4_evidence_sufficiency.py,"LLMUnavailableError code LLM_TIMEOUT serialized as outcome_code LLM_TIMEOUT","Regression test pass; no forced live timeout after repair",PARTIAL
+P4-08,tests/test_hourly_weather.py,"429 => unavailable; refresh 5xx after cache => stale; no fabricated points","Automated regression pass",PASS
+P4-09,"GET /api/weather/overview?latitude=13.77&longitude=109.22&start=2026-11-03T00:00:00%2B07:00&end=2026-11-06T00:00:00%2B07:00&hours=72","HTTP 200; MOS partial, run 2e4f4244-19c3-45e0-813f-fc3bfedd8996, 1 record set; hourly available, cached, 72 points","Contract exercised; MOS is not complete for this selected interval",PARTIAL
+P4-10,"GET frontend / /weather /admin /conversations","Each HTTP 200 with SPA root shell; OpenAPI at /openapi.json includes /api/weather/overview and /api/chat","HTTP/UI integration pass; visual browser QA unavailable",PARTIAL

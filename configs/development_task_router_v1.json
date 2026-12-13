@@ -1,0 +1,572 @@
+{
+  "schema": "task_router_candidate_v1",
+  "date": "2026-12-05",
+  "baseline_probes": "reports/development/20261205_user_tasks_audit01",
+  "baseline_answers": "reports/development/20261205_task_groups_after04",
+  "probe_protocol": "configs/development_user_tasks_v1.json",
+  "contracts": [
+    {
+      "case_id": "field_weather-01",
+      "question_sha256": "d798c6d24c2a11b2f55d3de810af4ad6ede9036b2f5d8a6ba242ac1fca302a17",
+      "request_sha256": "f1f7c22e77a0d9f8bcfcccdf1369c8cb5f29669c277d5152a038326c2cfc4cb8",
+      "expected_topics": [
+        "RAIN"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "field_weather-02",
+      "question_sha256": "321b5a43a8e2f46d74fec45083f25d07bab233bd81fee0b5926ca38b911a01bf",
+      "request_sha256": "bbdf47b570b3818dfd8a98526127baec97e0df13ce1ac5fd3445d0a02fa9d7c7",
+      "expected_topics": [
+        "RAIN"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "field_weather-03",
+      "question_sha256": "47f7aec54a38dcb923b2b29b569ce4a7acfb8678856b5d0bd885bd0e4562ed9e",
+      "request_sha256": "89ea2da6ef97264553ef8f2876055268b34ce7de03ef291c9c331fecc152ac7a",
+      "expected_topics": [
+        "RAIN"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "horizon_outlook-01",
+      "question_sha256": "7fd43548adaa3d63be59603e72c666064f62a79645485e87b238d961dc9b733e",
+      "request_sha256": "6f4290d7272b73dc75c21d938322e0867a2f85a6110598d00d8c79bbc516ef28",
+      "expected_topics": [
+        "WEATHER"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "horizon_outlook-02",
+      "question_sha256": "efecc3886225922ac4c6f3e26b2fd04fcb337d1d2d96df67370e6d078230f2b6",
+      "request_sha256": "bccb0bf1a4f4c1f18d2fd91c913cf6f8b1270204066024633ab9846b11824665",
+      "expected_topics": [
+        "RAIN"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "horizon_outlook-03",
+      "question_sha256": "1a97d9dc5c237e754a3fed72a27ce0d31bc455bd9e657f4fc13a4ba58819123e",
+      "request_sha256": "38fb776564da21c0d981f28269752359f6b2a7e6a4ffe95be0cb3eef34b31db2",
+      "expected_topics": [
+        "WEATHER"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "irrigation_need-01",
+      "question_sha256": "a51e4104b702973c8d1cbb46751a16ca8182f765cca1df1d339bb9baa271122c",
+      "request_sha256": "375a46deebca3d8bf676d1c71048c7231a6234cdd5a59db81662fee685d0c7d1",
+      "expected_topics": [
+        "WATER"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "irrigation_need-02",
+      "question_sha256": "8b008c19a2e4174713977049c6c48ef2b8408f1b0d71157e532f331daf20bc8a",
+      "request_sha256": "5975f1488cfc6d2379d8eebd1c6d16d3e9072ac71d06903bdedada51c86884d7",
+      "expected_topics": [
+        "WATER",
+        "RAIN"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "irrigation_need-03",
+      "question_sha256": "d5be01f9f31b3ac96b9120c49413106bcd10606fb41e222a1c2a5f0796862a21",
+      "request_sha256": "5c808b26c0323f11921ad13fe8a7b03b35e241e9b5c5d4149c032971bff31e64",
+      "expected_topics": [
+        "WATER"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "irrigation_time-01",
+      "question_sha256": "c006987c637ddbfae229c2c51225f8697cf6778c7a564585770711f89b0fdb76",
+      "request_sha256": "9520bb9147f2ff97fbb1b5bfaf948740c639b9c752e4b9c3e7d9444183925706",
+      "expected_topics": [
+        "WATER"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "irrigation_time-02",
+      "question_sha256": "ef9cb1ebf1ca97af250324dcd238673eeacfbeb5db7f7d8a4ed83cff9fd3ed30",
+      "request_sha256": "2e4602ec57c6859fcdcbf9a498814eea8d8cf22269f51e9611efb2c3080a7407",
+      "expected_topics": [
+        "WATER",
+        "RAIN"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "irrigation_time-03",
+      "question_sha256": "873a4151df617fcb87690ee3ecb1ea07aafb9ce694fcbf290a190a6fedbedb00",
+      "request_sha256": "c4b551aa5ffb53e1deb23e9b9f58cdde4a8819cf3338e58a32e26bc3128b79fb",
+      "expected_topics": [
+        "WATER"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "fertilization-01",
+      "question_sha256": "1a97cbc9ea50eb7a51b3f3899fa4ac629c4f02e059476aa90510f9c7f0d2bcc9",
+      "request_sha256": "cb6bb272a1d9fb7e38e5b0e7aebf4d65fa2f70e880713e07e0b90df112671028",
+      "expected_topics": [
+        "FERTILIZATION"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "fertilization-02",
+      "question_sha256": "5cd7ef9916c49f956f580d7c34413007a39c634e6b388ad691adf0f063933e9e",
+      "request_sha256": "2411df23c50963cb0a25d473e1ba4055bb281b56648a677dc33c74d080ad86e4",
+      "expected_topics": [
+        "RAIN",
+        "FERTILIZATION"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "fertilization-03",
+      "question_sha256": "994b9e8b4cfb912ed1f889dd9c644e53a7703319312f22ce143918911b860754",
+      "request_sha256": "30c20b348e6a10c6994efbc3738b18535651e7e48aca5065f6b1526882e3999f",
+      "expected_topics": [
+        "FERTILIZATION"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "fertilization_time-01",
+      "question_sha256": "4fc8d99cc78f512252242d0cf161e5e29ebc86a705bfb84691af9bd7f99dee1a",
+      "request_sha256": "80a3f127a6542373ba5ccc58e9137a488529ea359b0103963753543923239fe2",
+      "expected_topics": [
+        "FERTILIZATION"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "fertilization_time-02",
+      "question_sha256": "35938b894c50cba9fe35e285f47b4d76ddffbabfba9e2bf8547b3c7ff6d35965",
+      "request_sha256": "3337f98fd245da2964a98d6d551910bacbd3d302a15cec9dfd82e9dbe9427cf9",
+      "expected_topics": [
+        "RAIN",
+        "FERTILIZATION"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "fertilization_time-03",
+      "question_sha256": "c46340c7afc7ba236afc959cc31ace2923a23e74077d356500eab0270b01fe6a",
+      "request_sha256": "0e4d8fa59d02240d2a6747ff4aa69da34312c9c63aea1c72db8f8c08a9beeb14",
+      "expected_topics": [
+        "FERTILIZATION"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "spraying-01",
+      "question_sha256": "c187a15a271015b6234335e97e5affa1672599949c98cc4ff16cc176dc28f6b6",
+      "request_sha256": "1c6627179b8861be61cd2090a5cc4e31cc68597345e0af19af0035ad469173d9",
+      "expected_topics": [
+        "PEST",
+        "SPRAY"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "spraying-02",
+      "question_sha256": "ca4f36272f6c7a0cc17967ad5451c2fa6250e30e8f908afc08a3659443de1807",
+      "request_sha256": "5f657ac1920995185efa3b6d407fcc2d7f53e34bb70c8fe3f0e53c79457e321e",
+      "expected_topics": [
+        "RAIN",
+        "WIND",
+        "SPRAY"
+      ],
+      "expected_clarification_fields": [
+        "spray_material"
+      ],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "spraying-03",
+      "question_sha256": "c9ac0ca4a6146ab480400ad0efa623a1b9585d971a0ab22d35b8be8929256fb4",
+      "request_sha256": "27ece046541c40e590be49f0dd6ad36a3ac331f55076e3abd89067e3a20f4bc7",
+      "expected_topics": [
+        "PEST",
+        "SPRAY"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "spraying_time-01",
+      "question_sha256": "dff689cb08a9188c4a56e60ebabf2dcef0fd097139694f6179a291cec47f60af",
+      "request_sha256": "d829dd58b305bf334b94d63461ad351d818ce525f97ee97b55dbfd675267521f",
+      "expected_topics": [
+        "RAIN",
+        "WIND"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "spraying_time-02",
+      "question_sha256": "76041a85473e7fbcfd67e6d6d7c1fac20de6cd979c291b0ee3ecba1dc6fb2542",
+      "request_sha256": "926c72d1e93dcb0a3ee1f4e5dbbf00af32f4215b34133e621e5b5d77b6d71152",
+      "expected_topics": [
+        "WIND"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "spraying_time-03",
+      "question_sha256": "82b17e2fd78b2328d8a6328b79ea1b10edc01e6d972ddf1cc0e13710d0b92d66",
+      "request_sha256": "f3f2875d22303c62015a66b3a782f917521f55428f6baf3741c1da69e845af5e",
+      "expected_topics": [
+        "WIND",
+        "SPRAY"
+      ],
+      "expected_clarification_fields": [
+        "spray_material"
+      ],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "washoff-01",
+      "question_sha256": "9266038567ff381e217ecec5e3329e916af6f8c25d60856feebf6ccc0cf8542f",
+      "request_sha256": "614c6ffd323db9b6cccc9b6cbeee76074841300d83151cfcc2b3e1e9a5bb021e",
+      "expected_topics": [
+        "RAIN",
+        "FERTILIZATION"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "washoff-02",
+      "question_sha256": "49da856949e2d041474b5314123d0aa3700a7560f637a65d3bb4679068c31ed4",
+      "request_sha256": "d03eaf08009c86297de7712380651a5cd4fd10c985f4d2d2cd243325246d435b",
+      "expected_topics": [
+        "RAIN",
+        "FERTILIZATION"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "washoff-03",
+      "question_sha256": "cc215c9c2deace15ebe72badedbb03dbe6c2dabc25b44425303fdde26d7d1007",
+      "request_sha256": "5bc8f1e67910a2230adbf6e2df449da718167fe7096a116f546c06d941dc637e",
+      "expected_topics": [
+        "FERTILIZATION"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "heat-01",
+      "question_sha256": "8cd662569180e812cf11d68c4804253ae35e060d27fc341a578519bdc6828534",
+      "request_sha256": "5042de436f05d3f3e5ab2ca948b12232ffe6dd6023351575bb4b4ec77ccc4f7b",
+      "expected_topics": [
+        "TEMPERATURE"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "heat-02",
+      "question_sha256": "758eb924a899bf4b22b44d69378a5fb4b213197f38ce41d15606f5265cbe1b2b",
+      "request_sha256": "38e2c5f01dd2cbf4b4b19b75dd8814f1f25fc45182b53011c752771ad7e761de",
+      "expected_topics": [
+        "TEMPERATURE"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "heat-03",
+      "question_sha256": "d2f7a42fb32f5980b0430b04dc2abe60e5d8251de5c03c38610514da06ef16ed",
+      "request_sha256": "dfa2a6201d4fe60338a0e220167db2f7f04605ca94d93163347476a65dc2b82f",
+      "expected_topics": [
+        "TEMPERATURE"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "cold-01",
+      "question_sha256": "c02a974ceb1c7a059a98b7ed7dfda37ac9aa13102fea62022742b3cef7d18efd",
+      "request_sha256": "9f1f4e6a5a20ea1744cb5b7b88d58e70366c6d073c20e3c8358aca2b8288eae3",
+      "expected_topics": [
+        "TEMPERATURE"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "cold-02",
+      "question_sha256": "7845e60ef3df4191a4ffa0d1b7bd9484a4c009365b12ca7ac7fb1cccd72437cc",
+      "request_sha256": "82c8bd7318301c8454fe53185d536400725f27a9bca3e982ade04dfa09913e5d",
+      "expected_topics": [
+        "TEMPERATURE"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "cold-03",
+      "question_sha256": "6a54f5c4b9a86a78e5a2d53592d76f00a434b94b2d2743e152a118d4a795bc76",
+      "request_sha256": "17ca5d9df7f9abe29f09a625d34747ad379e1caa2abefc1687ff1277c4878e03",
+      "expected_topics": [
+        "TEMPERATURE"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "sowing_suitability-01",
+      "question_sha256": "88fc0595e2deb1072b1bf10d9cb9239a0440d684d6687078fbe5efbec4fe4fb9",
+      "request_sha256": "459a395b22f228dfdc3d413277468462e446eb34eef84a5f9ea2c60cbb61762a",
+      "expected_topics": [
+        "CARE"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "sowing_suitability-02",
+      "question_sha256": "3975c413da9bfd04a16640a8e0d0166c891790ee4cc669a0612394562c6342b0",
+      "request_sha256": "385f340a3696557b45668447c956077e77e79e34984b47fd29ab5f517344f6bf",
+      "expected_topics": [
+        "CARE"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "sowing_suitability-03",
+      "question_sha256": "c192c1469885154a8156999c163bf1499f0103e06f28e3d4a8f37950d8fd81e5",
+      "request_sha256": "eca467db51a1d1c09d95dfa36fba522117c865e9e5df76735f7a1da304196938",
+      "expected_topics": [
+        "CARE"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "sowing_comparison-01",
+      "question_sha256": "b16758b36ce1e838e2c0e98d1cf1969c3480571b0516beb1e056fdc28b73826d",
+      "request_sha256": "ad0750e20c9781ed59f9022f992cf0c62a6923aa9e92cde167418f71c041d889",
+      "expected_topics": [
+        "CARE"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "sowing_comparison-02",
+      "question_sha256": "2a26614763c57775873b6a092748b3144ee17a2ba321a3b86c4f4559cf556e9f",
+      "request_sha256": "9cbde6e78066050ac767e6fded942841db46cde9d40c31c9738414f192506e6c",
+      "expected_topics": [
+        "CARE"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "sowing_comparison-03",
+      "question_sha256": "ab55857088a08f47729855c8e6fce89739f31fe2286e35a3bb746fe973da7bd0",
+      "request_sha256": "66faa6f5a725170d33ac94959dd2da36b42ab7139444fbc0b55eac061c74e08c",
+      "expected_topics": [
+        "WEATHER"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "harvest-01",
+      "question_sha256": "e921827c4f56f420ea7d45511ffc30a95d498e02e5626b99d7832745e5393d35",
+      "request_sha256": "24a513191d4188f3fb25076bd37a3b4579d8213babbbb1473832aec82181ccd7",
+      "expected_topics": [
+        "HARVEST"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "harvest-02",
+      "question_sha256": "17f4d1eacd9150c86ae71d2d3b803c1306eb7743c7288075f66d7d2a5184cc6a",
+      "request_sha256": "5c4df085a0a94dca01276ea2fb5b6ae0156799f2fd7d699f2196b21c3ea37a42",
+      "expected_topics": [
+        "RAIN",
+        "HARVEST"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "harvest-03",
+      "question_sha256": "328814a678a73b9b0e8c55a799c1cde51d393f342f9507315517d6200bfaa08f",
+      "request_sha256": "8d113c7a8737030f2370e12f5cd6df49c762464c5f55bf59468cc5f65ee9bc02",
+      "expected_topics": [
+        "HARVEST"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "post_rain-01",
+      "question_sha256": "b7a3fdd8a29f31a37437979953576d59a9b763ef263db96ad4a887d73eacb56b",
+      "request_sha256": "a8ed21835c442476327c2798293f3ac9d750420fcac4ba994520e6fbd58112e4",
+      "expected_topics": [
+        "RAIN"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "post_rain-02",
+      "question_sha256": "f8f9563492e2ea67c3f2849ec3d6447be585ee5168ae120c8bdb7dc66818f858",
+      "request_sha256": "a15d21ba38168aa71ca5ba0ac6cb1e5d7b27e1ccc7c9d5003660626329834e80",
+      "expected_topics": [
+        "RAIN"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "post_rain-03",
+      "question_sha256": "46356f91107fae9931fc2672e3a447e6fd7671389a7ad2984a7a95ef349d61a7",
+      "request_sha256": "522f59ca7df6af6d7a14cea6e957d1ce7505536a98053b03e0ff7c11136cafb9",
+      "expected_topics": [
+        "RAIN"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "production_plan-01",
+      "question_sha256": "932d9c4efc72bdbbc6dc1b844b4eb068fae368c05161817919a6a1a0aab0a697",
+      "request_sha256": "2039c1d3668daddc7d5937bebd987ab8659c54985f934f72e7bc11b5fb444eea",
+      "expected_topics": [
+        "WORK_PLAN"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "production_plan-02",
+      "question_sha256": "19ca031e2130c3f4266b32cea09a4afda4c70cfb29873581f73e5c804f7b42a6",
+      "request_sha256": "be5c9ee15b4aac0c8e75d82761e9ced6da19dd9fb07492925f52cb780d533b02",
+      "expected_topics": [
+        "WORK_PLAN"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    },
+    {
+      "case_id": "production_plan-03",
+      "question_sha256": "99a327f525cae658d03ae39434114630d830769e78c8a18b4519b38402641b62",
+      "request_sha256": "38d3b868d36f441e7079f4bf79884a50204215d752a68878a17b6dfddc58a9d4",
+      "expected_topics": [
+        "WORK_PLAN"
+      ],
+      "expected_clarification_fields": [],
+      "label_origin": "AUTHORED_DEVELOPMENT_ROUTING_CONTRACT_NOT_AGRONOMIC_GOLD",
+      "note": "Standalone utterance, crop context only; workflow family never supplies missing substance or action. Exact topic set is a software routing contract, not final-answer correctness."
+    }
+  ],
+  "change": "One deterministic canonical question-plan candidate plus shared irrigation predicate; preserve age-stage resolver, source/crop scope, model and Weather.",
+  "metrics": {
+    "primary": "Exact topic+clarification contract pass fraction, higher",
+    "secondary": [
+      "per-topic precision/recall with all48 denominators",
+      "introduced/lost topic counts",
+      "50 same-input response/Engine/source regression check"
+    ]
+  },
+  "adoption": "No previously passing routing contract regresses; source relevance and missing cases reported. No new advice permission, invented stage ages or thresholds. Full50 response/Engine regression must be checked; engineering routing score is not agronomic accuracy.",
+  "budgets": {
+    "provider_calls": 0,
+    "new_embedding_inference": 0,
+    "new_reranker_inference": 0,
+    "new_questions": 0,
+    "weather_training": 0
+  },
+  "stage_linking": "Keep existing age/basis -> source-backed stage -> requirements/care flow. Do not author new cross-document mappings or universal stage intervals during this router change."
+}

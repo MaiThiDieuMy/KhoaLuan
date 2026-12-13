@@ -1,0 +1,286 @@
+{
+  "schema": "reviewed-source-weather-predicates-v1",
+  "rules": [
+    {
+      "rule_id": "source-weather-1",
+      "predicate": "AVOID_RAIN_NEAR_APPLICATION",
+      "operations": [
+        "SPRAY"
+      ],
+      "materials": [
+        "foliar_fertilizer"
+      ],
+      "crops": [
+        "cai_xanh",
+        "ngo",
+        "cai_cuc",
+        "rau_muong",
+        "xa_lach"
+      ],
+      "source_statement": "Chọn thời điểm phun phù hợp, không phun khi trời nắng to và khi trời sắp mưa vì có thể gây ra cháy lá, giảm hiệu lực của phân. Tốt nhất là phun vào buổi sáng sớm hoặc chiều mát.",
+      "premise_quote": "Chọn thời điểm phun phù hợp, không phun khi trời nắng to và khi trời sắp mưa vì có thể gây ra cháy lá, giảm hiệu lực của phân. Tốt nhất là phun vào buổi sáng sớm hoặc chiều mát.",
+      "source_statement_sha256": "21e0a6b0d21e5ef51fa2625c7acda81029de51c80a42707c0a02c560626b14ba",
+      "source_url": "https://lienhiephoi.gialai.gov.vn/news/khoa-hoc-tu-nhien/hieu-biet-co-ban-ve-phan-bon-la-cach-su-dung-hieu-qua-545.html",
+      "review_scope": "AUTHOR_REVIEWED_LOGICAL_PREMISE_NOT_EXPERT_OR_PRODUCT_LABEL_APPROVAL",
+      "numeric_agronomic_threshold_added": false,
+      "reason": "Ánh xạ điều kiện được viết trong nguồn sang quan hệ kiểm tra; không suy giờ khô, cường độ, ẩm đất hoặc liều.",
+      "source_packet_for_review": {
+        "case_id": "spray_foliar/parsed_request",
+        "evidence_id": "G1"
+      }
+    },
+    {
+      "rule_id": "source-weather-2",
+      "predicate": "AVOID_RAIN_NEAR_APPLICATION",
+      "operations": [
+        "SPRAY"
+      ],
+      "materials": [
+        "pesticide"
+      ],
+      "crops": [
+        "cai_xanh",
+        "ngo",
+        "cai_cuc",
+        "rau_muong",
+        "xa_lach"
+      ],
+      "source_statement": "không phun thuốc khi gió quá mạnh, trời sắp mưa, trời nắng gắt",
+      "premise_quote": "không phun thuốc khi gió quá mạnh, trời sắp mưa, trời nắng gắt",
+      "source_statement_sha256": "987d610e2c2b5e96dc42b2aef1a4f7bbb9afd75656bc6c5d654784ceda34e50b",
+      "source_url": "https://chicucttbvtvhcm.gov.vn/chuyen-de-ky-thuat/cam-nang-thuoc-bao-ve-thuc-vat-su-dung-tren-cay-rau-189.html",
+      "review_scope": "AUTHOR_REVIEWED_LOGICAL_PREMISE_NOT_EXPERT_OR_PRODUCT_LABEL_APPROVAL",
+      "numeric_agronomic_threshold_added": false,
+      "reason": "Ánh xạ điều kiện được viết trong nguồn sang quan hệ kiểm tra; không suy giờ khô, cường độ, ẩm đất hoặc liều.",
+      "source_packet_for_review": {
+        "case_id": "spray_pesticide/native_6h",
+        "evidence_id": "G1"
+      }
+    },
+    {
+      "rule_id": "source-weather-3",
+      "predicate": "AVOID_EXCESS_IRRIGATION",
+      "operations": [
+        "IRRIGATION"
+      ],
+      "materials": [],
+      "crops": [
+        "ngo"
+      ],
+      "source_statement": "Thường xuyên tưới nước cho cây đảm bảo độ ẩm đất, cây không cần nhiều nước nên không nên tưới quá nhiều nước, lượng nước cần giảm dần trong thời gian gần thu hoạch.",
+      "premise_quote": "Thường xuyên tưới nước cho cây đảm bảo độ ẩm đất, cây không cần nhiều nước nên không nên tưới quá nhiều nước, lượng nước cần giảm dần trong thời gian gần thu hoạch.",
+      "source_statement_sha256": "c662f6d1518007f2400e8a03fd1ccc46282ef3a305e9635ccc7a664fa997d824",
+      "source_url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+      "review_scope": "AUTHOR_REVIEWED_LOGICAL_PREMISE_NOT_EXPERT_OR_PRODUCT_LABEL_APPROVAL",
+      "numeric_agronomic_threshold_added": false,
+      "reason": "Ánh xạ điều kiện được viết trong nguồn sang quan hệ kiểm tra; không suy giờ khô, cường độ, ẩm đất hoặc liều.",
+      "source_packet_for_review": {
+        "case_id": "water_work/native_6h",
+        "evidence_id": "K5"
+      }
+    },
+    {
+      "rule_id": "source-weather-4",
+      "predicate": "PREPARE_DRAINAGE",
+      "operations": [
+        "DRAINAGE"
+      ],
+      "materials": [],
+      "crops": [
+        "rau_muong"
+      ],
+      "source_statement": "Thường xuyên vệ sinh đồng ruộng và tiêu hủy tàn dư thực vật; có hệ thống mương rãnh cấp, thoát nước tốt; chủ động tưới tiêu.",
+      "premise_quote": "Thường xuyên vệ sinh đồng ruộng và tiêu hủy tàn dư thực vật; có hệ thống mương rãnh cấp, thoát nước tốt; chủ động tưới tiêu.",
+      "source_statement_sha256": "26f14f5943e8e8ede32cd2e13e3bde92605787e609414674ff014ea2b614318e",
+      "source_url": "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf",
+      "review_scope": "AUTHOR_REVIEWED_LOGICAL_PREMISE_NOT_EXPERT_OR_PRODUCT_LABEL_APPROVAL",
+      "numeric_agronomic_threshold_added": false,
+      "reason": "Ánh xạ điều kiện được viết trong nguồn sang quan hệ kiểm tra; không suy giờ khô, cường độ, ẩm đất hoặc liều.",
+      "source_packet_for_review": {
+        "case_id": "drainage_work/parsed_request",
+        "evidence_id": "K3"
+      }
+    },
+    {
+      "rule_id": "source-weather-5",
+      "predicate": "WATERLOGGING_SUSCEPTIBILITY",
+      "operations": [
+        "SOWING"
+      ],
+      "materials": [],
+      "crops": [
+        "ngo"
+      ],
+      "source_statement": "Vì đây là cây chịu úng rất kém, nên cần phải có hệ thống thoát nước tốt để kịp thời thoát nước mỗi khi có mưa lớn và kéo dài.",
+      "premise_quote": "Vì đây là cây chịu úng rất kém, nên cần phải có hệ thống thoát nước tốt để kịp thời thoát nước mỗi khi có mưa lớn và kéo dài.",
+      "source_statement_sha256": "0f08e9c1f271b6bb3ee21f4f79cf502f8178d9b2cb5ed36569962d92de49f9e3",
+      "source_url": "https://coa.ctu.edu.vn/khuyen-nong-khct/539-canh-tac-ngo-ri-phan-1-ky-thuat-trong.html",
+      "review_scope": "AUTHOR_REVIEWED_LOGICAL_PREMISE_NOT_EXPERT_OR_PRODUCT_LABEL_APPROVAL",
+      "numeric_agronomic_threshold_added": false,
+      "reason": "Ánh xạ điều kiện được viết trong nguồn sang quan hệ kiểm tra; không suy giờ khô, cường độ, ẩm đất hoặc liều.",
+      "source_packet_for_review": {
+        "case_id": "sowing_outlook/parsed_request",
+        "evidence_id": "K1"
+      }
+    },
+    {
+      "rule_id": "source-weather-6",
+      "predicate": "PRODUCT_PHI_REQUIRED",
+      "operations": [
+        "SPRAY"
+      ],
+      "materials": [
+        "pesticide"
+      ],
+      "crops": [
+        "cai_xanh",
+        "ngo",
+        "cai_cuc",
+        "rau_muong",
+        "xa_lach"
+      ],
+      "source_statement": "Không phun thuốc khi cây trồng dùng làm thực phẩm sắp đến ngày thu hoạch, không đảm bảo thời gian cách ly.",
+      "premise_quote": "Không phun thuốc khi cây trồng dùng làm thực phẩm sắp đến ngày thu hoạch, không đảm bảo thời gian cách ly.",
+      "source_statement_sha256": "5a94e8e44515d0e23dc03b08fd521e9235ed11c7f2347eca3763327d43dae7cc",
+      "source_url": "https://chicucttbvtvhcm.gov.vn/chuyen-de-ky-thuat/cam-nang-thuoc-bao-ve-thuc-vat-su-dung-tren-cay-rau-189.html",
+      "review_scope": "AUTHOR_REVIEWED_LOGICAL_PREMISE_NOT_EXPERT_OR_PRODUCT_LABEL_APPROVAL",
+      "numeric_agronomic_threshold_added": false,
+      "reason": "Điều kiện cách ly của đúng thuốc phải được xét trước việc chọn thời tiết, không tự đặt số ngày.",
+      "source_packet_for_review": {
+        "case_id": "spray_near_harvest/parsed_request",
+        "evidence_id": "G2"
+      }
+    },
+    {
+      "rule_id": "reviewed-sow-drainage:cai_xanh",
+      "predicate": "WATERLOGGING_SUSCEPTIBILITY",
+      "operations": [
+        "SOWING"
+      ],
+      "materials": [],
+      "crops": [
+        "cai_xanh"
+      ],
+      "source_role": "WORK_RISK_PREMISE",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "source_statement": "Nhóm rau cải đòi hỏi phải tưới nước đầy đủ \nnhưng không được ngập úng mới đạt năng suất cao.",
+      "premise_quote": "Nhóm rau cải đòi hỏi phải tưới nước đầy đủ \nnhưng không được ngập úng mới đạt năng suất cao.",
+      "source_statement_sha256": "b14d3a200048af00daca74c7d3bc87b506c0cf659602e5eb2857c5db9c77bfae",
+      "source_url": "https://www.jica.go.jp/Resource/project/vietnamese/vietnam/004/materials/c8h0vm000000zhg2-att/ldc29_01_vn.pdf",
+      "source_title": "JICA SUSFORM-NOW — Hướng dẫn kỹ thuật trồng rau cải xanh",
+      "source_proof": {
+        "excerpt_path": "reports/development/20261210_work_gap_completion01/sources/jica_mustard_page_1.txt",
+        "excerpt_sha256": "002e13be35e05498d723caff0a5811a6b50cda3a5e5614c42c0d5c136323b144",
+        "start": 203,
+        "end": 295,
+        "quote": "Nhóm rau cải đòi hỏi phải tưới nước đầy đủ \nnhưng không được ngập úng mới đạt năng suất cao.",
+        "quote_sha256": "b14d3a200048af00daca74c7d3bc87b506c0cf659602e5eb2857c5db9c77bfae",
+        "document_path": "reports/development/20261210_work_gap_completion01/sources/jica_mustard.pdf",
+        "document_sha256": "f9667384b6c7e293e7fb89dae7177aeb48ce0e8d3bf303825beaf118d56e9e87",
+        "url": "https://www.jica.go.jp/Resource/project/vietnamese/vietnam/004/materials/c8h0vm000000zhg2-att/ldc29_01_vn.pdf",
+        "title": "JICA SUSFORM-NOW — Hướng dẫn kỹ thuật trồng rau cải xanh",
+        "page": 1,
+        "acquisition_path": "reports/development/20261210_work_gap_completion01/sources/jica_mustard_acquisition.json",
+        "version_hash_kind": "RAW_PDF_BYTES"
+      },
+      "conditions": [
+        "Áp dụng cho rau trồng cạn lấy lá; việc chuẩn bị thoát nước không xác nhận ruộng đang ngập."
+      ],
+      "restrictions": [
+        "Không suy ruộng sẽ úng, thời gian mưa liên tục, lượng tưới hoặc số giờ phải hoãn gieo chỉ từ lượng mưa dự báo."
+      ],
+      "review_scope": "CODEX_PRIMARY_CONTEXT_REVIEW_NOT_EXPERT_OR_LOCAL_TRIAL",
+      "numeric_agronomic_threshold_added": false,
+      "reason": "Nối riêng căn cứ thoát nước với phương pháp gieo đã chọn, không thay lịch hoặc phương pháp bằng nguồn rủi ro."
+    },
+    {
+      "rule_id": "reviewed-sow-drainage:cai_cuc",
+      "predicate": "WATERLOGGING_SUSCEPTIBILITY",
+      "operations": [
+        "SOWING"
+      ],
+      "materials": [],
+      "crops": [
+        "cai_cuc"
+      ],
+      "source_role": "WORK_RISK_PREMISE",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "source_statement": "Làm đất kỹ, nhỏ, tơi xốp; lên luống với kích thước cao 20-25cm, mặt luống từ 1,0-\n1,2m, bằng phẳng, có rãnh thoát nước, tránh ngập úng khi mưa nhiều.",
+      "premise_quote": "Làm đất kỹ, nhỏ, tơi xốp; lên luống với kích thước cao 20-25cm, mặt luống từ 1,0-\n1,2m, bằng phẳng, có rãnh thoát nước, tránh ngập úng khi mưa nhiều.",
+      "source_statement_sha256": "8bceed1896f31b74b7dcc664f4e2fc69fdc40e2a8bd715a10f17c118bfa12db9",
+      "source_url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+      "source_title": "Hưng Yên — Quy trình sản xuất cây rau cải cúc",
+      "source_proof": {
+        "excerpt_path": "reports/development/20261210_work_gap_completion01/sources/hungyen_page_242.txt",
+        "excerpt_sha256": "2a3bf0b48f3b83222b188a31efe9c702dfd8a4edf45924b533b0e120b491c3e4",
+        "start": 1971,
+        "end": 2120,
+        "quote": "Làm đất kỹ, nhỏ, tơi xốp; lên luống với kích thước cao 20-25cm, mặt luống từ 1,0-\n1,2m, bằng phẳng, có rãnh thoát nước, tránh ngập úng khi mưa nhiều.",
+        "quote_sha256": "8bceed1896f31b74b7dcc664f4e2fc69fdc40e2a8bd715a10f17c118bfa12db9",
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "title": "Hưng Yên — Quy trình sản xuất cây rau cải cúc",
+        "page": 242,
+        "acquisition_path": "reports/development/20261210_work_gap_completion01/sources/hungyen_reuse_receipt.json",
+        "version_hash_kind": "RAW_PDF_BYTES"
+      },
+      "conditions": [
+        "Áp dụng cho rau trồng cạn lấy lá; việc chuẩn bị thoát nước không xác nhận ruộng đang ngập."
+      ],
+      "restrictions": [
+        "Không suy ruộng sẽ úng, thời gian mưa liên tục, lượng tưới hoặc số giờ phải hoãn gieo chỉ từ lượng mưa dự báo."
+      ],
+      "review_scope": "CODEX_PRIMARY_CONTEXT_REVIEW_NOT_EXPERT_OR_LOCAL_TRIAL",
+      "numeric_agronomic_threshold_added": false,
+      "reason": "Nối riêng căn cứ thoát nước với phương pháp gieo đã chọn, không thay lịch hoặc phương pháp bằng nguồn rủi ro."
+    },
+    {
+      "rule_id": "reviewed-sow-drainage:xa_lach",
+      "predicate": "WATERLOGGING_SUSCEPTIBILITY",
+      "operations": [
+        "SOWING"
+      ],
+      "materials": [],
+      "crops": [
+        "xa_lach"
+      ],
+      "source_role": "WORK_RISK_PREMISE",
+      "production_system": "upland",
+      "production_goal": "leaf",
+      "source_statement": "Rau diếp, xà lách là cây ưa ẩm, không chịu được hạn và cũng không chịu ngập \núng;",
+      "premise_quote": "Rau diếp, xà lách là cây ưa ẩm, không chịu được hạn và cũng không chịu ngập \núng;",
+      "source_statement_sha256": "111c90096ad9e623cf5239a9c6ddee37e4e07558a69b9041284b3d3145a24d2a",
+      "source_url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+      "source_title": "Hưng Yên — Quy trình sản xuất cây rau diếp, xà lách",
+      "source_proof": {
+        "excerpt_path": "reports/development/20261210_work_gap_completion01/sources/hungyen_page_259.txt",
+        "excerpt_sha256": "c896ebbeac7303dee61258b09bcc988b6a3744ca9afb737f00d263242cab0012",
+        "start": 1723,
+        "end": 1804,
+        "quote": "Rau diếp, xà lách là cây ưa ẩm, không chịu được hạn và cũng không chịu ngập \núng;",
+        "quote_sha256": "111c90096ad9e623cf5239a9c6ddee37e4e07558a69b9041284b3d3145a24d2a",
+        "document_path": "data/agri_rag/canonical/assets/raw/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f.pdf",
+        "document_sha256": "5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+        "url": "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf",
+        "title": "Hưng Yên — Quy trình sản xuất cây rau diếp, xà lách",
+        "page": 259,
+        "acquisition_path": "reports/development/20261210_work_gap_completion01/sources/hungyen_reuse_receipt.json",
+        "version_hash_kind": "RAW_PDF_BYTES"
+      },
+      "conditions": [
+        "Áp dụng cho rau trồng cạn lấy lá; việc chuẩn bị thoát nước không xác nhận ruộng đang ngập."
+      ],
+      "restrictions": [
+        "Không suy ruộng sẽ úng, thời gian mưa liên tục, lượng tưới hoặc số giờ phải hoãn gieo chỉ từ lượng mưa dự báo."
+      ],
+      "review_scope": "CODEX_PRIMARY_CONTEXT_REVIEW_NOT_EXPERT_OR_LOCAL_TRIAL",
+      "numeric_agronomic_threshold_added": false,
+      "reason": "Nối riêng căn cứ thoát nước với phương pháp gieo đã chọn, không thay lịch hoặc phương pháp bằng nguồn rủi ro."
+    }
+  ],
+  "version": 1,
+  "serving_enabled": false
+}

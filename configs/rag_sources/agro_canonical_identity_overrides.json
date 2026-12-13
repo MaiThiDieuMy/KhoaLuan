@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "same_work": [
+    {
+      "left": "S09",
+      "right": "09171800-594a-430c-a76b-a7d985b857e8",
+      "work": "Dasuki, U.A. & Van den Bergh, M.H. (1993), Chrysanthemum coronarium L., PROSEA 8: Vegetables, database record 2158",
+      "verification": "Both original text snapshots contain the same taxon, authors, growth/agronomy account and bibliography. The primary PROSEA record supplies the 1993 citation and record2158. PlantUse is a republication of this entry, not independent evidence.",
+      "required_phrases_in_both": ["Chrysanthemum coronarium", "Dasuki", "van den Bergh"],
+      "do_not_relax_rights": true
+    }
+  ],
+  "related_not_same_work": [
+    {
+      "aliases": ["cf180601-dede-42f3-a575-325cf021950d", "S02"],
+      "disposition": "DERIVATIVE_BULLETIN_EXCERPT_KEEP_DISTINCT_PUBLICATION",
+      "reason": "Shared technical prose does not make a complete handbook and a multi-article bulletin one binary/publication. Their lineage does not establish independent replication."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-05",
+  "scope": "50 frozen development answers; reference retrieval and Weather/Decision snapshots unchanged",
+  "packets": "reports/development/20261204_baseline02/judge_packets.jsonl",
+  "source_run": "reports/system_evaluation/daily_20261204T013001414666Z",
+  "baseline_labels": "reports/development/20261204_codex_review01/judgments.jsonl",
+  "candidate": "Task-bound display of exactly reviewed source metadata: fertilizer-only GAP summary excludes unrelated water-treatment prose while full original stays in trace; bind water/rain source conditions to each source; translate exact unresolved variety/conflict metadata and label distinct harvest types without combining ranges.",
+  "primary": "Same50 readability PASS and preserved scope/conditions; no claim of independent agronomic accuracy",
+  "secondary": [
+    "answer body characters",
+    "repeated action occurrences",
+    "remaining untranslated passages"
+  ],
+  "guardrails": [
+    "No new agronomic threshold/dose",
+    "Source identities and knowledge IDs unchanged",
+    "Keep source conditions/restrictions",
+    "Keep refusal and missing Weather status",
+    "Report all regressions/unknowns, do not relabel old judgments"
+  ],
+  "acceptance": "Frozen source, claim, Weather, Engine and citation identities unchanged; no lost action-specific restrictions or numeric values; improve readability without PASS-to-FAIL regression. Source metadata errors remain explicit unresolved data issues.",
+  "replay": "Current ChatService assembler with archived reference packet, Weather and archived Engine output; no DB, provider, embedding or reranker calls",
+  "review_origin": "CODEX_AGENT_SOURCE_REVIEW_NOT_EXPERT_OR_INDEPENDENT_GOLD",
+  "candidate_count": 1,
+  "retrieval_k_changed": false,
+  "model_training": false,
+  "baseline_replay": "reports/development/20261205_fertilizer_sequence_after02",
+  "targeted_cases": [
+    "cai_xanh-05",
+    "cai_xanh-07",
+    "cai_xanh-08",
+    "xa_lach-05",
+    "xa_lach-06",
+    "rau_muong-07",
+    "cai_cuc-05"
+  ],
+  "new_expert_labels": false,
+  "weather_parallel": "Completed loss experiment retained; KEEP_BASELINE; no new Weather experiment"
+}

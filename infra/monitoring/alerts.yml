@@ -1,0 +1,215 @@
+# Operational defaults; these are configurable resource thresholds, not agronomic parameters.
+groups:
+- name: agro-host-and-pipeline
+  rules:
+  - alert: HostAgentDown
+    expr: up{job="host-agent"} == 0 or absent(up{job="host-agent"})
+    for: 2m
+    labels:
+      severity: warning
+    annotations:
+      summary: Windows host telemetry agent cannot be scraped
+  - alert: HostAgentStale
+    expr: time() - agro_host_agent_heartbeat_timestamp_seconds > 90
+    for: 2m
+    labels:
+      severity: warning
+    annotations:
+      summary: Host agent sampling loop is stale
+  - alert: DockerCollectionFailed
+    expr: agro_host_docker_collection_ok == 0
+    for: 2m
+    labels:
+      severity: warning
+    annotations:
+      summary: Host agent cannot read Docker
+  - alert: HostCpuHigh
+    expr: avg_over_time(agro_host_cpu_percent[5m]) > 90
+    for: 10m
+    labels:
+      severity: warning
+    annotations:
+      summary: Windows CPU above90 percent for10 minutes
+  - alert: HostMemoryHigh
+    expr: agro_host_memory_used_percent > 90
+    for: 10m
+    labels:
+      severity: warning
+    annotations:
+      summary: Windows available RAM is below10 percent
+  - alert: HostDiskSpaceLow
+    expr: agro_host_volume_used_percent > 90
+    for: 10m
+    labels:
+      severity: warning
+    annotations:
+      summary: Windows volume is above90 percent used
+  - alert: ContainerUnhealthy
+    expr: agro_container_info{state="running",health="unhealthy"} == 1
+    for: 2m
+    labels:
+      severity: warning
+    annotations:
+      summary: A running container has an unhealthy healthcheck
+  - alert: ContainerRestartingFrequently
+    expr: increase(agro_container_restarts_total[15m]) > 3
+    for: 5m
+    labels:
+      severity: warning
+    annotations:
+      summary: Container restarted more than3 times in15 minutes
+  - alert: WorkerHeartbeatStale
+    expr: (agro_worker_heartbeat_age_seconds > 90) and on(worker) (agro_worker_expected
+      == 1) and on() (up{job="host-agent"} == 1)
+    for: 2m
+    labels:
+      severity: warning
+    annotations:
+      summary: An expected worker heartbeat is stale
+  - alert: GeminiProviderTimeouts
+    expr: sum(increase(agro_provider_errors_total{provider="gemini",error_category="timeout"}[15m]))
+      > 0
+    for: 2m
+    labels:
+      severity: warning
+    annotations:
+      summary: Gemini provider timeout observed in the last15 minutes
+  - alert: RagEmptyRetrievals
+    expr: (sum(increase(agro_rag_queries_total{result="empty"}[15m])) / clamp_min(sum(increase(agro_rag_queries_total[15m])),1)
+      > 0.2) and (sum(increase(agro_rag_queries_total[15m])) >= 5)
+    for: 5m
+    labels:
+      severity: warning
+    annotations:
+      summary: RAG returned empty in over20 percent of at least5 measured retrievals
+- name: agro-weather-runtime
+  rules:
+  - alert: SurfaceAIForecastUnavailable
+    expr: agro_surface_forecast_fresh == 0
+    for: 10m
+    labels:
+      severity: warning
+    annotations:
+      summary: Issued Surface AI forecast is missing, invalid or older than36h
+  - alert: SurfaceAIMaintenanceFailed
+    expr: agro_surface_maintenance_ok == 0
+    for: 15m
+    labels:
+      severity: warning
+    annotations:
+      summary: IFS/ERA5 Surface maintenance failed; inspect saved local status
+  - alert: SurfaceAIMaintenanceNotRunning
+    expr: agro_surface_maintenance_age_hours{job="ifs"} > 3 or agro_surface_maintenance_age_hours{job="era5"}
+      > 30
+    for: 15m
+    labels:
+      severity: warning
+    annotations:
+      summary: Surface maintenance task has stopped running
+  - alert: SurfaceERA5RequestWaiting
+    expr: agro_surface_reference_pending_hours > 48
+    for: 15m
+    labels:
+      severity: warning
+    annotations:
+      summary: The same ERA5 reference request has waited over48h; inspect saved job,
+        never resubmit blindly
+  - alert: BackendMetricsDown
+    expr: up{job="backend"} == 0
+    for: 2m
+    labels:
+      severity: critical
+    annotations:
+      summary: Backend metrics endpoint is unavailable
+      description: Prometheus cannot scrape backend /metrics.
+  - alert: ApiServerErrors
+    expr: rate(agro_http_requests_total{status_class=~"5xx"}[5m]) > 0.1
+    for: 10m
+    labels:
+      severity: warning
+    annotations:
+      summary: HTTP 5xx errors are increasing
+      description: Backend is returning more than 0.1 5xx responses/sec.
+  - alert: ApiLatencyHigh
+    expr: histogram_quantile(0.95, sum(rate(agro_http_request_duration_seconds_bucket{route=~"/api/.*",route!~"/api/admin(/.*)?"}[5m]))
+      by (le)) > 5
+    for: 10m
+    labels:
+      severity: warning
+    annotations:
+      summary: API p95 latency is high
+      description: The aggregate API p95 latency is over 5 seconds.
+  - alert: ForecastStale
+    expr: agro_weather_scheduler_expected == 1 and agro_weather_freshness_hours >
+      agro_weather_stale_after_hours
+    for: 15m
+    labels:
+      severity: warning
+    annotations:
+      summary: Latest ready forecast is stale
+      description: The configured operational forecast is older than the stale threshold.
+  - alert: WeatherImportFailed
+    expr: agro_weather_job_status{status="failed"} > 0
+    for: 10m
+    labels:
+      severity: warning
+    annotations:
+      summary: Weather import jobs are failing
+      description: Inspect ForecastImportJob error_message and scheduler logs.
+  - alert: WeatherImportStuck
+    expr: agro_weather_job_stuck > 0
+    for: 10m
+    labels:
+      severity: warning
+    annotations:
+      summary: A weather import job is stuck
+      description: A processing job exceeded WEATHER_ALERT_JOB_STUCK_SECONDS.
+  - alert: RagDocumentsProcessing
+    expr: agro_rag_documents_processing > 0
+    for: 30m
+    labels:
+      severity: warning
+    annotations:
+      summary: RAG documents remain processing
+      description: Inspect sync progress and resume only after checking the existing
+        run.
+  - alert: RagConsistencyFailed
+    expr: agro_rag_consistency_ok == 0
+    for: 10m
+    labels:
+      severity: warning
+    annotations:
+      summary: RAG PostgreSQL/Qdrant consistency check failed
+      description: Run the repository consistency verifier before using retrieval.
+  - alert: RagConsistencyNotVerified
+    expr: agro_rag_consistency_known == 0 and on() agro_rag_legacy_verification_expected
+      == 1
+    for: 30m
+    labels:
+      severity: warning
+    annotations:
+      summary: No explicit archive-clean verifier result within 24h
+      description: Unknown is not success. This verifier does not establish canonical/hybrid
+        retrieval or agronomic correctness.
+  - alert: SystemEvaluationFailed
+    expr: agro_system_evaluation_ok == 0
+    for: 5m
+    labels:
+      severity: warning
+    annotations:
+      summary: Scheduled component evaluation failed or its evidence changed
+  - alert: SystemEvaluationMissingOrStale
+    expr: agro_system_evaluation_known == 0 or agro_system_evaluation_age_hours >
+      36
+    for: 30m
+    labels:
+      severity: warning
+    annotations:
+      summary: Daily component measurement is missing or older than 36h
+  - alert: SystemEvaluationCodeChanged
+    expr: agro_system_evaluation_code_current == 0
+    for: 30m
+    labels:
+      severity: warning
+    annotations:
+      summary: Current source/config differs from the latest measured component run

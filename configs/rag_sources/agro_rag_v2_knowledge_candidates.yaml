@@ -1,0 +1,293 @@
+# Post-discovery sources with full, operator-checked content.  Each imported
+# asset remains REVIEW_REQUIRED; fact_drafts are reviewer-facing proposals,
+# never approvals or vectors.
+schema_version: agro-rag-v2-knowledge-candidates/v1
+sources:
+  - title: "Brassica juncea (PROTA)"
+    canonical_url: "https://plantuse.plantnet.org/en/Brassica_juncea_(PROTA)"
+    source_org: "Plant Resources of Tropical Africa / Pl@ntUse"
+    source_type: html
+    asset_filename: brassica-juncea-prota.html
+    crop_id: cai_xanh
+    scientific_name: "Brassica juncea"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Leaf mustard lifecycle and environment evidence with crop identity"
+      discovered_at: "2026-11-01"
+    validation:
+      crop_identity_checked: true
+      geography: "Tropical African reference; indirect for Vietnam and subject to cultivar/local validation."
+      usage_restriction: "Public reference page; retain URL and review reuse terms before publication."
+    license_notes: "International reference only; no transfer of thresholds to Vietnam without reviewer approval."
+    evidence_seeds:
+      - evidence_kind: germination_temperature
+        statement: "Seed germinates within 5 days after sowing at 20–25°C."
+        locator: {section: "Growth and development", source_locator: "paragraph 1"}
+        age_basis: DAS
+        age_min_days: 0
+        age_max_days: 5
+        stage_code: GERMINATION
+        fact_drafts:
+          - fact_type: germination_observation
+            fact_payload:
+              claim_type: experiment_or_reference_observation
+              cultivar: "Not specified"
+              weather_dimensions: [temperature]
+              measurements: [{variable: germination_temperature, min: 20, max: 25, unit: "°C", duration_days: 5}]
+              impact: "The reference reports germination within five days at 20–25°C."
+              recommendation: "Not provided by this source."
+              applicability: "Brassica juncea reference; upland leafy production context."
+              limitations: "Tropical African reference; cultivar, substrate and local Vietnam conditions are unspecified."
+              inference_risk: "Do not treat this as a field stress threshold or a Vietnam-specific recommendation."
+              coverage_dimensions: [plant_age_stage, temperature, physiology]
+      - evidence_kind: leaf_harvest_stage
+        statement: "Under good conditions plants grow rapidly and leaves are harvestable after 3 weeks when plants have developed 6–8 fully expanded leaves"
+        locator: {section: "Growth and development", source_locator: "paragraph 1"}
+        age_basis: DAS
+        age_min_days: 21
+        age_max_days: 21
+        stage_code: SIX_TO_EIGHT_FULLY_EXPANDED_LEAVES
+        fact_drafts:
+          - fact_type: leaf_harvest_stage
+            fact_payload:
+              claim_type: lifecycle_observation
+              cultivar: "Not specified"
+              weather_dimensions: []
+              measurements: [{variable: fully_expanded_leaf_count, min: 6, max: 8, unit: leaves, age_days: 21}]
+              impact: "Under the source's stated good conditions, leaves are described as harvestable at this stage."
+              recommendation: "Not provided by this source."
+              applicability: "Leafy Brassica juncea; upland context."
+              limitations: "The source does not define good conditions or a Vietnam cultivar."
+              inference_risk: "Harvest timing is cultivar- and market-size-dependent."
+              coverage_dimensions: [plant_age_stage, care]
+      - evidence_kind: flowering_risk
+        statement: "Water stress or low soil fertility promote early flowering."
+        locator: {section: "Growth and development", source_locator: "paragraph 1"}
+      - evidence_kind: heat_response
+        statement: "At high temperatures it will quickly flower and yields are lower, but production is still possible."
+        locator: {section: "Ecology", source_locator: "paragraph 1"}
+
+  - title: "Lactuca sativa | North Carolina Extension Gardener Plant Toolbox"
+    canonical_url: "https://plants.ces.ncsu.edu/plants/lactuca-sativa/"
+    source_org: "North Carolina State Extension"
+    source_type: html
+    asset_filename: lactuca-sativa-ncsu.html
+    crop_id: xa_lach
+    scientific_name: "Lactuca sativa"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Leaf lettuce age-to-harvest and heat/dry-soil response from an extension source"
+      discovered_at: "2026-11-01"
+    validation:
+      crop_identity_checked: true
+      geography: "United States extension reference; indirect for Vietnam."
+      usage_restriction: "Public extension page; retain attribution and review reuse terms before publication."
+    license_notes: "Use only as a review candidate; local cultivar and climate validation is mandatory."
+    evidence_seeds:
+      - evidence_kind: leaf_lettuce_harvest_window
+        statement: "leaf lettuce is ready 50 to 60 days after seeding and 30 to 45 days after transplanting."
+        locator: {section: "Description", source_locator: "harvest paragraph"}
+        age_basis: DAS
+        age_min_days: 50
+        age_max_days: 60
+        stage_code: READY_TO_HARVEST
+        fact_drafts:
+          - fact_type: leaf_lettuce_harvest_window
+            fact_payload:
+              claim_type: lifecycle_observation
+              cultivar: "Leaf lettuce; cultivar not specified"
+              weather_dimensions: []
+              measurements: [{variable: harvest_ready_window, min: 50, max: 60, unit: DAS}]
+              impact: "The extension source describes this as the leaf-lettuce harvest-ready window from seeding."
+              recommendation: "Not provided by this source."
+              applicability: "Leaf lettuce, upland production."
+              limitations: "North Carolina extension reference; variety, season and Vietnam management conditions differ."
+              inference_risk: "Do not use as an exact maturity guarantee."
+              coverage_dimensions: [plant_age_stage]
+      - evidence_kind: leaf_lettuce_harvest_window
+        statement: "leaf lettuce is ready 50 to 60 days after seeding and 30 to 45 days after transplanting."
+        locator: {section: "Description", source_locator: "harvest paragraph"}
+        age_basis: DAT
+        age_min_days: 30
+        age_max_days: 45
+        stage_code: READY_TO_HARVEST
+        fact_drafts:
+          - fact_type: leaf_lettuce_harvest_window
+            fact_payload:
+              claim_type: lifecycle_observation
+              cultivar: "Leaf lettuce; cultivar not specified"
+              weather_dimensions: []
+              measurements: [{variable: harvest_ready_window, min: 30, max: 45, unit: DAT}]
+              impact: "The extension source describes this as the leaf-lettuce harvest-ready window from transplanting."
+              recommendation: "Not provided by this source."
+              applicability: "Leaf lettuce, upland production."
+              limitations: "North Carolina extension reference; variety, season and Vietnam management conditions differ."
+              inference_risk: "Do not use as an exact maturity guarantee."
+              coverage_dimensions: [plant_age_stage]
+      - evidence_kind: heat_and_dry_soil_response
+        statement: "Both high temperatures (70 to 80 degrees F) and dry soil can trigger plants to bolt and flower, turning the leaves bitter and stopping leaf production."
+        locator: {section: "Description", source_locator: "environment paragraph"}
+
+  - title: "FAO Chapter 3: Crop Water Needs"
+    canonical_url: "https://www.fao.org/4/s2022e/s2022e07.htm"
+    source_org: "Food and Agriculture Organization of the United Nations"
+    source_type: html
+    asset_filename: fao-crop-water-needs.html
+    crop_id: xa_lach
+    scientific_name: "Lactuca sativa"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Lettuce growth-stage duration scenarios and crop-coefficient table"
+      discovered_at: "2026-11-01"
+    validation:
+      crop_identity_checked: true
+      geography: "General reference; not calibrated for a Vietnam farm."
+      usage_restriction: "Public FAO technical page; retain attribution and review local calibration before publication."
+    license_notes: "Keep Kc as a source-specific table value pending local calibration and reviewer approval."
+    evidence_seeds:
+      - evidence_kind: stage_duration_table
+        statement: "Lettuce 75 20 30 15 10"
+        locator: {table: "Table 7 — indicative growth-stage durations", note: "Columns are total, initial, development, mid-season and late season days."}
+      - evidence_kind: crop_coefficient_table
+        statement: "Lettuce/Spinach 0.45 0.60 1.00 0.90"
+        locator: {table: "Table 8 — crop factor values by growth stage", note: "Columns are initial, development, mid-season and late-season Kc."}
+      - evidence_kind: climate_water_need_context
+        statement: "The major climatic factors (see Fig. 4) which influence the crop water needs are:"
+        locator: {section: "3.1.1 Introduction"}
+
+  - title: "Growth analysis of lettuce (Lactuca sativa L.) under saline soil conditions"
+    canonical_url: "https://revistas.unal.edu.co/index.php/agrocol/article/download/11330/11986/27522"
+    source_org: "Agronomía Colombiana / Universidad Nacional de Colombia"
+    source_type: pdf
+    asset_filename: lettuce-growth-saline-soil.pdf
+    crop_id: xa_lach
+    scientific_name: "Lactuca sativa"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Full research paper with lettuce age-indexed growth measurements and stated saline-soil conditions"
+      discovered_at: "2026-11-01"
+    validation:
+      crop_identity_checked: true
+      geography: "Colombia research; experimental, indirect for Vietnam farm advice."
+      usage_restriction: "Full public PDF; retain article locator and review reuse terms before publication."
+    license_notes: "Experimental result; preserve saline-soil and cultivar limitations."
+    evidence_seeds:
+      - evidence_kind: relative_growth_rate_measurement
+        statement: "RGR was highest (0.1164 g g-1day-1) 10 days after planting (dap)."
+        locator: {page: 43, section: "Abstract"}
+        age_basis: DAT
+        age_min_days: 10
+        age_max_days: 10
+        stage_code: EARLY_VEGETATIVE
+        fact_drafts:
+          - fact_type: relative_growth_rate_measurement
+            fact_payload:
+              claim_type: experiment_measurement
+              cultivar: "Batavia"
+              source_age_basis: DAP
+              weather_dimensions: []
+              measurements: [{variable: relative_growth_rate, value: 0.1164, unit: "g g-1 day-1", age_days: 10}]
+              impact: "This full-paper experimental result reports the maximum RGR at 10 days after planting."
+              recommendation: "Not provided by this source."
+              applicability: "Lactuca sativa cv. Batavia in the study's saline-soil experiment."
+              limitations: "Single experiment in Colombia under saline-soil conditions; not an optimal-growth or weather-stress threshold."
+              inference_risk: "Do not convert this measurement into an irrigation or temperature recommendation."
+              coverage_dimensions: [plant_age_stage, physiology]
+
+  - title: "Indigenous aquatic and minor vegetables — water spinach"
+    canonical_url: "https://epubs.icar.org.in/index.php/IndHort/article/download/105361/41243"
+    source_org: "Indian Council of Agricultural Research / Indian Horticulture"
+    source_type: pdf
+    asset_filename: icar-water-spinach.pdf
+    crop_id: rau_muong
+    scientific_name: "Ipomoea aquatica"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Full technical article explicitly describing upland water-spinach culture, weather context and harvest ages"
+      discovered_at: "2026-11-01"
+    validation:
+      crop_identity_checked: true
+      production_system_checked: "Source explicitly states that upland field water spinach does not require submerged conditions."
+      geography: "Indian reference; tropical transferability must be reviewed for Vietnam."
+      usage_restriction: "Public full PDF; retain article/page locators and review reuse terms before publication."
+    license_notes: "International technical reference; do not treat temperature or harvest figures as locally calibrated without review."
+    evidence_seeds:
+      - evidence_kind: temperature_response
+        statement: "Water spinach responds well at optimal temperature of 20-30ºC."
+        locator: {page: 31, printed_page: 31, pdf_page_zero_based: 1, section: "Climatic and soil requirement"}
+      - evidence_kind: rainfall_and_wind_response
+        statement: "It tolerates very high rainfall, but not frost. It prefers full sun but where summer temperatures are very high, it is sometimes grown as a ground cover beneath climbing plants. Water spinach should be sheltered from strong winds."
+        locator: {page: 31, printed_page: 31, pdf_page_zero_based: 1, section: "Climatic and soil requirement"}
+      - evidence_kind: upland_production_scope
+        statement: "Can be grown in upland field condition, submerged condition is not necessary."
+        locator: {page: 32, section: "Advantages of upland field–water spinach"}
+      - evidence_kind: harvest_window
+        statement: "Crop becomes ready for harvesting 50-60 days after sowing and 35-40 days after planting."
+        locator: {page: 32, printed_page: 32, pdf_page_zero_based: 2, section: "Harvesting, yield and post harvest management"}
+        age_basis: DAS
+        age_min_days: 50
+        age_max_days: 60
+        stage_code: READY_TO_HARVEST
+        fact_drafts:
+          - fact_type: harvest_window
+            fact_payload:
+              claim_type: lifecycle_observation
+              cultivar: "Not specified; article discusses upland line VRWS-1 elsewhere."
+              weather_dimensions: []
+              measurements: [{variable: harvest_ready_window, min: 50, max: 60, unit: DAS}]
+              impact: "The article describes the crop as ready for harvesting in this sowing-based window."
+              recommendation: "Harvest before flowering is stated in the source."
+              applicability: "Upland field water spinach in the article's technical context."
+              limitations: "India source; cultivar and local Vietnam season are not matched."
+              inference_risk: "Do not substitute this age window for plant-stage observation."
+              coverage_dimensions: [plant_age_stage, care]
+      - evidence_kind: harvest_window
+        statement: "Crop becomes ready for harvesting 50-60 days after sowing and 35-40 days after planting."
+        locator: {page: 32, printed_page: 32, pdf_page_zero_based: 2, section: "Harvesting, yield and post harvest management"}
+        fact_drafts:
+          - fact_type: harvest_window
+            fact_payload:
+              claim_type: lifecycle_observation
+              cultivar: "Not specified; article discusses upland line VRWS-1 elsewhere."
+              weather_dimensions: []
+              fact_scope: CROP_GENERAL
+              measurements: [{variable: harvest_ready_window, min: 35, max: 40, unit: days_after_planting_unresolved}]
+              source_age_reference: {min_days: 35, max_days: 40, basis: after_planting_unresolved}
+              confirmed_DAT: false
+              impact: "The article describes the crop as ready for harvesting in this planting-based window."
+              recommendation: "Harvest before flowering is stated in the source."
+              applicability: "Upland field water spinach in the article's technical context."
+              limitations: "India source; cultivar and local Vietnam season are not matched."
+              inference_risk: "Do not substitute this age window for plant-stage observation."
+              coverage_dimensions: [plant_age_stage, care]
+
+  - title: "Kỹ thuật trồng cây rau muống"
+    canonical_url: "https://chicucttbvtvhcm.gov.vn/chuyen-de-ky-thuat/ky-thuat-trong-cay-rau-muong-338.html"
+    source_org: "Chi cục Trồng trọt và Bảo vệ thực vật Thành phố Hồ Chí Minh"
+    source_type: html
+    asset_filename: ky-thuat-rau-muong-hcm.html
+    crop_id: rau_muong
+    scientific_name: "Ipomoea aquatica"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: "Vietnam technical page with explicit upland water-spinach rainy-season bed management"
+      discovered_at: "2026-11-01"
+    validation:
+      crop_identity_checked: true
+      production_system_checked: "Source distinguishes trồng cạn (seeded upland water spinach)."
+      geography: "Vietnam; Ho Chi Minh City technical context, still requires local applicability review."
+      usage_restriction: "Public government technical page; preserve attribution and review reuse terms before publication."
+    license_notes: "Vietnam-local evidence candidate; no pesticide or fertilizer claims are drafted in this import."
+    evidence_seeds:
+      - evidence_kind: heat_and_light_context
+        statement: "Rau muống là cây ngắn ngày, sinh trưởng nhanh cho năng suất cao, sống được ở nhiệt độ cao và đủ ánh sáng."
+        locator: {section: "Giới thiệu"}
+      - evidence_kind: rainy_season_bed_management
+        statement: "Nếu trồng cạn (trồng rau muống hạt) cần lên liếp rộng 1,2 - 1,5 m; cao 12 - 15 cm và cao hơn 20 cm vào mùa mưa."
+        locator: {section: "3. Đất trồng — a. Chọn đất"}

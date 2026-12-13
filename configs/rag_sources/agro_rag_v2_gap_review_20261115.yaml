@@ -1,0 +1,1025 @@
+# Exact excerpts selected for the existing review-only V2 importer.
+# NOT imported, approved, published or available to farmer answers until the
+# importer verifies exact source text and a reviewer completes the gates.
+# These sources are post-discovery candidates, never a discovery whitelist.
+schema_version: agro-rag-v2-review-candidates/v1
+sources:
+  - title: "Kỹ thuật trồng ngò rí trong mùa mưa và biện pháp phòng trị bệnh thối nhũn"
+    canonical_url: "https://chicucttbvtvhcm.gov.vn/chuyen-de-ky-thuat/ky-thuat-trong-ngo-ri-trong-mua-mua-va-bien-phap-phong-tri-benh-thoi-nhun-339.html"
+    source_org: "Chi cục Trồng trọt và Bảo vệ thực vật TP.HCM"
+    source_type: html
+    asset_filename: ngo-ri-mua-mua-hcm.html
+    crop_id: ngo
+    scientific_name: "Coriandrum sativum"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery: {query_intent: "leaf coriander seedling morphology and rainy-season care", discovered_at: "2026-11-15"}
+    validation:
+      crop_identity_checked: true
+      geography: "TP.HCM, not calibrated for Gia Lai"
+      scope_warning: "7–10 DAS and 1–2 true leaves are paired in the source; 15 DAS morphology is not stated. Exclude all pesticide/chemical instructions."
+      usage_restriction: "Internal review excerpt only; check reuse terms before publication."
+    license_notes: "Public provincial technical page; reuse rights not verified."
+    evidence_seeds:
+      - evidence_kind: seedling_true_leaf_observation
+        statement: "Từ 7-10 ngày sau gieo (cây có khoảng 1-2 lá thật)."
+        age_basis: DAS
+        age_min_days: 7
+        age_max_days: 10
+        locator: {section: "3/ Bón phân thúc — Lần 1"}
+      - evidence_kind: rainy_season_cover_guidance
+        statement: "Trong mùa mưa có thể giảm số lần tưới và cần làm giàn che để tránh lá bị dập."
+        locator: {section: "3/ Bón phân thúc — Chú ý"}
+        care_drafts:
+          - practice_type: RAIN_PROTECTION
+            trigger_type: OBSERVATION
+            trigger_conditions: {season: rainy, crop_condition: leaf_coriander}
+            recommended_action: "Xem xét giàn che khi mưa để giảm dập lá; điều chỉnh tưới theo điều kiện thực tế."
+            preconditions: ["Xác nhận đang trồng ngò lấy lá ngoài trời và có nguy cơ mưa làm dập lá."]
+            contraindications: ["Không suy ra lượng nước tưới từ dự báo mưa."]
+
+  - title: "Quy trình sản xuất cây ngò rí — Đà Nẵng"
+    canonical_url: "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf"
+    source_org: "UBND thành phố Đà Nẵng, QTSX 12"
+    source_type: pdf
+    asset_filename: quy-trinh-trong-trot-da-nang-2025.pdf
+    crop_id: ngo
+    scientific_name: "Coriandrum sativum"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery: {query_intent: "Vietnam local coriander climate and care procedure", discovered_at: "2026-11-15"}
+    validation:
+      crop_identity_checked: true
+      geography: "Đà Nẵng; applicability to Gia Lai requires review"
+      scope_warning: "Source PDF has a typo ngô rí in some paragraphs but states Coriandrum sativum in the crop heading. No quantified weather threshold."
+      usage_restriction: "Internal review excerpt only; check reuse terms before publication."
+    license_notes: "Public government PDF; reuse rights not verified."
+    evidence_seeds:
+      - evidence_kind: rainy_weather_context
+        statement: "Cây ngò rí là cây không ưa thời tiết ẩm ướt, mưa nhiều."
+        locator: {printed_page: 60, pdf_page_zero_based: 64, section: "QTSX 12 — 1.b Yêu cầu về mưa và độ ẩm"}
+
+  - title: "Quy trình kỹ thuật sản xuất cây rau cải cúc trên địa bàn tỉnh Hưng Yên"
+    canonical_url: "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf"
+    source_org: "UBND tỉnh Hưng Yên, Quyết định 2699/QĐ-UBND"
+    source_type: pdf
+    asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+    crop_id: cai_cuc
+    scientific_name: "Glebionis coronaria"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery: {query_intent: "edible chrysanthemum temperature and seedling morphology", discovered_at: "2026-11-15"}
+    validation:
+      crop_identity_checked: true
+      geography: "Hưng Yên; not calibrated for Gia Lai"
+      scope_warning: "The temperature phrase is crop-general; measurement statistic and exposure are unspecified. Leaf counts are conditional observations, not a 15 DAS assignment."
+      usage_restriction: "Internal review excerpt only; check reuse terms before publication."
+    license_notes: "Public government PDF; reuse rights not verified."
+    evidence_seeds:
+      - evidence_kind: crop_general_temperature_context
+        statement: "nhiệt độ thích hợp cho cây sống là 15°C-20°C"
+        locator: {printed_page: 233, section: "QTSX 34 — I.1 Nhiệt độ, ánh sáng"}
+      - evidence_kind: thinning_true_leaf_stage
+        statement: "đợt 1 khi cây được 2-3 lá thật và đợt 2 khi cây được 4-5 lá thật."
+        locator: {printed_page: 234, section: "QTSX 34 — IV.2 Nước tưới và chăm sóc"}
+        care_drafts:
+          - practice_type: THINNING
+            trigger_type: OBSERVATION
+            trigger_conditions: {true_leaf_count: [2, 3, 4, 5], production_goal: leaf}
+            recommended_action: "Kiểm tra mật độ cây và cân nhắc tỉa theo hai mốc 2–3 lá thật và 4–5 lá thật của quy trình nguồn."
+            preconditions: ["Đếm lá thật và kiểm tra mật độ trước khi tỉa."]
+
+  - title: "Quy trình sản xuất rau mùi trên địa bàn tỉnh Hưng Yên"
+    canonical_url: "https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf"
+    source_org: "UBND tỉnh Hưng Yên, Quyết định 2699/QĐ-UBND"
+    source_type: pdf
+    asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+    crop_id: ngo
+    scientific_name: "Coriandrum sativum"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery: {query_intent: "leaf coriander emergence and care chronology", discovered_at: "2026-11-15"}
+    validation:
+      crop_identity_checked: true
+      geography: "Hưng Yên; not calibrated for Gia Lai"
+      scope_warning: "Emergence at 7–10 DAS and 1–2 true leaves are separate source clauses; do not infer morphology at 15 DAS."
+      usage_restriction: "Internal review excerpt only; check reuse terms before publication."
+    license_notes: "Public government PDF; reuse rights not verified."
+    evidence_seeds:
+      - evidence_kind: emergence_observation
+        statement: "Sau gieo 7-10 ngày cây bắt đầu mọc."
+        age_basis: DAS
+        age_min_days: 7
+        age_max_days: 10
+        locator: {printed_page: 411, section: "QTSX 82 — IV.1.2 Bón thúc"}
+
+  - title: "Kỹ thuật tái sinh các loại rau — rau muống cạn"
+    canonical_url: "https://nongthonmoi.hatinh.gov.vn/Quy-trinh-ky-thuat/Ky-thuat-tai-sinh-cac-loai-rau-69046.html"
+    source_org: "Văn phòng Điều phối Nông thôn mới Hà Tĩnh; bài của KS Hồ Thị Quyên"
+    source_type: html
+    asset_filename: rau-muong-tai-sinh-ha-tinh.html
+    crop_id: rau_muong
+    scientific_name: "Ipomoea aquatica"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery: {query_intent: "upland water spinach after-cut regrowth interval", discovered_at: "2026-11-15"}
+    validation:
+      crop_identity_checked: true
+      geography: "Hà Tĩnh; not calibrated for Gia Lai"
+      scope_warning: "12–15 days is after first harvest, not DAS/DAT. Exclude old pesticide and fertilizer dosage claims."
+      usage_restriction: "Internal review excerpt only; check reuse terms before publication."
+    license_notes: "Republished technical article; original author and reuse rights need review."
+    evidence_seeds:
+      - evidence_kind: regrowth_harvest_interval
+        statement: "Thời gian từ lúc thu hoạch lần 1 tới thu hoạch tái sinh là 12 - 15 ngày."
+        age_basis: DAC
+        age_min_days: 12
+        age_max_days: 15
+        locator: {section: "Rau muống (cạn) — Kỹ thuật cắt tái sinh"}
+      - evidence_kind: regrowth_care_after_cut
+        statement: "Rau muống sau khi thu hoạch tiến hành cắt tỉa lại gốc, để lại 1 - 2 mắt mần, làm sạch cỏ, nên để đất khô từ 2 - 3 ngày, hạn chế tưới nước nhằm giảm nguồn bệnh."
+        locator: {section: "Rau muống (cạn) — Kỹ thuật cắt tái sinh"}
+        care_drafts:
+          - practice_type: REGROWTH_CARE
+            trigger_type: OBSERVATION
+            trigger_conditions: {event: after_first_cut, production_system: upland}
+            recommended_action: "Sau lần cắt đầu, kiểm tra gốc và vệ sinh cỏ; tham khảo cách để lại 1–2 mắt mầm trong quy trình tái sinh."
+            preconditions: ["Xác nhận rau muống cạn được trồng để thu nhiều lứa."]
+            contraindications: ["Không áp dụng cho rau muống nước hoặc thủy canh."]
+
+  - title: "Quy trình kỹ thuật sản xuất cải xanh hữu cơ"
+    canonical_url: "https://khuyennonghanoi.gov.vn/vi/bai-viet/quy-trinh-ky-thuat-san-xuat-cai-xanh-huu-co-ban-hanh-kem-theo-quyet-dinh-so-2660-qd-snn-ngay-29-12-2017--"
+    source_org: "Sở Nông nghiệp và PTNT Hà Nội"
+    source_type: html
+    asset_filename: cai-xanh-huu-co-ha-noi.html
+    crop_id: cai_xanh
+    scientific_name: "Brassica juncea"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery: {query_intent: "mustard true-leaf thinning stages", discovered_at: "2026-11-15"}
+    validation:
+      crop_identity_checked: true
+      geography: "Hà Nội; not calibrated for Gia Lai"
+      scope_warning: "Morphology-only stage; no DAS age can be inferred. Organic procedure context must be retained."
+      usage_restriction: "Internal review excerpt only; check reuse terms before publication."
+    license_notes: "Public provincial extension page; reuse rights not verified."
+    evidence_seeds:
+      - evidence_kind: thinning_true_leaf_stage
+        statement: "Tỉa cây làm 02 đợt (khi cây được 2 - 3 lá thật và 4 - 5 lá thật)"
+        locator: {section: "6. Tưới nước và chăm sóc"}
+        care_drafts:
+          - practice_type: THINNING
+            trigger_type: OBSERVATION
+            trigger_conditions: {true_leaf_count: [2, 3, 4, 5], cultivation_method: direct_sowing}
+            recommended_action: "Kiểm tra mật độ cải xanh và cân nhắc tỉa ở mốc 2–3 hoặc 4–5 lá thật theo quy trình hữu cơ nguồn."
+            preconditions: ["Đếm lá thật; xác nhận gieo trực tiếp và mật độ cần tỉa."]
+
+  - title: "Quy trình sản xuất cây xà lách — Đà Nẵng"
+    canonical_url: "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf"
+    source_org: "UBND thành phố Đà Nẵng, QTSX 05"
+    source_type: pdf
+    asset_filename: quy-trinh-trong-trot-da-nang-2025.pdf
+    crop_id: xa_lach
+    scientific_name: "Lactuca sativa"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery: {query_intent: "lettuce transplant-based harvest timing", discovered_at: "2026-11-15"}
+    validation:
+      crop_identity_checked: true
+      geography: "Đà Nẵng; not calibrated for Gia Lai"
+      scope_warning: "30–40 days is DAT, not DAS; morphological seedling cue is already published in RAG text and must not auto-become structured stage."
+      usage_restriction: "Internal review excerpt only; check reuse terms before publication."
+    license_notes: "Public government PDF; reuse rights not verified."
+    evidence_seeds:
+      - evidence_kind: harvest_window_after_transplant
+        statement: "Cây xà lách sau trồng 30 - 40 ngày có thể cho thu hoạch."
+        age_basis: DAT
+        age_min_days: 30
+        age_max_days: 40
+        locator: {printed_page: 29, pdf_page_zero_based: 33, section: "QTSX 05 — 3. Thu hoạch"}
+      - evidence_kind: transplant_true_leaf_observation
+        statement: "Sau khi gieo cây con được 2 - 3 lá thật đem cấy. Có thể gieo hạt trực tiếp rồi tỉa dần."
+        locator: {printed_page: 27, section: "QTSX 05 — 2.2 Gieo trồng"}
+        care_drafts:
+          - practice_type: TRANSPLANTING
+            trigger_type: OBSERVATION
+            trigger_conditions: {true_leaf_count: [2, 3], planting_method: transplant}
+            recommended_action: "Kiểm tra cây con xà lách có 2–3 lá thật trước khi cân nhắc đem cấy theo quy trình nguồn."
+            preconditions: ["Xác nhận trồng ngoài trời bằng cây con và điều kiện ruộng phù hợp."]
+
+  - title: "Quy trình trồng xà lách trên địa bàn Hưng Yên"
+    canonical_url: "https://sonnmt.hungyen.gov.vn/quy-trinh-trong-xa-lach-c294.html"
+    source_org: "Sở Nông nghiệp và Môi trường Hưng Yên"
+    source_type: html
+    asset_filename: xa-lach-hung-yen.html
+    crop_id: xa_lach
+    scientific_name: "Lactuca sativa"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery: {query_intent: "field lettuce rainy-season protection and crop monitoring", discovered_at: "2026-11-15"}
+    validation:
+      crop_identity_checked: true
+      geography: "Hưng Yên; transfer to Gia Lai pending review"
+      scope_warning: "Conditional field guidance, not a quantitative weather threshold or irrigation amount."
+      usage_restriction: "Internal reviewer excerpt; verify snapshot, quotation and embedding rights."
+    license_notes: "Source asks for attribution on republication; full reuse rights remain unverified."
+    evidence_seeds:
+      - evidence_kind: rainy_season_protection
+        statement: "Trồng vào mùa mưa nhất thiết phải dùng giống chịu mưa và dùng rơm phủ hoặc lưới nylon che để hạn chế đất cát bắn lên lá, hạn chế sâu bệnh, cỏ dại."
+        locator: {section: "Chăm sóc"}
+        care_drafts:
+          - practice_type: RAIN_PROTECTION
+            trigger_type: OBSERVATION
+            trigger_conditions: {season: rainy, crop_condition: field_lettuce}
+            recommended_action: "Kiểm tra nguy cơ mưa làm đất bắn lên lá; cân nhắc che phủ phù hợp với giống và ruộng."
+            preconditions: ["Xác nhận trồng xà lách ngoài trời trong mùa mưa."]
+      - evidence_kind: pest_monitoring
+        statement: "Cần áp dụng các biện pháp phòng trừ tổng hợp IPM cho cây. Theo dõi thường xuyên để phát hiện sâu bệnh trên cây và có biện pháp phòng trừ kịp thời."
+        locator: {section: "Phòng trừ sâu bệnh"}
+        care_drafts:
+          - practice_type: PEST_DISEASE_MONITORING
+            trigger_type: OBSERVATION
+            trigger_conditions: {crop_condition: field_lettuce}
+            recommended_action: "Theo dõi sâu bệnh trên xà lách và ghi nhận triệu chứng để xử lý theo IPM."
+            preconditions: ["Quan sát cây thực tế; không suy bệnh chỉ từ dự báo thời tiết."]
+
+  - title: "Hướng dẫn kỹ thuật trồng rau ăn lá theo hướng hữu cơ"
+    canonical_url: "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/2210/huong-dan-ky-thuat-trong-cac-loai-rau-an-la-theo-huong-huu-co"
+    source_org: "Trung tâm Khuyến nông Quảng Nam; đăng lại tại Khuyến nông Đà Nẵng"
+    source_type: html
+    asset_filename: rau-an-la-huu-co-da-nang.html
+    crop_id: cai_xanh
+    scientific_name: "Brassica juncea"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery: {query_intent: "mustard seedling transplant age in organic field production", discovered_at: "2026-11-15"}
+    validation:
+      crop_identity_checked: true
+      geography: "Quảng Nam/Đà Nẵng; local transfer pending review"
+      scope_warning: "15–17 DAS is a transplant milestone, not an entire seedling-stage interval."
+      usage_restriction: "Internal reviewer excerpt; confirm source and republishing rights."
+    license_notes: "Republished extension article; reuse rights unverified."
+    evidence_seeds:
+      - evidence_kind: transplant_management_milestone
+        statement: "Sau khi gieo 15-17 ngày (đối với rau cải xanh và cải ngọt) và 20-25 ngày (đối với xà lách) thì tiến hành nhổ cây con đem trồng."
+        age_basis: DAS
+        age_min_days: 15
+        age_max_days: 17
+        locator: {section: "Trồng cây"}
+        care_drafts:
+          - practice_type: TRANSPLANTING
+            trigger_type: OBSERVATION
+            trigger_conditions: {planting_method: transplant, age_basis: DAS, age_min: 15, age_max: 17}
+            recommended_action: "Ở mốc 15–17 ngày sau gieo, kiểm tra cây con cải xanh trước khi cân nhắc đem trồng theo quy trình nguồn."
+            preconditions: ["Xác nhận giống, cách ươm cây và điều kiện ruộng phù hợp."]
+
+  - title: "Hướng dẫn kỹ thuật trồng rau ăn lá theo hướng hữu cơ — xà lách"
+    canonical_url: "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/2210/huong-dan-ky-thuat-trong-cac-loai-rau-an-la-theo-huong-huu-co"
+    source_org: "Trung tâm Khuyến nông Quảng Nam; đăng lại tại Khuyến nông Đà Nẵng"
+    source_type: html
+    asset_filename: rau-an-la-huu-co-da-nang.html
+    crop_id: xa_lach
+    scientific_name: "Lactuca sativa"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery: {query_intent: "lettuce seedling transplant age in organic field production", discovered_at: "2026-11-15"}
+    validation:
+      crop_identity_checked: true
+      geography: "Quảng Nam/Đà Nẵng; local transfer pending review"
+      scope_warning: "20–25 DAS is transplant timing, not a full growth-stage interval; do not mix with DAT harvest age."
+      usage_restriction: "Internal reviewer excerpt; confirm source and republishing rights."
+    license_notes: "Republished extension article; reuse rights unverified."
+    evidence_seeds:
+      - evidence_kind: transplant_management_milestone
+        statement: "Sau khi gieo 15-17 ngày (đối với rau cải xanh và cải ngọt) và 20-25 ngày (đối với xà lách) thì tiến hành nhổ cây con đem trồng."
+        age_basis: DAS
+        age_min_days: 20
+        age_max_days: 25
+        locator: {section: "Trồng cây"}
+        care_drafts:
+          - practice_type: TRANSPLANTING
+            trigger_type: OBSERVATION
+            trigger_conditions: {planting_method: transplant, age_basis: DAS, age_min: 20, age_max: 25}
+            recommended_action: "Ở mốc 20–25 ngày sau gieo, kiểm tra cây con xà lách trước khi cân nhắc đem trồng theo quy trình nguồn."
+            preconditions: ["Xác nhận giống, cách ươm cây và điều kiện ruộng phù hợp."]
+
+  - title: "Bình Định: Sản xuất rau hữu cơ từ rác hữu cơ và phế phụ phẩm nông nghiệp"
+    canonical_url: "https://khuyennongvn.gov.vn/chuong-trinh-nganh-nong-nghiep/tai-co-cau-nganh-nong-nghiep/binh-dinh-san-xuat-rau-huu-co-tu-rac-huu-co-va-phe-phu-pham-nong-nghiep-22879.html"
+    source_org: "Trung tâm Khuyến nông Bình Định; đăng tại Khuyến nông Việt Nam"
+    source_type: html
+    asset_filename: mo-hinh-cai-xanh-huu-co-binh-dinh.html
+    crop_id: cai_xanh
+    scientific_name: "Brassica juncea"
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery: {query_intent: "local mustard leaf harvest and morphology observation", discovered_at: "2026-11-15"}
+    validation:
+      crop_identity_checked: false
+      scientific_name_status: "Article says cải xanh but does not print a Latin binomial; confirm crop identity before any structured release."
+      geography: "Tây Sơn, Bình Định cũ; one organic model, not a general crop threshold"
+      scope_warning: "Single model outcome. The 25 DAS harvest and 10–12 leaves are observations, not universal stage intervals or advice for another variety."
+      usage_restriction: "Internal reviewer excerpt; source and redistribution rights still need confirmation."
+    license_notes: "Public extension report; snapshot, quotation, embedding and redistribution rights unverified."
+    evidence_seeds:
+      - evidence_kind: local_model_harvest_observation
+        statement: "Thời gian từ khi gieo hạt đến thu hoạch là 25 ngày (tương đương với sản xuất theo truyền thống)."
+        age_basis: DAS
+        age_min_days: 25
+        age_max_days: 25
+        locator: {paragraph: "Từ kết quả thực hiện trong mô hình"}
+      - evidence_kind: local_model_morphology_observation
+        statement: "rau cải xanh sinh trưởng phát triển tốt, đạt chiều cao 20 - 22cm, có 10 - 12 lá, ít các đối tượng sâu bệnh hại."
+        locator: {paragraph: "Từ kết quả thực hiện trong mô hình"}
+
+# Targeted source expansion 2026-11-15
+  - title: Quyết định 2699/QĐ-UBND — rau muống cạn (QTSX 24)
+    canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+    source_org: UBND tỉnh Hưng Yên
+    source_type: pdf
+    asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+    crop_id: rau_muong
+    scientific_name: Ipomoea aquatica
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: direct audit of named Hưng Yên procedures
+      discovered_at: '2026-11-15'
+    validation:
+      crop_identity_checked: true
+      geography: Hưng Yên; transfer to Hoài Nhơn/Gia Lai pending review
+      scope_warning: Exclude p.201 water-grown harvest instruction; no inferred upland harvest interval.
+      usage_restriction: Internal review only; reuse rights not verified.
+    license_notes: Public government PDF; snapshot, quotation, embedding and redistribution rights not verified.
+    evidence_seeds:
+    - evidence_kind: phenological_observation
+      statement: Thời điểm cây con có khoảng 4-5 lá, tiến hành tỉa bớt cây con, đảm bảo giữa các hàng, các cây cách
+        nhau khoảng 10 – 15cm là thích hợp.
+      locator:
+        printed_page: 199
+        pdf_page_zero_based: 207
+        section: QTSX 24 — III.4
+      care_drafts:
+      - practice_type: THINNING
+        trigger_type: MANUAL
+        trigger_conditions:
+          leaf_count_unspecified:
+          - 4
+          - 5
+          production_system: upland
+        recommended_action: Kiểm tra rau muống có 4–5 lá và mật độ trước khi cân nhắc tỉa; nguồn không xác định đây là số lá thật.
+        preconditions:
+        - Xác nhận trồng cạn và đếm lá trên cây thực tế.
+        contraindications: []
+    - evidence_kind: management_milestone
+      statement: Bón thúc lần 1 giai đoạn rau muống có khoảng 3-4 lá; bón thúc lần 2, lần 3 sau cách lần trước đó
+        từ 10-15 ngày.
+      locator:
+        printed_page: 200
+        pdf_page_zero_based: 208
+        section: QTSX 24 — IV.1.2
+      fact_drafts:
+      - fact_type: fertilization_milestone
+        fact_payload:
+          claim_type: fertilization_milestone
+          fact_scope: CROP_GENERAL
+          applicability: Rau muống cạn; mốc theo lá, không có tuổi DAS
+          limitations: Không tự đề xuất phân hoặc liều khi chưa biết lịch bón và trạng thái ruộng.
+    - evidence_kind: qualitative_care
+      statement: Rau muống trồng cạn cần cung cấp đủ nước hàng ngày, có thể áp dụng biện pháp tưỡi rãnh hoặc áp dụng
+        các biện pháp tưới tiết kiệm.
+      locator:
+        printed_page: 200
+        pdf_page_zero_based: 208
+        section: QTSX 24 — IV.2
+      care_drafts:
+      - practice_type: WATERING_CHECK
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          production_system: upland
+        recommended_action: Kiểm tra cây và điều kiện ruộng trước khi quyết định tưới rau muống cạn.
+        preconditions:
+        - Cần quan sát thực tế; dự báo mưa không cho biết lượng nước cây đang có.
+        contraindications:
+        - Không suy ra lượng nước tưới từ mưa dự báo.
+  - title: Quyết định 2699/QĐ-UBND — cải canh và cải bẹ (QTSX 25/28)
+    canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+    source_org: UBND tỉnh Hưng Yên
+    source_type: pdf
+    asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+    crop_id: cai_xanh
+    scientific_name: Brassica juncea
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: direct audit of named Hưng Yên procedures
+      discovered_at: '2026-11-15'
+    validation:
+      crop_identity_checked: true
+      geography: Hưng Yên; transfer to Hoài Nhơn/Gia Lai pending review
+      scope_warning: Two Brassica juncea procedures have distinct cultivar groups; QTSX28 harvest statements conflict
+        internally.
+      usage_restriction: Internal review only; reuse rights not verified.
+    license_notes: Public government PDF; snapshot, quotation, embedding and redistribution rights not verified.
+    evidence_seeds:
+    - evidence_kind: harvest_window
+      statement: Rau cải do có thời gian sinh trưởng ngắn từ 20 - 30 ngày sau gieo cho thu hoạch nên có thể được trồng
+        quanh năm nếu áp dụng biện pháp che chắn (lưới, vòm che…) để tránh nước mưa làm rách, dập lá.
+      locator:
+        printed_page: 202
+        pdf_page_zero_based: 210
+        section: QTSX 25 — III.1
+        cultivar_group: cai_canh
+      age_basis: DAS
+      age_min_days: 20
+      age_max_days: 30
+      fact_drafts:
+      - fact_type: harvest_window
+        fact_payload:
+          claim_type: harvest_window
+          fact_scope: AGE_SPECIFIC
+          applicability: Cải canh QTSX25, Brassica juncea, gieo trực tiếp, Hưng Yên
+          limitations: Không áp dụng cho cải bẹ QTSX28 hay mọi giống cải xanh; thời tiết địa phương chưa thẩm định.
+    - evidence_kind: phenological_observation
+      statement: Nếu gieo để liền chân thì tỉa làm 2 đợt khi cây có 2-3 lá thật và 4-5 lá thật
+      locator:
+        printed_page: 202
+        pdf_page_zero_based: 210
+        section: QTSX 25 — IV.2
+        cultivar_group: cai_canh
+      care_drafts:
+      - practice_type: THINNING
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          true_leaf_count:
+          - 2
+          - 3
+          - 4
+          - 5
+          cultivar_group: cai_canh
+          planting_method: direct_sowing
+        recommended_action: Kiểm tra mật độ cải canh; cân nhắc tỉa theo hai mốc 2–3 và 4–5 lá thật.
+        preconditions:
+        - Xác nhận là cải canh gieo trực tiếp và đếm lá thật.
+        contraindications: []
+        variety: cải canh
+    - evidence_kind: qualitative_care
+      statement: Nếu có điều kiện làm vòm che cao 0,5m bằng nilon trong suốt để tránh mưa làm dập và hỏng cây, giàn
+        phải chắc chắn, tránh đổ khi giông bão.
+      locator:
+        printed_page: 202
+        pdf_page_zero_based: 210
+        section: QTSX 25 — IV.2
+        cultivar_group: cai_canh
+      care_drafts:
+      - practice_type: RAIN_PROTECTION
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          cultivar_group: cai_canh
+          rain_damage_risk: true
+        recommended_action: Xem xét che mưa cho cải canh khi có nguy cơ dập lá; kiểm tra độ vững của giàn che.
+        preconditions:
+        - Xác nhận điều kiện ruộng, giống và nguy cơ mưa thực tế.
+        contraindications: []
+        variety: cải canh
+    - evidence_kind: harvest_window
+      statement: Rau cải do có thời gian sinh trưởng 30-50 ngày sau gieo cho thu hoạch nên có thể được trồng quanh
+        năm nếu áp dụng biện pháp che chắn (lưới, vòm che…) để tránh nước mưa làm rách, dập lá.
+      locator:
+        printed_page: 211
+        pdf_page_zero_based: 219
+        section: QTSX 28 — III.1
+        cultivar_group: cai_be
+      age_basis: DAS
+      age_min_days: 30
+      age_max_days: 50
+      fact_drafts:
+      - fact_type: harvest_window_conflict
+        fact_payload:
+          claim_type: harvest_window_conflict
+          fact_scope: AGE_SPECIFIC
+          applicability: Cải bẹ QTSX28, Brassica juncea, Hưng Yên
+          limitations: Mục III ghi 30–50 DAS nhưng mục VI p.214 ghi 30–40 DAS; giữ chờ review xung đột, không đưa
+            vào quyết định.
+    - evidence_kind: harvest_window
+      statement: 'Thời gian sinh trưởng từ gieo đến thu hoạch: 30-40 ngày, có thể bóc bẹ lá thu hoạch và tiếp tục
+        chăm sóc, khi cây bắt đầu ra hoa thì cắt cả cây và trồng lứa mới'
+      locator:
+        printed_page: 214
+        pdf_page_zero_based: 222
+        section: QTSX 28 — VI
+        cultivar_group: cai_be
+      age_basis: DAS
+      age_min_days: 30
+      age_max_days: 40
+      fact_drafts:
+      - fact_type: harvest_window_conflict
+        fact_payload:
+          claim_type: harvest_window_conflict
+          fact_scope: AGE_SPECIFIC
+          applicability: Cải bẹ QTSX28, Brassica juncea, Hưng Yên
+          limitations: Mâu thuẫn với mục III p.211 (30–50 DAS); không hợp nhất hai khoảng hoặc dùng cho cải canh.
+    - evidence_kind: phenological_observation
+      statement: Nếu gieo để liền chân thì tỉa làm 2 đợt khi cây có 2 - 3 lá thật và 4 - 5 lá thật
+      locator:
+        printed_page: 211
+        pdf_page_zero_based: 219
+        section: QTSX 28 — III.3
+        cultivar_group: cai_be
+      care_drafts:
+      - practice_type: THINNING
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          true_leaf_count:
+          - 2
+          - 3
+          - 4
+          - 5
+          cultivar_group: cai_be
+          planting_method: direct_sowing
+        recommended_action: Kiểm tra mật độ cải bẹ; cân nhắc tỉa theo hai mốc 2–3 và 4–5 lá thật.
+        preconditions:
+        - Xác nhận là cải bẹ gieo trực tiếp và đếm lá thật.
+        contraindications: []
+        variety: cải bẹ
+  - title: Quyết định 2699/QĐ-UBND — cải cúc (QTSX 34)
+    canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+    source_org: UBND tỉnh Hưng Yên
+    source_type: pdf
+    asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+    crop_id: cai_cuc
+    scientific_name: Glebionis coronaria
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: direct audit of named Hưng Yên procedures
+      discovered_at: '2026-11-15'
+    validation:
+      crop_identity_checked: true
+      geography: Hưng Yên; transfer to Hoài Nhơn/Gia Lai pending review
+      scope_warning: The 70–80% humidity phrase does not state measurement domain clearly; do not map to forecast
+        RH.
+      usage_restriction: Internal review only; reuse rights not verified.
+    license_notes: Public government PDF; snapshot, quotation, embedding and redistribution rights not verified.
+    evidence_seeds:
+    - evidence_kind: crop_general_environment
+      statement: Cải cúc ưa khí hậu lạnh mát, không chịu được nóng, nhiệt độ thích hợp cho cây sống là 15°C-20°C,
+        dưới 12°C phát triển chậm, vượt quá 28°C sẽ khó sống.
+      locator:
+        printed_page: 233
+        pdf_page_zero_based: 241
+        section: QTSX 34 — I.1
+      fact_drafts:
+      - fact_type: crop_general_temperature
+        fact_payload:
+          claim_type: crop_general_temperature
+          fact_scope: CROP_GENERAL
+          applicability: Cải cúc, Hưng Yên; nhiệt thích hợp chung
+          limitations: Không có thống kê đo hoặc phơi nhiễm; không so trực tiếp nhiệt giờ forecast như ngưỡng stress.
+    - evidence_kind: qualitative_care
+      statement: Sau khi gieo hạt phải tưới nước liên tục 3-5 ngày đầu, tưới 1-2 lần/ngày vào sáng sớm và chiều mát.
+        Khi cây đã nảy mầm thì giảm dần lượt tưới thùy theo điều kiện thời tiết.
+      locator:
+        printed_page: 234
+        pdf_page_zero_based: 242
+        section: QTSX 34 — IV.2
+      care_drafts:
+      - practice_type: WATERING_CHECK
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          event: after_sowing
+          production_system: upland
+        recommended_action: Theo dõi cây cải cúc mới gieo và điều chỉnh chăm sóc theo điều kiện thực tế.
+        preconditions:
+        - Xác nhận ngày gieo, quan sát cây và lượng nước tại ruộng.
+        contraindications:
+        - Không suy lượng tưới từ dự báo mưa.
+    - evidence_kind: management_milestone
+      statement: Sau khi gieo khoảng 2 tuần, nếu cây con mọc dày quá, cần tiến hành tỉa bớt để ăn rau mầm.
+      locator:
+        printed_page: 234
+        pdf_page_zero_based: 242
+        section: QTSX 34 — IV.2
+      care_drafts:
+      - practice_type: THINNING
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          age_basis: DAS
+          age_approx_days: 14
+          condition: overcrowded
+        recommended_action: Kiểm tra mật độ cải cúc khoảng hai tuần sau gieo; chỉ cân nhắc tỉa nếu cây mọc quá dày.
+        preconditions:
+        - Xác nhận ngày gieo và quan sát mật độ cây thực tế.
+        contraindications: []
+    - evidence_kind: phenological_observation
+      statement: Tiến hành tỉa cây vào hai đợt, đợt 1 khi cây được 2-3 lá thật và đợt 2 khi cây được 4-5 lá thật.
+      locator:
+        printed_page: 234
+        pdf_page_zero_based: 242
+        section: QTSX 34 — IV.2
+      care_drafts:
+      - practice_type: THINNING
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          true_leaf_count:
+          - 2
+          - 3
+          - 4
+          - 5
+          planting_method: direct_sowing
+        recommended_action: Đếm lá thật; cân nhắc tỉa cải cúc theo hai mốc 2–3 và 4–5 lá.
+        preconditions:
+        - Xác nhận cải cúc gieo trực tiếp, mật độ và số lá thực tế.
+        contraindications: []
+  - title: Quyết định 2699/QĐ-UBND — rau diếp/xà lách (QTSX 39)
+    canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+    source_org: UBND tỉnh Hưng Yên
+    source_type: pdf
+    asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+    crop_id: xa_lach
+    scientific_name: Lactuca sativa
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: direct audit of named Hưng Yên procedures
+      discovered_at: '2026-11-15'
+    validation:
+      crop_identity_checked: true
+      geography: Hưng Yên; transfer to Hoài Nhơn/Gia Lai pending review
+      scope_warning: Rau diếp and xà lách appear together; leaf/head cultivar distinction requires reviewer. DAT remains
+        DAT.
+      usage_restriction: Internal review only; reuse rights not verified.
+    license_notes: Public government PDF; snapshot, quotation, embedding and redistribution rights not verified.
+    evidence_seeds:
+    - evidence_kind: management_milestone
+      statement: Cây con sau gieo 20-25 ngày có 4-6 lá thật, cây phát triển cân đối, không bị nhiễm sâu bệnh hại,
+        bộ rễ phát triển mạnh là có thể đưa ra trồng ngoài đồng ruộng.
+      locator:
+        printed_page: 251
+        pdf_page_zero_based: 259
+        section: QTSX 39 — III.4
+      age_basis: DAS
+      age_min_days: 20
+      age_max_days: 25
+      fact_drafts:
+      - fact_type: transplant_milestone
+        fact_payload:
+          claim_type: transplant_milestone
+          fact_scope: AGE_SPECIFIC
+          applicability: Xà lách cây con ươm để cấy, Hưng Yên
+          limitations: Mốc cấy, không phải toàn bộ khoảng giai đoạn; kiểm số lá và sức khỏe cây.
+    - evidence_kind: management_milestone
+      statement: Lần 1 bón vào thời điểm 5-7 ngày sau trồng, lần 2 bón vào 12-15 ngày sau trồng. Pha loãng lượng phân
+        đạm và phân kali với nước rồi tưới đều cho ruộng rau.
+      locator:
+        printed_page: 251
+        pdf_page_zero_based: 259
+        section: QTSX 39 — IV.1.2
+      fact_drafts:
+      - fact_type: fertilization_milestone
+        fact_payload:
+          claim_type: fertilization_milestone
+          fact_scope: CROP_GENERAL
+          source_schedule:
+          - {event: topdress_1, age_basis: DAT, age_min: 5, age_max: 7}
+          - {event: topdress_2, age_basis: DAT, age_min: 12, age_max: 15}
+          stage_interval_supported: false
+          applicability: Xà lách sau trồng, Hưng Yên
+          limitations: Không chuyển lịch nguồn thành lệnh bón phân; cần lịch bón và chuyên gia.
+    - evidence_kind: qualitative_care
+      statement: Trong thời gian 5-7 ngày sau trồng cần tưới nước hàng ngày để cây nhanh bén rễ, hồi xanh.
+      locator:
+        printed_page: 252
+        pdf_page_zero_based: 260
+        section: QTSX 39 — IV.2
+      care_drafts:
+      - practice_type: WATERING_CHECK
+        trigger_type: MANUAL
+        trigger_conditions:
+          age_basis: DAT
+          source_timing: during first 5–7 days after transplant; not an interval beginning DAT5
+        recommended_action: Quan sát xà lách mới cấy trong 5–7 ngày đầu và kiểm tra nhu cầu nước thực tế.
+        preconditions:
+        - Xác nhận ngày cấy; quan sát cây tại ruộng.
+        contraindications:
+        - Không suy lượng tưới từ dự báo mưa.
+    - evidence_kind: qualitative_care
+      statement: Trong mùa mưa nên làm dàn lưới che để bảo vệ lá khi trời mưa lớn.
+      locator:
+        printed_page: 252
+        pdf_page_zero_based: 260
+        section: QTSX 39 — IV.2
+      care_drafts:
+      - practice_type: RAIN_PROTECTION
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          event: heavy_rain
+          production_system: upland
+        recommended_action: Xem xét giàn lưới che xà lách khi mưa lớn có nguy cơ dập lá.
+        preconditions:
+        - Xác nhận giống, tình trạng cây và điều kiện lắp che tại ruộng.
+        contraindications: []
+    - evidence_kind: qualitative_care
+      statement: Thường xuyên vệ sinh đồng ruộng, làm sạch cỏ dại, tỉa bỏ lá già, cây bị sâu bệnh để ruộng thông thoáng
+        và hạn chế sâu bệnh hại.
+      locator:
+        printed_page: 252
+        pdf_page_zero_based: 260
+        section: QTSX 39 — IV.2
+      care_drafts:
+      - practice_type: PEST_DISEASE_MONITORING
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          production_system: upland
+        recommended_action: 'Quan sát và vệ sinh xà lách: kiểm tra cỏ, lá già và cây có triệu chứng bệnh.'
+        preconditions:
+        - Chỉ xử lý cây có biểu hiện sau quan sát thực tế.
+        contraindications:
+        - Không chẩn đoán bệnh từ dự báo thời tiết.
+    - evidence_kind: harvest_window
+      statement: Cây xà lách, rau diếp sau trồng khoảng 35-40 ngày có thể cho thu hoạch.
+      locator:
+        printed_page: 253
+        pdf_page_zero_based: 261
+        section: QTSX 39 — VI
+      age_basis: DAT
+      age_min_days: 35
+      age_max_days: 40
+      fact_drafts:
+      - fact_type: harvest_window
+        fact_payload:
+          claim_type: harvest_window
+          fact_scope: AGE_SPECIFIC
+          applicability: Xà lách/rau diếp sau trồng, Hưng Yên
+          limitations: DAT không được đổi thành DAS; giống cụ thể và thời điểm địa phương cần review.
+  - title: Quyết định 2699/QĐ-UBND — rau mùi/ngò rí (QTSX 82)
+    canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+    source_org: UBND tỉnh Hưng Yên
+    source_type: pdf
+    asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+    crop_id: ngo
+    scientific_name: Coriandrum sativum
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: direct audit of named Hưng Yên procedures
+      discovered_at: '2026-11-15'
+    validation:
+      crop_identity_checked: true
+      geography: Hưng Yên; transfer to Hoài Nhơn/Gia Lai pending review
+      scope_warning: Leaf vs seed harvest differs; 35–65 DAS is pre-existing evidence, and 30–40 days after emergence
+        is a different age basis.
+      usage_restriction: Internal review only; reuse rights not verified.
+    license_notes: Public government PDF; snapshot, quotation, embedding and redistribution rights not verified.
+    evidence_seeds:
+    - evidence_kind: crop_general_environment
+      statement: Cây rau mùi là cây không ưa thời tiết ẩm ướt, mưa nhiều. Cần có biện pháp tiêu thoát nước kịp thời
+        vào mùa mưa. Lượng nước tưới nên vừa đủ, tránh tưới quá nhiều khiến cây ngập úng.
+      locator:
+        printed_page: 410
+        pdf_page_zero_based: 418
+        section: QTSX 82 — I.2
+      care_drafts:
+      - practice_type: DRAINAGE
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          event: rainy_season
+          production_system: upland
+        recommended_action: Kiểm tra khả năng thoát nước ở luống ngò khi mưa; xử lý đọng nước nếu quan sát thấy.
+        preconditions:
+        - Xác nhận ngò ăn lá, ruộng cạn và tình trạng nước thực tế.
+        contraindications:
+        - Không suy ngập úng chỉ từ forecast.
+    - evidence_kind: phenological_observation
+      statement: Khi cây có 1-2 lá thật tiến hành bón thúc 1 bằng cách pha loãng phân đạm, lân với lượng như bảng
+        trên để tưới
+      locator:
+        printed_page: 411
+        pdf_page_zero_based: 419
+        section: QTSX 82 — IV.1.2
+      fact_drafts:
+      - fact_type: true_leaf_observation
+        fact_payload:
+          claim_type: true_leaf_observation
+          fact_scope: CROP_GENERAL
+          applicability: Ngò rí; mốc số lá trong lịch bón thúc Hưng Yên
+          limitations: Không gán mốc lá này cho 15 DAS hoặc áp dụng liều phân nguồn.
+    - evidence_kind: qualitative_care
+      statement: Thường xuyên tưới nước cho cây đảm bảo độ ẩm đất, cây không cần nhiều nước nên không nên tưới quá
+        nhiều nước, lượng nước cần giảm dần trong thời gian gần thu hoạch.
+      locator:
+        printed_page: 411
+        pdf_page_zero_based: 419
+        section: QTSX 82 — IV.2
+      care_drafts:
+      - practice_type: WATERING_CHECK
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          production_system: upland
+        recommended_action: Quan sát ngò ăn lá trước khi tưới; tránh để ruộng đọng nước.
+        preconditions:
+        - Xác nhận cây và trạng thái nước tại ruộng.
+        contraindications:
+        - Không ấn định lượng tưới chỉ từ forecast.
+    - evidence_kind: harvest_window_after_emergence
+      statement: Tuỳ theo mục đích sử dụng, thông thường rau mùi dùng thu hoạch thân lá để ăn tươi. Tiến hành thu hoạch sau khi cây mọc được 30-40 ngày, nhổ dần làm 2-3 đợt cách nhau 7-10 ngày.
+      locator:
+        printed_page: 412
+        pdf_page_zero_based: 420
+        section: QTSX 82 — VI. Thu hoạch lá
+      fact_drafts:
+      - fact_type: leaf_harvest_after_emergence
+        fact_payload:
+          claim_type: harvest_window
+          fact_scope: CROP_GENERAL
+          applicability: Ngò thu thân lá, Hưng Yên; 30–40 ngày tính từ khi cây mọc
+          limitations: Không phải DAS; không gán stage cho cây 15 DAS hoặc dùng cho thu hạt. Cần review tương quan với mốc 35–65 DAS tại mục III.
+  - title: Cilantro/Coriander in the Garden
+    canonical_url: https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden
+    source_org: Utah State University Extension
+    source_type: html
+    asset_filename: utah-cilantro-coriander.html
+    crop_id: ngo
+    scientific_name: Coriandrum sativum
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: leaf cilantro establishment and harvest
+      discovered_at: '2026-11-15'
+    validation:
+      crop_identity_checked: true
+      geography: Utah, USA; transfer to Gia Lai pending review
+      scope_warning: Leaf and seed production separated; no irrigation dosage or Utah season transfer.
+      usage_restriction: Internal review; reuse rights not verified.
+    license_notes: University extension peer-reviewed page; screenshot, reuse and embedding rights not verified.
+    evidence_seeds:
+    - evidence_kind: qualitative_care
+      statement: Cilantro requires regular watering during establishment.
+      locator:
+        section: How to Grow — Water
+      care_drafts:
+      - practice_type: WATERING_CHECK
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          growth_condition: establishing
+          production_goal: leaf
+        recommended_action: Theo dõi ngò mới hình thành để cân nhắc tưới theo quan sát ruộng.
+        preconditions:
+        - Xác nhận cây đang trong giai đoạn mới hình thành bằng quan sát, không suy từ tuổi.
+        contraindications: []
+    - evidence_kind: qualitative_care
+      statement: Once the plants are established they need little water. Avoid over-watering as this plant does not
+        do well in damp or humid conditions.
+      locator:
+        section: How to Grow — Water
+      care_drafts:
+      - practice_type: WATERING_CHECK
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          growth_condition: established
+          production_goal: leaf
+        recommended_action: Khi ngò đã ổn định, chỉ cân nhắc tưới theo quan sát; tránh tưới quá mức.
+        preconditions:
+        - Xác nhận cây đã ổn định và kiểm tra tình trạng ruộng.
+        contraindications:
+        - Không chuyển hướng dẫn Utah thành lượng tưới tại Gia Lai.
+    - evidence_kind: harvest_morphology
+      statement: Harvest when leaves are about 4-6 inches tall.
+      locator:
+        section: Harvest and Storage — Cilantro
+      fact_drafts:
+      - fact_type: leaf_harvest_height
+        fact_payload:
+          claim_type: leaf_harvest_height
+          fact_scope: CROP_GENERAL
+          applicability: Ngò thu lá, Utah
+          limitations: Chiều cao tham khảo theo nguồn Utah; không suy ngày tuổi hay tự chuyển thành điều kiện đủ cho
+            Gia Lai.
+    - evidence_kind: production_goal_distinction
+      statement: If harvesting for the leaves, choose a cultivar that is slow bolting (Slow Bolting and Leisure).
+        When selecting for seed, all varieties perform well.
+      locator:
+        section: Varieties
+      fact_drafts:
+      - fact_type: leaf_vs_seed_goal
+        fact_payload:
+          claim_type: leaf_vs_seed_goal
+          fact_scope: CROP_GENERAL
+          applicability: Ngò Utah; phân biệt thu lá và lấy hạt
+          limitations: Tên giống Utah không phải khuyến nghị giống cho Gia Lai.
+    - evidence_kind: drainage_condition
+      statement: Cilantro/coriander grows well most soil types provided they are well drained and moderately fertile.
+      locator:
+        section: How to Grow — Soils
+      care_drafts:
+      - practice_type: DRAINAGE
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          production_goal: leaf
+          condition: standing_water_observed
+        recommended_action: Kiểm tra khả năng thoát nước nơi trồng ngò; xử lý đọng nước nếu quan sát thấy.
+        preconditions:
+        - Xác nhận ruộng ngò ngoài trời và nước đọng thực tế.
+        contraindications:
+        - Không suy đọng nước từ dự báo mưa.
+  - title: Hướng dẫn rau ăn lá hữu cơ Quảng Nam/Đà Nẵng — cai_xanh
+    canonical_url: https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/2210/huong-dan-ky-thuat-trong-cac-loai-rau-an-la-theo-huong-huu-co
+    source_org: Trung tâm Khuyến nông Quảng Nam; đăng lại tại Khuyến nông Đà Nẵng
+    source_type: html
+    asset_filename: rau-an-la-huu-co-da-nang.html
+    crop_id: cai_xanh
+    scientific_name: Brassica juncea
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: targeted follow-up on existing organic leaf-vegetable source
+      discovered_at: '2026-11-15'
+    validation:
+      crop_identity_checked: true
+      geography: Quảng Nam/Đà Nẵng; transfer to Gia Lai pending review
+      scope_warning: Generic guidance for several leaf vegetables; apply only after crop-specific review.
+      usage_restriction: Internal review; republishing rights not verified.
+    license_notes: Republished extension article; original and republisher reuse rights not verified.
+    evidence_seeds:
+    - evidence_kind: qualitative_care
+      statement: Đối với những ngày nắng nóng thì ta có thể dùng lưới để che nắng cho cây mới trồng, để hạn chế việc
+        chết heo cây.
+      locator:
+        section: g. Chăm sóc — Che nắng
+      care_drafts:
+      - practice_type: SHADING
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          event: new_transplant
+          condition: hot_sunny_day
+          crop_id: cai_xanh
+        recommended_action: Kiểm tra cây cai_xanh mới cấy khi nắng nóng; cân nhắc lưới che phù hợp.
+        preconditions:
+        - Xác nhận cây vừa cấy và kiểm tra nắng, sức cây thực tế.
+        contraindications: []
+    - evidence_kind: qualitative_care
+      statement: Khi mật độ mọc quá dày thì tiến hành tỉa bớt cây để cho cây thoáng tạo điều kiện cho cây phát triển
+        tốt.
+      locator:
+        section: g. Chăm sóc — Tỉa cây
+      care_drafts:
+      - practice_type: THINNING
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          condition: overcrowded
+          planting_method: direct_sowing
+          crop_id: cai_xanh
+        recommended_action: Kiểm tra mật độ cai_xanh gieo trực tiếp; cân nhắc tỉa nếu cây quá dày.
+        preconditions:
+        - Quan sát mật độ và xác nhận cách trồng.
+        contraindications: []
+  - title: Hướng dẫn rau ăn lá hữu cơ Quảng Nam/Đà Nẵng — xa_lach
+    canonical_url: https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/2210/huong-dan-ky-thuat-trong-cac-loai-rau-an-la-theo-huong-huu-co
+    source_org: Trung tâm Khuyến nông Quảng Nam; đăng lại tại Khuyến nông Đà Nẵng
+    source_type: html
+    asset_filename: rau-an-la-huu-co-da-nang.html
+    crop_id: xa_lach
+    scientific_name: Lactuca sativa
+    production_system: upland
+    validation_status: VALIDATED_FOR_REVIEW
+    discovery:
+      query_intent: targeted follow-up on existing organic leaf-vegetable source
+      discovered_at: '2026-11-15'
+    validation:
+      crop_identity_checked: true
+      geography: Quảng Nam/Đà Nẵng; transfer to Gia Lai pending review
+      scope_warning: Generic guidance for several leaf vegetables; apply only after crop-specific review.
+      usage_restriction: Internal review; republishing rights not verified.
+    license_notes: Republished extension article; original and republisher reuse rights not verified.
+    evidence_seeds:
+    - evidence_kind: qualitative_care
+      statement: Đối với những ngày nắng nóng thì ta có thể dùng lưới để che nắng cho cây mới trồng, để hạn chế việc
+        chết heo cây.
+      locator:
+        section: g. Chăm sóc — Che nắng
+      care_drafts:
+      - practice_type: SHADING
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          event: new_transplant
+          condition: hot_sunny_day
+          crop_id: xa_lach
+        recommended_action: Kiểm tra cây xa_lach mới cấy khi nắng nóng; cân nhắc lưới che phù hợp.
+        preconditions:
+        - Xác nhận cây vừa cấy và kiểm tra nắng, sức cây thực tế.
+        contraindications: []
+    - evidence_kind: qualitative_care
+      statement: Khi mật độ mọc quá dày thì tiến hành tỉa bớt cây để cho cây thoáng tạo điều kiện cho cây phát triển
+        tốt.
+      locator:
+        section: g. Chăm sóc — Tỉa cây
+      care_drafts:
+      - practice_type: THINNING
+        trigger_type: OBSERVATION
+        trigger_conditions:
+          condition: overcrowded
+          planting_method: direct_sowing
+          crop_id: xa_lach
+        recommended_action: Kiểm tra mật độ xa_lach gieo trực tiếp; cân nhắc tỉa nếu cây quá dày.
+        preconditions:
+        - Quan sát mật độ và xác nhận cách trồng.
+        contraindications: []

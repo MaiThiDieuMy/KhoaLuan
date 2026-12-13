@@ -1,0 +1,13 @@
+global:
+  resolve_timeout: 5m
+route:
+  receiver: local-only
+  group_by: [alertname, severity]
+  group_wait: 30s
+  group_interval: 5m
+  repeat_interval: 4h
+receivers:
+  - name: local-only
+    # Intentionally no email/webhook credentials in the repository. Alerts
+    # remain visible in Alertmanager and Grafana until an operator configures a
+    # receiver outside source control.

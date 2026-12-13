@@ -1,0 +1,539 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Source screening and scoped acquisition instructions, NOT approved facts or final runtime manifest",
+  "scope": {
+    "crop_ids": [
+      "cai_xanh",
+      "xa_lach",
+      "rau_muong",
+      "ngo",
+      "cai_cuc"
+    ],
+    "region": "Bình Định (phạm vi nghiên cứu)",
+    "no_soil_inputs": true
+  },
+  "limitations": [
+    "Không có DB inventory hiện tại; không khẳng định nguồn mới hoặc đã duyệt đủ 47 nguồn.",
+    "Đọc các phần liên quan truy xuất được, không xác nhận đã đọc từng trang mọi PDF.",
+    "Trang PDF là trang in hoặc heading; phải map vật lý, đối chiếu nguồn trước khi dùng.",
+    "Các heading mô tả có thể cần xác minh tên chính xác; không tự bịa locator.",
+    "Không có expert approval; mọi nguồn/fact chỉ là candidate."
+  ],
+  "rules": {
+    "download": "Only if permitted; preserve full original bytes once per content hash; no bypass access controls.",
+    "selection": "Only listed sections; body anchor unique; preserve headings, adjacent conditions, table headers and footnotes. Missing or ambiguous anchor => HOLD.",
+    "eligibility": "No promotion. Quarantine soil-dependent, out-of-scope and uncertain facts; keep raw condition intact. Research-only and HOLD never used for live advice.",
+    "dedup": "Canonical URL, DOI, SHA256, normalized text, near duplicate and source lineage.",
+    "provenance": "Persist source/version IDs, raw SHA256, page physical/printed, heading path, exact span, offsets, extraction method and review reason."
+  },
+  "sources": [
+    {
+      "candidate_id": "S01",
+      "title": "Quyết định 94/2025/QĐ-UBND Đà Nẵng – quy trình sản xuất cây trồng",
+      "url": "https://thuvienphapluat.vn/van-ban/Linh-vuc-khac/Quyet-dinh-94-2025-QD-UBND-Quy-trinh-san-xuat-mot-so-cay-trong-Da-Nang-686999.aspx",
+      "format": "HTML",
+      "crop_ids": [
+        "cai_xanh",
+        "xa_lach",
+        "rau_muong",
+        "ngo"
+      ],
+      "screening_status": "PRIORITY_SCOPED_CANDIDATE",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Phụ lục II, QTSX 04 → trước QTSX 05; mục lục trang in 20–24",
+          "topics": "cải xanh: nhiệt độ, nảy mầm, chăm sóc",
+          "extraction_rule": "Chỉ phần cải xanh hoặc nhóm ghi rõ áp dụng cải xanh; không lấy cải ngọt riêng."
+        },
+        {
+          "locator": "QTSX 05 → trước QTSX 06; trang in 25–29",
+          "topics": "xà lách: nhiệt, RH, ánh sáng, chăm sóc",
+          "extraction_rule": "Tách xà lách lá khỏi loại cuộn bắp."
+        },
+        {
+          "locator": "QTSX 08 → trước QTSX 09; trang in 40–44",
+          "topics": "rau muống: nhiệt, chăm sóc, thu hoạch và tái sinh",
+          "extraction_rule": "Chỉ canh tác cạn; tách các phương pháp khác."
+        },
+        {
+          "locator": "QTSX 12 → trước QTSX 13; trang in 60–63; tiêu đề có thể viết NGÕ RÍ",
+          "topics": "ngò rí: nắng nóng, ra hoa, mưa, thu hoạch",
+          "extraction_rule": "Chỉ lấy lá; tuổi sau trồng chưa rõ DAS/DAT thì giữ nguyên."
+        }
+      ],
+      "applicability_and_exclusions": "Bản HTML đăng lại văn bản; xác minh bản chính thức, hiệu lực, phạm vi Đà Nẵng. Không lấy liều phân/thuốc hoặc lịch tưới phụ thuộc đất làm luật. Không nhầm mục lục với thân văn bản.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S02",
+      "title": "Sổ tay hướng dẫn kỹ thuật canh tác một số loại rau ăn lá thích ứng với biến đổi khí hậu",
+      "url": "https://apictt.tuyenquang.gov.vn/uploads/attachments/cay-rau-an-la-final.pdf",
+      "format": "PDF",
+      "crop_ids": [
+        "cai_xanh",
+        "xa_lach"
+      ],
+      "screening_status": "PRIORITY_SCOPED_CANDIDATE",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Trang in 57–58",
+          "topics": "thiết kế tưới, che phủ",
+          "extraction_rule": "Chỉ phần rau mục tiêu, giữ điều kiện hệ canh tác."
+        },
+        {
+          "locator": "59–64",
+          "topics": "thời vụ, giống, cây con",
+          "extraction_rule": "Tách từng cây/giống, tuổi và địa phương."
+        },
+        {
+          "locator": "67–72",
+          "topics": "dinh dưỡng, gieo/trồng",
+          "extraction_rule": "Giữ mốc có căn cứ; loại liều phụ thuộc đất khỏi runtime."
+        },
+        {
+          "locator": "73–74",
+          "topics": "tưới và chăm sóc",
+          "extraction_rule": "Phân biệt sau cấy và sau gieo; không tách lịch tưới khỏi điều kiện."
+        },
+        {
+          "locator": "75–79",
+          "topics": "IPM, thu hoạch",
+          "extraction_rule": "Giữ điều kiện và dấu hiệu; không tự khuyến nghị thuốc."
+        },
+        {
+          "locator": "80–92, phụ lục 1–3",
+          "topics": "che phủ, hệ tưới, sâu bệnh",
+          "extraction_rule": "Chọn riêng đoạn đúng loài, không index toàn phụ lục."
+        }
+      ],
+      "applicability_and_exclusions": "Cục Trồng trọt/Viện Nghiên cứu Rau quả. Trang in từ mục lục và text; map trang vật lý trước khi trích. Không coi khoảng ngày từ 3 lá tới thu hoạch là DAS. Bản tin S04 có thể cùng dòng nội dung.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S03",
+      "title": "QĐ 81/2024/QĐ-UBND Kon Tum – phụ lục cây hàng năm",
+      "url": "https://vbpl.vn/FileData/TW/Lists/vbpq/Attachments/173075/VanBanGoc_81.2024.QD.UBND.%20PL%2001%2012.2024%20Phu%20luc%20cay%20hang%20nam.pdf",
+      "format": "PDF",
+      "crop_ids": [
+        "cai_cuc"
+      ],
+      "screening_status": "PRIORITY_SCOPED_CANDIDATE",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "QTSX 25 QUY TRÌNH SẢN XUẤT CÂY CẢI CÚC → trước QTSX 26 CẢI BẮP; các mốc trang in 146–148 và đoạn thu hoạch kế tiếp",
+          "topics": "nhiệt độ, che cây mới gieo, tỉa cây, thu hoạch",
+          "extraction_rule": "Lấy nguyên đoạn điều kiện; kiểm số đọc từ PDF, giữ tuổi sau gieo/trồng đúng nguyên văn."
+        }
+      ],
+      "applicability_and_exclusions": "Kon Tum khác địa bàn. Có nội dung lịch tưới phụ thuộc đất; không biến thành rule. Kiểm hiệu lực và quyền sử dụng. Chưa xác minh trang vật lý.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S04",
+      "title": "Bản tin Khuyến nông Việt Nam số 05/2023 – Kỹ thuật canh tác rau ăn lá thích ứng với biến đổi khí hậu (Kỳ 1)",
+      "url": "https://khuyennongvn.gov.vn/data/documents/0/2023/11/17/hangweb/so-5.pdf",
+      "format": "PDF",
+      "crop_ids": [
+        "cai_xanh",
+        "xa_lach"
+      ],
+      "screening_status": "PRIORITY_SCOPED_CANDIDATE",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Bài KỸ THUẬT CANH TÁC RAU ĂN LÁ THÍCH ỨNG VỚI BIẾN ĐỔI KHÍ HẬU (Kỳ 1) → trước bài QUY TRÌNH TẠM THỜI KỸ THUẬT CẮT TỈA HOA, QUẢ, THU HOẠCH SẦU RIÊNG; trang in 19–21",
+          "topics": "nhiệt độ, thời vụ, giống, cây con",
+          "extraction_rule": "Kiểm từng hàng bảng 2–4 với header/đơn vị; bỏ cải bắp/cải ngọt riêng, xà lách cuộn bắp."
+        }
+      ],
+      "applicability_and_exclusions": "Có thể trùng nội dung S02; deduplicate theo đoạn, không đếm là xác nhận độc lập. Trang in chưa map vật lý.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S05",
+      "title": "Hướng dẫn kỹ thuật trồng rau cải an toàn (cải xanh, cải ngọt, xà lách)",
+      "url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/314/huong-dan-ky-thuat-trong-rau-cai-an-toan-cai-xanh-cai-ngot-xa-lach",
+      "format": "HTML",
+      "crop_ids": [
+        "cai_xanh",
+        "xa_lach"
+      ],
+      "screening_status": "PRIORITY_SCOPED_CANDIDATE",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Phần gieo ươm/cây giống, chăm sóc và mục 9.3",
+          "topics": "mốc đem cây con đi trồng, lở cổ rễ, điều kiện nóng ẩm",
+          "extraction_rule": "Mốc tuổi vườn ươm không phải stage của cây gieo thẳng. Lấy phần đúng cây."
+        }
+      ],
+      "applicability_and_exclusions": "Bài đăng cũ, nguồn ghi Trung tâm Khuyến nông–Khuyến ngư Quảng Nam. Không lấy danh sách thuốc cũ hoặc liều phụ thuộc đất.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S06",
+      "title": "Hướng dẫn kỹ thuật trồng các loại rau ăn lá theo hướng hữu cơ",
+      "url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/2210/huong-dan-ky-thuat-trong-cac-loai-rau-an-la-theo-huong-huu-co",
+      "format": "HTML",
+      "crop_ids": [
+        "cai_xanh",
+        "xa_lach"
+      ],
+      "screening_status": "CONDITIONAL_REFERENCE",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "a. Thời vụ trồng; g. Chăm sóc",
+          "topics": "thời vụ, che chắn cây mới trồng",
+          "extraction_rule": "Xác nhận loài được đề cập trong từng đoạn; giữ hệ hữu cơ."
+        }
+      ],
+      "applicability_and_exclusions": "Không áp lịch vùng khác cho Bình Định; không dùng điều kiện độ ẩm đất để ra quyết định.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S07",
+      "title": "Ipomoea aquatica (PROSEA)",
+      "url": "https://plantuse.plantnet.org/en/Ipomoea_aquatica_(PROSEA)",
+      "format": "HTML",
+      "crop_ids": [
+        "rau_muong"
+      ],
+      "screening_status": "CONDITIONAL_REFERENCE",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Growth and development; Ecology; Propagation and planting; Husbandry; Harvesting",
+          "topics": "sinh trưởng, phân cành, môi trường, thu hoạch",
+          "extraction_rule": "Lọc upland/dryland; giữ mục tiêu lấy lá và cách thu cắt; tách aquatic."
+        }
+      ],
+      "applicability_and_exclusions": "Tri thức tổng hợp quốc tế, kiểm quyền. Không chuyển nhiệt độ thích hợp thành ngưỡng hành động.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S08",
+      "title": "Ipomoea aquatica (PROTA)",
+      "url": "https://plantuse.plantnet.org/en/Ipomoea_aquatica_(PROTA)",
+      "format": "HTML",
+      "crop_ids": [
+        "rau_muong"
+      ],
+      "screening_status": "CONDITIONAL_REFERENCE",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Growth and development; Ecology; Management; Harvesting (xác định lại heading)",
+          "topics": "phân cành, thu hoạch một lần và tái sinh",
+          "extraction_rule": "Chỉ phần áp dụng rau muống cạn; giữ giống và phương pháp."
+        }
+      ],
+      "applicability_and_exclusions": "Đối chiếu lineage với S07; không gộp nhiệt độ khác nhau hoặc coi hai nguồn độc lập mặc định.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S09",
+      "title": "Chrysanthemum coronarium (PROSEA)",
+      "url": "https://plantuse.plantnet.org/en/Chrysanthemum_coronarium_(PROSEA)",
+      "format": "HTML",
+      "crop_ids": [
+        "cai_cuc"
+      ],
+      "screening_status": "CONDITIONAL_REFERENCE",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Ecology; Agronomy",
+          "topics": "nắng nóng, mưa lớn, ra hoa, thu hoạch",
+          "extraction_rule": "Giữ phân biệt loại giống, kích thước khi thu và hệ canh tác."
+        }
+      ],
+      "applicability_and_exclusions": "Đồng danh Glebionis coronaria; lấy lá, không trồng hoa cảnh. Không tự suy từ tương quan nóng sang lịch tưới.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S10",
+      "title": "Glebionis coronaria – NParks Flora & Fauna Web",
+      "url": "https://www.nparks.gov.sg/florafaunaweb/flora/8/0/8096",
+      "format": "HTML",
+      "crop_ids": [
+        "cai_cuc"
+      ],
+      "screening_status": "CONDITIONAL_REFERENCE",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Description and Ethnobotany; cultivation/uses nếu có",
+          "topics": "định danh, lá ăn được, thu hoạch trước ra hoa",
+          "extraction_rule": "Chỉ thông tin nhận diện và mô tả, không suy ra ngày tuổi."
+        }
+      ],
+      "applicability_and_exclusions": "Nguồn Singapore, không phải quy trình canh tác địa phương.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S11",
+      "title": "How to grow cilantro for leaves or coriander seeds – Oregon State Extension",
+      "url": "https://extension.oregonstate.edu/news/how-grow-cilantro-leaves-or-coriander-seeds",
+      "format": "HTML",
+      "crop_ids": [
+        "ngo"
+      ],
+      "screening_status": "CONDITIONAL_REFERENCE",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Plant timing matters; Succession planting for steady harvest",
+          "topics": "nóng, quang chu kỳ, ra hoa, che nhẹ",
+          "extraction_rule": "Chỉ phần sản xuất lá, giữ điều kiện khí hậu."
+        }
+      ],
+      "applicability_and_exclusions": "Không lấy lịch Oregon làm lịch Bình Định; không tự xác định ngưỡng nhiệt bắt buộc.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S12",
+      "title": "Cilantro/Coriander in the Garden – Utah State University Extension",
+      "url": "https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden",
+      "format": "HTML",
+      "crop_ids": [
+        "ngo"
+      ],
+      "screening_status": "CONDITIONAL_REFERENCE",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "How to grow; water; harvesting (xác định lại headings)",
+          "topics": "cây mới thiết lập, ra hoa, thu lá",
+          "extraction_rule": "Giữ đối tượng lá; chỉ lấy khuyến cáo không phụ thuộc dữ liệu đất."
+        }
+      ],
+      "applicability_and_exclusions": "Nhiệt độ đất không phải nhiệt độ không khí; loại lịch Utah và điều kiện đất khỏi primary corpus.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S13",
+      "title": "Growing lettuce, endive and radicchio – University of Minnesota Extension",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-lettuce-endive-and-radicchio",
+      "format": "HTML",
+      "crop_ids": [
+        "xa_lach"
+      ],
+      "screening_status": "CONDITIONAL_REFERENCE",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Bolting; Harvest; phần direct seeding/transplant",
+          "topics": "nhiệt, ngày dài, ra ngồng, thu hoạch",
+          "extraction_rule": "Chỉ leaf lettuce; tách head lettuce/endive/radicchio."
+        }
+      ],
+      "applicability_and_exclusions": "Không dùng lịch Minnesota cho Bình Định; không coi điều kiện quan sát thành threshold hành động.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S14",
+      "title": "Nghiên cứu germination dynamics of coriander (2026)",
+      "url": "https://www.ksbec.org/articles/article/8qM1/",
+      "format": "HTML",
+      "crop_ids": [
+        "ngo"
+      ],
+      "screening_status": "RESEARCH_ONLY",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Abstract; Methods; Results",
+          "topics": "nảy mầm ở các mức nhiệt và chế độ sáng/tối",
+          "extraction_rule": "Giữ điều kiện đĩa Petri, buồng kiểm soát và thời gian thí nghiệm."
+        }
+      ],
+      "applicability_and_exclusions": "Không chuyển kết quả nảy mầm trong phòng thí nghiệm thành ngưỡng nhiệt không khí ngoài đồng hoặc lịch che phủ.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S15",
+      "title": "Nghiên cứu ngò lấy lá dưới che bóng và ngoài trời – Madras Agricultural Journal 2018",
+      "url": "https://masujournal.org/store_file/archive/105-7-9-332-335.pdf",
+      "format": "PDF",
+      "crop_ids": [
+        "ngo"
+      ],
+      "screening_status": "RESEARCH_ONLY",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Trang in 332–335; Methods, Results và bảng",
+          "topics": "giống CO(CR)4; nảy mầm, phát triển lá, che bóng",
+          "extraction_rule": "Giữ điều kiện thí nghiệm Coimbatore, thời vụ, 35 DAS nếu đúng kết quả; kiểm bảng."
+        }
+      ],
+      "applicability_and_exclusions": "Không lấy lịch mùa vụ Ấn Độ hoặc biến giá trị thí nghiệm thành hướng dẫn phổ quát.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S16",
+      "title": "Effects of Plant Height and Cutting Height on Regrowth and Yield of Garland Chrysanthemum Ratooning",
+      "url": "https://www.jstage.jst.go.jp/article/hortj/92/3/92_QH-024/_html/-char/en",
+      "format": "HTML",
+      "crop_ids": [
+        "cai_cuc"
+      ],
+      "screening_status": "RESEARCH_ONLY",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Materials and Methods; Results; Discussion",
+          "topics": "tái sinh, chiều cao cây, chiều cao cắt, năng suất",
+          "extraction_rule": "Giữ giống, thiết kế thí nghiệm và phương thức thu cắt."
+        }
+      ],
+      "applicability_and_exclusions": "Không suy tuổi DAC hoặc chiều cao cắt tối ưu chung từ một nghiên cứu.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S17",
+      "title": "FAO-56 – Chapter 6: ETc single crop coefficient",
+      "url": "https://www.fao.org/4/x0490e/x0490e0b.htm",
+      "format": "HTML",
+      "crop_ids": [
+        "xa_lach"
+      ],
+      "screening_status": "CONDITIONAL_REFERENCE",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Table 11; Table 12 và giải thích xung quanh",
+          "topics": "độ dài pha Kc, Kc và ETc",
+          "extraction_rule": "Chọn hàng lettuce đúng điều kiện; giữ climate, phương pháp và footnote."
+        }
+      ],
+      "applicability_and_exclusions": "ETc là bốc thoát hơi nước cây, không phải lượng tưới thực tế. Pha Kc khác stage hình thái. Không dùng hệ số nhóm cải cho cải xanh nếu không có căn cứ.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S18",
+      "title": "Hiệu quả mô hình tưới tiết kiệm nước trên cây rau cải của dự án Rau an toàn tỉnh Bình Định",
+      "url": "https://lienhiephoi.gialai.gov.vn/news/trong-tinh/hieu-qua-mo-hinh-tuoi-tiet-kiem-nuoc-tren-cay-cai-cua-du-an-rau-an-toan-tinh-binh-dinh-o-xa-phuoc-hiep-huyen-tuy-phuoc-437.html",
+      "format": "HTML",
+      "crop_ids": [
+        "cai_xanh"
+      ],
+      "screening_status": "RESEARCH_ONLY",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Phần kết quả mô hình 1–5, 26/05/2021",
+          "topics": "bằng chứng địa phương về mô hình tưới, sâu hại, năng suất",
+          "extraction_rule": "Giữ thiết kế, điều kiện thực địa và đối chứng; không trích lượng tưới thành rule."
+        }
+      ],
+      "applicability_and_exclusions": "Tuy Phước, đúng vùng nghiên cứu nhưng mô hình phụ thuộc loại đất và không cung cấp đầy đủ quy trình tưới; chỉ lưu nghiên cứu/bối cảnh, không đưa vào primary advisory.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S19",
+      "title": "Danh mục tài liệu kỹ thuật – đầu mối 34995 và 35001 của Bình Định",
+      "url": "https://xuanninh.quangbinh.gov.vn/3cms/upload/xuanninh/File/635.pdf",
+      "format": "PDF",
+      "crop_ids": [
+        "ngo",
+        "cai_xanh"
+      ],
+      "screening_status": "HOLD_DISCOVERY_ONLY",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Tìm mã 34995 và 35001 trong danh mục",
+          "topics": "đầu mối tài liệu kỹ thuật địa phương",
+          "extraction_rule": "Chỉ dùng để tìm file gốc; không extract facts từ tên tài liệu."
+        }
+      ],
+      "applicability_and_exclusions": "Chưa tìm được file gốc; catalogue không chứa hướng dẫn kỹ thuật đầy đủ. Không ingest.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    },
+    {
+      "candidate_id": "S20",
+      "title": "Nghiên cứu phân bón cá – Tạp chí Khoa học Đại học Cần Thơ",
+      "url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/6683",
+      "format": "HTML",
+      "crop_ids": [
+        "cai_cuc"
+      ],
+      "screening_status": "HOLD_FULLTEXT_REQUIRED",
+      "review_status": "REVIEW_REQUIRED",
+      "sections": [
+        {
+          "locator": "Abstract; cần mở PDF Methods/Results trước khi quyết định",
+          "topics": "thí nghiệm sinh trưởng và năng suất",
+          "extraction_rule": "Không chuyển tuổi thu hoạch trong thiết kế thí nghiệm thành tuổi thu hoạch điển hình."
+        }
+      ],
+      "applicability_and_exclusions": "Chỉ đọc abstract; xác nhận lại crop và full text trước khi ingest. Không tự áp liều.",
+      "rights_status": "VERIFY_BEFORE_REUSE",
+      "existing_corpus_match": "UNKNOWN",
+      "locator_status": "REVERIFY_AGAINST_LOCAL_SNAPSHOT",
+      "publish": false
+    }
+  ]
+}

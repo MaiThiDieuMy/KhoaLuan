@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "experiment": "historical_2018_2023_algorithm_comparison_v1",
+  "seed": 42,
+  "targets": ["2t", "2d", "10u", "10v", "tp", "ssr", "str"],
+  "split": {
+    "train": ["2018-01-01T00:00:00Z", "2022-01-01T00:00:00Z"],
+    "validation": ["2022-01-16T00:00:00Z", "2023-01-01T00:00:00Z"],
+    "test": ["2023-01-16T00:00:00Z", "2024-01-01T00:00:00Z"],
+    "purge_hours": 360
+  },
+  "known_missing_months": ["2018-12", "2019-02", "2019-12"],
+  "test_status": "HISTORICAL_DEVELOPMENT_TEST_PREVIOUSLY_SEEN_NOT_BLIND",
+  "features": "basic_nwp_calendar_v1",
+  "selection_metric": "validation_rmse_after_shared_nonnegative_guard",
+  "bias_candidates": ["global", "lead"],
+  "ridge_alphas": [0.1, 10.0, 1000.0],
+  "hgb_candidates": [
+    {"learning_rate": 0.05, "max_iter": 150, "max_leaf_nodes": 15, "min_samples_leaf": 100, "l2_regularization": 10.0, "early_stopping": false},
+    {"learning_rate": 0.05, "max_iter": 300, "max_leaf_nodes": 31, "min_samples_leaf": 250, "l2_regularization": 20.0, "early_stopping": false}
+  ],
+  "pilot_max_rows_per_target_split": 100000,
+  "smoke_max_rows_per_target_split": 1080,
+  "event_thresholds_mm_6h": [0.1, 1.0, 5.0, 10.0],
+  "bootstrap_repeats": 200,
+  "bootstrap_block_days": 30
+}

@@ -1,0 +1,489 @@
+{
+  "schema": "stage_care_review_decisions_v1",
+  "date": "2026-12-05",
+  "frozen_protocol": "configs/development_stage_care_v1.json",
+  "frozen_protocol_sha256": "0442d28d9aa2b8cfc5a9df0364d9c815d2d19bb7412540dbfabd39a6aadebf24",
+  "source_authority": "CODEX_SOURCE_CONTEXT_REVIEW_NOT_INDEPENDENT_EXPERT_OR_RUNTIME_APPROVAL",
+  "reviews": [
+    {
+      "crop_id": "xa_lach",
+      "stage_fact_id": "fact-df1399fc32c730eaa91438873414",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-075c1ad2cd23e68f697dc854cf8f",
+      "target_view_ids": [
+        "a28c15754ba8950e1f1cef43",
+        "cf235e2afeb92895cb93a2c8"
+      ],
+      "disposition": "CONDITIONAL_NEWLY_PLANTED_REFERENCE_NOT_STAGE_EQUIVALENCE",
+      "reason_vi": "A xác định cây con/đủ tiêu chí đem trồng hoặc mốc BBCH; B nói cây mới trồng khi nắng nóng. Cần ngữ cảnh mới trồng, không suy sự kiện từ DAS hay số lá. B không cho ngưỡng nhiệt độ và không cần có DAS.",
+      "label_origin": "CODEX_REVIEW_OF_RETAINED_SOURCE_CONTEXT_NOT_EXPERT_GOLD",
+      "reviewed_cross_source_equivalence": false,
+      "runtime_eligible": false,
+      "source_age_required_in_target": false,
+      "stage_fact_sha256": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+      "target_statement_sha256": "657ac1b64ce71d7c8681c9914715792e6b10b7170f60958abc6aed9124cea52c",
+      "target_source_version_id": "version-31c9c0c035182345d72508db99dff83cda4ee8bbcdd7290a6b41102e7386cda1",
+      "target_source_url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/314/huong-dan-ky-thuat-trong-rau-cai-an-toan-cai-xanh-cai-ngot-xa-lach",
+      "target_locator": {
+        "heading_path": [
+          "Hướng dẫn Kỹ thuật trồng rau cải an toàn (Cải xanh, cải ngọt, xà lách)"
+        ],
+        "page_physical": null,
+        "page_printed": null,
+        "part_index": 31,
+        "snapshot_end": 3131,
+        "snapshot_start": 3016,
+        "source_locator": "HTML block 32",
+        "span_end": 115,
+        "span_start": 0
+      },
+      "stage_source_version_id": "version-5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "stage_source_statement": "Cây con sau gieo 20-25 ngày có 4-6 lá thật, cây phát triển cân đối, không bị nhiễm sâu bệnh hại, bộ rễ phát triển mạnh là có thể đưa ra trồng ngoài đồng ruộng.",
+      "target_source_statement": "- Đối với những ngày nắng nóng thì ta có thể dùng lưới để che nắng cho cây mới trồng, để hạn chế việc chết heo cây.",
+      "target_group": "shading"
+    },
+    {
+      "crop_id": "xa_lach",
+      "stage_fact_id": "fact-df1399fc32c730eaa91438873414",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-191c4420f6aefb3c75b5ed4230dc",
+      "target_view_ids": [
+        "061abf605a9f45e23b90189d",
+        "38230826f850d75b48fdb817",
+        "9e16dd5d35c1b00a6c10f9d2",
+        "cb1323df51f4f3bca0b4cad5"
+      ],
+      "disposition": "CONDITIONAL_NEWLY_PLANTED_REFERENCE_NOT_STAGE_EQUIVALENCE",
+      "reason_vi": "A xác định cây con/đủ tiêu chí đem trồng hoặc mốc BBCH; B nói cây mới trồng khi nắng nóng. Cần ngữ cảnh mới trồng, không suy sự kiện từ DAS hay số lá. B không cho ngưỡng nhiệt độ và không cần có DAS.",
+      "label_origin": "CODEX_REVIEW_OF_RETAINED_SOURCE_CONTEXT_NOT_EXPERT_GOLD",
+      "reviewed_cross_source_equivalence": false,
+      "runtime_eligible": false,
+      "source_age_required_in_target": false,
+      "stage_fact_sha256": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+      "target_statement_sha256": "657ac1b64ce71d7c8681c9914715792e6b10b7170f60958abc6aed9124cea52c",
+      "target_source_version_id": "version-7c5ef67297286cece7630e33d03d98dda5b18a741826d04fb1328151a617719d",
+      "target_source_url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/2210/huong-dan-ky-thuat-trong-cac-loai-rau-an-la-theo-huong-huu-co",
+      "target_locator": {
+        "heading_path": [
+          "Hướng dẫn kỹ thuật trồng các loại rau ăn lá theo hướng hữu cơ",
+          "Hiện nay các mô hình trồng rau theo hướng hữu cơ ngày càng phát triển mạnh. Rau hữu cơ không những đảm bảo sức khỏe cho người trồng mà còn đảm bảo sức khỏe, an toàn vệ sinh thực phẩm cho người sử dụng. Để giúp bà con thuận lợi trong sản xuất, chúng tôi xin giới thiệu đến bà con kỹ thuật trồng các loại rau theo hướng hữu cơ như sau."
+        ],
+        "page_physical": null,
+        "page_printed": null,
+        "part_index": 40,
+        "snapshot_end": 3890,
+        "snapshot_start": 3775,
+        "source_locator": "HTML block 41",
+        "span_end": 115,
+        "span_start": 0
+      },
+      "stage_source_version_id": "version-5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "stage_source_statement": "Cây con sau gieo 20-25 ngày có 4-6 lá thật, cây phát triển cân đối, không bị nhiễm sâu bệnh hại, bộ rễ phát triển mạnh là có thể đưa ra trồng ngoài đồng ruộng.",
+      "target_source_statement": "- Đối với những ngày nắng nóng thì ta có thể dùng lưới để che nắng cho cây mới trồng, để hạn chế việc chết heo cây.",
+      "target_group": "shading"
+    },
+    {
+      "crop_id": "xa_lach",
+      "stage_fact_id": "fact-df1399fc32c730eaa91438873414",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-44bd8a45a91560c696d5d7a498d8",
+      "target_view_ids": [
+        "caa2699e7895dc47508e8e34",
+        "cecf19b54e33fb5a3432beae"
+      ],
+      "disposition": "NURSERY_SELECTION_NOT_DISEASE_DIAGNOSIS",
+      "reason_vi": "B là chọn cây giống khỏe trong phần chuẩn bị cây con; không phải chẩn đoán cây đang bệnh hoặc chỉ định thuốc. Không lấy tuổi hay stage làm lý do phun.",
+      "label_origin": "CODEX_REVIEW_OF_RETAINED_SOURCE_CONTEXT_NOT_EXPERT_GOLD",
+      "reviewed_cross_source_equivalence": false,
+      "runtime_eligible": false,
+      "source_age_required_in_target": false,
+      "stage_fact_sha256": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+      "target_statement_sha256": "6fd234c11dc5a0dc362feb54f917b77758a907f1dd6a52100fc7905d66880e5f",
+      "target_source_version_id": "version-31c9c0c035182345d72508db99dff83cda4ee8bbcdd7290a6b41102e7386cda1",
+      "target_source_url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/314/huong-dan-ky-thuat-trong-rau-cai-an-toan-cai-xanh-cai-ngot-xa-lach",
+      "target_locator": {
+        "heading_path": [
+          "Hướng dẫn Kỹ thuật trồng rau cải an toàn (Cải xanh, cải ngọt, xà lách)"
+        ],
+        "page_physical": null,
+        "page_printed": null,
+        "part_index": 18,
+        "snapshot_end": 2147,
+        "snapshot_start": 2076,
+        "source_locator": "HTML block 19",
+        "span_end": 71,
+        "span_start": 0
+      },
+      "stage_source_version_id": "version-5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f",
+      "stage_source_statement": "Cây con sau gieo 20-25 ngày có 4-6 lá thật, cây phát triển cân đối, không bị nhiễm sâu bệnh hại, bộ rễ phát triển mạnh là có thể đưa ra trồng ngoài đồng ruộng.",
+      "target_source_statement": "- Cây con phải sinh trưởng, phát triển tốt, không bị sâu, bệnh gây hại.",
+      "target_group": "pest_disease"
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-d75fa005ebef06c3e8f887d5d1a5",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-014ffbdc81b0a0fc7ab2f570b759",
+      "target_view_ids": [
+        "48a994979d4ff222571d845e"
+      ],
+      "disposition": "TRANSPLANT_CRITERION_NOT_GENERAL_CARE",
+      "reason_vi": "B là mốc 2–3 lá thật để đem cấy trong trang nhiều nội dung. A 3–4 lá thật hoặc BBCH lá thứ hai không tương đương toàn bộ stage; không ghép thành khoảng tuổi hoặc lịch tưới.",
+      "label_origin": "CODEX_REVIEW_OF_RETAINED_SOURCE_CONTEXT_NOT_EXPERT_GOLD",
+      "reviewed_cross_source_equivalence": false,
+      "runtime_eligible": false,
+      "source_age_required_in_target": false,
+      "stage_fact_sha256": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+      "target_statement_sha256": "98ce61d599e0b7bce19d9420f687598551542958c2ad0b1e7c171506e4566d1f",
+      "target_source_version_id": "version-f4fb7bd45a9216efc0751fb5c7bd9676027a420fcfe8b6633232a0a1d06a2207",
+      "target_source_url": "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf",
+      "target_locator": {
+        "heading_path": [],
+        "page_physical": 26,
+        "page_printed": null,
+        "part_index": 25,
+        "snapshot_end": 54870,
+        "snapshot_start": 52845,
+        "source_locator": "PDF physical page 26",
+        "span_end": 2025,
+        "span_start": 0
+      },
+      "stage_source_version_id": "version-da3ab102a2b5c5361ad2980dfcf8e6806f1749882787ae962c7dc43fd8b4cd30",
+      "stage_source_statement": "They are ready for transplanting after 20–30 days when they have 3–4 true leaves",
+      "target_source_statement": "                                     21\n\n        - Sử dụng giống có nguồn gốc rõ ràng hoặc giống địa phương có năng\nsuất và chất lượng tốt, thích hợp với điều kiện địa phương.\n        - Lựa chọn giống có khả năng chống chịu sâu bệnh hại và sử dụng cây\ngiống khỏe, sạch sâu bệnh.\n      b) Bố trí mật độ và khoảng cách trồng\n     Khoảng cách trồng cải: Hàng cách hàng, cây cách cây: 20 x 20cm hoặc 15\nx 20cm.\n       c) Thời vụ\n    Có thể trồng quanh năm, chú ý mùa mưa cần làm giàn che để bảo vệ cây\ntránh làm dập lá. Mùa nắng nóng nên trồng tập trung nhằm hạn chế thiệt hại do\nbọ nhảy gây ra.\n      d) Kỹ thuật trồng\n        - Làm đất: Trước khi trồng cần xử lý đất, xử lý nguồn bệnh trong đất bằng\nmột số biện pháp như: cày phơi ải, xử lý vôi trước khi trồng; tăng cường sử\ndụng phân bón hữu cơ có bổ sung các vi sinh vật có ích để cải tạo đất và hạn chế\nnguồn sâu bệnh hại tồn tại trong đất.\n     Lên luống rộng 0,8 - 1m, cao 10 - 15cm, mùa mưa lên luống cao từ 20 -\n25cm.\n        - Tỉa hạt: Hạt giống nên ngâm ủ bằng nước ấm trong 3 - 4 giờ, sau đó vớt\nra rửa sạch để ráo và ủ cho nứt nanh mới đem gieo để đảm bảo tỷ lệ nảy mầm\ncao hoặc có thể gieo hạt trực tiếp (không qua ngâm ủ). Gieo xong phủ lên một\nlớp rơm, rạ hoặc trấu mỏng 1 - 2cm, sau đó dùng ô doa tưới đẫm nước. Sau khi\ngieo cây con được 2 - 3 lá thật đem cấy.\n    Có thể gieo hạt trực tiếp rồi tỉa dần, sau khi gieo phủ một lớp đất mỏng,\nlớp rơm mỏng, tưới đủ ẩm.\n        - Chăm sóc, phòng trừ cỏ dại:\n     + Phải chủ động nguồn nước để tưới, tuyệt đối không được dùng nguồn\nnước thải, nước ao tù chưa được xử lý để tưới.\n     + Sau khi trồng phải tưới nước 2 lần/ngày vào sáng sớm và chiều mát\ncho đến khi cây hồi xanh, sau đó 3 - 5 ngày tưới 1 lần phụ thuộc vào độ ẩm\n đất. Đối với rau ăn lá phải dùng phương pháp tưới phun sương (dùng ô doa, lắp\n hệ thống tưới phun sương,…), không dùng biện pháp tưới tràn.\n     + Tiến hành xới xáo, vun gốc cho cây và làm cỏ dại kết hợp với mỗi đợt\nbón thúc.\n        - Bón phân:\n     Lượng phân bón tính cho 1 sào (500m2):",
+      "target_group": "other_source_care"
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-d75fa005ebef06c3e8f887d5d1a5",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-4d934423aef64fbd592c151731be",
+      "target_view_ids": [
+        "98839b92972a1482944456eb",
+        "f75f3176e5fd7a7c56504ba3"
+      ],
+      "disposition": "NURSERY_SELECTION_NOT_DISEASE_DIAGNOSIS",
+      "reason_vi": "B là chọn cây giống khỏe trong phần chuẩn bị cây con; không phải chẩn đoán cây đang bệnh hoặc chỉ định thuốc. Không lấy tuổi hay stage làm lý do phun.",
+      "label_origin": "CODEX_REVIEW_OF_RETAINED_SOURCE_CONTEXT_NOT_EXPERT_GOLD",
+      "reviewed_cross_source_equivalence": false,
+      "runtime_eligible": false,
+      "source_age_required_in_target": false,
+      "stage_fact_sha256": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+      "target_statement_sha256": "6fd234c11dc5a0dc362feb54f917b77758a907f1dd6a52100fc7905d66880e5f",
+      "target_source_version_id": "version-31c9c0c035182345d72508db99dff83cda4ee8bbcdd7290a6b41102e7386cda1",
+      "target_source_url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/314/huong-dan-ky-thuat-trong-rau-cai-an-toan-cai-xanh-cai-ngot-xa-lach",
+      "target_locator": {
+        "heading_path": [
+          "Hướng dẫn Kỹ thuật trồng rau cải an toàn (Cải xanh, cải ngọt, xà lách)"
+        ],
+        "page_physical": null,
+        "page_printed": null,
+        "part_index": 18,
+        "snapshot_end": 2147,
+        "snapshot_start": 2076,
+        "source_locator": "HTML block 19",
+        "span_end": 71,
+        "span_start": 0
+      },
+      "stage_source_version_id": "version-da3ab102a2b5c5361ad2980dfcf8e6806f1749882787ae962c7dc43fd8b4cd30",
+      "stage_source_statement": "They are ready for transplanting after 20–30 days when they have 3–4 true leaves",
+      "target_source_statement": "- Cây con phải sinh trưởng, phát triển tốt, không bị sâu, bệnh gây hại.",
+      "target_group": "pest_disease"
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-d75fa005ebef06c3e8f887d5d1a5",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-53220f4723e9c0f0009dd15ed7cf",
+      "target_view_ids": [
+        "03bdf028615328eee2d09092",
+        "e9b3f8ef7bc5509d4a964de8"
+      ],
+      "disposition": "CONDITIONAL_NEWLY_PLANTED_REFERENCE_NOT_STAGE_EQUIVALENCE",
+      "reason_vi": "A xác định cây con/đủ tiêu chí đem trồng hoặc mốc BBCH; B nói cây mới trồng khi nắng nóng. Cần ngữ cảnh mới trồng, không suy sự kiện từ DAS hay số lá. B không cho ngưỡng nhiệt độ và không cần có DAS.",
+      "label_origin": "CODEX_REVIEW_OF_RETAINED_SOURCE_CONTEXT_NOT_EXPERT_GOLD",
+      "reviewed_cross_source_equivalence": false,
+      "runtime_eligible": false,
+      "source_age_required_in_target": false,
+      "stage_fact_sha256": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+      "target_statement_sha256": "657ac1b64ce71d7c8681c9914715792e6b10b7170f60958abc6aed9124cea52c",
+      "target_source_version_id": "version-31c9c0c035182345d72508db99dff83cda4ee8bbcdd7290a6b41102e7386cda1",
+      "target_source_url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/314/huong-dan-ky-thuat-trong-rau-cai-an-toan-cai-xanh-cai-ngot-xa-lach",
+      "target_locator": {
+        "heading_path": [
+          "Hướng dẫn Kỹ thuật trồng rau cải an toàn (Cải xanh, cải ngọt, xà lách)"
+        ],
+        "page_physical": null,
+        "page_printed": null,
+        "part_index": 31,
+        "snapshot_end": 3131,
+        "snapshot_start": 3016,
+        "source_locator": "HTML block 32",
+        "span_end": 115,
+        "span_start": 0
+      },
+      "stage_source_version_id": "version-da3ab102a2b5c5361ad2980dfcf8e6806f1749882787ae962c7dc43fd8b4cd30",
+      "stage_source_statement": "They are ready for transplanting after 20–30 days when they have 3–4 true leaves",
+      "target_source_statement": "- Đối với những ngày nắng nóng thì ta có thể dùng lưới để che nắng cho cây mới trồng, để hạn chế việc chết heo cây.",
+      "target_group": "shading"
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-d75fa005ebef06c3e8f887d5d1a5",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-89dfc11cc9ed23c3803108c4cdb6",
+      "target_view_ids": [
+        "3d54997c3d087c496fd26ac3",
+        "a8a12988efe4260fb46cf0e1",
+        "d47ed7b976bc775a4b0cbb39",
+        "fc1a7483ad62467790748579"
+      ],
+      "disposition": "CONDITIONAL_NEWLY_PLANTED_REFERENCE_NOT_STAGE_EQUIVALENCE",
+      "reason_vi": "A xác định cây con/đủ tiêu chí đem trồng hoặc mốc BBCH; B nói cây mới trồng khi nắng nóng. Cần ngữ cảnh mới trồng, không suy sự kiện từ DAS hay số lá. B không cho ngưỡng nhiệt độ và không cần có DAS.",
+      "label_origin": "CODEX_REVIEW_OF_RETAINED_SOURCE_CONTEXT_NOT_EXPERT_GOLD",
+      "reviewed_cross_source_equivalence": false,
+      "runtime_eligible": false,
+      "source_age_required_in_target": false,
+      "stage_fact_sha256": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+      "target_statement_sha256": "657ac1b64ce71d7c8681c9914715792e6b10b7170f60958abc6aed9124cea52c",
+      "target_source_version_id": "version-7c5ef67297286cece7630e33d03d98dda5b18a741826d04fb1328151a617719d",
+      "target_source_url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/2210/huong-dan-ky-thuat-trong-cac-loai-rau-an-la-theo-huong-huu-co",
+      "target_locator": {
+        "heading_path": [
+          "Hướng dẫn kỹ thuật trồng các loại rau ăn lá theo hướng hữu cơ",
+          "Hiện nay các mô hình trồng rau theo hướng hữu cơ ngày càng phát triển mạnh. Rau hữu cơ không những đảm bảo sức khỏe cho người trồng mà còn đảm bảo sức khỏe, an toàn vệ sinh thực phẩm cho người sử dụng. Để giúp bà con thuận lợi trong sản xuất, chúng tôi xin giới thiệu đến bà con kỹ thuật trồng các loại rau theo hướng hữu cơ như sau."
+        ],
+        "page_physical": null,
+        "page_printed": null,
+        "part_index": 40,
+        "snapshot_end": 3890,
+        "snapshot_start": 3775,
+        "source_locator": "HTML block 41",
+        "span_end": 115,
+        "span_start": 0
+      },
+      "stage_source_version_id": "version-da3ab102a2b5c5361ad2980dfcf8e6806f1749882787ae962c7dc43fd8b4cd30",
+      "stage_source_statement": "They are ready for transplanting after 20–30 days when they have 3–4 true leaves",
+      "target_source_statement": "- Đối với những ngày nắng nóng thì ta có thể dùng lưới để che nắng cho cây mới trồng, để hạn chế việc chết heo cây.",
+      "target_group": "shading"
+    },
+    {
+      "crop_id": "rau_muong",
+      "stage_fact_id": "fact-7abbb3063bd662104b8784cd7835",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-c2847a42463eaba4c1ea2a7e3fe7",
+      "target_view_ids": [
+        "6fd495da93818e9849dc8b32"
+      ],
+      "disposition": "EXCLUDE_UPLAND_SYSTEM_MISMATCH",
+      "reason_vi": "Nguồn B nói canh tác ướt/ngập; cùng nhãn cây con không chuyển thành cảnh báo ngập riêng rau muống cạn.",
+      "label_origin": "CODEX_REVIEW_OF_RETAINED_SOURCE_CONTEXT_NOT_EXPERT_GOLD",
+      "reviewed_cross_source_equivalence": false,
+      "runtime_eligible": false,
+      "source_age_required_in_target": false,
+      "stage_fact_sha256": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+      "target_statement_sha256": "377342c173d30a120a6d5eec5a3db449d7753f08cc382388bf1a4a8af0c40ff6",
+      "target_source_version_id": "version-a33bde8969d746e03d6087107c8a42a5e4bf1456caddb3fc89648c0291f2f0b4",
+      "target_source_url": "https://plantuse.plantnet.org/en/Ipomoea_aquatica_(PROTA)",
+      "target_locator": {
+        "end_offset": 10021,
+        "image_sha256": null,
+        "linked_asset_sha256": null,
+        "locator": "HTML block 34",
+        "page_physical": null,
+        "page_printed": null,
+        "part_index": 33,
+        "span_end": 367,
+        "span_start": 0,
+        "start_offset": 9654
+      },
+      "stage_source_version_id": "version-af74e1c0f9f3d9fb40bb5d889f017344c9f4633e145c9ff01845a459e85dba79",
+      "stage_source_statement": "Transplanting should take place when plants are 10-15 cm high with four true leaves.",
+      "target_source_statement": "In wet cultivation the water level is raised in accordance with the development of the crop, reaching a depth of 15–20 cm. Young plants cannot withstand flooding. Fertilizer application is similar to upland cultivation, also with a top dressing after each cutting. Cultivation is terminated in the event of flowering or serious losses due to diseases, pests or weeds.",
+      "target_group": "rain_wind_protection"
+    },
+    {
+      "crop_id": "rau_muong",
+      "stage_fact_id": "fact-7abbb3063bd662104b8784cd7835",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-dbd8d1e2d3d8ec66a7090cc2babb",
+      "target_view_ids": [
+        "40348f6eefa328bdf68b7e6f"
+      ],
+      "disposition": "EXCLUDE_UPLAND_SYSTEM_MISMATCH",
+      "reason_vi": "Nguồn B nói canh tác ướt/ngập; cùng nhãn cây con không chuyển thành cảnh báo ngập riêng rau muống cạn.",
+      "label_origin": "CODEX_REVIEW_OF_RETAINED_SOURCE_CONTEXT_NOT_EXPERT_GOLD",
+      "reviewed_cross_source_equivalence": false,
+      "runtime_eligible": false,
+      "source_age_required_in_target": false,
+      "stage_fact_sha256": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+      "target_statement_sha256": "3654663ac2d4c8971ff96c6f9ce10dc80c0abda544875fe29821feff5a1a1242",
+      "target_source_version_id": "version-b2eae6e074cf0a30e4ada5c3b2ad78b9b21363ddc083774b377ede5887d84ad5",
+      "target_source_url": "https://plantuse.plantnet.org/en/Ipomoea_aquatica_(PROSEA)",
+      "target_locator": {
+        "end_offset": 10591,
+        "image_sha256": null,
+        "linked_asset_sha256": null,
+        "locator": "HTML block 51",
+        "page_physical": null,
+        "page_printed": null,
+        "part_index": 50,
+        "span_end": 673,
+        "span_start": 0,
+        "start_offset": 9918
+      },
+      "stage_source_version_id": "version-af74e1c0f9f3d9fb40bb5d889f017344c9f4633e145c9ff01845a459e85dba79",
+      "stage_source_statement": "Transplanting should take place when plants are 10-15 cm high with four true leaves.",
+      "target_source_statement": "Paddy-field cultivation. The water level is raised according to the development of the crop. Young plants cannot withstand flooding. In China and Hong Kong night soil is applied diluted with irrigation water. In Taiwan, a basic application of 10 t/ha of cow dung is followed by a top dressing of 50 kg/ha of ammonium sulphate after each harvest. In the Bangkok area about 300 kg of NPK fertilizer is commonly applied twice a month. In Indonesia farmers apply 150-300 kg/ha of urea after each harvest. Cultivation is terminated in the event of low temperatures in \"winter\" (in China, Taiwan and Hong Kong), flowering (in Thailand), or serious disease, pest or weed problems.",
+      "target_group": "rain_wind_protection"
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-270782c8c2c9867dff4ee29c906a",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-014ffbdc81b0a0fc7ab2f570b759",
+      "target_view_ids": [
+        "48a994979d4ff222571d845e"
+      ],
+      "disposition": "TRANSPLANT_CRITERION_NOT_GENERAL_CARE",
+      "reason_vi": "B là mốc 2–3 lá thật để đem cấy trong trang nhiều nội dung. A 3–4 lá thật hoặc BBCH lá thứ hai không tương đương toàn bộ stage; không ghép thành khoảng tuổi hoặc lịch tưới.",
+      "label_origin": "CODEX_REVIEW_OF_RETAINED_SOURCE_CONTEXT_NOT_EXPERT_GOLD",
+      "reviewed_cross_source_equivalence": false,
+      "runtime_eligible": false,
+      "source_age_required_in_target": false,
+      "stage_fact_sha256": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+      "target_statement_sha256": "98ce61d599e0b7bce19d9420f687598551542958c2ad0b1e7c171506e4566d1f",
+      "target_source_version_id": "version-f4fb7bd45a9216efc0751fb5c7bd9676027a420fcfe8b6633232a0a1d06a2207",
+      "target_source_url": "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf",
+      "target_locator": {
+        "heading_path": [],
+        "page_physical": 26,
+        "page_printed": null,
+        "part_index": 25,
+        "snapshot_end": 54870,
+        "snapshot_start": 52845,
+        "source_locator": "PDF physical page 26",
+        "span_end": 2025,
+        "span_start": 0
+      },
+      "stage_source_version_id": "version-4d53130c8d4a2ff8f728fabfc8c8510bc4c7f2c494e992cc4ee24469f2b7eb3a",
+      "stage_source_statement": "second true leaf unfolded",
+      "target_source_statement": "                                     21\n\n        - Sử dụng giống có nguồn gốc rõ ràng hoặc giống địa phương có năng\nsuất và chất lượng tốt, thích hợp với điều kiện địa phương.\n        - Lựa chọn giống có khả năng chống chịu sâu bệnh hại và sử dụng cây\ngiống khỏe, sạch sâu bệnh.\n      b) Bố trí mật độ và khoảng cách trồng\n     Khoảng cách trồng cải: Hàng cách hàng, cây cách cây: 20 x 20cm hoặc 15\nx 20cm.\n       c) Thời vụ\n    Có thể trồng quanh năm, chú ý mùa mưa cần làm giàn che để bảo vệ cây\ntránh làm dập lá. Mùa nắng nóng nên trồng tập trung nhằm hạn chế thiệt hại do\nbọ nhảy gây ra.\n      d) Kỹ thuật trồng\n        - Làm đất: Trước khi trồng cần xử lý đất, xử lý nguồn bệnh trong đất bằng\nmột số biện pháp như: cày phơi ải, xử lý vôi trước khi trồng; tăng cường sử\ndụng phân bón hữu cơ có bổ sung các vi sinh vật có ích để cải tạo đất và hạn chế\nnguồn sâu bệnh hại tồn tại trong đất.\n     Lên luống rộng 0,8 - 1m, cao 10 - 15cm, mùa mưa lên luống cao từ 20 -\n25cm.\n        - Tỉa hạt: Hạt giống nên ngâm ủ bằng nước ấm trong 3 - 4 giờ, sau đó vớt\nra rửa sạch để ráo và ủ cho nứt nanh mới đem gieo để đảm bảo tỷ lệ nảy mầm\ncao hoặc có thể gieo hạt trực tiếp (không qua ngâm ủ). Gieo xong phủ lên một\nlớp rơm, rạ hoặc trấu mỏng 1 - 2cm, sau đó dùng ô doa tưới đẫm nước. Sau khi\ngieo cây con được 2 - 3 lá thật đem cấy.\n    Có thể gieo hạt trực tiếp rồi tỉa dần, sau khi gieo phủ một lớp đất mỏng,\nlớp rơm mỏng, tưới đủ ẩm.\n        - Chăm sóc, phòng trừ cỏ dại:\n     + Phải chủ động nguồn nước để tưới, tuyệt đối không được dùng nguồn\nnước thải, nước ao tù chưa được xử lý để tưới.\n     + Sau khi trồng phải tưới nước 2 lần/ngày vào sáng sớm và chiều mát\ncho đến khi cây hồi xanh, sau đó 3 - 5 ngày tưới 1 lần phụ thuộc vào độ ẩm\n đất. Đối với rau ăn lá phải dùng phương pháp tưới phun sương (dùng ô doa, lắp\n hệ thống tưới phun sương,…), không dùng biện pháp tưới tràn.\n     + Tiến hành xới xáo, vun gốc cho cây và làm cỏ dại kết hợp với mỗi đợt\nbón thúc.\n        - Bón phân:\n     Lượng phân bón tính cho 1 sào (500m2):",
+      "target_group": "other_source_care"
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-270782c8c2c9867dff4ee29c906a",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-4d934423aef64fbd592c151731be",
+      "target_view_ids": [
+        "98839b92972a1482944456eb",
+        "f75f3176e5fd7a7c56504ba3"
+      ],
+      "disposition": "NURSERY_SELECTION_NOT_DISEASE_DIAGNOSIS",
+      "reason_vi": "B là chọn cây giống khỏe trong phần chuẩn bị cây con; không phải chẩn đoán cây đang bệnh hoặc chỉ định thuốc. Không lấy tuổi hay stage làm lý do phun.",
+      "label_origin": "CODEX_REVIEW_OF_RETAINED_SOURCE_CONTEXT_NOT_EXPERT_GOLD",
+      "reviewed_cross_source_equivalence": false,
+      "runtime_eligible": false,
+      "source_age_required_in_target": false,
+      "stage_fact_sha256": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+      "target_statement_sha256": "6fd234c11dc5a0dc362feb54f917b77758a907f1dd6a52100fc7905d66880e5f",
+      "target_source_version_id": "version-31c9c0c035182345d72508db99dff83cda4ee8bbcdd7290a6b41102e7386cda1",
+      "target_source_url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/314/huong-dan-ky-thuat-trong-rau-cai-an-toan-cai-xanh-cai-ngot-xa-lach",
+      "target_locator": {
+        "heading_path": [
+          "Hướng dẫn Kỹ thuật trồng rau cải an toàn (Cải xanh, cải ngọt, xà lách)"
+        ],
+        "page_physical": null,
+        "page_printed": null,
+        "part_index": 18,
+        "snapshot_end": 2147,
+        "snapshot_start": 2076,
+        "source_locator": "HTML block 19",
+        "span_end": 71,
+        "span_start": 0
+      },
+      "stage_source_version_id": "version-4d53130c8d4a2ff8f728fabfc8c8510bc4c7f2c494e992cc4ee24469f2b7eb3a",
+      "stage_source_statement": "second true leaf unfolded",
+      "target_source_statement": "- Cây con phải sinh trưởng, phát triển tốt, không bị sâu, bệnh gây hại.",
+      "target_group": "pest_disease"
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-270782c8c2c9867dff4ee29c906a",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-53220f4723e9c0f0009dd15ed7cf",
+      "target_view_ids": [
+        "03bdf028615328eee2d09092",
+        "e9b3f8ef7bc5509d4a964de8"
+      ],
+      "disposition": "CONDITIONAL_NEWLY_PLANTED_REFERENCE_NOT_STAGE_EQUIVALENCE",
+      "reason_vi": "A xác định cây con/đủ tiêu chí đem trồng hoặc mốc BBCH; B nói cây mới trồng khi nắng nóng. Cần ngữ cảnh mới trồng, không suy sự kiện từ DAS hay số lá. B không cho ngưỡng nhiệt độ và không cần có DAS.",
+      "label_origin": "CODEX_REVIEW_OF_RETAINED_SOURCE_CONTEXT_NOT_EXPERT_GOLD",
+      "reviewed_cross_source_equivalence": false,
+      "runtime_eligible": false,
+      "source_age_required_in_target": false,
+      "stage_fact_sha256": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+      "target_statement_sha256": "657ac1b64ce71d7c8681c9914715792e6b10b7170f60958abc6aed9124cea52c",
+      "target_source_version_id": "version-31c9c0c035182345d72508db99dff83cda4ee8bbcdd7290a6b41102e7386cda1",
+      "target_source_url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/314/huong-dan-ky-thuat-trong-rau-cai-an-toan-cai-xanh-cai-ngot-xa-lach",
+      "target_locator": {
+        "heading_path": [
+          "Hướng dẫn Kỹ thuật trồng rau cải an toàn (Cải xanh, cải ngọt, xà lách)"
+        ],
+        "page_physical": null,
+        "page_printed": null,
+        "part_index": 31,
+        "snapshot_end": 3131,
+        "snapshot_start": 3016,
+        "source_locator": "HTML block 32",
+        "span_end": 115,
+        "span_start": 0
+      },
+      "stage_source_version_id": "version-4d53130c8d4a2ff8f728fabfc8c8510bc4c7f2c494e992cc4ee24469f2b7eb3a",
+      "stage_source_statement": "second true leaf unfolded",
+      "target_source_statement": "- Đối với những ngày nắng nóng thì ta có thể dùng lưới để che nắng cho cây mới trồng, để hạn chế việc chết heo cây.",
+      "target_group": "shading"
+    },
+    {
+      "crop_id": "cai_xanh",
+      "stage_fact_id": "fact-270782c8c2c9867dff4ee29c906a",
+      "stage_code": "SEEDLING",
+      "target_evidence_id": "evidence-89dfc11cc9ed23c3803108c4cdb6",
+      "target_view_ids": [
+        "3d54997c3d087c496fd26ac3",
+        "a8a12988efe4260fb46cf0e1",
+        "d47ed7b976bc775a4b0cbb39",
+        "fc1a7483ad62467790748579"
+      ],
+      "disposition": "CONDITIONAL_NEWLY_PLANTED_REFERENCE_NOT_STAGE_EQUIVALENCE",
+      "reason_vi": "A xác định cây con/đủ tiêu chí đem trồng hoặc mốc BBCH; B nói cây mới trồng khi nắng nóng. Cần ngữ cảnh mới trồng, không suy sự kiện từ DAS hay số lá. B không cho ngưỡng nhiệt độ và không cần có DAS.",
+      "label_origin": "CODEX_REVIEW_OF_RETAINED_SOURCE_CONTEXT_NOT_EXPERT_GOLD",
+      "reviewed_cross_source_equivalence": false,
+      "runtime_eligible": false,
+      "source_age_required_in_target": false,
+      "stage_fact_sha256": "f4b90cfb42bae51d9c5e7c7b36312fd0e3a9f1e7f7f4261431174064ef8b0182",
+      "target_statement_sha256": "657ac1b64ce71d7c8681c9914715792e6b10b7170f60958abc6aed9124cea52c",
+      "target_source_version_id": "version-7c5ef67297286cece7630e33d03d98dda5b18a741826d04fb1328151a617719d",
+      "target_source_url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/2210/huong-dan-ky-thuat-trong-cac-loai-rau-an-la-theo-huong-huu-co",
+      "target_locator": {
+        "heading_path": [
+          "Hướng dẫn kỹ thuật trồng các loại rau ăn lá theo hướng hữu cơ",
+          "Hiện nay các mô hình trồng rau theo hướng hữu cơ ngày càng phát triển mạnh. Rau hữu cơ không những đảm bảo sức khỏe cho người trồng mà còn đảm bảo sức khỏe, an toàn vệ sinh thực phẩm cho người sử dụng. Để giúp bà con thuận lợi trong sản xuất, chúng tôi xin giới thiệu đến bà con kỹ thuật trồng các loại rau theo hướng hữu cơ như sau."
+        ],
+        "page_physical": null,
+        "page_printed": null,
+        "part_index": 40,
+        "snapshot_end": 3890,
+        "snapshot_start": 3775,
+        "source_locator": "HTML block 41",
+        "span_end": 115,
+        "span_start": 0
+      },
+      "stage_source_version_id": "version-4d53130c8d4a2ff8f728fabfc8c8510bc4c7f2c494e992cc4ee24469f2b7eb3a",
+      "stage_source_statement": "second true leaf unfolded",
+      "target_source_statement": "- Đối với những ngày nắng nóng thì ta có thể dùng lưới để che nắng cho cây mới trồng, để hạn chế việc chết heo cây.",
+      "target_group": "shading"
+    }
+  ]
+}

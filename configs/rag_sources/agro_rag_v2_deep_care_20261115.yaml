@@ -1,0 +1,1165 @@
+schema_version: agro-rag-v2-deep-care-review/v1
+sources:
+- title: Bản tin Khuyến nông Việt Nam số 05/2023, Kỹ thuật canh tác rau ăn lá
+  canonical_url: https://khuyennongvn.gov.vn/data/documents/0/2023/11/17/hangweb/so-5.pdf
+  source_org: Trung tâm Khuyến nông Quốc gia
+  source_type: pdf
+  asset_filename: khuyennong_so5_2023.pdf
+  crop_id: cai_xanh
+  scientific_name: Brassica juncea
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Vietnam; cultivar and local transfer require review
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: 'Bón lót: Toàn bộ phân chuồng + 80% lượng phân lân + 20% lượng đạm + 20% lượng kali.'
+    locator:
+      printed_page: 20
+      pdf_page_zero_based: 19
+      section: 4.b Cây cải xanh
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Vietnam; cultivar and local transfer require review
+        field_observation_required: true
+        event: before_planting
+        fertilizer_phase: basal
+        previous_fertilization_required: true
+      recommended_action: Đối chiếu nhật ký phân đã bón và phương án bón lót trước khi lập lịch cải xanh; kiểm tra
+        loại phân và ruộng thực tế.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không tính lượng bổ sung nếu chưa biết phân đã bón, giống và phương án sản xuất.
+  - evidence_kind: care_action
+    statement: 'Đợt 1: Khi cây có 4 - 5 lá thật nếu gieo trực tiếp hoặc 10 - 15 ngày sau khi trồng.'
+    locator:
+      printed_page: 20
+      pdf_page_zero_based: 19
+      section: 4.b Cây cải xanh, bón thúc đợt 1
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: MANUAL
+      trigger_conditions:
+        source_scope: Vietnam; cultivar and local transfer require review
+        previous_fertilization_required: true
+        source_alternatives:
+        - {planting_method: direct_sowing, true_leaf_count: [4, 5]}
+        - {planting_method: transplant, age_basis: DAT, age_min: 10, age_max: 15}
+        requires_protocol_and_variety_review: true
+      recommended_action: Kiểm tra số lá thật nếu gieo trực tiếp, hoặc ngày sau cấy nếu trồng cây con, rồi đối chiếu
+        nhật ký bón trước khi cân nhắc thúc đợt một.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không suy liều lượng hoặc hiện trạng ruộng chỉ từ dự báo thời tiết.
+  - evidence_kind: care_action
+    statement: 'Đợt 2: Sau trồng 25 - 30 ngày.'
+    locator:
+      printed_page: 21
+      pdf_page_zero_based: 20
+      section: 4.b Cây cải xanh, bón thúc đợt 2
+    age_basis: DAT
+    age_min_days: 25
+    age_max_days: 30
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Vietnam; cultivar and local transfer require review
+        field_observation_required: true
+        fertilizer_phase: topdress_2
+        age_basis: DAT
+        age_min_days: 25
+        age_max_days: 30
+        previous_fertilization_required: true
+      recommended_action: Kiểm tra giống cải xanh, ngày sau cấy, lần bón trước và ngày dự kiến thu hoạch trước khi
+        cân nhắc thúc đợt hai.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không suy liều lượng hoặc hiện trạng ruộng chỉ từ dự báo thời tiết.
+  - evidence_kind: fertilizer_nutrient_table_row
+    statement: N 80 - 100 20 40 40
+    locator:
+      printed_page: 21
+      pdf_page_zero_based: 20
+      section: Bảng 2 cải xanh — N
+    fact_drafts:
+    - fact_type: fertilizer_nutrient_reference
+      fact_payload:
+        claim_type: source_fertilization_table
+        fact_scope: CROP_GENERAL
+        applicability: cai_xanh; Bảng 2 cải xanh; source cultivar and Vietnam region only
+        limitations: Nutrient mass, not commercial fertilizer mass. Fractions describe source schedule, not a field
+          prescription; prior application, cultivar, harvest date and local review are required.
+        nutrient: N
+        total_rate_if_verified:
+          min: 80
+          max: 100
+          unit: kg nutrient/ha
+        application_fraction:
+          basal: 20
+          topdress_1: 40
+          topdress_2: 40
+        previous_fertilization_required: true
+        source_table_conflict: Cai xanh table manure basal column is blank while prose says all manure as basal.
+  - evidence_kind: fertilizer_nutrient_table_row
+    statement: P2O5 40 - 60 80 20 -
+    locator:
+      printed_page: 21
+      pdf_page_zero_based: 20
+      section: Bảng 2 cải xanh — P2O5
+    fact_drafts:
+    - fact_type: fertilizer_nutrient_reference
+      fact_payload:
+        claim_type: source_fertilization_table
+        fact_scope: CROP_GENERAL
+        applicability: cai_xanh; Bảng 2 cải xanh; source cultivar and Vietnam region only
+        limitations: Nutrient mass, not commercial fertilizer mass. Fractions describe source schedule, not a field
+          prescription; prior application, cultivar, harvest date and local review are required.
+        nutrient: P2O5
+        total_rate_if_verified:
+          min: 40
+          max: 60
+          unit: kg nutrient/ha
+        application_fraction:
+          basal: 80
+          topdress_1: 20
+          topdress_2: 0
+        previous_fertilization_required: true
+        source_table_conflict: Cai xanh table manure basal column is blank while prose says all manure as basal.
+  - evidence_kind: fertilizer_nutrient_table_row
+    statement: K2O 60 - 80 20 40 40
+    locator:
+      printed_page: 21
+      pdf_page_zero_based: 20
+      section: Bảng 2 cải xanh — K2O
+    fact_drafts:
+    - fact_type: fertilizer_nutrient_reference
+      fact_payload:
+        claim_type: source_fertilization_table
+        fact_scope: CROP_GENERAL
+        applicability: cai_xanh; Bảng 2 cải xanh; source cultivar and Vietnam region only
+        limitations: Nutrient mass, not commercial fertilizer mass. Fractions describe source schedule, not a field
+          prescription; prior application, cultivar, harvest date and local review are required.
+        nutrient: K2O
+        total_rate_if_verified:
+          min: 60
+          max: 80
+          unit: kg nutrient/ha
+        application_fraction:
+          basal: 20
+          topdress_1: 40
+          topdress_2: 40
+        previous_fertilization_required: true
+        source_table_conflict: Cai xanh table manure basal column is blank while prose says all manure as basal.
+- title: Bản tin Khuyến nông Việt Nam số 05/2023, Kỹ thuật canh tác rau ăn lá
+  canonical_url: https://khuyennongvn.gov.vn/data/documents/0/2023/11/17/hangweb/so-5.pdf
+  source_org: Trung tâm Khuyến nông Quốc gia
+  source_type: pdf
+  asset_filename: khuyennong_so5_2023.pdf
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Vietnam; cultivar and local transfer require review
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: 'Lần 1: Sau trồng 7 - 10 ngày.'
+    locator:
+      printed_page: 21
+      pdf_page_zero_based: 20
+      section: 4.d Cây xà lách, thúc lần 1
+    age_basis: DAT
+    age_min_days: 7
+    age_max_days: 10
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Vietnam; cultivar and local transfer require review
+        field_observation_required: true
+        fertilizer_phase: topdress_1
+        age_basis: DAT
+        previous_fertilization_required: true
+      recommended_action: Đối chiếu ngày sau cấy và nhật ký bón lót trước khi cân nhắc lần bón thúc đầu cho xà lách.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không suy liều lượng hoặc hiện trạng ruộng chỉ từ dự báo thời tiết.
+  - evidence_kind: care_action
+    statement: 'Lần 2: Sau lần bón thúc lần 1 từ 10 - 15 ngày.'
+    locator:
+      printed_page: 21
+      pdf_page_zero_based: 20
+      section: 4.d Cây xà lách, thúc lần 2
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Vietnam; cultivar and local transfer require review
+        field_observation_required: true
+        fertilizer_phase: topdress_2
+        days_after_previous_fertilization:
+        - 10
+        - 15
+        previous_fertilization_required: true
+      recommended_action: Kiểm tra ngày và loại phân của lần bón thúc đầu, cùng ngày thu hoạch dự kiến, trước khi
+        cân nhắc lần thứ hai.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không suy liều lượng hoặc hiện trạng ruộng chỉ từ dự báo thời tiết.
+  - evidence_kind: care_action
+    statement: Ngừng bón phân đạm ít nhất 10 - 15 ngày trước khi thu hoạch.
+    locator:
+      printed_page: 21
+      pdf_page_zero_based: 20
+      section: 4. Phân bón, lưu ý
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Vietnam; cultivar and local transfer require review
+        field_observation_required: true
+        event: pre_harvest
+        days_to_harvest:
+        - 10
+        - 15
+      recommended_action: Kiểm tra lịch thu hoạch và ngừng bón đạm theo thời hạn của tài liệu nếu quy trình này
+        được chuyên gia chấp nhận.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không tự tính ngày ngừng bón nếu chưa xác định ngày thu hoạch và lần bón cuối.
+  - evidence_kind: fertilizer_nutrient_table_row
+    statement: N 50 - 55 - 40 60
+    locator:
+      printed_page: 21
+      pdf_page_zero_based: 20
+      section: Bảng 4 xà lách — N
+    fact_drafts:
+    - fact_type: fertilizer_nutrient_reference
+      fact_payload:
+        claim_type: source_fertilization_table
+        fact_scope: CROP_GENERAL
+        applicability: xa_lach; Bảng 4 xà lách; source cultivar and Vietnam region only
+        limitations: Nutrient mass, not commercial fertilizer mass. Fractions describe source schedule, not a field
+          prescription; prior application, cultivar, harvest date and local review are required.
+        nutrient: N
+        total_rate_if_verified:
+          min: 50
+          max: 55
+          unit: kg nutrient/ha
+        application_fraction:
+          basal: 0
+          topdress_1: 40
+          topdress_2: 60
+        previous_fertilization_required: true
+        source_table_conflict: null
+  - evidence_kind: fertilizer_nutrient_table_row
+    statement: P2O5 30 100 - -
+    locator:
+      printed_page: 21
+      pdf_page_zero_based: 20
+      section: Bảng 4 xà lách — P2O5
+    fact_drafts:
+    - fact_type: fertilizer_nutrient_reference
+      fact_payload:
+        claim_type: source_fertilization_table
+        fact_scope: CROP_GENERAL
+        applicability: xa_lach; Bảng 4 xà lách; source cultivar and Vietnam region only
+        limitations: Nutrient mass, not commercial fertilizer mass. Fractions describe source schedule, not a field
+          prescription; prior application, cultivar, harvest date and local review are required.
+        nutrient: P2O5
+        total_rate_if_verified:
+          min: 30
+          max: 30
+          unit: kg nutrient/ha
+        application_fraction:
+          basal: 100
+          topdress_1: 0
+          topdress_2: 0
+        previous_fertilization_required: true
+        source_table_conflict: null
+  - evidence_kind: fertilizer_nutrient_table_row
+    statement: K2O 50 - 40 60
+    locator:
+      printed_page: 21
+      pdf_page_zero_based: 20
+      section: Bảng 4 xà lách — K2O
+    fact_drafts:
+    - fact_type: fertilizer_nutrient_reference
+      fact_payload:
+        claim_type: source_fertilization_table
+        fact_scope: CROP_GENERAL
+        applicability: xa_lach; Bảng 4 xà lách; source cultivar and Vietnam region only
+        limitations: Nutrient mass, not commercial fertilizer mass. Fractions describe source schedule, not a field
+          prescription; prior application, cultivar, harvest date and local review are required.
+        nutrient: K2O
+        total_rate_if_verified:
+          min: 50
+          max: 50
+          unit: kg nutrient/ha
+        application_fraction:
+          basal: 0
+          topdress_1: 40
+          topdress_2: 60
+        previous_fertilization_required: true
+        source_table_conflict: null
+- title: Phân hữu cơ phối hợp vô cơ cho rau an toàn phía Bắc
+  canonical_url: https://khuyennongvn.gov.vn/khoa-hoc-cong-nghe/khcn-trong-nuoc/quy-trinh-su-dung-phan-bon-huu-co-phoi-hop-phan-vo-co-cho-san-xuat-rau-an-toan-o-cac-tinh-phia-bac-21055.html
+  source_org: Trung tâm Khuyến nông Quốc gia
+  source_type: html
+  asset_filename: fert_rau_muong.html
+  crop_id: rau_muong
+  scientific_name: Ipomoea aquatica
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: false
+    geography: Northern Vietnam; upland water-spinach applicability unconfirmed
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: Bón lót 100% phân hữu cơ và 100% phân lân (bón khi làm đất).
+    locator:
+      section: c) Kỹ thuật bón phân cho sản xuất rau muống an toàn — Phương pháp bón
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Northern Vietnam; upland water-spinach applicability unconfirmed
+        field_observation_required: true
+        fertilizer_phase: basal
+        production_system_verification_required: upland
+      recommended_action: Xác minh nguồn áp dụng cho rau muống cạn và kiểm tra nhật ký bón lót trước khi lập phương
+        án phân.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Nguồn không tách rõ rau muống cạn và nước; chưa chuyển tỷ lệ thành lượng phân cho ruộng.
+  - evidence_kind: care_action
+    statement: Bón thúc vào thời kỳ cây con và sau mỗi lần thu hoạch (không bón trực tiếp vào cây)
+    locator:
+      section: c) Kỹ thuật bón phân cho sản xuất rau muống an toàn — Phương pháp bón
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Northern Vietnam; upland water-spinach applicability unconfirmed
+        field_observation_required: true
+        fertilizer_phase: seedling_or_after_harvest
+        production_system_verification_required: upland
+        previous_fertilization_required: true
+      recommended_action: Sau khi xác minh rau muống cạn, tuổi cây và lần cắt, kiểm tra lịch bón cũ; tránh để phân
+        tiếp xúc trực tiếp với cây.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không suy liều lượng hoặc hiện trạng ruộng chỉ từ dự báo thời tiết.
+  - evidence_kind: fertilizer_option_ratio
+    statement: Trường hợp sử dụng phân hữu cơ thay thế 50% phân vô cơ kết hợp với 50% phân vô cơ theo tổng mức NPK
+      quy đổi bằng mức bón thông dụng
+    locator:
+      section: c) Kỹ thuật bón phân cho sản xuất rau muống an toàn — Loại phân và liều lượng bón
+      option: processed_organic
+    fact_drafts:
+    - fact_type: fertilizer_option_reference
+      fact_payload:
+        claim_type: source_fertilizer_option
+        fact_scope: CROP_GENERAL
+        applicability: Rau muống an toàn ở các tỉnh phía Bắc; cần xác minh rau muống cạn.
+        limitations: Two alternative source scenarios, not cumulative. The article does not explicitly separate
+          upland and aquatic production; no field dosage is approved.
+        organic_substitution_percent: 50
+        inorganic_remaining_percent: 50
+        option: processed_organic
+        production_system_verified: false
+  - evidence_kind: fertilizer_option_ratio
+    statement: Trường hợp sử dụng phân chuồng ủ thay thế 50% phân vô cơ kết hợp với 50% phân vô cơ theo tổng mức
+      NPK quy đổi bằng mức bón thông dụng
+    locator:
+      section: c) Kỹ thuật bón phân cho sản xuất rau muống an toàn — Loại phân và liều lượng bón
+      option: composted_manure
+    fact_drafts:
+    - fact_type: fertilizer_option_reference
+      fact_payload:
+        claim_type: source_fertilizer_option
+        fact_scope: CROP_GENERAL
+        applicability: Rau muống an toàn ở các tỉnh phía Bắc; cần xác minh rau muống cạn.
+        limitations: Two alternative source scenarios, not cumulative. The article does not explicitly separate
+          upland and aquatic production; no field dosage is approved.
+        organic_substitution_percent: 50
+        inorganic_remaining_percent: 50
+        option: composted_manure
+        production_system_verified: false
+- title: Quyết định 2699/QĐ-UBND, quy trình rau
+  canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+  source_org: UBND tỉnh Hưng Yên
+  source_type: pdf
+  asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+  crop_id: cai_cuc
+  scientific_name: Glebionis coronaria
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Hưng Yên; crop and production method must be checked against Hoài Nhơn
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: 'Bón thúc lần 1: Khi cây con mọc lên có 2-3 lá thật, hòa loãng 50% phân đạm và 50% phân kali tưới
+      đều vào gốc.'
+    locator:
+      printed_page: 234
+      pdf_page_zero_based: 242
+      section: QTSX 34 — IV.1.2
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Hưng Yên; crop and production method must be checked against Hoài Nhơn
+        field_observation_required: true
+        fertilizer_phase: topdress_1
+        true_leaf_count:
+        - 2
+        - 3
+        previous_fertilization_required: true
+      recommended_action: Đếm lá thật và đối chiếu phân đã bón; chỉ cân nhắc lịch thúc sau khi chuyên gia xác nhận
+        giống và quy trình.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Tỷ lệ 50% là phần của tổng lượng trong quy trình nguồn, không phải liều phân thương mại hoặc lệnh bón tự
+        động.
+  - evidence_kind: care_action
+    statement: Thường xuyên vệ sinh đồng ruộng sạch sẽ, cắt tỉa các lá già vàng úa tiêu hủy, tạo độ thông thoáng
+      cho vườn rau.
+    locator:
+      printed_page: 235
+      pdf_page_zero_based: 243
+      section: QTSX 34 — V.2.1 IPM
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Hưng Yên; crop and production method must be checked against Hoài Nhơn
+        field_observation_required: true
+        field_check: old_or_diseased_leaves
+      recommended_action: Quan sát cải cúc, loại bỏ lá già hoặc cây hỏng sau khi đánh giá tại ruộng để giữ thông
+        thoáng.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không suy cây đã bệnh từ forecast; không đưa thuốc cũ vào runtime.
+- title: Quyết định 2699/QĐ-UBND, quy trình rau
+  canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+  source_org: UBND tỉnh Hưng Yên
+  source_type: pdf
+  asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+  crop_id: ngo
+  scientific_name: Coriandrum sativum
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Hưng Yên; crop and production method must be checked against Hoài Nhơn
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: Khi cây có 1-2 lá thật tiến hành bón thúc 1 bằng cách pha loãng phân đạm, lân với lượng như bảng
+      trên để tưới
+    locator:
+      printed_page: 411
+      pdf_page_zero_based: 419
+      section: QTSX 82 — IV.1.2
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Hưng Yên; crop and production method must be checked against Hoài Nhơn
+        field_observation_required: true
+        fertilizer_phase: topdress_1
+        true_leaf_count:
+        - 1
+        - 2
+        previous_fertilization_required: true
+      recommended_action: Đếm 1–2 lá thật trên ngò ăn lá và kiểm tra phân đã bón trước khi cân nhắc lịch thúc của
+        quy trình Hưng Yên.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không áp dụng liều trong bảng khi chưa đối chiếu sản xuất ăn lá và điều kiện địa phương.
+  - evidence_kind: care_action
+    statement: Lưu ý ngừng bón đạm cho cây trước thu hoạch ít nhất 7 ngày.
+    locator:
+      printed_page: 411
+      pdf_page_zero_based: 419
+      section: QTSX 82 — IV.1.2
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Hưng Yên; crop and production method must be checked against Hoài Nhơn
+        field_observation_required: true
+        event: pre_harvest
+        days_to_harvest: 7
+      recommended_action: Kiểm tra ngày thu hoạch ngò ăn lá dự kiến và nhật ký bón để xem xét thời điểm ngừng đạm
+        theo quy trình nguồn.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không suy ngày thu hoạch của cây ngò 15 DAS từ mốc này.
+- title: Quyết định 2699/QĐ-UBND, quy trình rau
+  canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+  source_org: UBND tỉnh Hưng Yên
+  source_type: pdf
+  asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+  crop_id: rau_muong
+  scientific_name: Ipomoea aquatica
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Hưng Yên; crop and production method must be checked against Hoài Nhơn
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: Yêu cầu đối với bón phân cần kết thúc trước thời điểm thu hoạch rau muống tối thiểu là 7 ngày
+    locator:
+      printed_page: 200
+      pdf_page_zero_based: 208
+      section: QTSX 24 — IV.1.2
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Hưng Yên; crop and production method must be checked against Hoài Nhơn
+        field_observation_required: true
+        event: pre_harvest
+        days_to_harvest: 7
+        production_system_verification_required: upland
+      recommended_action: Xác minh rau muống cạn và ngày cắt dự kiến; kiểm tra lịch phân trước khi xem xét ngừng
+        bón theo quy trình.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không suy liều lượng hoặc hiện trạng ruộng chỉ từ dự báo thời tiết.
+  - evidence_kind: care_action
+    statement: Sâu non mới nở sống tập trung quanh ổ trứng, bắt đầu gây hại bằng cánh ăn các phần non của cây như
+      lá non chỉ trừ lớp biểu bì
+    locator:
+      printed_page: 200
+      pdf_page_zero_based: 208
+      section: QTSX 24 — V.1.1 Sâu khoang
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Hưng Yên; crop and production method must be checked against Hoài Nhơn
+        field_observation_required: true
+        pest: sâu khoang
+        symptoms_required: true
+      recommended_action: Quan sát ổ trứng, sâu non và vết ăn trên lá rau muống cạn; ghi nhận trước khi chọn biện
+        pháp IPM.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không suy có sâu từ độ ẩm hoặc mưa dự báo; không tự chọn thuốc.
+- title: Kỹ thuật sản xuất rau an toàn, vòm che thấp
+  canonical_url: https://elib.vnuf.edu.vn/bitstream/123456789/6172/1/Ky%20thuat%20san%20xuat%20rau%20an%20toan.pdf
+  source_org: Trường Đại học Lâm nghiệp
+  source_type: pdf
+  asset_filename: vnuf_safe_vegetables.pdf
+  crop_id: cai_xanh
+  scientific_name: Brassica juncea
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Northern Vietnam low tunnel example; no structural wind rating
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: 'Đối với các loại rau gieo hạt trực tiếp như cải ngọt, cải xanh...: Che nilon trắng trong giai đoạn
+      từ khi gieo hạt tới khi cây có 4-5 lá thật, khi tưới thì thu cuốn nilon trắng lại và tưới nhẹ qua lớp lưới
+      trắng.'
+    locator:
+      printed_page: 31
+      pdf_page_zero_based: 31
+      section: 2.2.2.1 Vòm che thấp — gieo trực tiếp
+    care_drafts:
+    - practice_type: RAIN_PROTECTION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Northern Vietnam low tunnel example; no structural wind rating
+        field_observation_required: true
+        cover_type: LOW_TUNNEL_RAIN_COVER
+        planting_method: direct_sowing
+        weather_hazard: heavy_rain_forecast
+      recommended_action: Với cải xanh gieo trực tiếp, kiểm tra khung, mép nilon, lớp lưới và thông thoáng; cân
+        nhắc che mưa và mở khi tưới theo điều kiện thực tế.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không coi vòm mẫu là thiết kế chịu gió; không đóng kín khi có nguy cơ tích nhiệt hoặc mất thông thoáng.
+- title: Kỹ thuật sản xuất rau an toàn, vòm che thấp
+  canonical_url: https://elib.vnuf.edu.vn/bitstream/123456789/6172/1/Ky%20thuat%20san%20xuat%20rau%20an%20toan.pdf
+  source_org: Trường Đại học Lâm nghiệp
+  source_type: pdf
+  asset_filename: vnuf_safe_vegetables.pdf
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Northern Vietnam low tunnel example; no structural wind rating
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: Riêng su hào, cải bắp, xà lách.... vào những ngày có cường độ ánh sáng quá cao nên che nilon đen
+      từ 10 giờ sáng đến 3 giờ chiều.
+    locator:
+      printed_page: 31
+      pdf_page_zero_based: 31
+      section: 2.2.2.1 Vòm che thấp — nắng mạnh
+    care_drafts:
+    - practice_type: SHADING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Northern Vietnam low tunnel example; no structural wind rating
+        field_observation_required: true
+        cover_type: SHADE_NET_OR_FILM
+        weather_hazard: hot_sun_forecast
+      recommended_action: Quan sát xà lách ngoài trời, kiểm tra vật liệu và thông thoáng trước khi cân nhắc che
+        nắng khi nắng gắt.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không áp dụng khung giờ hoặc tỷ lệ che này như quy tắc chung tại Gia Lai; kiểm tra nguy cơ tích nhiệt.
+- title: Phòng tránh và ứng phó mưa bão
+  canonical_url: https://khuyennongvn.gov.vn/khoa-hoc-cong-nghe/khcn-trong-nuoc/nhung-viec-can-lam-de-phong-tranh-va-ung-pho-voi-mua-bao-31459.html
+  source_org: Trung tâm Khuyến nông Quốc gia
+  source_type: html
+  asset_filename: storm_knvn.html
+  crop_id: cai_xanh
+  scientific_name: Brassica juncea
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: false
+    geography: General storm safety guidance; forecast is not field observation
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: Rà soát, gia cố các công trình bảo vệ sản xuất nông nghiệp như nhà lưới, nhà màng, kho chứa vật tư,
+      hệ thống tưới.
+    locator:
+      section: Đối với cây trồng, lâm nghiệp — Trước khi bão đổ bộ
+    care_drafts:
+    - practice_type: RAIN_PROTECTION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: General storm safety guidance; forecast is not field observation
+        field_observation_required: true
+        cover_type: STRUCTURE_INSPECTION
+        weather_hazard: storm_forecast
+      recommended_action: Khi có cảnh báo bão, kiểm tra dây buộc, cọc và màng che cải xanh từ nơi an toàn trước
+        khi thời tiết nguy hiểm đến.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không ra đồng khi bão đang xảy ra; không tự xác nhận kết cấu chịu gió từ dự báo.
+- title: Phục hồi rau sau ngập lũ
+  canonical_url: https://khuyennong.lamdong.gov.vn/UpLoaded/files/2025/Th%C3%A1ng%2011/K%E1%BB%B9%20thu%E1%BA%ADt%20ph%E1%BB%A5c%20h%E1%BB%93i%20c%C3%A1c%20lo%E1%BA%A1i%20rau%20sau%20khi%20b%E1%BB%8B%20m%C6%B0a%20l%C5%A9%20-%202025.pdf
+  source_org: Trung tâm Khuyến nông Lâm Đồng
+  source_type: pdf
+  asset_filename: lamdong_flood_2025.pdf
+  crop_id: rau_muong
+  scientific_name: Ipomoea aquatica
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: false
+    geography: General vegetable recovery; requires observed flood, not forecast
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: Khẩn trương khơi thông cống rãnh, mương máng để nước thoát hết trong ruộng ra nhanh nhất
+    locator:
+      pdf_page_zero_based: 0
+      section: 2. Rau bị ngập dưới 48 giờ, còn khả năng phục hồi — Thứ nhất
+    care_drafts:
+    - practice_type: DRAINAGE
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: General vegetable recovery; requires observed flood, not forecast
+        field_observation_required: true
+        weather_hazard: observed_flood
+        flood_observed: true
+      recommended_action: Nếu đã quan sát rau muống cạn bị ngập và ruộng an toàn để vào, kiểm tra rãnh thoát, khơi
+        thông hoặc bơm thoát nước.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Mưa dự báo không chứng minh ruộng đã ngập; không vào ruộng khi còn nguy hiểm.
+- title: Phục hồi rau sau ngập lũ
+  canonical_url: https://khuyennong.lamdong.gov.vn/UpLoaded/files/2025/Th%C3%A1ng%2011/K%E1%BB%B9%20thu%E1%BA%ADt%20ph%E1%BB%A5c%20h%E1%BB%93i%20c%C3%A1c%20lo%E1%BA%A1i%20rau%20sau%20khi%20b%E1%BB%8B%20m%C6%B0a%20l%C5%A9%20-%202025.pdf
+  source_org: Trung tâm Khuyến nông Lâm Đồng
+  source_type: pdf
+  asset_filename: lamdong_flood_2025.pdf
+  crop_id: cai_cuc
+  scientific_name: Glebionis coronaria
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: false
+    geography: General vegetable recovery; requires observed flood, not forecast
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: Dùng nước sạch rửa hết bùn đất còn bám trên toàn bộ cây nhanh nhất có thể, cần rửa kỹ và nhẹ nhàng
+      không để dập nát.
+    locator:
+      pdf_page_zero_based: 0
+      section: 2. Rau bị ngập dưới 48 giờ, còn khả năng phục hồi — Thứ hai
+    care_drafts:
+    - practice_type: FLOOD_RECOVERY
+      trigger_type: MANUAL
+      trigger_conditions:
+        source_scope: General vegetable recovery; requires observed flood, not forecast
+        field_observation_required: true
+        weather_hazard: observed_flood
+        flood_observed: true
+        crop_condition: recoverable
+        source_applicability: General vegetable flood recovery only where flooding lasted less than 48 hours and plants remain recoverable
+        flood_duration_verification_required: true
+      recommended_action: Nếu cải cúc thực tế vừa ngập, còn khả năng phục hồi và nguồn nước phù hợp, xem xét rửa
+        nhẹ bùn bám trên cây rồi theo dõi hư hại.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không áp dụng cho cây hư hại nặng; không dùng nước chưa kiểm chất lượng.
+- title: Ngò rí mùa mưa và bệnh thối nhũn
+  canonical_url: https://chicucttbvtvhcm.gov.vn/chuyen-de-ky-thuat/ky-thuat-trong-ngo-ri-trong-mua-mua-va-bien-phap-phong-tri-benh-thoi-nhun-339.html
+  source_org: Chi cục Trồng trọt và BVTV TP.HCM
+  source_type: html
+  asset_filename: ngo_hcm.html
+  crop_id: ngo
+  scientific_name: Coriandrum sativum
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Leaf coriander; old pesticide names excluded
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: Nơi bị bệnh hại xâm nhập có vết thâm đen, thân teo tóp , cổ rễ bị thối, trên đó có xuất hiện một
+      lớp nấm màu trắng xám.
+    locator:
+      section: Bệnh do nấm Rhizoctonia sp gây ra
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Leaf coriander; old pesticide names excluded
+        field_observation_required: true
+        suspected_disease: Rhizoctonia
+        symptoms_required: true
+      recommended_action: Quan sát cổ rễ, thân sát mặt đất và ghi nhận triệu chứng khi nghi cây ngò bị bệnh; nhờ
+        người có chuyên môn xác nhận.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không chẩn đoán chắc chắn từ độ ẩm hoặc mưa dự báo; không tự đề xuất thuốc.
+  - evidence_kind: care_action
+    statement: Khi phát hiện cây bị bệnh, ngưng việc bón phân. Thu dọn rơm rạ và cây bệnh ra khỏi luống trồng
+    locator:
+      section: 4/ Dùng thuốc hóa học — trước đoạn tên thuốc
+    care_drafts:
+    - practice_type: IPM
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Leaf coriander; old pesticide names excluded
+        field_observation_required: true
+        symptoms_observed: true
+        crop_condition: leaf_coriander
+      recommended_action: Khi thấy cây ngò có triệu chứng, tạm dừng bón phân và cân nhắc loại bỏ cây bệnh, rơm phủ
+        nghi nhiễm sau khi kiểm tra tại ruộng.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không lấy tên thuốc cũ của bài làm khuyến nghị; cần nhãn và đăng ký hiện hành cho đúng cây, đúng đối tượng.
+- title: Growing Lettuce in a Home Garden
+  canonical_url: https://extension.umd.edu/resource/growing-lettuce-home-garden
+  source_org: University of Maryland Extension
+  source_type: html
+  asset_filename: umd_lettuce.html
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Maryland home garden; leaf lettuce only, local transfer pending
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: Watering - Use frequent, light watering to encourage rapid growth. But, do not over-water, as this
+      may contribute to root and leaf diseases.
+    locator:
+      section: Growing lettuce — Watering
+    care_drafts:
+    - practice_type: WATERING_CHECK
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Maryland home garden; leaf lettuce only, local transfer pending
+        field_observation_required: true
+        crop_type: leaf_lettuce
+        weather_hazard: dry_hot_forecast
+      recommended_action: Kiểm tra độ ẩm thực tế và dấu hiệu úng ở xà lách lá trước khi cân nhắc tưới nhẹ; tránh
+        tưới quá mức.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Nguồn Maryland không xác định lượng nước cho Hoài Nhơn; dự báo khô không chứng minh cây thiếu nước.
+- title: Biện pháp kỹ thuật mùa nắng nóng
+  canonical_url: https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/2778/mot-so-bien-phap-ky-thuat-cho-cay-trong-trong-mua-nang-nong
+  source_org: Trung tâm Khuyến nông Đà Nẵng
+  source_type: html
+  asset_filename: heat_dn.html
+  crop_id: cai_xanh
+  scientific_name: Brassica juncea
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: false
+    geography: General crop guidance for Da Nang; no crop-specific shade percentage
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: Tủ gốc bằng rơm rạ, cỏ khô, trấu
+    locator:
+      section: 3. Che phủ đất và giữ ẩm
+    care_drafts:
+    - practice_type: SHADING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: General crop guidance for Da Nang; no crop-specific shade percentage
+        field_observation_required: true
+        cover_type: MULCH
+        weather_hazard: hot_dry_forecast
+      recommended_action: Khi nắng nóng kéo dài, xem xét lớp phủ phù hợp để giảm bốc hơi quanh cải xanh sau khi
+        kiểm tra cây và nguy cơ ẩm đọng.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không suy mức nước tưới hoặc nhiệt độ đất chỉ từ dự báo.
+- title: 'GAP Module 3: quản lý phân bón và nguồn nước'
+  canonical_url: https://khuyennongvn.gov.vn/portals/0/tailieu/2021/05/hangweb/tot_material_03_fertilizer_and_irrigation_water_management_vn_da_chuyen_doi.pdf
+  source_org: DCP/MARD và JICA
+  source_type: pdf
+  asset_filename: jica_gap_module3.pdf
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: false
+    geography: Northern Vietnam GAP training; verify current standards separately
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: Chỉsửdụng các loại phân hữu cơ đã qua xửlý và có đầy đủ hồsơ vềcác loại phân hữu cơ này.
+    locator:
+      pdf_page_zero_based: 4
+      section: Điểm kiểm soát 5
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Northern Vietnam GAP training; verify current standards separately
+        field_observation_required: true
+        fertilizer_phase: any
+        safety_check: processed_organic_and_records
+      recommended_action: Trước khi dùng phân hữu cơ cho xà lách, kiểm tra đã xử lý và có hồ sơ nguồn gốc theo quy
+        trình an toàn.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không sử dụng phân tươi hoặc thiếu hồ sơ; kiểm tra quy định hiện hành trước khi coi là đạt chuẩn.
+  - evidence_kind: care_action
+    statement: Ghi chép việc mua, sử dụng phân bón và chất phụgia/ bổsung cho đất.
+    locator:
+      pdf_page_zero_based: 5
+      section: Điểm kiểm soát 6
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Northern Vietnam GAP training; verify current standards separately
+        field_observation_required: true
+        safety_check: fertilizer_records
+        previous_fertilization_required: true
+      recommended_action: Ghi và kiểm tra hồ sơ mua, sử dụng phân bón của lứa xà lách trước khi lập lịch bón tiếp.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Thiếu nhật ký thì không tính lượng bón tiếp theo.
+  - evidence_kind: care_action
+    statement: Chất lượng nước tưới và nước sửdụng sau thu hoạch phải đạt các tiêu chuẩn hiện hành
+    locator:
+      pdf_page_zero_based: 6
+      section: Điểm kiểm soát 7
+    care_drafts:
+    - practice_type: WATERING_CHECK
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Northern Vietnam GAP training; verify current standards separately
+        field_observation_required: true
+        safety_check: water_quality
+      recommended_action: Kiểm tra nguồn nước tưới và nước rửa sau thu hoạch theo tiêu chuẩn hiện hành trước khi
+        dùng cho xà lách.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Tài liệu cũ không tự xác nhận nguồn nước hiện tại đạt chuẩn; phải kiểm quy định và kết quả kiểm tra mới.
+- title: Hướng dẫn rau ăn lá theo hướng hữu cơ
+  canonical_url: https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/2210/huong-dan-ky-thuat-trong-cac-loai-rau-an-la-theo-huong-huu-co
+  source_org: Khuyến nông Quảng Nam/Đà Nẵng
+  source_type: html
+  asset_filename: organic_leafy_dn.html
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: General organic leafy-vegetable schedule, not crop-specific dose
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: '- Bón thúc lần 1 (Sau khi cấy 3 - 5 ngày) Phân hữu cơ ủ hoai mục 100 Bón theo hàng rồi lấp đất'
+    locator:
+      section: e. Phân bón — bảng lịch bón, sau cấy 3–5 ngày; bảng kg/500 m2
+    care_drafts:
+    - practice_type: FERTILIZATION
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: General organic leafy-vegetable schedule, not crop-specific dose
+        field_observation_required: true
+        fertilizer_phase: topdress_1
+        schedule_scope: general_organic_leafy
+        previous_fertilization_required: true
+      recommended_action: Đối chiếu lịch cấy và nguồn phân trước khi xem xét lịch bón hữu cơ chung của bài; chưa
+        coi đây là lịch riêng cho xà lách.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Bảng là lịch rau ăn lá chung, chưa đủ căn cứ để áp liều cho riêng xà lách.
+- title: Quyết định 2699/QĐ-UBND, quy trình rau
+  canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+  source_org: UBND tỉnh Hưng Yên
+  source_type: pdf
+  asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+  crop_id: cai_xanh
+  scientific_name: Brassica juncea
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Hưng Yên; crop and production method must be checked against Hoài Nhơn
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: Bọ nhảy trưởng thành ăn lá non thành những lỗ tròn nhỏ khắp mặt lá.
+    locator:
+      printed_page: 203
+      pdf_page_zero_based: 211
+      section: QTSX 25 — V.1.1 Bọ nhảy
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Hưng Yên; crop and production method must be checked against Hoài Nhơn
+        field_observation_required: true
+        pest: bọ nhảy
+        symptom: small_round_holes_on_young_leaves
+      recommended_action: Kiểm tra lá non cải canh có lỗ tròn nhỏ, ghi nhận mật độ và đối chiếu định danh với người
+        có chuyên môn.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không chẩn đoán chỉ từ thời tiết; không đề xuất thuốc khi chưa có đăng ký và nhãn hợp lệ.
+- title: Quyết định 2699/QĐ-UBND, quy trình rau
+  canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+  source_org: UBND tỉnh Hưng Yên
+  source_type: pdf
+  asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  discovery:
+    query_intent: Targeted fertilizer, IPM, cover and weather-care source audit
+    discovered_at: '2026-11-15'
+  validation:
+    crop_identity_checked: true
+    geography: Hưng Yên; crop and production method must be checked against Hoài Nhơn
+    scope_warning: Internal review only; verify cultivar, cultivation method and local transfer. No automatic dosage
+      or pesticide recommendation.
+    usage_restriction: Snapshot and exact excerpt for internal review only; publication, embedding and reuse rights
+      unverified.
+  license_notes: Public source does not establish redistribution rights; reviewer must verify each use.
+  evidence_seeds:
+  - evidence_kind: care_action
+    statement: 'Bệnh thối nhũn vi khuẩn (Erwinia carotovora): Vết bệnh đầu tiên thường xuất hiện ở các cuống lá
+      già phía dưới gần mặt đất, tạo thành những đốm mọng nước, sau đó thối nhũn.'
+    locator:
+      printed_page: 252
+      pdf_page_zero_based: 260
+      section: QTSX 39 — V.1.2 Thối nhũn
+    care_drafts:
+    - practice_type: PEST_DISEASE_MONITORING
+      trigger_type: OBSERVATION
+      trigger_conditions:
+        source_scope: Hưng Yên; crop and production method must be checked against Hoài Nhơn
+        field_observation_required: true
+        suspected_disease: soft_rot
+        symptoms_required: true
+      recommended_action: Kiểm tra cuống lá già sát đất của xà lách khi có đốm mọng nước; ghi ảnh và nhờ xác nhận
+        bệnh trước xử lý.
+      preconditions:
+      - Xác nhận đúng cây, hệ canh tác và quan sát tại ruộng trước khi thực hiện.
+      contraindications:
+      - Không kết luận nhiễm bệnh chỉ từ RH hoặc mưa; không tự khuyến nghị thuốc.

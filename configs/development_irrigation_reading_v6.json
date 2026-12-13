@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-05",
+  "scope": "50 frozen development answers; reference retrieval and Weather/Decision snapshots unchanged",
+  "packets": "reports/development/20261204_baseline02/judge_packets.jsonl",
+  "source_run": "reports/system_evaluation/daily_20261204T013001414666Z",
+  "baseline_labels": "reports/development/20261204_codex_review01/judgments.jsonl",
+  "candidate": "Irrigation quantity question reading order only: for the existing missing-context abstention, show existing missing area/method questions and existing unavailable-weather notice before all source references; retain every remaining missing field, source statement, restriction, number and citation. No new missing fields, irrigation amount or permission.",
+  "primary": "Same frozen50 readability PASS; all existing action restrictions and missing-context requirements retained",
+  "secondary": [
+    "answer body characters",
+    "follow-up and unavailable-weather positions relative to first source citation"
+  ],
+  "guardrails": [
+    "No new agronomic threshold/dose",
+    "Source identities and knowledge IDs unchanged",
+    "Keep source conditions/restrictions",
+    "Keep refusal and missing Weather status",
+    "Report all regressions/unknowns, do not relabel old judgments"
+  ],
+  "acceptance": "Same50; no source/Weather/Engine/citation/numeric drift; every missing field stays visible exactly once, no new requirement or authorized step; all old source notes visible; no PASS-to-FAIL and at least one readability improvement.",
+  "replay": "Current ChatService assembler with archived reference packet, Weather and archived Engine output; no DB, provider, embedding or reranker calls",
+  "review_origin": "CODEX_AGENT_SOURCE_REVIEW_NOT_EXPERT_OR_INDEPENDENT_GOLD",
+  "candidate_count": 1,
+  "retrieval_k_changed": false,
+  "model_training": false,
+  "baseline_replay": "reports/development/20261205_source_scope_after02",
+  "targeted_cases": [
+    "cai_xanh-05",
+    "xa_lach-05",
+    "rau_muong-05",
+    "ngo-05",
+    "cai_cuc-05"
+  ],
+  "new_expert_labels": false,
+  "weather_parallel": "Completed loss experiment retained; KEEP_BASELINE; no new Weather experiment",
+  "baseline_readability_reviews": "reports/development/20261205_source_scope_review01/readability_reviews.jsonl",
+  "rejected_prior_approach": "Do not repeat all metadata per source: previous water/rain binding candidate increased clutter. Keep one source-reference section and existing limits.",
+  "source_data_changed": false
+}

@@ -1,0 +1,20 @@
+{
+  "version": "phase6c_diagnostic_v3_20261123",
+  "report_date": "2026-11-23",
+  "timezone": "Asia/Saigon",
+  "seed": null,
+  "seed_reason": "Deterministic read-only counts, connected components and chronological samples; no fitting or resampling",
+  "events": ["gt0", "ge0.1", "ge1", "ge5", "ge10"],
+  "lead_groups": {"6_24h": [0, 4], "day2_3": [4, 12], "day4_7": [12, 28], "day8_15": [28, 60]},
+  "episode_gaps_hours": [6, 12, 24],
+  "episode_spatial_rules": ["rook", "queen", "domain"],
+  "episode_primary": {"gap_hours": 12, "spatial_rule": "rook"},
+  "episode_status": "PROPOSED_PROXY_DEFINITION; counts VERIFIED after execution, not verified independent storms",
+  "episode_rule": "Deduplicate physical valid-time/grid nodes within each role/lead-group; connect positive nodes at the same or neighboring grid (rook4/queen8, including same cell through time) when elapsed time<=gap, allowing intervening observed dry slots. Same-time spatial adjacency also connects. Domain collapses all wet grids at each time. Never bridge absent/invalid/unselected timestamps. Report connected components, not storm truth; sensitivity uses all9 rules, not outer forecast scores.",
+  "samples_origins_per_role": 8,
+  "sample_rule": "Unique rounded linspace positions from first to last sorted origin, chosen independently of labels/errors. Keep all60 leads and18grid. No inference or full new forecast metric computation.",
+  "allowed": ["hashes", "source inspection", "canonical label/support counts", "episode proxy sensitivity", "saved scientific metric reuse", "bounded frozen score/parameter samples", "lightweight synthetic tests"],
+  "forbidden": ["training", "refitting", "retuning", "outer cutoff optimization", "full scientific evaluation", "bootstrap", "local scientific rendering", "Kaggle handoff generation", "acquisition", "CDS resume", "production changes", "soil"],
+  "new_rain_experiment": "CONDITIONAL_NOT_APPROVED",
+  "phase6b_run": "phase6b_probabilistic_v1_20261123_run01"
+}

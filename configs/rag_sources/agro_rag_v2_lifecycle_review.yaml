@@ -1,0 +1,1210 @@
+# Review candidates only. Importer verifies exact excerpts and immutable source snapshots.
+schema_version: agro-rag-v2-review-candidates/v1
+purpose: Five edible-leaf lifecycle review candidates. No automatic approval or source-rights grant.
+source_interval_policy: No complete source-supported biological age interval was verified. Observation
+  windows, management dates and harvest windows stay distinct.
+blocked_source_checks:
+- url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8436076/
+  observed_result: Browser returned reCAPTCHA interstitial. The independent official Europe PMC fullTextXML API subsequently supplied the author article and Figure 3 caption; use that separately hashed XML source entry below.
+  status: ACCESS_BLOCKED
+- url: https://europepmc.org/articles/PMC8436076
+  observed_result: Browser tool inaccessible.
+  status: ACCESS_BLOCKED
+- url: https://acis.cals.arizona.edu/agricultural-ipm/vegetables/lettuce/crop-management
+  observed_result: Browser returned HTTP 502; no cupping/heading assertion imported.
+  status: ACCESS_BLOCKED
+- url: https://hesdi.vn/ky-thuat-canh-tac-va-quan-ly-dich-hai-tong-hop-ipm-tren-cay-cai-cuc-chrysanthemum-coronarium-l/
+  status: NOT_USED_SECONDARY
+  observed_result: Primary PROSEA and Vietnam government evidence already available; no secondary stage
+    intervals imported.
+sources:
+- title: Brassica juncea (PROTA)
+  canonical_url: https://plantuse.plantnet.org/en/Brassica_juncea_(PROTA)
+  source_org: Plant Resources of Tropical Africa / Pl@ntUse
+  asset_filename: brassica-juncea-prota.html
+  crop_id: cai_xanh
+  scientific_name: Brassica juncea
+  production_system: upland
+  source_type: html
+  validation_status: REJECTED
+  source_disposition: BLOCKED_REJECTED_SOURCE
+  blocked_source_id: 87801b4d-794f-4831-9a87-95a2cea8d67d
+  import_policy: SKIP; preserve existing REJECTED source lifecycle and never recreate or reset it.
+  license_notes: Rights unverified; short internal review excerpts only. No automatic publication, embedding
+    or redistribution permission.
+  validation:
+    crop_identity_checked: true
+    production_goal: leaf
+    geography: Vietnam first; international references for gap filling, climate/cultivar transfer requires
+      review.
+    scope_warning: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated. Exclude
+      seed/oil/ornamental production.
+    usage_restriction: REVIEW_REQUIRED; NOT AGRONOMICALLY VALIDATED; not field advice.
+  evidence_seeds:
+  - evidence_kind: mustard_germination_definition
+    statement: Seed germinates within 5 days after sowing at 20–25°C.
+    locator:
+      section: Growth and development
+      source_locator: paragraph 1
+    age_basis: DAS
+    age_min_days: 0
+    age_max_days: 5
+    fact_drafts:
+    - fact_type: lifecycle_mustard_germination_definition
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: AGE_SPECIFIC
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        morphological_stage_definitions:
+        - stage_code: GERMINATION
+          description_vi: Hạt nảy mầm; mốc trong 5 ngày chỉ được nguồn nêu tại 20–25°C.
+          criteria: []
+          age_interval: null
+        lifecycle_observations:
+        - stage_estimate_code: GERMINATION
+          age_basis: DAS
+          age_min_days: 0
+          age_max_days: 5
+          stage_interval: false
+          observation_semantics: SOURCE_OBSERVATION_WINDOW_NOT_STAGE_DURATION
+          conditions:
+            source_temperature_C:
+            - 20
+            - 25
+          conditions_verified: false
+  - evidence_kind: mustard_seedling_definition
+    statement: They are ready for transplanting after 20–30 days when they have 3–4 true leaves
+    locator:
+      section: Propagation and planting
+      source_locator: paragraph 3
+    age_basis: DAS
+    age_min_days: 20
+    age_max_days: 30
+    fact_drafts:
+    - fact_type: lifecycle_management_milestone_mustard_seedling_definition
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: AGE_SPECIFIC
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        record_kind: MANAGEMENT_MILESTONE
+        morphological_stage_definitions:
+        - stage_code: SEEDLING
+          description_vi: Cây con có 3–4 lá thật trong quy trình ươm cấy.
+          criteria:
+          - metric: TRUE_LEAF_COUNT
+            min: 3
+            max: 4
+          age_interval: null
+          planting_method: transplant
+        lifecycle_observations:
+        - stage_estimate_code: SEEDLING
+          age_basis: DAS
+          age_min_days: 20
+          age_max_days: 30
+          stage_interval: false
+          observation_semantics: SOURCE_OBSERVATION_WINDOW_NOT_STAGE_DURATION
+          planting_method: transplant
+          morphological_indicators:
+          - metric: TRUE_LEAF_COUNT
+            min: 3
+            max: 4
+        management_event: TRANSPLANT_READY
+  - evidence_kind: mustard_vegetative_and_harvest_morphology
+    statement: Under good conditions plants grow rapidly and leaves are harvestable after 3 weeks when
+      plants have developed 6–8 fully expanded leaves
+    locator:
+      section: Growth and development
+      source_locator: paragraph 1
+    age_basis: DAS
+    age_min_days: 21
+    age_max_days: 21
+    fact_drafts:
+    - fact_type: lifecycle_mustard_vegetative_and_harvest_morphology
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: AGE_SPECIFIC
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        record_kind: HARVEST_WINDOW
+        morphological_stage_definitions:
+        - stage_code: VEGETATIVE_GROWTH
+          description_vi: Cây phát triển nhanh và tích lũy lá trong điều kiện thuận lợi của nguồn; không
+            gán tuổi cho toàn bộ giai đoạn.
+          criteria: []
+          age_interval: null
+        harvest_criteria:
+        - metric: FULLY_EXPANDED_LEAF_COUNT
+          min: 6
+          max: 8
+          conditions: Under good conditions; market leaf size changes harvest start.
+  snapshot_reference:
+    source_version_id: ca562528-389b-4605-b789-f852b011c19b
+    content_hash: ac973599aa57d8a85dacb5d6573a4735253202bc6cc726fbf6bdd9fa1feb46c3
+    object_path: agro-rag/v2/sources/87801b4d-794f-4831-9a87-95a2cea8d67d/sha256/ac973599aa57d8a85dacb5d6573a4735253202bc6cc726fbf6bdd9fa1feb46c3/source.html
+    hash_verified_in_existing_snapshot: true
+- title: Quy trình kỹ thuật sản xuất cây rau cải cúc trên địa bàn tỉnh Hưng Yên
+  canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+  source_org: UBND tỉnh Hưng Yên, Quyết định 2699/QĐ-UBND (04/12/2024)
+  asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+  crop_id: cai_cuc
+  scientific_name: Glebionis coronaria
+  production_system: upland
+  source_type: pdf
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Rights unverified; short internal review excerpts only. No automatic publication, embedding
+    or redistribution permission.
+  validation:
+    crop_identity_checked: true
+    production_goal: leaf
+    geography: Vietnam first; international references for gap filling, climate/cultivar transfer requires
+      review.
+    scope_warning: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated. Exclude
+      seed/oil/ornamental production.
+    usage_restriction: REVIEW_REQUIRED; NOT AGRONOMICALLY VALIDATED; not field advice.
+  evidence_seeds:
+  - evidence_kind: chrysanthemum_thinning_milestone
+    statement: đợt 1 khi cây được 2-3 lá thật và đợt 2 khi cây được 4-5 lá thật.
+    locator:
+      printed_page: 234
+      section: QTSX 34 — IV.2 Nước tưới và chăm sóc
+    fact_drafts:
+    - fact_type: lifecycle_management_milestone_chrysanthemum_thinning
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: CROP_GENERAL
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        record_kind: MANAGEMENT_MILESTONE
+        management_event: THINNING_TRUE_LEAF_CHECK
+  - evidence_kind: chrysanthemum_seedling_age_observation
+    statement: Sau khi gieo khoảng 2 tuần, nếu cây con mọc dày quá, cần tiến hành tỉa bớt để ăn rau mầm.
+    locator:
+      printed_page: 234
+      pdf_page_zero_based: 242
+      section: QTSX 34 — IV.2
+    fact_drafts:
+    - fact_type: lifecycle_milestone_crown_daisy_seedling_observation
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: CROP_GENERAL
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        record_kind: MANAGEMENT_MILESTONE
+        lifecycle_observations:
+        - stage_estimate_code: SEEDLING
+          age_basis: DAS
+          age_min_days: 14
+          age_max_days: 14
+          stage_interval: false
+          observation_semantics: SOURCE_OBSERVATION_WINDOW_NOT_STAGE_DURATION
+          approximate: true
+          condition: Seedlings too dense; thinning for sprouts is conditional.
+        management_event: THINNING_IF_OVERCROWDED
+        morphological_stage_definitions:
+        - stage_code: SEEDLING
+          criteria: []
+          age_interval: null
+          description_vi: Cây con được nguồn nêu tại khoảng hai tuần sau gieo khi cân nhắc tỉa nếu quá
+            dày; không gán số lá thật cho tuổi này.
+  - evidence_kind: chrysanthemum_harvest_window
+    statement: Rau cải cúc phát triển nhanh, thời gian từ khi gieo hạt cho đến khi thu hoạch khoảng từ
+      30 đến 40 ngày.
+    locator:
+      section: Quy trình kỹ thuật sản xuất cây rau cải cúc — VI. Thu hoạch
+      printed_page: 235
+      pdf_page_zero_based: 243
+    age_basis: DAS
+    age_min_days: 30
+    age_max_days: 40
+    fact_drafts:
+    - fact_type: lifecycle_chrysanthemum_harvest_window
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: AGE_SPECIFIC
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        record_kind: HARVEST_WINDOW
+  snapshot_reference:
+    source_version_id: 459151d5-410c-4531-bb0c-2bbd004079cf
+    content_hash: 5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f
+    object_path: agro-rag/v2/sources/ee8fb0d2-3e38-4628-8691-0efc41e43991/sha256/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f/source.pdf
+    hash_verified_in_existing_snapshot: true
+- title: 'Chrysanthemum coronarium L. — PROSEA 8: Vegetables, record 2158'
+  canonical_url: https://prosea.prota4u.org/view.aspx?id=2158
+  source_org: PROSEA Foundation; U.A. Dasuki & M.H. van den Bergh (1993)
+  asset_filename: prosea-chrysanthemum-coronarium-2158.html
+  crop_id: cai_cuc
+  scientific_name: Glebionis coronaria
+  production_system: upland
+  source_type: html
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Rights unverified; short internal review excerpts only. No automatic publication, embedding
+    or redistribution permission.
+  validation:
+    crop_identity_checked: true
+    production_goal: leaf
+    geography: Vietnam first; international references for gap filling, climate/cultivar transfer requires
+      review.
+    scope_warning: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated. Exclude
+      seed/oil/ornamental production.
+    usage_restriction: REVIEW_REQUIRED; NOT AGRONOMICALLY VALIDATED; not field advice.
+  evidence_seeds:
+  - evidence_kind: chrysanthemum_germination_definition
+    statement: The seed normally germinates within 10 days of sowing.
+    locator:
+      record_number: 2158
+      section: Growth and Development
+    fact_drafts:
+    - fact_type: lifecycle_chrysanthemum_germination_definition
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: CROP_GENERAL
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        morphological_stage_definitions:
+        - stage_code: GERMINATION
+          description_vi: Hạt nảy mầm; nguồn ghi nhận trong vòng 10 ngày sau gieo.
+          criteria: []
+          age_interval: null
+        lifecycle_observations:
+        - stage_estimate_code: GERMINATION
+          age_basis: DAS
+          age_min_days: 0
+          age_max_days: 10
+          stage_interval: false
+          observation_semantics: SOURCE_OBSERVATION_WINDOW_NOT_STAGE_DURATION
+          approximate: true
+  - evidence_kind: chrysanthemum_vegetative_definition
+    statement: An erect, densely leafy, branched, annual herb, 20—60 cm tall in the vegetative stage
+    locator:
+      record_number: 2158
+      section: Description
+    fact_drafts:
+    - fact_type: lifecycle_chrysanthemum_vegetative_definition
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: CROP_GENERAL
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        morphological_stage_definitions:
+        - stage_code: VEGETATIVE_GROWTH
+          description_vi: Cây thân thảo đứng, phân nhánh, nhiều lá trong thời kỳ sinh dưỡng; không xác
+            nhận giai đoạn từ chiều cao đơn lẻ.
+          criteria: []
+          age_interval: null
+  snapshot_reference:
+    source_version_id: 0624136f-7d19-4029-af8d-015b64817b0a
+    content_hash: b47319ed62e77d42015815978d596627d4b0b0fb8e579244b6c7b993439433c7
+    object_path: agro-rag/v2/sources/09171800-594a-430c-a76b-a7d985b857e8/sha256/b47319ed62e77d42015815978d596627d4b0b0fb8e579244b6c7b993439433c7/source.html
+    hash_verified_in_existing_snapshot: true
+- title: Quy trình sản xuất rau mùi trên địa bàn tỉnh Hưng Yên
+  canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+  source_org: UBND tỉnh Hưng Yên, Quyết định 2699/QĐ-UBND (04/12/2024)
+  asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+  crop_id: ngo
+  scientific_name: Coriandrum sativum
+  production_system: upland
+  source_type: pdf
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Rights unverified; short internal review excerpts only. No automatic publication, embedding
+    or redistribution permission.
+  validation:
+    crop_identity_checked: true
+    production_goal: leaf
+    geography: Vietnam first; international references for gap filling, climate/cultivar transfer requires
+      review.
+    scope_warning: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated. Exclude
+      seed/oil/ornamental production.
+    usage_restriction: REVIEW_REQUIRED; NOT AGRONOMICALLY VALIDATED; not field advice.
+  evidence_seeds:
+  - evidence_kind: coriander_germination_definition
+    statement: Sau gieo 7-10 ngày cây bắt đầu mọc.
+    locator:
+      printed_page: 411
+      section: QTSX 82 — IV.1.2 Bón thúc
+    age_basis: DAS
+    age_min_days: 7
+    age_max_days: 10
+    fact_drafts:
+    - fact_type: lifecycle_coriander_germination_definition
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: AGE_SPECIFIC
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        morphological_stage_definitions:
+        - stage_code: GERMINATION
+          description_vi: Hạt nảy mầm và cây bắt đầu mọc; nguồn Hưng Yên ghi mốc 7–10 ngày sau gieo.
+          criteria: []
+          age_interval: null
+        lifecycle_observations:
+        - stage_estimate_code: GERMINATION
+          age_basis: DAS
+          age_min_days: 7
+          age_max_days: 10
+          stage_interval: false
+          observation_semantics: SOURCE_OBSERVATION_WINDOW_NOT_STAGE_DURATION
+          event: EMERGENCE
+  - evidence_kind: coriander_leaf_harvest_window
+    statement: Rau mùi có thể gieo làm nhiều đợt, vì thời gian từ gieo hạt đến thu hoạch của rau mùi chỉ
+      từ 35-65 ngày.
+    locator:
+      section: Quy trình sản xuất rau mùi — III. Kỹ thuật gieo trồng — 1. Thời vụ
+      printed_page: 410
+      pdf_page_zero_based: 418
+    age_basis: DAS
+    age_min_days: 35
+    age_max_days: 65
+    fact_drafts:
+    - fact_type: lifecycle_coriander_leaf_harvest_window
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: AGE_SPECIFIC
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        record_kind: HARVEST_WINDOW
+  - evidence_kind: coriander_after_emergence_harvest
+    statement: Tuỳ theo mục đích sử dụng, thông thường rau mùi dùng thu hoạch thân lá để ăn tươi. Tiến
+      hành thu hoạch sau khi cây mọc được 30-40 ngày, nhổ dần làm 2-3 đợt cách nhau 7-10 ngày.
+    locator:
+      printed_page: 412
+      pdf_page_zero_based: 420
+      section: QTSX 82 — VI. Thu hoạch lá
+    fact_drafts:
+    - fact_type: lifecycle_coriander_after_emergence_harvest
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: CROP_GENERAL
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        record_kind: HARVEST_WINDOW
+        harvest_age_observation:
+          age_min_days: 30
+          age_max_days: 40
+          age_basis: DAE
+          not_convertible_to_DAS: true
+  snapshot_reference:
+    source_version_id: c4732c48-3078-40e2-b7e3-74486828f02f
+    content_hash: 5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f
+    object_path: agro-rag/v2/sources/22400384-db33-403a-9a9b-736c2a0dd8c3/sha256/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f/source.pdf
+    hash_verified_in_existing_snapshot: true
+- title: Kỹ thuật trồng ngò rí trong mùa mưa và biện pháp phòng trị bệnh thối nhũn
+  canonical_url: https://chicucttbvtvhcm.gov.vn/chuyen-de-ky-thuat/ky-thuat-trong-ngo-ri-trong-mua-mua-va-bien-phap-phong-tri-benh-thoi-nhun-339.html
+  source_org: Chi cục Trồng trọt và Bảo vệ thực vật TP.HCM
+  asset_filename: ngo-ri-mua-mua-hcm.html
+  crop_id: ngo
+  scientific_name: Coriandrum sativum
+  production_system: upland
+  source_type: html
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Rights unverified; short internal review excerpts only. No automatic publication, embedding
+    or redistribution permission.
+  validation:
+    crop_identity_checked: true
+    production_goal: leaf
+    geography: Vietnam first; international references for gap filling, climate/cultivar transfer requires
+      review.
+    scope_warning: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated. Exclude
+      seed/oil/ornamental production.
+    usage_restriction: REVIEW_REQUIRED; NOT AGRONOMICALLY VALIDATED; not field advice.
+  evidence_seeds:
+  - evidence_kind: coriander_seedling_definition
+    statement: Từ 7-10 ngày sau gieo (cây có khoảng 1-2 lá thật).
+    locator:
+      section: 3/ Bón phân thúc — Lần 1
+    age_basis: DAS
+    age_min_days: 7
+    age_max_days: 10
+    fact_drafts:
+    - fact_type: lifecycle_management_milestone_coriander_seedling_definition
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: AGE_SPECIFIC
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        record_kind: MANAGEMENT_MILESTONE
+        morphological_stage_definitions:
+        - stage_code: SEEDLING
+          description_vi: Cây có khoảng 1–2 lá thật tại mốc chăm sóc trong nguồn.
+          criteria:
+          - metric: TRUE_LEAF_COUNT
+            min: 1
+            max: 2
+          age_interval: null
+        lifecycle_observations:
+        - stage_estimate_code: SEEDLING
+          age_basis: DAS
+          age_min_days: 7
+          age_max_days: 10
+          stage_interval: false
+          observation_semantics: SOURCE_OBSERVATION_WINDOW_NOT_STAGE_DURATION
+          morphological_indicators:
+          - metric: TRUE_LEAF_COUNT
+            min: 1
+            max: 2
+        management_event: FIRST_CARE_CHECK
+  snapshot_reference:
+    source_version_id: f084ab9f-880c-4db6-bb98-d79cc5afeefa
+    content_hash: eb3980dd8d7020fca847931b0e814f054f98d842eec2958683b8f9664672cc47
+    object_path: agro-rag/v2/sources/55755d3b-ed66-462f-b64d-cd4f3a06d404/sha256/eb3980dd8d7020fca847931b0e814f054f98d842eec2958683b8f9664672cc47/source.html
+    hash_verified_in_existing_snapshot: true
+- title: Quyết định 2699/QĐ-UBND — rau diếp/xà lách (QTSX 39)
+  canonical_url: https://sonnmt.hungyen.gov.vn/ckfinder/userfiles/files/vanban/document.pdf
+  source_org: UBND tỉnh Hưng Yên
+  asset_filename: quy-trinh-trong-trot-hung-yen-2024.pdf
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  source_type: pdf
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Rights unverified; short internal review excerpts only. No automatic publication, embedding
+    or redistribution permission.
+  validation:
+    crop_identity_checked: true
+    production_goal: leaf
+    geography: Vietnam first; international references for gap filling, climate/cultivar transfer requires
+      review.
+    scope_warning: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated. Leaf
+      lettuce only; exclude cupping/heading.
+    usage_restriction: REVIEW_REQUIRED; NOT AGRONOMICALLY VALIDATED; not field advice.
+  evidence_seeds:
+  - evidence_kind: lettuce_seedling_definition
+    statement: Cây con sau gieo 20-25 ngày có 4-6 lá thật, cây phát triển cân đối, không bị nhiễm sâu
+      bệnh hại, bộ rễ phát triển mạnh là có thể đưa ra trồng ngoài đồng ruộng.
+    locator:
+      printed_page: 251
+      pdf_page_zero_based: 259
+      section: QTSX 39 — III.4
+    age_basis: DAS
+    age_min_days: 20
+    age_max_days: 25
+    fact_drafts:
+    - fact_type: lifecycle_management_milestone_lettuce_seedling_definition
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: AGE_SPECIFIC
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Leaf lettuce only; exclude cupping/heading.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        record_kind: MANAGEMENT_MILESTONE
+        morphological_stage_definitions:
+        - stage_code: SEEDLING
+          description_vi: Cây con có 4–6 lá thật trong quy trình ươm cấy Hưng Yên; cần kiểm tra cây cân
+            đối và khỏe trước cấy.
+          criteria:
+          - metric: TRUE_LEAF_COUNT
+            min: 4
+            max: 6
+          age_interval: null
+          planting_method: transplant
+        lifecycle_observations:
+        - stage_estimate_code: SEEDLING
+          age_basis: DAS
+          age_min_days: 20
+          age_max_days: 25
+          stage_interval: false
+          observation_semantics: SOURCE_OBSERVATION_WINDOW_NOT_STAGE_DURATION
+          planting_method: transplant
+          morphological_indicators:
+          - metric: TRUE_LEAF_COUNT
+            min: 4
+            max: 6
+        management_event: TRANSPLANT_READY
+  snapshot_reference:
+    source_version_id: de028cfb-78ec-48a9-9cb3-20c83c4de8cf
+    content_hash: 5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f
+    object_path: agro-rag/v2/sources/c0e688a7-acc6-4ec0-b88d-f1b4501215c2/sha256/5bd253f7a8088bf44a43900b8df3b8b106e9148ebe7fb5d11c3abe37be967d5f/source.pdf
+    hash_verified_in_existing_snapshot: true
+- title: Lactuca sativa | North Carolina Extension Gardener Plant Toolbox
+  canonical_url: https://plants.ces.ncsu.edu/plants/lactuca-sativa/
+  source_org: North Carolina State Extension
+  asset_filename: lactuca-sativa-ncsu.html
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  source_type: html
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Rights unverified; short internal review excerpts only. No automatic publication, embedding
+    or redistribution permission.
+  validation:
+    crop_identity_checked: true
+    production_goal: leaf
+    geography: Vietnam first; international references for gap filling, climate/cultivar transfer requires
+      review.
+    scope_warning: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated. Leaf
+      lettuce only; exclude cupping/heading.
+    usage_restriction: REVIEW_REQUIRED; NOT AGRONOMICALLY VALIDATED; not field advice.
+  evidence_seeds:
+  - evidence_kind: leaf_lettuce_harvest_windows
+    statement: leaf lettuce is ready 50 to 60 days after seeding and 30 to 45 days after transplanting.
+    locator:
+      section: Description
+      source_locator: harvest paragraph
+    age_basis: DAS
+    age_min_days: 50
+    age_max_days: 60
+    fact_drafts:
+    - fact_type: lifecycle_leaf_lettuce_harvest_windows
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: AGE_SPECIFIC
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Leaf lettuce only; exclude cupping/heading.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        record_kind: HARVEST_WINDOW
+        harvest_windows:
+        - age_basis: DAS
+          age_min_days: 50
+          age_max_days: 60
+        - age_basis: DAT
+          age_min_days: 30
+          age_max_days: 45
+        cultivar_group: leaf_lettuce
+        excluded_cultivar_groups:
+        - heading
+        - romaine
+  snapshot_reference:
+    source_version_id: 0459a43b-0be2-4864-9eab-d85b6b1b77db
+    content_hash: 0c997ce6eb2ec4ae1f784593325550c8a4b3cf169c3eccd61915905b9b07f70c
+    object_path: agro-rag/v2/sources/77e8916d-0cdd-45f4-93b7-e9aeae85d0e3/sha256/0c997ce6eb2ec4ae1f784593325550c8a4b3cf169c3eccd61915905b9b07f70c/source.html
+    hash_verified_in_existing_snapshot: true
+- title: Indigenous aquatic and minor vegetables — water spinach
+  canonical_url: https://epubs.icar.org.in/index.php/IndHort/article/download/105361/41243
+  source_org: Indian Council of Agricultural Research / Indian Horticulture
+  asset_filename: icar-water-spinach.pdf
+  crop_id: rau_muong
+  scientific_name: Ipomoea aquatica
+  production_system: upland
+  source_type: html
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Rights unverified; short internal review excerpts only. No automatic publication, embedding
+    or redistribution permission.
+  validation:
+    crop_identity_checked: true
+    production_goal: leaf
+    geography: Vietnam first; international references for gap filling, climate/cultivar transfer requires
+      review.
+    scope_warning: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated. Upland
+      only; exclude aquatic water spinach.
+    usage_restriction: REVIEW_REQUIRED; NOT AGRONOMICALLY VALIDATED; not field advice.
+  evidence_seeds:
+  - evidence_kind: upland_water_spinach_seedling_definition
+    statement: Transplanting should take place when plants are 10-15 cm high with four true leaves.
+    locator:
+      section: Sowing and planting
+      printed_page: 32
+      pdf_page_zero_based: 2
+    fact_drafts:
+    - fact_type: lifecycle_milestone_upland_spinach_seedling
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: CROP_GENERAL
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Upland only; exclude aquatic water spinach.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        record_kind: MANAGEMENT_MILESTONE
+        morphological_stage_definitions:
+        - stage_code: SEEDLING
+          description_vi: Cây ở mốc bốn lá thật và cao 10–15 cm để cấy trong nguồn.
+          criteria:
+          - metric: TRUE_LEAF_COUNT
+            min: 4
+            max: 4
+          - metric: HEIGHT_CM
+            min: 10
+            max: 15
+          age_interval: null
+          planting_method: transplant
+        management_event: TRANSPLANT_READY
+  - evidence_kind: upland_water_spinach_regrowth_definition
+    statement: Many harvests can be taken if shoots are cut above ground level; allowing secondary shoots
+      to grow from nodes below the cut in upland field condition.
+    locator:
+      section: Harvesting, yield and post harvest management
+      printed_page: 32
+      pdf_page_zero_based: 2
+    fact_drafts:
+    - fact_type: lifecycle_upland_water_spinach_regrowth_definition
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: CROP_GENERAL
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Upland only; exclude aquatic water spinach.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        morphological_stage_definitions:
+        - stage_code: REGROWTH
+          description_vi: Chồi bên phát triển từ các đốt bên dưới vết cắt trong điều kiện ruộng cạn; không
+            gán tuổi sau gieo.
+          criteria: []
+          age_interval: null
+        management_event: AFTER_CUT
+  snapshot_reference:
+    source_version_id: 6b6d36c7-cc5a-4291-ae63-c5da18ec581f
+    content_hash: af74e1c0f9f3d9fb40bb5d889f017344c9f4633e145c9ff01845a459e85dba79
+    object_path: agro-rag/v2/sources/3be94722-6d09-4fb8-a105-17a3cd27edc2/sha256/af74e1c0f9f3d9fb40bb5d889f017344c9f4633e145c9ff01845a459e85dba79/source.pdf
+    hash_verified_in_existing_snapshot: true
+- title: Kỹ thuật tái sinh các loại rau — rau muống cạn
+  canonical_url: https://nongthonmoi.hatinh.gov.vn/Quy-trinh-ky-thuat/Ky-thuat-tai-sinh-cac-loai-rau-69046.html
+  source_org: Văn phòng Điều phối Nông thôn mới Hà Tĩnh; bài của KS Hồ Thị Quyên
+  asset_filename: rau-muong-tai-sinh-ha-tinh.html
+  crop_id: rau_muong
+  scientific_name: Ipomoea aquatica
+  production_system: upland
+  source_type: html
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Rights unverified; short internal review excerpts only. No automatic publication, embedding
+    or redistribution permission.
+  validation:
+    crop_identity_checked: true
+    production_goal: leaf
+    geography: Vietnam first; international references for gap filling, climate/cultivar transfer requires
+      review.
+    scope_warning: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated. Upland
+      only; exclude aquatic water spinach.
+    usage_restriction: REVIEW_REQUIRED; NOT AGRONOMICALLY VALIDATED; not field advice.
+  evidence_seeds:
+  - evidence_kind: upland_water_spinach_regrowth_harvest
+    statement: Thời gian từ lúc thu hoạch lần 1 tới thu hoạch tái sinh là 12 - 15 ngày.
+    locator:
+      section: Rau muống (cạn) — Kỹ thuật cắt tái sinh
+    age_basis: DAC
+    age_min_days: 12
+    age_max_days: 15
+    fact_drafts:
+    - fact_type: lifecycle_upland_water_spinach_regrowth_harvest
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: AGE_SPECIFIC
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Upland only; exclude aquatic water spinach.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        record_kind: HARVEST_WINDOW
+        harvest_age_observation:
+          age_basis: DAC
+          age_min_days: 12
+          age_max_days: 15
+        not_regrowth_stage_duration: true
+  snapshot_reference:
+    source_version_id: 8865e326-bee3-4299-b138-49a1fc04e0b4
+    content_hash: 785ff925ca0f444b1698f8b3149b7f2f5d4c87337f777adfc8b0e089e119a9b9
+    object_path: agro-rag/v2/sources/693320d1-c02d-4c7e-8800-779ef2ec6061/sha256/785ff925ca0f444b1698f8b3149b7f2f5d4c87337f777adfc8b0e089e119a9b9/source.html
+    hash_verified_in_existing_snapshot: true
+- title: Lactuca sativa - PROTA
+  canonical_url: https://plantuse.plantnet.org/en/Lactuca_sativa_(PROTA)
+  source_org: Primary agricultural reference / extension institution
+  asset_filename: lactuca-prota.html
+  crop_id: xa_lach
+  scientific_name: Lactuca sativa
+  production_system: upland
+  source_type: html
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Rights unverified; short internal review excerpts only. No automatic publication, embedding
+    or redistribution permission.
+  validation:
+    crop_identity_checked: true
+    production_goal: leaf
+    geography: Vietnam first; international references for gap filling, climate/cultivar transfer requires
+      review.
+    scope_warning: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated. Leaf
+      lettuce only; exclude cupping/heading.
+    usage_restriction: REVIEW_REQUIRED; NOT AGRONOMICALLY VALIDATED; not field advice.
+  evidence_seeds:
+  - evidence_kind: lettuce_germination_observation
+    statement: germinates within 1–4 days
+    locator:
+      section: Growth and development
+      paragraph: 1
+    age_basis: DAS
+    age_min_days: 1
+    age_max_days: 4
+    fact_drafts:
+    - fact_type: lifecycle_lettuce_germination_observation
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: AGE_SPECIFIC
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Leaf lettuce only; exclude cupping/heading.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        lifecycle_observations:
+        - stage_estimate_code: GERMINATION
+          age_basis: DAS
+          age_min_days: 1
+          age_max_days: 4
+          stage_interval: false
+          observation_semantics: SOURCE_OBSERVATION_WINDOW_NOT_STAGE_DURATION
+          conditions:
+            source_temperature_C:
+            - 15
+            - 25
+          conditions_verified: false
+  - evidence_kind: lettuce_germination_definition
+    statement: Seedling with epigeal germination.
+    locator:
+      section: Description
+      item: Seedling
+    fact_drafts:
+    - fact_type: lifecycle_lettuce_germination_definition
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: CROP_GENERAL
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Leaf lettuce only; exclude cupping/heading.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        morphological_stage_definitions:
+        - stage_code: GERMINATION
+          description_vi: Nảy mầm kiểu thượng địa; lá mầm nhô lên khi cây mọc.
+          criteria: []
+          age_interval: null
+  - evidence_kind: leaf_lettuce_vegetative_definition
+    statement: in a loose rosette
+    locator:
+      section: Other botanical information
+      paragraph: Bunching lettuce
+    fact_drafts:
+    - fact_type: lifecycle_leaf_lettuce_vegetative_definition
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: CROP_GENERAL
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Leaf lettuce only; exclude cupping/heading.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        morphological_stage_definitions:
+        - stage_code: VEGETATIVE_GROWTH
+          description_vi: Xà lách lá phát triển các lá trong hoa thị rời; không gán cupping/heading cho
+            xà lách lá.
+          criteria: []
+          age_interval: null
+        cultivar_group: bunching_leaf_lettuce
+  - evidence_kind: lettuce_rosette_after_emergence_observation
+    statement: Rosette formation becomes apparent in the third week after emergence
+    locator:
+      section: Growth and development
+      paragraph: 2
+    fact_drafts:
+    - fact_type: lifecycle_lettuce_rosette_after_emergence_observation
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: CROP_GENERAL
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Leaf lettuce only; exclude cupping/heading.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        lifecycle_observations:
+        - event: ROSETTE_FORMATION
+          age_basis: DAE
+          age_min_weeks: 3
+          age_max_weeks: 3
+          stage_estimate_code: VEGETATIVE_GROWTH
+          stage_interval: false
+          not_convertible_to_DAS: true
+- title: Ipomoea aquatica - PROSEA
+  canonical_url: https://plantuse.plantnet.org/en/Ipomoea_aquatica_(PROSEA)
+  source_org: Primary agricultural reference / extension institution
+  asset_filename: ipomoea-prosea.html
+  crop_id: rau_muong
+  scientific_name: Ipomoea aquatica
+  production_system: upland
+  source_type: html
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Rights unverified; short internal review excerpts only. No automatic publication, embedding
+    or redistribution permission.
+  validation:
+    crop_identity_checked: true
+    production_goal: leaf
+    geography: Vietnam first; international references for gap filling, climate/cultivar transfer requires
+      review.
+    scope_warning: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated. Upland
+      only; exclude aquatic water spinach.
+    usage_restriction: REVIEW_REQUIRED; NOT AGRONOMICALLY VALIDATED; not field advice.
+  evidence_seeds:
+  - evidence_kind: upland_water_spinach_germination_definition
+    statement: Seedling exhibits epigeal germination, with horseshoe-shaped cotyledons.
+    locator:
+      section: Description
+      item: Seedling
+    fact_drafts:
+    - fact_type: lifecycle_upland_water_spinach_germination_definition
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: CROP_GENERAL
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Upland only; exclude aquatic water spinach.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        morphological_stage_definitions:
+        - stage_code: GERMINATION
+          description_vi: Cây mọc kiểu thượng địa với lá mầm hình móng ngựa; nguồn không ghi ngày nảy
+            mầm.
+          criteria: []
+          age_interval: null
+        source_scope: Species morphology, not aquatic cultivation instructions.
+  - evidence_kind: upland_water_spinach_vegetative_observation
+    statement: lateral branches from cotyledonary buds 2-3 weeks after sowing.
+    locator:
+      section: Growth and development
+      paragraph: 1
+    age_basis: DAS
+    age_min_days: 14
+    age_max_days: 21
+    fact_drafts:
+    - fact_type: lifecycle_upland_water_spinach_vegetative_observation
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: AGE_SPECIFIC
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Upland only; exclude aquatic water spinach.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        morphological_stage_definitions:
+        - stage_code: VEGETATIVE_GROWTH
+          description_vi: Bắt đầu phát triển nhánh bên từ chồi lá mầm trong quan sát nguồn.
+          criteria: []
+          age_interval: null
+        lifecycle_observations:
+        - stage_estimate_code: VEGETATIVE_GROWTH
+          age_basis: DAS
+          age_min_days: 14
+          age_max_days: 21
+          stage_interval: false
+          observation_semantics: SOURCE_OBSERVATION_WINDOW_NOT_STAGE_DURATION
+          source_age_expression: 2-3 weeks after sowing
+          unit_conversion: weeks multiplied by 7 only; not a derived stage interval
+        source_scope: Species-level development, cultivar unspecified; upland research estimate requires
+          transfer review.
+  - evidence_kind: upland_water_spinach_first_harvest
+    statement: Harvesting may start 20-30(-50) days after sowing.
+    locator:
+      section: Growth and development
+      paragraph: 2
+    age_basis: DAS
+    age_min_days: 20
+    age_max_days: 50
+    fact_drafts:
+    - fact_type: lifecycle_upland_water_spinach_first_harvest
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: AGE_SPECIFIC
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Upland only; exclude aquatic water spinach.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        record_kind: HARVEST_WINDOW
+        harvest_age_observation:
+          age_basis: DAS
+          usual_min_days: 20
+          usual_max_days: 30
+          reported_outer_max_days: 50
+        source_scope: General species reference, cultivation-system-specific duration not established.
+- title: Cilantro / Coriander - Wisconsin Extension
+  canonical_url: https://hort.extension.wisc.edu/articles/cilantro-coriander-coriandrum-sativum/
+  source_org: Primary agricultural reference / extension institution
+  asset_filename: cilantro-wisconsin.html
+  crop_id: ngo
+  scientific_name: Coriandrum sativum
+  production_system: upland
+  source_type: html
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Rights unverified; short internal review excerpts only. No automatic publication, embedding
+    or redistribution permission.
+  validation:
+    crop_identity_checked: true
+    production_goal: leaf
+    geography: Vietnam first; international references for gap filling, climate/cultivar transfer requires
+      review.
+    scope_warning: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated. Exclude
+      seed/oil/ornamental production.
+    usage_restriction: REVIEW_REQUIRED; NOT AGRONOMICALLY VALIDATED; not field advice.
+  evidence_seeds:
+  - evidence_kind: coriander_vegetative_definition
+    statement: The young plants produce wide, flat leaves
+    locator:
+      section: Growing Cilantro / Coriander
+      paragraph: 1
+    fact_drafts:
+    - fact_type: lifecycle_coriander_vegetative_definition
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: CROP_GENERAL
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        morphological_stage_definitions:
+        - stage_code: VEGETATIVE_GROWTH
+          description_vi: Cây non phát triển lá rộng, phẳng trước trổ ngồng; không gán tuổi Wisconsin
+            cho Hoài Nhơn.
+          criteria: []
+          age_interval: null
+  - evidence_kind: coriander_bolting_definition
+    statement: it produces lacy and fern-like leaves along the flower stalk.
+    locator:
+      section: Growing Cilantro / Coriander
+      paragraph: 1
+    fact_drafts:
+    - fact_type: lifecycle_coriander_bolting_definition
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: CROP_GENERAL
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        morphological_stage_definitions:
+        - stage_code: BOLTING
+          description_vi: Khi trổ ngồng, lá trên thân mang hoa chuyển dạng tơ/xẻ mảnh; phân biệt với sản
+            xuất ăn lá.
+          criteria: []
+          age_interval: null
+        production_goal_distinction: Leaf development before bolting versus seed production; seed duration
+          excluded.
+- title: UF/IFAS HS582 - Chrysanthemum, Edible
+  canonical_url: https://www.growables.org/informationVeg/documents/ChrysanthemumEdible.pdf
+  source_org: Primary agricultural reference / extension institution
+  asset_filename: chrysanthemum-edible-ufifas.pdf
+  verified_sha256: e2ad0956299db74669368f4d24ba26d38f22558c13ec0a6f8edb10c082e7f9b0
+  crop_id: cai_cuc
+  scientific_name: Glebionis coronaria
+  production_system: upland
+  source_type: pdf
+  validation_status: VALIDATED_FOR_REVIEW
+  license_notes: Rights unverified; short internal review excerpts only. No automatic publication, embedding
+    or redistribution permission.
+  validation:
+    crop_identity_checked: true
+    production_goal: leaf
+    geography: Vietnam first; international references for gap filling, climate/cultivar transfer requires
+      review.
+    scope_warning: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated. Exclude
+      seed/oil/ornamental production.
+    usage_restriction: REVIEW_REQUIRED; NOT AGRONOMICALLY VALIDATED; not field advice.
+  evidence_seeds:
+  - evidence_kind: edible_chrysanthemum_young_leaf_harvest
+    statement: The young tender leaves are ready for harvest about a month after the seeds are sown.
+    locator:
+      pdf_page_zero_based: 0
+      section: Culture
+      publication: HS582
+    fact_drafts:
+    - fact_type: lifecycle_edible_chrysanthemum_young_leaf_harvest
+      fact_payload:
+        claim_type: source_bound_lifecycle_assertion
+        production_goal: leaf
+        fact_scope: CROP_GENERAL
+        applicability: Edible leaf production; cultivar and local Hoai Nhon applicability unvalidated.
+          Exclude seed/oil/ornamental production.
+        limitations: Conditional source reference only, not a universal stage duration. No local calibration,
+          automatic rights grant, inferred intervals or DAS/DAT/DAC conversion.
+        stage_interval_supported: false
+        record_kind: HARVEST_WINDOW
+        harvest_criteria:
+        - description_vi: Lá non mềm sẵn sàng thu; tuổi khoảng một tháng chỉ là tham khảo tại Florida.
+        harvest_age_observation:
+          age_basis: DAS
+          approximate_age_months: 1
+          do_not_convert_month_to_fixed_days: true
+        source_geography: Florida gardens, fall/spring; South Florida winter
+        source_version_label: HS582; revised September 2015, reviewed October 2018
+        visual_pdf_verification: 'VERIFIED: single page rendered and visually checked; Culture paragraph,
+          young tender leaves about a month after sowing; publication footer HS582, revised September 2015,
+          reviewed October 2018. SHA256 e2ad0956299db74669368f4d24ba26d38f22558c13ec0a6f8edb10c082e7f9b0.'
+- title: "Brassica juncea phenological observations — Zunaidi, Lim and Metali (2021), Heliyon e07945"
+  canonical_url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8436076/fullTextXML
+  source_org: "Author article published in Heliyon; official Europe PMC public full-text XML API"
+  asset_filename: brassica-juncea-bbch-europepmc.xml
+  verified_sha256: 4d53130c8d4a2ff8f728fabfc8c8510bc4c7f2c494e992cc4ee24469f2b7eb3a
+  source_type: xml
+  crop_id: cai_xanh
+  scientific_name: Brassica juncea
+  production_system: upland
+  validation_status: VALIDATED_FOR_REVIEW
+  article_identity:
+    doi: 10.1016/j.heliyon.2021.e07945
+    pmcid: PMC8436076
+    pmid: '34541353'
+    published: '2021-09-06'
+    author_version: "Publisher article supplied as JATS XML by Europe PMC; PMC version 1"
+  license_notes: "Article XML states CC BY 4.0. This records the observed statement only; an actual reviewer must confirm use rights before publication or embedding."
+  validation:
+    crop_identity_checked: true
+    production_goal: leaf
+    geography: "A raised-bed agricultural field experiment at Bukit Agok, Brunei Darussalam, September–October 2018; cultivar unspecified."
+    scope_warning: "Curly mustard Brassica juncea grown as a leafy vegetable. BBCH code descriptions in the author Figure 3 caption support morphology, not universal stage age intervals. The coarse project categories remain review candidates."
+    usage_restriction: "REVIEW_REQUIRED; not locally calibrated for Hoài Nhơn and not agronomically validated field advice. No heavy-metal, soil, fertilizer or chemical rules are imported."
+    acquisition_check: "Official public API HTTP 200, application/xml, 125751 bytes. XML parsed with ElementTree; all excerpts verified in the original Figure 3 caption or experimental methods. Browser article and original journal access failures were not bypassed."
+  evidence_seeds:
+  - evidence_kind: mustard_bbch_germination_definition
+    statement: seed imbibition
+    locator: {xml_id: fig3, section: "Figure 3 caption", bbch_code: '01', doi: 10.1016/j.heliyon.2021.e07945}
+    fact_drafts:
+    - fact_type: lifecycle_mustard_bbch_germination_definition
+      fact_payload:
+        claim_type: source_bound_morphological_definition
+        fact_scope: CROP_GENERAL
+        production_goal: leaf
+        applicability: "Brassica juncea leaf-crop field experiment in Brunei; BBCH 01 description only."
+        limitations: "Seed imbibition is an early germination event, not proof of emergence or a complete age interval. Project category requires agronomic review."
+        stage_interval_supported: false
+        morphological_stage_definitions:
+        - stage_code: GERMINATION
+          source_stage_code: BBCH_01
+          description_vi: "Khởi đầu hút nước của hạt theo BBCH 01 trong chú thích hình tác giả; chưa đồng nghĩa cây đã mọc."
+          criteria: []
+          age_interval: null
+  - evidence_kind: mustard_bbch_leaf_development_definition
+    statement: second true leaf unfolded
+    locator: {xml_id: fig3, section: "Figure 3 caption", bbch_code: '12', doi: 10.1016/j.heliyon.2021.e07945}
+    fact_drafts:
+    - fact_type: lifecycle_mustard_bbch_leaf_development_definition
+      fact_payload:
+        claim_type: source_bound_morphological_definition
+        fact_scope: CROP_GENERAL
+        production_goal: leaf
+        applicability: "Brassica juncea in the author BBCH 12 caption; one explicit leaf-development observation."
+        limitations: "The second true leaf unfolding is one morphology event. It does not define the full seedling period, and no age is assigned. The project SEEDLING grouping requires review."
+        stage_interval_supported: false
+        morphological_stage_definitions:
+        - stage_code: SEEDLING
+          source_stage_code: BBCH_12
+          description_vi: "Lá thật thứ hai đã mở theo BBCH 12; đây là một mốc phát triển lá được nhóm vào cây con trong bản nghiên cứu."
+          criteria: []
+          age_interval: null
+  - evidence_kind: mustard_bbch_rosette_definition
+    statement: leaf rosette has reached 30%
+    locator: {xml_id: fig3, section: "Figure 3 caption", bbch_code: '33', doi: 10.1016/j.heliyon.2021.e07945}
+    fact_drafts:
+    - fact_type: lifecycle_mustard_bbch_rosette_definition
+      fact_payload:
+        claim_type: source_bound_morphological_definition
+        fact_scope: CROP_GENERAL
+        production_goal: leaf
+        applicability: "Brassica juncea in the author BBCH 33 caption; expected cultivar rosette diameter is the reference."
+        limitations: "The source criterion is 30% of expected rosette diameter; expected diameter is cultivar dependent and unavailable here. Do not infer diameter, age or a machine predicate."
+        stage_interval_supported: false
+        morphological_stage_definitions:
+        - stage_code: VEGETATIVE_GROWTH
+          source_stage_code: BBCH_33
+          description_vi: "Hoa thị lá đạt 30% đường kính kỳ vọng theo BBCH 33; phải có thông tin giống để đối chiếu tỷ lệ này."
+          criteria: []
+          age_interval: null
+  - evidence_kind: mustard_bbch_leaf_mass_harvest_criterion
+    statement: typical leaf mass reached
+    locator: {xml_id: fig3, section: "Figure 3 caption", bbch_code: '49', doi: 10.1016/j.heliyon.2021.e07945}
+    fact_drafts:
+    - fact_type: lifecycle_mustard_bbch_leaf_mass_harvest_criterion
+      fact_payload:
+        claim_type: source_bound_harvest_morphology_reference
+        record_kind: HARVEST_WINDOW
+        fact_scope: CROP_GENERAL
+        production_goal: leaf
+        applicability: "Brassica juncea BBCH 49 in one Brunei field experiment; descriptive leaf biomass reference."
+        limitations: "Typical leaf mass depends on variety. No numerical mass, age interval, market readiness guarantee or Vietnam harvest prescription is inferred."
+        stage_interval_supported: false
+        harvest_criteria:
+        - source_stage_code: BBCH_49
+          description_vi: "Đạt khối lượng lá điển hình của giống theo BBCH 49; nguồn không cung cấp khối lượng chuẩn cho giống trồng tại Hoài Nhơn."
+  - evidence_kind: mustard_experimental_germination_observation
+    statement: approximately 6 days to germinate
+    locator: {section: "2.2 Study species, sampling and pre-treatment", xml_id: p0045, doi: 10.1016/j.heliyon.2021.e07945, source_age_label: "Figure 3 uses DAP (days after planting)"}
+    fact_drafts:
+    - fact_type: lifecycle_mustard_experimental_germination_observation
+      fact_payload:
+        claim_type: experimental_age_observation
+        fact_scope: CROP_GENERAL
+        production_goal: leaf
+        applicability: "Brassica juncea sown directly in planting holes in the Brunei field experiment."
+        limitations: "Approximately six days is an experimental observation. The source figure labels age DAP; no automatic DAP/DAS/DAT conversion or general field schedule is made."
+        stage_interval_supported: false
+        lifecycle_observations:
+        - stage_estimate_code: GERMINATION
+          age_basis: SOURCE_DAP
+          age_min_days: 6
+          age_max_days: 6
+          approximate: true
+          stage_interval: false
+          not_convertible_to_DAS: true

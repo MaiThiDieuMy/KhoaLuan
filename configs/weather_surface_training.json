@@ -1,0 +1,13 @@
+{
+  "schema": "surface_local_candidate_v1",
+  "scope": "manual_local_research_candidate",
+  "epochs": 3,
+  "batch_size": 8,
+  "threads": 2,
+  "seed": 20261129,
+  "learning_rate": 0.0001,
+  "replay_origins": 256,
+  "timeout_seconds": 7200,
+  "automatic_promotion": false,
+  "protocol": "new ERA5 chronological 60/20/20 origin roles; remove label overlap with 360h purge; old accepted train-only replay; validation selects epoch; test compares frozen single-member baseline; never claim ensemble or live IFS skill"
+}

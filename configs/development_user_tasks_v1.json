@@ -1,0 +1,108 @@
+{
+  "schema": "farmer_task_coverage_audit_v1",
+  "date": "2026-12-05",
+  "purpose": "Correct benchmark-driven prioritization: map existing farmer tasks to input needs, Weather, knowledge and decision requirements before choosing a data intervention.",
+  "benchmark": "configs/rag_sources/farmer_answer_benchmark_v1.json",
+  "wording_baseline": "reports/development/20261205_task_groups_after04",
+  "canonical_cases": "configs/rag_sources/canonical_chat_cases_v1.jsonl",
+  "corpus": "data/agri_rag/canonical",
+  "views": "reports/agricultural_canonical/crop_knowledge",
+  "eligible_split": "development",
+  "clock": "2026-12-05T08:00:00+07:00",
+  "group_tasks": {
+    "field_weather": "WEATHER",
+    "horizon_outlook": "WEATHER",
+    "irrigation_need": "IRRIGATION",
+    "irrigation_time": "IRRIGATION",
+    "fertilization": "FERTILIZATION",
+    "fertilization_time": "FERTILIZATION",
+    "washoff": "FERTILIZATION",
+    "spraying": "SPRAYING",
+    "spraying_time": "SPRAYING",
+    "heat": "CROP_WEATHER",
+    "cold": "CROP_WEATHER",
+    "sowing_suitability": "SOWING_PLANTING",
+    "sowing_comparison": "SOWING_PLANTING",
+    "harvest": "HARVEST",
+    "post_rain": "POST_RAIN_CARE",
+    "production_plan": "WORK_PLAN"
+  },
+  "tasks": {
+    "IRRIGATION": {
+      "user_question": "Có cần tưới không? Tưới lúc nào? Bao nhiêu?",
+      "knowledge": "Đúng cây/giai đoạn/hệ trồng; hướng dẫn tưới và cơ sở định lượng nếu cần lượng.",
+      "weather": "Mưa theo khoảng giờ, độ mới và độ phủ; ET0/ETc chỉ khi thật sự có và đúng đơn vị.",
+      "context": "Vị trí/thời điểm, cây, hệ/giai đoạn; để tính lượng cần diện tích, phương pháp và căn cứ nhu cầu nước.",
+      "measure": "Đúng việc/giờ/cây; dùng đúng khoảng mưa; đề nghị có điều kiện; không đổi thiếu dữ liệu thành khô hoặc tự tính lít."
+    },
+    "FERTILIZATION": {
+      "user_question": "Đến lúc bón chưa? Bón ngày/giờ nào? Mưa sau bón cần hiểu sao?",
+      "knowledge": "Mốc/điều kiện bón đúng gốc tuổi và quy trình; loại phân, cách dùng, nhật ký/thu hoạch khi cần.",
+      "weather": "Mưa trước/sau giờ thao tác, khoảng tích lũy và độ phủ; không tự suy%rửa trôi.",
+      "context": "Cây/giai đoạn, lần bón trước, loại/phương pháp bón, ngày thu dự kiến khi liên quan.",
+      "measure": "Đúng quyết định đang hỏi; không đưa quy tắc chờ hoặc liều không có căn cứ; nhận đúng tưới phân là yêu cầu có liên quan bón."
+    },
+    "SPRAYING": {
+      "user_question": "Phun gì? Có nên phun lúc này? Khoảng nào thời tiết phù hợp hơn?",
+      "knowledge": "Phân biệt thuốc BVTV, phân bón lá, phun nước; đúng mục đích, nhãn/hướng dẫn sản phẩm và phạm vi áp dụng.",
+      "weather": "Mưa/gió và các biến được hướng dẫn sản phẩm yêu cầu; không tự đặt ngưỡng an toàn hoặc thời gian khô.",
+      "context": "Chất/sản phẩm định phun, mục đích, cây/đối tượng và điều kiện nhãn; thiếu chất thì hỏi rõ.",
+      "measure": "Không nhầm mọi phun là thuốc; tách so sánh thời tiết khỏi cho phép dùng sản phẩm; đúng nhãn/đối tượng trước kết luận thao tác."
+    },
+    "SOWING_PLANTING": {
+      "user_question": "Nên gieo/cấy bây giờ hay ngày khác? Cần lưu ý gì?",
+      "knowledge": "Phân biệt gieo hạt/cấy/trồng cành; mùa vụ, kỹ thuật gieo/cấy và điều kiện đúng phương pháp; nảy mầm chỉ là một phần khi gieo hạt.",
+      "weather": "So sánh mưa/nhiệt độ/gió theo những khoảng thật sự có dữ liệu và nguồn phù hợp.",
+      "context": "Cây/giống, phương pháp dự định, vị trí/thời điểm và hệ trồng.",
+      "measure": "Không lấy nảy mầm thay điều kiện cấy, không bảo đảm nảy mầm/năng suất chỉ từ dự báo; nêu dữ liệu thiếu."
+    },
+    "HARVEST": {
+      "user_question": "Đã đủ thu chưa? Chọn ngày/giờ thu nào?",
+      "knowledge": "Tiêu chí thu đúng mục tiêu lá/cắt nhiều lần/nhổ; gốc tuổi và điều kiện/cách ly khi có.",
+      "weather": "Mưa/gió theo khoảng giờ phù hợp thao tác, không quyết định độ chín chỉ từ thời tiết.",
+      "context": "Cây/giống, tuổi và gốc tuổi, dấu hiệu thực tế, cách thu, nhật ký liên quan.",
+      "measure": "Tách đủ điều kiện thu với thời tiết thao tác; không nhậpDAS/DAT hoặc các dạng rau."
+    },
+    "POST_RAIN_CARE": {
+      "user_question": "Sau mưa kiểm tra/làm gì? Có cần che hoặc thoát nước?",
+      "knowledge": "Biện pháp đúng cây/hệ và điều kiện được quan sát; phân biệt phòng trước mưa với xử lý sau ngập.",
+      "weather": "Dự báo/lịch sử nguồn nào có thì dùng đúng; không gọi forecast là quan trắc ruộng.",
+      "context": "Người dùng đã thấy gì tại ruộng; tình trạng ngập/hư hại và khả năng thao tác an toàn nếu liên quan.",
+      "measure": "Không chẩn đoán bệnh/ngập chỉ từ dự báo, không bỏ điều kiện của nguồn."
+    },
+    "WEATHER": {
+      "user_question": "Mưa, gió, nhiệt độ ra sao và khi nào?",
+      "knowledge": "Hợp đồng biến/đơn vị/khoảng tích lũy, cách đọc dự báo.",
+      "weather": "Forecast thật, đúng vị trí/thời gian, độ mới/độ phủ và nguồn.",
+      "context": "Vị trí và khoảng hỏi; chưa cần lôi kỹ thuật gieo vào mọi câu thời tiết.",
+      "measure": "Đúng số/giờ/đơn vị, không lấp thiếu bằng0; forecast skill đo riêngMAE/RMSE/POD/CSI/FAR."
+    },
+    "CROP_WEATHER": {
+      "user_question": "Nóng/lạnh/nắng/mưa như vậy cần chú ý gì cho cây?",
+      "knowledge": "Phản ứng cây và phạm vi nguồn đúng giai đoạn/giống/hệ; ngưỡng chỉ khi nguồn đủ.",
+      "weather": "Biến phù hợp và khoảng tiếp xúc thực sự có; không đổi điều kiện buồng thí nghiệm thành tối ưu ngoài đồng.",
+      "context": "Cây/giai đoạn/giống và quan sát nếu muốn kết luận ảnh hưởng đã xảy ra.",
+      "measure": "Tách cảnh báo thời tiết và chẩn đoán hại thực tế; không suy nhu cầu tưới chỉ từ trời nóng."
+    },
+    "WORK_PLAN": {
+      "user_question": "Trong các ngày tới nên ưu tiên theo dõi/cân nhắc việc gì?",
+      "knowledge": "Ghép các task phù hợp có căn cứ, không tự phát sinh lịch thuốc/phân/tưới.",
+      "weather": "Horizon thực có, sự kiện/biến theo khoảng và độ phủ.",
+      "context": "Các việc người dùng dự định và thông tin ruộng; không đoán mọi việc đều cần làm.",
+      "measure": "Công việc có lý do/căn cứ/thời điểm; tách việc so sánh được và còn cần thông tin."
+    }
+  },
+  "priority_policy": [
+    "No observed farmer-usage frequencies are available: do not invent which task is most common.",
+    "Audit broad existing development tasks and routing/source suitability first; do not acquire solely to fill the50-case matrix.",
+    "Choose the next bounded intervention by observed failure, decision consequence, reusable task coverage and source availability; record why alternatives wait.",
+    "Narrow factual gaps remain valid backlog items but do not automatically outrank irrigation, fertilization, spraying or planting workflows."
+  ],
+  "budgets": {
+    "provider_calls": 0,
+    "new_embedding_inference": 0,
+    "new_reranker_inference": 0,
+    "weather_training": 0
+  },
+  "scope": "Offline source/task inventory and canonical topic routing inspection, not live HTTP, end-to-end decision accuracy, expert gold, product usage analytics or a serving change."
+}

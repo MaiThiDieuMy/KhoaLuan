@@ -18,6 +18,14 @@
     "south": 13.5,
     "east": 109.25
   },
+  "operational_contract_coverage": {
+    "contract_path": "configs/weather_contract.yaml",
+    "acquisition_rectangle_cells": 18,
+    "polygon_intersecting_cells_covered": 16,
+    "polygon_intersecting_cells_missing": 0,
+    "buffer_cells": 2,
+    "coverage_check": "coordinate_derived_not_covered_by_current_audit_box_flag"
+  },
   "total_selected_cells": 16,
   "center_inside_cells": 7,
   "covered_by_existing_audit_box": 5,

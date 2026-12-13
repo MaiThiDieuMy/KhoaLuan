@@ -1,0 +1,339 @@
+.landing-scroll-experience {
+  --scrolly-hero-opacity: 1;
+  --scrolly-hero-x: 0px;
+  --scrolly-hero-y: 0px;
+  --scrolly-hero-scale: 1;
+  --scrolly-hero-rotate: 0deg;
+  --scrolly-preview-opacity: 1;
+  --scrolly-preview-x: 0px;
+  --scrolly-preview-y: 0px;
+  --scrolly-preview-scale: 1;
+  --scrolly-preview-rotate: 0deg;
+  --scrolly-intelligence-opacity: 0;
+  --scrolly-surface-alpha: 0;
+  --scrolly-surface-top: 22%;
+  --scrolly-surface-right: 4%;
+  --scrolly-surface-bottom: 20%;
+  --scrolly-surface-left: 43%;
+  --scrolly-surface-radius: 30px;
+  --scrolly-copy-opacity: 0;
+  --scrolly-copy-x: 0px;
+  --scrolly-copy-y: 28px;
+  --scrolly-copy-scale: .92;
+  --scrolly-copy-clip: 100%;
+  --scrolly-visual-opacity: 0;
+  --scrolly-visual-x: 0px;
+  --scrolly-visual-y: 20px;
+  --scrolly-visual-scale: .96;
+  --scrolly-visual-clip: 100%;
+  --scrolly-weather-label-opacity: 0;
+  --scrolly-assistant-label-opacity: 0;
+  --scrolly-canvas-y: 0px;
+  --scrolly-canvas-scale: 1;
+  --scrolly-canvas-opacity: 1;
+  --copy-location-opacity: 1;
+  --copy-location-y: 0px;
+  --copy-timeline-opacity: 0;
+  --copy-timeline-y: 12px;
+  --copy-answer-opacity: 0;
+  --copy-answer-y: 12px;
+  --map-x: 0%;
+  --map-y: 0%;
+  --map-rotate: -2deg;
+  --map-scale: 1;
+  --map-opacity: 1;
+  --timeline-x: 0%;
+  --timeline-y: 0%;
+  --timeline-rotate: 2deg;
+  --timeline-scale: 1;
+  --timeline-opacity: 1;
+  --answer-x: 0%;
+  --answer-y: 120%;
+  --answer-scale: .9;
+  --answer-opacity: 0;
+  position: relative;
+  height: 300svh;
+  background: #f8faf5;
+}
+
+.landing-scroll-anchor {
+  position: absolute;
+  top: 32%;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+  scroll-margin-top: 0;
+}
+
+.landing-scroll-stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: clip;
+  isolation: isolate;
+  perspective: 1400px;
+  transform-style: preserve-3d;
+  background: #f8faf5;
+}
+
+.landing-scroll-scene {
+  position: absolute;
+  inset: 0;
+  min-width: 0;
+}
+
+.landing-scroll-garden {
+  z-index: 1;
+}
+
+.landing-scroll-garden .landing-hero {
+  height: 100%;
+  min-height: 100%;
+}
+
+.landing-scroll-garden .landing-hero > .relative {
+  min-height: 100%;
+}
+
+.landing-scroll-garden .landing-hero-copy {
+  opacity: var(--scrolly-hero-opacity);
+  transform: translate3d(var(--scrolly-hero-x), var(--scrolly-hero-y), -80px) scale(var(--scrolly-hero-scale)) rotateY(var(--scrolly-hero-rotate));
+  transform-origin: 24% 50%;
+  will-change: transform, opacity;
+}
+
+.landing-scroll-garden .living-weather-canvas {
+  opacity: var(--scrolly-canvas-opacity);
+  transform: translate3d(0, var(--scrolly-canvas-y), -120px) scale(var(--scrolly-canvas-scale));
+  transform-origin: 50% 48%;
+  will-change: transform, opacity;
+}
+
+.landing-preview-scrolly {
+  width: 100%;
+  max-width: 34rem;
+  opacity: var(--scrolly-preview-opacity);
+  transform: translate3d(var(--scrolly-preview-x), var(--scrolly-preview-y), 70px) scale(var(--scrolly-preview-scale)) rotate(var(--scrolly-preview-rotate));
+  transform-origin: 55% 50%;
+  will-change: transform, opacity;
+}
+
+.landing-preview-scrolly .weather-preview-wrap {
+  max-width: none;
+}
+
+.landing-scroll-intelligence {
+  z-index: 2;
+  border: 0 !important;
+  background: rgba(248, 250, 245, var(--scrolly-surface-alpha)) !important;
+  opacity: var(--scrolly-intelligence-opacity);
+  clip-path: inset(var(--scrolly-surface-top) var(--scrolly-surface-right) var(--scrolly-surface-bottom) var(--scrolly-surface-left) round var(--scrolly-surface-radius));
+  pointer-events: none;
+  will-change: clip-path, opacity;
+}
+
+.landing-scroll-intelligence .landing-intelligence-story,
+.landing-scroll-intelligence .landing-intelligence-stage {
+  height: 100%;
+  min-height: 0;
+}
+
+.landing-scroll-intelligence .landing-intelligence-stage {
+  box-sizing: border-box;
+  padding-block: clamp(2rem, 6svh, 4.5rem);
+}
+
+.landing-scroll-intelligence .landing-intelligence-copy {
+  opacity: var(--scrolly-copy-opacity);
+  clip-path: inset(0 var(--scrolly-copy-clip) 0 0);
+  transform: translate3d(var(--scrolly-copy-x), var(--scrolly-copy-y), 0) scale(var(--scrolly-copy-scale));
+  transform-origin: 0 50%;
+  will-change: transform, opacity, clip-path;
+}
+
+.landing-story-scene-label {
+  display: grid;
+}
+
+.landing-story-label-weather,
+.landing-story-label-assistant {
+  grid-area: 1 / 1;
+  transition: none;
+}
+
+.landing-scroll-intelligence .landing-story-label-weather {
+  opacity: var(--scrolly-weather-label-opacity);
+}
+
+.landing-scroll-intelligence .landing-story-label-assistant {
+  opacity: var(--scrolly-assistant-label-opacity);
+}
+
+.landing-scroll-intelligence .landing-story-eyebrow,
+.landing-scroll-intelligence .landing-story-rail {
+  opacity: var(--scrolly-copy-opacity);
+  will-change: opacity;
+}
+
+.landing-scroll-intelligence .intelligence-copy-state {
+  transition: none;
+}
+
+.landing-scroll-intelligence .intelligence-copy-location {
+  opacity: var(--copy-location-opacity) !important;
+  transform: translate3d(0, var(--copy-location-y), 0) !important;
+}
+
+.landing-scroll-intelligence .intelligence-copy-timeline {
+  opacity: var(--copy-timeline-opacity) !important;
+  transform: translate3d(0, var(--copy-timeline-y), 0) !important;
+}
+
+.landing-scroll-intelligence .intelligence-copy-answer {
+  opacity: var(--copy-answer-opacity) !important;
+  transform: translate3d(0, var(--copy-answer-y), 0) !important;
+}
+
+.landing-scroll-intelligence .intelligence-visual {
+  opacity: var(--scrolly-visual-opacity);
+  clip-path: inset(0 var(--scrolly-visual-clip) 0 0 round 1.7rem);
+  transform: translate3d(var(--scrolly-visual-x), var(--scrolly-visual-y), 0) scale(var(--scrolly-visual-scale));
+  transform-origin: 52% 54%;
+  will-change: transform, opacity, clip-path;
+}
+
+.landing-scroll-experience[data-scrolly-measuring="true"] .landing-preview-scrolly,
+.landing-scroll-experience[data-scrolly-measuring="true"] .intelligence-visual {
+  opacity: 1 !important;
+  transform: none !important;
+  clip-path: none !important;
+}
+
+.landing-scroll-intelligence .intelligence-map-card {
+  opacity: var(--map-opacity) !important;
+  transform: translate3d(var(--map-x), var(--map-y), 0) rotate(var(--map-rotate)) scale(var(--map-scale)) !important;
+  transition: none !important;
+}
+
+.landing-scroll-intelligence .intelligence-timeline-card {
+  opacity: var(--timeline-opacity) !important;
+  transform: translate3d(var(--timeline-x), var(--timeline-y), 0) rotate(var(--timeline-rotate)) scale(var(--timeline-scale)) !important;
+  transition: none !important;
+}
+
+.landing-scroll-intelligence .intelligence-answer-card {
+  opacity: var(--answer-opacity) !important;
+  transform: translate3d(var(--answer-x), var(--answer-y), 0) scale(var(--answer-scale)) !important;
+  transition: none !important;
+}
+
+@media (max-width: 1023px) {
+  .landing-scroll-experience {
+    height: auto;
+  }
+
+  .landing-scroll-anchor {
+    display: none;
+  }
+
+  .landing-scroll-stage {
+    position: relative;
+    height: auto;
+    overflow: visible;
+  }
+
+  .landing-scroll-scene {
+    position: relative;
+    inset: auto;
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+  }
+
+  .landing-scroll-garden .landing-hero {
+    height: auto;
+    min-height: calc(100svh - 69px);
+  }
+
+  .landing-scroll-garden .landing-hero > .relative {
+    min-height: calc(100svh - 69px);
+  }
+
+  .landing-scroll-garden .landing-hero-copy,
+  .landing-scroll-garden .living-weather-canvas,
+  .landing-preview-scrolly,
+  .landing-scroll-intelligence .landing-intelligence-copy,
+  .landing-scroll-intelligence .intelligence-visual {
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+    will-change: auto;
+  }
+
+  .landing-preview-scrolly {
+    max-width: 36rem;
+  }
+
+  .landing-scroll-intelligence {
+    min-height: auto;
+    padding-block: clamp(4rem, 10vw, 7rem);
+    background: #f8faf5 !important;
+    pointer-events: auto;
+  }
+
+  .landing-scroll-intelligence .landing-intelligence-story,
+  .landing-scroll-intelligence .landing-intelligence-stage {
+    height: auto;
+    min-height: 0 !important;
+  }
+
+  .landing-scroll-intelligence .landing-intelligence-stage {
+    padding-block: 0;
+  }
+
+  .landing-scroll-intelligence .landing-story-label-weather {
+    opacity: 1;
+  }
+
+  .landing-scroll-intelligence .landing-story-label-assistant {
+    opacity: 0;
+  }
+
+  .landing-scroll-intelligence .intelligence-copy-states {
+    display: block;
+    min-height: 0;
+  }
+
+  .landing-scroll-intelligence .intelligence-copy-state {
+    position: static;
+    margin-top: .8rem;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .landing-scroll-intelligence .intelligence-map-card {
+    opacity: .48 !important;
+    transform: translate3d(-16%, -8%, 0) rotate(-5deg) scale(.82) !important;
+  }
+
+  .landing-scroll-intelligence .intelligence-timeline-card {
+    opacity: .58 !important;
+    transform: translate3d(9%, -48%, 0) rotate(4deg) scale(.86) !important;
+  }
+
+  .landing-scroll-intelligence .intelligence-answer-card {
+    opacity: 1 !important;
+    transform: translate3d(-8%, -58%, 0) scale(1.04) !important;
+  }
+}
+
+@media (max-width: 639px) {
+  .landing-preview-scrolly {
+    max-width: none;
+  }
+
+  .landing-scroll-intelligence {
+    padding-block: 4rem;
+  }
+}
